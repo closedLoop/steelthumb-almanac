@@ -24,8 +24,8 @@ These exact `type` strings are SteelThumb vocabulary, not types mandated by OKF.
 
 | Type | Represents | Distinction |
 | --- | --- | --- |
-| `Crop` | A cultivated plant category and reusable growing profile | A practical crop category need not equal one botanical species |
-| `Taxon` | A botanical classification with rank and scientific name | Create when identity needs a separate reference; do not require one per crop initially |
+| `Crop` | A cultivated plant or fungal crop category and reusable growing profile | A practical crop category need not equal one botanical species |
+| `Taxon` | An organism classification with rank and scientific name | Create when identity needs a separate reference; do not require one per crop initially |
 | `Cultivar` | A named cultivated selection | Keep separate from botanical rank and supplier product identity |
 | `Procedure` | Instructions with purpose, prerequisites, steps, and follow-up | Instructions are not an execution record |
 | `GrowingSystem` | A reusable description of a cultivation arrangement | Distinct from a particular bed or container |
@@ -41,6 +41,10 @@ These exact `type` strings are SteelThumb vocabulary, not types mandated by OKF.
 | `YieldEstimate` | A reusable worked calculation or published estimate of edible mass, energy, or nutrient yield | A particular garden's calculation and inventory ledger belong to SteelThumb |
 
 Uses, harvest characteristics, and lifecycle guidance initially live as claims in relevant crop or procedure documents. Food composition lives in reusable `FoodProfile` documents because multiple cultivars and yield calculations may reference it. Promote other topics to separate concepts when independently reusable; do not create empty type directories.
+
+### Cultivated fungi convention
+
+For food-mushroom research, `Crop` also covers cultivated fungal production groups; this is a project convention, not an OKF type change. Use existing crop, procedure, system and source directories. Preserve species identity and supplier strain/product wording in scoped claims; do not label a strain a plant cultivar or create a `Cultivar` record without an applicable naming basis. Treat purchased colonized blocks, spawn inoculation, substrate treatment and fruiting as distinct starting materials/tasks. Seed depth, plant spacing and root nutrient recipes are not inherited by fungi. Wild identification is a separate purpose from cultivation of labeled food cultures. Existing paths and claim fields remain unchanged.
 
 ### External operational model
 

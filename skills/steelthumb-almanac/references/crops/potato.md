@@ -56,6 +56,10 @@ Selections: [Yukon Gold](../cultivars/yukon-gold-potato.md) and [russet potatoes
 
 Full instructions: [plant](../procedures/plant-potato.md), [care and investigate](../procedures/care-for-potato.md), [harvest](../procedures/harvest-potato.md), and [grow-bag setup](../systems/outdoor-grow-bags.md).
 
+## Aeroponic propagation research
+
+The [aeroponic evidence guide](../guides/aeroponic-lettuce-evidence.md#potato-purpose) distinguishes CIP seed-minituber multiplication from food-tuber production. Its linked [system](../systems/aeroponic-root-chambers.md) and readiness checks supply equipment context, not a complete potato propagation procedure or food-yield claim.
+
 ## Decisions needing more information
 
 | Missing information | Affected decision | Next step |

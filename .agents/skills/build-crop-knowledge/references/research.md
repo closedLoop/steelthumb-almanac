@@ -21,6 +21,14 @@ Use this as a coverage map, not a demand to fill every cell. Prefer a useful sup
 
 Prioritize the parts necessary for the requested growing task. Perennial fruit, leafy annuals, roots/tubers, and seed crops may need very different procedures. If numerical guidance is absent, describe the missing evidence rather than filling the field with a related crop's value.
 
+## Batch route coverage
+
+Before expanding the pilot, keep a compact working table of crop, intended route (region, cultivar, starting material, ground/pot/bag), required reader decisions, inspected support, and unresolved inputs. Reuse it in the final review rather than maintaining a second status inventory. Research container establishment, care inputs, and the physical harvest action early: a pot diameter, fertilizer interval, or maturity number alone may leave the task unfinished.
+
+Distinguish a blocking input from optional precision. Supported spacing and a measured container can permit a provisional layout without an exact plants-per-pot count; label the layout as an adaptation. A feeding instruction can defer dose to the selected product label, but identify the formulation or selection decision the reader still needs. A supported harvest stage can replace an unknown maturity interval. Explain which decision actually remains blocked.
+
+When proposing the next backlog, compare candidates with existing crop and cultivar hubs, state the intended harvest purpose, and give each candidate a question and a suitable evidence target. Select a pilot that exercises a new decision in that batch. Carry previous unresolved work forward by link. Candidate inclusion establishes no climate suitability, container setting, or completed research.
+
 ## Choose evidence for the question
 
 | Question | Start with | Check before using it |
@@ -46,6 +54,8 @@ Peer review, institutional publication, and firsthand experience answer differen
 5. **Stop deliberately:** when the requested questions have adequate scoped support, draft. If focused searches produce only repeated unsourced claims, retain a stated gap or hypothesis and identify the observation/research that would resolve it. More retellings do not improve the evidence.
 
 Open actual pages/PDFs and inspect relevant figures/tables when needed. Preserve the table's headings and footnotes while extracting values. For videos, inspect the relevant segment or a reliable transcript and cite the timestamp; do not infer the content from the title. For datasets, preserve record identity and a permitted snapshot when the calculation depends on exact values.
+
+Discover crop-specific URLs from search or the publisher's navigation. After a missing page or access failure, find an accessible replacement and record what was actually inspected; a site's URL pattern is not evidence that a crop page exists. Capture the displayed title and passage locator with the claim so batch templates do not manufacture source names from crop slugs.
 
 Use blogs, forums, vendor marketing, and aggregators as leads or explicitly scoped original accounts. Promote their claims only on evidence appropriate to the assertion. A supplier is a primary source for its own instructions, not necessarily independent evidence of a performance claim.
 

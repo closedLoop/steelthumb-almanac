@@ -64,6 +64,8 @@ Seed-packet-style summary; linked claims retain the source and growing condition
 
 Full instructions: [plant](../procedures/plant-dwarf-citrus.md), [care and investigate](../procedures/care-for-dwarf-citrus.md), [harvest](../procedures/harvest-dwarf-citrus.md), and [grow-bag setup](../systems/outdoor-grow-bags.md).
 
+For the separate culinary foliage crop, see [makrut lime leaves](makrut-lime-leaves.md).
+
 ## Decisions needing more information
 
 | Missing information | Affected decision | Next step |

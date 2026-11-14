@@ -1,0 +1,64 @@
+---
+type: Source
+title: 'African leafy vegetables: inspected production guidance'
+description: South African manual, inspected crop and shared handling passages, with irrigation and transfer
+  limits.
+status: draft
+sources:
+- id: wrc-alv-2012
+  title: Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse
+    and Slabbert; WRC TT 536/12 (2012)
+  resource: https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf
+- id: infonet-spider
+  title: Spider plant (revised) — Infonet Biovision
+  resource: https://infonet-biovision.org/indigenous-plants/spider-plant-revised
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+  claims:
+  - id: spider-transplant-conflict
+    kind: descriptive
+    statement: WRC gives instructions for transplanting spider plant without damaging its taproot; Infonet
+      Biovision instead reports unsuccessful transplanting and recommends direct sowing.
+    applicability:
+      conditions: Source disagreement; transplant stage, material and trial conditions are not reconciled.
+    evidence:
+    - source_id: wrc-alv-2012
+      relation: supports
+      locator: Printed p. 18, Transplant/thinning
+    - source_id: infonet-spider
+      relation: supports
+      locator: Agronomic aspects — Propagation and planting, opening paragraph (attributed to EcoPort)
+---
+
+# African leafy vegetables: inspected production guidance
+
+Inspected 2026-09-27: W.S. Jansen van Rensburg, W. van Averbeke, Y.G. Beletse and M.M. Slabbert, *Production Guidelines for African Leafy Vegetables*, September 2012, WRC Report TT 536/12, ISBN 978-1-4312-0324-6. Produced by the Agricultural Research Council and Tshwane University of Technology for South Africa’s Water Research Commission and Department of Agriculture, Forestry and Fisheries. The linked Amanzi for Food copy is the report artifact inspected, not a separate replication.[^wrc-alv-2012]
+
+## Passages and applicability
+
+Printed page numbers are seven below the one-based PDF page numbers: printed 16 is PDF page 23. Inspected title, publication and acknowledgement pages; introduction; seedling handling (printed 2–4); soil-texture irrigation context (7); harvest readiness (8); amaranth (16–17), spider plant (18–19) and jute mallow (20–21). Each claim points to its own passage. The manual addresses South African homestead soil production. It does not establish an Osaka, Nairobi, Sudan, Ontario or greenhouse calendar. The separate research report TT 535/12 and underlying trials were not inspected; their results are not claimed as independently checked.
+
+The [amaranth](../crops/leaf-amaranth.md), [spider plant](../crops/spider-plant.md), and [jute mallow](../crops/jute-mallow.md) collections retain distinct identities, planting-material stages, spacing and harvest branches. No named cultivar trial, local plant supplier availability or home-container dimensions were established.
+
+## Decisions withheld
+
+Amaranth irrigation on printed page 17 gives both 4 liters per day per square metre and 20 liters per week for the early post-transplant period. These quantities do not reconcile as daily watering across a seven-day week. Soil-specific irrigation frequencies also appear beside daily-volume suggestions. No daily-dose recipe is selected or averaged. The procedures retain soil/stage/weather dependence and moisture care; calibrated regional quantities require the underlying water-use study and local conditions.
+
+The repeated warm-season temperature statement does not establish a measured root-zone germination optimum. The spider cold-response threshold retains that measurement limitation. South African calendar months are not exported to other hemispheres. General seedling-stage instructions do not override crop-specific stages.
+
+Historic fertilizer ratios, teacup conversions and manure intervals lack the product and food-safety context needed for a universal home protocol; obtain soil assessment and current locally labeled input guidance. Uncalibrated soap, paraffin, bleach, sulfur and other pest-control recipes are not reproduced. The source’s dated claim about commercial seedling availability is not adopted. Harvested-produce soaking and storage do not become a food-safety protocol. Nutrition, therapeutic claims, yields and profitability are outside the inspected cultivation claims.
+
+<a id="spider-transplant-conflict"></a>
+WRC gives instructions for transplanting spider plant without damaging its taproot; Infonet Biovision instead reports unsuccessful transplanting and recommends direct sowing.[^wrc-alv-2012][^infonet-spider]
+
+Infonet’s revised article was inspected on 2026-09-27; the passage attributes its transplant statement to EcoPort. The underlying EcoPort evidence and trial conditions were not inspected. Treat this as a secondary report of a conflicting outcome, not an independently reviewed trial. The linked procedure presents WRC’s regional route; confirm local material and transplant practice before relying on that route, or obtain a complete direct-sowing protocol. No success rate is established.
+
+## Attribution
+
+The source retains Water Research Commission copyright. These are original, short factual summaries and source links; no photographs, diagrams or full passages are copied. Source acknowledgements credit participating researchers and South African communities; this collection does not claim to represent all African food cultures or to have collected traditional knowledge firsthand. Original Almanac summaries are MIT. Author review, source inspection and actual garden results remain separate.
+
+
+[^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
+
+[^infonet-spider]: [Spider plant (revised) — Infonet Biovision](https://infonet-biovision.org/indigenous-plants/spider-plant-revised).

@@ -56,9 +56,13 @@ The canonical bundle uses **Open Knowledge Format (OKF) v0.2**: human-readable M
 | Tools and measurements | How to observe and measure conditions, with units and limitations. |
 | Evidence and sources | Research, extension guidance, seed supplier information, and documented grower experience. |
 
-A **crop** is a practical category of plants grown for a purpose; a **cultivar** is a named cultivated selection. Broad basil guidance, sweet-basil guidance, and a claim about a specific cultivar have different scopes. Create a separate cultivar profile when supported differences warrant it, rather than copying the entire crop guide.
+A **crop** is a practical category of plants or cultivated fungi grown for a purpose; a **cultivar** is a named cultivated selection. Broad basil guidance, sweet-basil guidance, and a claim about a specific cultivar have different scopes. Create a separate cultivar profile when supported differences warrant it, rather than copying the entire crop guide.
 
 ### Browse the crop collections
+
+The [global food research registry](docs/research/global-food/README.md) tracks the expansion across crops, cultures, climates and growing systems. Its candidate list is a research queue, not a claim of complete global coverage.
+
+The [next-crop research results](docs/research/next-crops.md) add draft collections for radish, carrot, beet, leaf lettuce, spinach, kale, bush bean, cucumber, zucchini, and strawberry. Each has source-linked growing tasks and explicit remaining research decisions. The [second batch](docs/research/next-crops2.md) adds bulb onion, garlic, leek, heading broccoli, cauliflower, heading cabbage, Swiss chard, salad rocket, eggplant, and cilantro, with separate ground/container scopes and an [author review](docs/research/next-crops2-review.md).
 
 The [crop collection](skills/steelthumb-almanac/references/index.md) also includes nasturtium, sugar snap peas, sunflowers, culinary mint, Yukon Gold and russet potatoes, sweet potatoes, jalapeño peppers, cherry tomatoes, dwarf Meyer lemon, and dwarf limes. Each entry links establishment, care and troubleshooting, harvest, and grow-bag guidance. Source-specific recommendations and untested container adaptations remain explicit; these draft additions do not assert field validation.
 

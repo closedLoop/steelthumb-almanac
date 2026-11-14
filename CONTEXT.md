@@ -4,11 +4,17 @@ The Almanac describes reusable growing knowledge. Shared guidance retains the ev
 
 ## Language
 
-**Crop**: A practical category of plants grown for a purpose. Its scope may cover one species or several related plants; it is distinct from a cultivar and a particular planting.
+**Crop**: A practical category of plants or cultivated fungi grown for a purpose. Its scope may cover one species or a stated production group; it is distinct from a cultivar, fungal strain and particular growing attempt.
 
 **Crop profile**: Reusable knowledge about an explicitly scoped crop, including identity, growing guidance, uses, and links to procedures. It does not represent a particular planting.
 
 **Cultivar**: A named cultivated selection whose identity and guidance may be more specific than the broader crop profile. An informal name or supplier product name does not by itself establish cultivar identity.
+
+**Fungal strain**: A named or otherwise identified fungal culture lineage used for cultivation. A supplier product name does not by itself establish strain identity.
+
+**Spawn**: Material colonized by a fungal culture and used to inoculate a production substrate. It is distinct from an already colonized fruiting block.
+
+**Fruiting block**: A prepared substrate colonized by a cultivated fungus and intended to produce mushroom fruiting bodies. Its preparation and fruiting are separate growing tasks.
 
 **Procedure**: Reusable instructions for performing a task. Following a procedure is a separate event from documenting it.
 

@@ -66,3 +66,7 @@ No firsthand field reports, measured yields, or nutritional assays were supplied
 Gardening claims cite the supporting passages directly. The assembled sequence and recording prompts are editorial guidance; no field outcomes are asserted.
 
 [^clemson-basil]: [Basil — Clemson Extension](https://hgic.clemson.edu/factsheet/basil/).
+
+## Thai leaf-basil route
+
+[Thai basil](thai-basil.md) has a named Siam Queen establishment route linked to the shared care, harvest and investigation procedures.

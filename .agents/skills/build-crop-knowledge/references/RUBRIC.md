@@ -29,6 +29,8 @@ Record all ten dimension ratings for every concept; use NR for uninspected evide
 5. Score each dimension using the anchored scale. Link concrete evidence and name the repair for each deduction. Use **NR (not reviewed)** when evidence was not inspected; NR does not become zero or silently receive full credit.
 6. Report scores by group, blockers, task/system gaps, and the next repairs. A batch report names the weakest crops; averaging must not conceal a blocked route. Report a full /100 score only when every dimension is assessed. Keep omitted requested work visible.
 
+Score against the declared claim and route. Supplier instructions can be fit evidence for that product's directions without an independent trial; trials become necessary when asserting comparative performance. An unknown plants-per-pot count is not automatically a task failure if supported spacing permits a clearly labeled layout. Tie each deduction to a concrete reader decision or evidence weakness, and each full-credit rating to the checks actually performed. Identical ratings across crops need crop-specific justification where their limitations differ. Structural passes and prose/frontmatter agreement do not establish passage fidelity.
+
 ## Release blockers
 
 - A gardening assertion is presented as established without support, or the inspected source contradicts the sentence without a retained qualification.

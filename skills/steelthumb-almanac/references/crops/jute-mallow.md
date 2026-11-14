@@ -1,0 +1,54 @@
+---
+type: Crop
+title: Jute mallow
+description: South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material,
+  not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified transplants.
+status: draft
+sources:
+- id: wrc-alv-2012
+  title: Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse
+    and Slabbert; WRC TT 536/12 (2012)
+  resource: https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+  claims:
+  - id: identity
+    kind: descriptive
+    statement: The jute mallow crop treated in the manual is Corchorus olitorius.
+    applicability:
+      conditions: South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material,
+        not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified
+        transplants.
+    evidence:
+    - source_id: wrc-alv-2012
+      relation: supports
+      locator: Printed pp. 20–21, Jute mallow
+---
+
+# Jute mallow
+
+<a id="identity"></a>
+The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012]
+
+## Quick reference
+
+| Decision | Scoped guidance |
+| --- | --- |
+| Identity / material | Corchorus olitorius seedlings; retain tall versus broad-branching variety information. |
+| Site | [Warm-season, well-drained soil-bed route](../procedures/grow-jute-mallow.md#site). |
+| Transplant stage | [7–10 cm tall](../procedures/grow-jute-mallow.md#stage). |
+| Tall layout | [10 cm plants, 30–50 cm rows](../procedures/grow-jute-mallow.md#tall-spacing). |
+| Branching layout | [30 × 50 cm](../procedures/grow-jute-mallow.md#branching-spacing). |
+| Care / harvest | [Water through growth](../procedures/grow-jute-mallow.md#moisture); [pick tops or cut at about 15 cm](../procedures/grow-jute-mallow.md#harvest). |
+| Timing and systems | Emergence and maturity intervals are not established for the chosen material; observe establishment and regrowth. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
+
+## Growing task and research boundaries
+
+[Establish, maintain, harvest and investigate](../procedures/grow-jute-mallow.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
+
+Seed dormancy treatment, sowing depth and emergence conditions need a complete inspected propagation protocol. Named cultivar choice, harvest intervals, food preparation and storage, container geometry and nutrient-solution production remain open. The warm-season source gives no defensible global sowing calendar.
+
+This is cultivated leaf-production guidance, not a wild-food identification key or a researched recipe. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
+
+[^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).

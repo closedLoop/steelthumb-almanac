@@ -1,0 +1,43 @@
+# African leafy vegetables: regional collection review
+
+Codex author review, 2026-09-27, uncommitted working tree. The preceding turn rechecked the completed second batch but added no global coverage: **no progress** against the expansion objective. Revalidated the queued leaf-amaranth, spider-plant and jute-mallow records, then completed this regional authoring pass. Eight new OKF documents contain 30 claims. This is a scoped soil-bed addition, not global completion or field verification.
+
+## Evidence inspected
+
+[Source catalog](../../../skills/steelthumb-almanac/references/sources/african-leafy-vegetables-research.md) records the WRC 2012 report, authors, artifact, printed/PDF page correspondence and inspected passages. Re-read printed pages 2–4, 7–8 and 16–21 against all 30 claim statements, source locators and card links. General transplant handling is maintained in one shared procedure. Cultivar, climate and production-system differences are not inferred from its general title.
+
+Amaranth was the first collection authored, followed by spider plant and jute mallow. The full rubric review was conducted after drafting this small batch, rather than completing the prescribed pilot gate before expansion; do not treat this as evidence of pilot-first process compliance. Review repairs apply to all linked cards and procedures. In particular, the amaranth source's 3–5 week seedling interval does not explicitly identify its starting event, so the claim and card now use the supported four-true-leaf/about-15-cm stage instead. A transplant-height measurement is not planting depth.
+
+The amaranth daily/weekly irrigation inconsistency is retained in the source catalog; no merged numerical schedule is prescribed. Historic pesticide mixtures, unclear fertilizer grades and manure intervals are withheld. The crop-specific unshaded amaranth nursery instruction overrides the general partially shaded nursery example. Source leaf-picking and cutback alternatives remain alternatives; no unsupported pruning optimum or repeat-harvest guarantee was added.
+
+Other discovery attempts: WorldVeg's 2003 jute-mallow record was accessible as metadata, but its PDF could not be read; KALRO's African indigenous vegetable manual and a Philippines BPI saluyot link did not yield usable text. They supply no claims here. The Infonet Biovision spider-plant article was read as secondary discovery and advises direct sowing while describing unsuccessful transplanting, unlike WRC's transplant instructions. The authored route explicitly attributes the South African WRC approach; this cross-source discrepancy needs regional investigation before broader transplant success is asserted. Underlying trials referenced by either source were not inspected.
+
+## Reader tasks and remaining routes
+
+| Crop collection | Select and establish | Maintain and harvest | Investigate and follow up | Scope and next evidence |
+| --- | --- | --- | --- | --- |
+| [Leaf amaranth](../../../skills/steelthumb-almanac/references/crops/leaf-amaranth.md) | Named vegetable selection, species and mature size; direct/nursery sow at supported depth; staged transplant; size-dependent bed layout | Moisture through leaf growth; pick leaves/tips when growing well | Flower stalk plus dry-soil history versus nonflowering decline; water appropriately and compare subsequent growth; seedling collapse needs drainage/airflow check and diagnosis | Ground route conditional on selection/layout and local nutrition inputs. Research named species/cultivar germination and spacing, reconcile irrigation study, then container and protected routes. |
+| [Spider plant](../../../skills/steelthumb-almanac/references/crops/spider-plant.md) | Cleome gynandra seedlings; preserve taproot; specific plant/row distances | Wet soil for establishment, water through growth; pick leaves/tips or source cutback range | White edge punctures plus actual bagrada adults/nymphs; handpick confirmed bugs and maintain hygiene; compare fresh damage | Seed-to-seedling route unresolved. Reconcile transplant evidence, inspect named seed instructions and regional season before extending. |
+| [Jute mallow](../../../skills/steelthumb-almanac/references/crops/jute-mallow.md) | Corchorus olitorius seedlings at 7–10 cm; tall versus branching layout before transplanting | Moisture care; pick tops or cut about 15 cm above ground; observe regrowth | Chewing damage plus search for larvae; identify before intervention; hygiene reduces egg-laying sites, not a promised treatment of severe infestation; compare new damage | Seed propagation, named habit/cultivar, active-pest treatment and food preparation need further sources. |
+
+All three collections require a local soil/nutrient decision before planting; the historic manual is not a universal fertilizer label. No pot, fabric bag, greenhouse, hydroponic, aquaponic or aeroponic route is declared supported by these bed instructions. These remain required global work. Harvest guidance covers taking leafy material from a cultivated identified plant; food profiles, preparation and preservation remain unresearched.
+
+## Rubric
+
+Ratings use I/S/F/C/Q/T/D/G/O/N and the existing 10/10/15/5/10/15/10/5/10/10 weights. The scope is the documented regional bed route, including its explicit inputs and limits.
+
+| Collection | Ratings | Research /40 | Usefulness /40 | Organization /20 | Total /100 |
+| --- | --- | --- | --- | --- | --- |
+| Leaf amaranth | 3/4/4/4/2/3/3/4/4/4 | 37.5 | 28.75 | 20 | 86.25 |
+| Spider plant | 3/3/4/3/2/2/3/4/4/4 | 33.75 | 25 | 20 | 78.75 |
+| Jute mallow | 3/4/4/4/2/3/3/4/4/4 | 37.5 | 28.75 | 20 | 86.25 |
+
+Identity/applicability loses credit for unnamed material and limited regional evidence. Amaranth remains a documented crop group, not an identified species; this is acceptable only with the explicit vegetable-material selection prerequisite. Spider task completion loses additional credit because local confirmation is required before transplanting, and the alternative seed route is incomplete. Spider source fitness/conflict loses additional credit because WRC and the inspected secondary article disagree on transplanting; the source-scoped WRC route does not establish success everywhere. Amaranth and jute source-fitness scores concern faithful reporting of this manual's instructions, not independent validation of its underlying trials.
+
+Card deductions: no local emergence schedule, complete nutrient program or container dimensions; amaranth has unresolved species-specific spacing, spider lacks seed propagation, jute lacks cultivar-specific timing. Task deductions: dependent material/soil inputs and unresearched systems remain. Diagnostic deductions: spider requires actual bug identification; amaranth collapse and jute leaf damage have only preliminary checks, not comprehensive differentials. Gaps have named next evidence and do not receive task credit just for being disclosed. Structure/navigation scores rest on the completed checks below, authoritative claim owners and source/review/outcome separation.
+
+No release blocker found within the stated cultivated soil-bed scope. Amaranth and jute are usable scoped drafts. Spider plant is a partial draft with a conditional establishment route and is the weakest collection; its passing editorial score does not resolve transplanting. A global or seed-to-harvest claim for all systems would fail this review.
+
+## Checks
+
+Repository and standalone copied-bundle checks: **PASS**, 164 documents, 469 claims, 1454 local references. All 30 new claim statements appear in their readable bodies; numerical claim records retain principal quantity units/basis. Card links and separate plant/row distances were manually compared with owners and source passages. Registry rendering/validation passed: 440 candidates, 38 linked profiles and 22 system queues. All 12 relative links in this review and the global research README passed. `git diff --check` passed. Checks do not establish full OKF conformance, independent source replication, PROV export validity or garden outcomes.

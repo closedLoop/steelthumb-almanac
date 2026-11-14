@@ -69,3 +69,5 @@ Full instructions: [plant](../procedures/plant-sugar-snap-pea.md), [care and inv
 
 For **Sugar Ann**, see [container dimensions and planting density](../procedures/plant-sugar-snap-pea.md#packet-container). This adds a named pot route adaptable to a grow bag; dimensions and density for other selections still need their own packet or trial.
 
+
+Related flat-pod crop: [Snow pea](snow-pea.md), with a separate picking stage and initial UK routes.

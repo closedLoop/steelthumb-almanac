@@ -6,85 +6,2065 @@ okf_version: "0.2"
 
 Reusable gardening references with direct source citations and explicit applicability. Choose a crop, follow its task routes, and check the stated growing-system limits. Source guidance and observed field outcomes remain distinct.
 
+This catalog lists every concept by its declared type. Inclusion does not establish research completeness, global suitability or field validation; read each page’s scope and status.
+
+[Crops](#crops) · [Cultivars](#cultivars) · [Procedures](#procedures) · [Growing systems](#growing-systems) · [Measurement methods](#measurement-methods) · [Guides](#guides) · [Sources](#sources)
+
 ## Crops
 
-- [Basil](crops/basil.md) — Basil crop overview, scope, and routes to growing guidance.
-- [Cherry tomatoes](crops/cherry-tomato.md) — Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
-- [Dwarf lime trees](crops/dwarf-lime.md) — Compact nursery lime trees: separate Persian/Tahiti/Bearss and Key/Mexican branches until the plant label resolves identity.
-- [Dwarf Meyer lemon](crops/dwarf-meyer-lemon.md) — Meyer lemon sold for compact growing; record the nursery selection and rootstock rather than treating “dwarf” as a cultivar.
-- [Jalapeño peppers](crops/jalapeno-pepper.md) — Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
-- [Jerusalem artichoke (sunchoke)](crops/jerusalem-artichoke.md) — Outdoor tuber crop guidance, including an explicitly provisional grow-bag route.
-- [Culinary mint](crops/mint.md) — Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
-- [Garden nasturtium](crops/nasturtium.md) — Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
-- [Potatoes](crops/potato.md) — Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
-- [Russet potatoes](crops/russet-potato.md) — Russet-type Solanum tuberosum for tubers; the actual cultivar remains unspecified.
-- [Sugar snap peas](crops/sugar-snap-pea.md) — Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
-- [Annual sunflowers](crops/sunflower.md) — Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
-- [Sweet basil](crops/sweet-basil.md) — Scoped entry point for Ocimum basilicum guidance.
-- [Sweet potatoes](crops/sweet-potato.md) — Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
+- [Achira](crops/achira.md): Cultivated starch-producing canna with initial Huila field guidance and explicit processing gaps.
+- [Adzuki bean (azuki)](crops/adzuki-bean.md): Japanese grain-growing routes with cultivar and seasonal distinctions.
+- [African eggplant: Solanum aethiopicum](crops/african-eggplant.md): Identity and establishment-research hub for distinct fruit and leaf crop groups.
+- [African nightshade vegetables for leaves](crops/african-nightshade-vegetables.md): An identified cultivated vegetable group with an initial East African nursery and home-garden route.
+- [Aibika (bele)](crops/aibika.md): Cultivated edible-leaf hibiscus with cutting propagation and young-shoot harvest guidance.
+- [Ajwain (carom seed spice)](crops/ajwain.md): Indian field routes for culinary Trachyspermum ammi fruits.
+- [Allspice](crops/allspice.md): Pimenta dioica field establishment and green-berry spice harvest.
+- [Almond](crops/almond.md): Kernel-purpose almond with initial western US outdoor guidance.
+- [Anise (Pimpinella anisum)](crops/anise.md): Direct-sown seed-spice anise with scoped UK and US guidance.
+- [Annatto (achiote; urucum)](crops/annatto.md): Tropical seed-colorant crop with a Brazilian field and capsule-harvest route.
+- [Annual sunflowers](crops/sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
+- [Apple](crops/apple.md): Cultivated apple: initial nursery-material decisions and hand harvest, with regional production gaps.
+- [Apricot](crops/apricot.md): Fresh-fruit apricot with initial bare-root planting, pollination and harvest tasks.
+- [Arracacha](crops/arracacha.md): Arracacia xanthorrhiza with initial Brazilian transplant-care and lifting guidance.
+- [Arrowroot](crops/arrowroot.md): Maranta arundinacea with an initial Indian rhizome-piece route and named regional cultivar.
+- [Arugula (salad rocket)](crops/arugula.md): Annual salad rocket for repeated leaf picking; UK ground route and partial container setup. Wild rocket has a separate profile.
+- [Arugula microgreens](crops/arugula-microgreens.md): Young arugula shoots with a protected substrate-tray route and explicit control gaps.
+- [Asian pear](crops/asian-pear.md): A scoped home-orchard entry for identified Asian pear stock, with thinning and tree-ripe harvest tasks.
+- [Asparagus](crops/asparagus.md): Perennial spear crop with Minnesota crown establishment and staged harvest guidance.
+- [Bambara groundnut](crops/bambara-groundnut.md): Vigna subterranea for immature or mature seeds, with African growing and cultural contexts.
+- [Bamboo shoots](crops/bamboo-shoots.md): Multi-species food category with an initial tropical Dendrocalamus asper growing branch.
+- [Barley for food grain](crops/barley.md): Cultivated barley with an initial southern Idaho spring hulless route and Mid-Atlantic harvest considerations.
+- [Barnyard millets: Indian field grain routes](crops/barnyard-millet.md): A group hub distinguishing cultivated species and retaining regional field instructions separately.
+- [Basil](crops/basil.md): Basil crop overview, scope, and routes to growing guidance.
+- [Bay laurel](crops/bay-laurel.md): Culinary Laurus nobilis with container care and regional winter branches.
+- [Beet](crops/beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
+- [Belgian forcing chicory](crops/chicory-forcing.md): Outdoor root production followed by indoor dark forcing for chicons.
+- [Bitter gourd / bitter melon](crops/bitter-gourd.md): Immature culinary fruit with Québec supplier, Singapore garden and New York market evidence.
+- [Black fonio (iburu)](crops/black-fonio.md): Species-specific grain reference with Nigerian seed selection and partial field guidance.
+- [Black pepper](crops/black-pepper.md): Piper nigrum spice fruit with distinct climbing and bush growth forms.
+- [Blackcurrant](crops/blackcurrant.md): Perennial fruit bush with UK ground/container and separately scoped Ontario guidance.
+- [Borage flowers](crops/borage-flowers.md): Annual borage cultivation and reported culinary use, with unresolved flower-specific food-safety evidence.
+- [Bottle gourd for edible seed](crops/seed-bottle-gourd.md): Seed-purpose Lagenaria with an initial Aklamkpa route from Benin.
+- [Bread wheat for grain](crops/bread-wheat.md): Separate spring and Minnesota winter establishment, plus small-plot harvest and cleaning.
+- [Broccoli microgreens](crops/broccoli-microgreens.md): Broccoli harvested as young shoots from a substrate tray, not heads or whole sprouts.
+- [Broccoli raab (rapini)](crops/broccoli-raab.md): Leaf and flowering-shoot crop with distinct direct-sowing and harvest evidence.
+- [Brussels sprouts](crops/brussels-sprouts.md): Cool-season stem-bud crop with Minnesota establishment and explicit regional alternatives.
+- [Bulb fennel (Florence fennel)](crops/bulb-fennel.md): Swollen leaf-base fennel with an initial UK direct-sown outdoor route.
+- [Bulb onion](crops/bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
+- [Bunching onion](crops/bunching-onion.md): Allium fistulosum for green shanks and leaves, with distinct harvest purposes.
+- [Bush bean](crops/bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Cacao](crops/cacao.md): Chocolate-seed crop with partial Florida landscape and protected-growing guidance.
+- [Calendula petals](crops/calendula-petals.md): Pot marigold grown for fresh edible petals, with an initial UK spring garden route.
+- [Camelina](crops/camelina.md): Oilseed camelina with an initial winter establishment route and food-processing gaps.
+- [Capers](crops/capers.md): Common caper buds, with separate California field and UK protected-care branches.
+- [Capsicum baccatum peppers](crops/capsicum-baccatum-peppers.md): Ají-type culinary peppers with an initial Aji Rico ground-transplant route.
+- [Capsicum chinense peppers](crops/capsicum-chinense-peppers.md): Habanero-type culinary peppers with a named seedling route and explicit regional limits.
+- [Caraway](crops/caraway.md): Biennial Carum carvi for culinary seed, with temperate outdoor sowing, winter care and harvest guidance.
+- [Cardoon](crops/cardoon.md): Leaf-stalk crop with a named nursery and light-exclusion harvest branch.
+- [Carrot](crops/carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
+- [Cassava](crops/cassava.md): Shared root and leaf crop hub with a Nigerian planting branch and explicit processing gaps.
+- [Cauliflower](crops/cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
+- [Celeriac](crops/celeriac.md): Swollen-base celery relative with a seed-to-harvest outdoor route.
+- [Celtuce (stem lettuce)](crops/celtuce.md): Stem-purpose lettuce with direct sowing and physical stem-harvest guidance.
+- [Chamomile](crops/chamomile.md): Identity hub with an initial German chamomile flower-harvest route.
+- [Chaya](crops/chaya.md): Tropical leaf vegetable with scoped cultivation evidence and unresolved preparation conditions.
+- [Chayote / mirliton](crops/chayote.md): Whole-fruit establishment and fruit harvest with separately scoped Florida and Santa Clara guidance.
+- [Cherry tomatoes](crops/cherry-tomato.md): Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
+- [Chia (Salvia hispanica)](crops/chia.md): Food-seed chia with a named supplier establishment branch and explicit flowering-season limits.
+- [Chickpea](crops/chickpea.md): Cultivated chickpea with separate green-pod and dry-seed harvest endpoints.
+- [Chinese water chestnut](crops/chinese-water-chestnut.md): Eleocharis dulcis: regional growing tasks, named stocks, container evidence and food-handling limits.
+- [Chinese yam — nagaimo](crops/chinese-yam.md): Dioscorea polystachya with an initial Japanese long-form nagaimo ground route and regional restrictions.
+- [Choy sum (cai xin)](crops/choy-sum.md): Separate leaf and flowering-stem purposes with Singapore garden and Florida field evidence.
+- [Cilantro (coriander leaf)](crops/cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
+- [Claytonia / miner’s lettuce](crops/claytonia.md): Cultivated Claytonia perfoliata for salad leaves and rosettes, with winter-production limits.
+- [Clove](crops/clove.md): Syzygium aromaticum nursery, young-tree care and unopened-bud harvest.
+- [Cocoyam: culinary Xanthosoma (tannia)](crops/cocoyam.md): Initial Kerala cormel route, distinguished from Colocasia taro.
+- [Coffee](crops/coffee.md): Species-aware coffee navigation with Florida landscape and UK protected arabica care.
+- [Collards](crops/collard.md): Leaf brassica with a South Carolina direct-sown ground route and explicit regional alternatives.
+- [Common buckwheat for grain](crops/buckwheat.md): Common buckwheat soil production with harvest, drying and processing boundaries.
+- [Common chives](crops/chives.md): Allium schoenoprasum for repeated leaf harvest from rooted clumps.
+- [Common thyme](crops/thyme.md): Common culinary thyme with an initial UK purchased-plant route.
+- [Coriander seed spice](crops/coriander-seed.md): Seed-purpose Coriandrum sativum with a Utah garden route.
+- [Corn shoots](crops/corn-shoots.md): Young corn shoots grown in substrate trays, distinct from mature grain.
+- [Cowpea — kunde / southern pea](crops/cowpea.md): Food cowpea with separate East African leaf, Kenyan grain and Maryland seed-production branches.
+- [Cucamelon / Mexican sour gherkin](crops/cucamelon.md): Melothria scabra with crop-specific nursery and fresh-fruit harvest guidance.
+- [Cucumber](crops/cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
+- [Culantro (recao)](crops/culantro.md): Warm-climate culinary leaf crop with Puerto Rican nursery/field routes and separate home picking.
+- [Culinary bottle gourd](crops/bottle-gourd.md): Young-fruit Lagenaria with a named seed route and Singapore/Tamil Nadu evidence.
+- [Culinary burdock / gobo](crops/burdock.md): Cultivated Arctium lappa roots with a Takinogawa Long supplier route.
+- [Culinary mint](crops/mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
+- [Culinary mustard seed](crops/mustard-seed.md): Condiment-purpose yellow, brown and oriental mustard with an initial Prairie branch.
+- [Culinary nigella (kalonji)](crops/nigella-seed.md): Nigella sativa seed-spice growing tasks with a supplier-specific direct-sown route.
+- [Culinary sage](crops/sage.md): Salvia officinalis with an initial UK soil and pot planting route.
+- [Culinary sorrel](crops/sorrel.md): Rumex leaf crops with distinct species labels and garden/container starting routes.
+- [Culinary sumac: Rhus coriaria](crops/sumac-culinary-species.md): Initial species and Lebanese food-use foundation; complete cultivation and spice-processing routes pending.
+- [Culinary tarragon](crops/tarragon.md): French and Russian type distinction, with an initial French-tarragon growing route.
+- [Cultivated edible purslane](crops/purslane.md): Leaf and stem crop with supplier ground routes, atoll context and Cyprus hydroponic evidence limits.
+- [Cultivated enoki](crops/enoki-cultivated.md): Initial Mori prepared-kit route, with culture identity and commercial production still separate.
+- [Cultivated nameko](crops/nameko.md): Nameko with an initial supplier-specific outdoor plug-spawn log route.
+- [Cultivated oyster mushroom](crops/oyster-mushroom.md): Oyster mushroom crop with an initial supplier-specific indoor fruiting-kit route.
+- [Cumin](crops/cumin.md): Seed-spice cumin with separate Canadian supplier, UK garden and Rajasthan field contexts.
+- [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
+- [Daikon](crops/daikon.md): Long-rooted culinary radish with a named fall-harvest growing branch.
+- [Dill — leaves, krondill and seed](crops/dill.md): Culinary dill with separate leaf, Swedish flower-head and ripe-seed harvest purposes.
+- [Dry common bean](crops/dry-common-bean.md): Common beans for mature seed, including ground production, hand harvest and kidney-bean cooking boundaries.
+- [Dry pea](crops/dry-pea.md): Mature food-seed pea with a garden route and Canadian field/storage context.
+- [Durum wheat](crops/durum-wheat.md): Pasta-grain identity, regional field establishment and postharvest cleaning decisions.
+- [Dwarf hybrid sour cherry](crops/dwarf-hybrid-sour-cherry.md): USask bush cherries with separate identity and an initial harvest route.
+- [Dwarf lime trees](crops/dwarf-lime.md): Compact nursery lime trees: separate Persian/Tahiti/Bearss and Key/Mexican branches until the plant label resolves identity.
+- [Dwarf Meyer lemon](crops/dwarf-meyer-lemon.md): Meyer lemon sold for compact growing; record the nursery selection and rootstock rather than treating “dwarf” as a cultivar.
+- [Eastern black walnut](crops/black-walnut.md): Kernel-purpose Juglans nigra with initial Missouri orchard guidance.
+- [Edamame](crops/edamame.md): Vegetable soybean for fresh seeds, with Japanese ground/planter and Utah branches.
+- [Eggplant (aubergine)](crops/eggplant.md): Outdoor Little Prince F1 fruit crop from seed/transplants; supplier ground and pot route supplemented with Minnesota care and harvest actions.
+- [Egusi melon for seed — Citrullus](crops/egusi-melon-seed.md): Seed-purpose egusi identity, West African establishment and explicit processing gaps.
+- [Egusi-itoo — Melothria sphaerocarpa](crops/egusi-itoo.md): Climbing seed-food crop historically called Cucumeropsis mannii.
+- [Einkorn for food grain](crops/einkorn.md): Hulled wheat with an initial German field-production branch.
+- [Emmer for food grain](crops/emmer.md): Hulled food wheat with German field guidance, a Vermont trial and Ethiopian household context.
+- [Endive and escarole](crops/endive.md): Curly and broad-leaved Cichorium endivia for mature heads, with optional blanching.
+- [English or Persian walnut](crops/english-walnut.md): Juglans regia with initial UK establishment and separately scoped Utah care and harvest evidence.
+- [Epazote for culinary leaves](crops/epazote.md): Authenticated epazote leaf production with supplier sowing and repeat-picking guidance.
+- [Ethiopian kale / Ethiopian mustard](crops/ethiopian-kale.md): Brassica carinata leafy-vegetable routes with African transplant and Swedish supplier contexts.
+- [European hazelnut](crops/european-hazelnut.md): Initial UK establishment and Oregon pollination/postharvest guidance for nut-purpose Corylus avellana.
+- [European pear](crops/pear-european.md): European pear selection and physical harvest, with cultivar-specific ripening boundaries.
+- [European plum](crops/european-plum.md): Prunus domestica fruit with initial Minnesota planting and UK care context.
+- [Fava bean (broad bean)](crops/fava-bean.md): Cool-season food-purpose Vicia faba, with regional soil routes and partial container guidance.
+- [Feijoa](crops/feijoa.md): Pineapple guava fruit with regional material selection, nursery planting and fresh harvest.
+- [Fennel microgreens](crops/fennel-microgreens.md): Young fennel shoots with a Bronze substrate-tray route and separate experimental evidence.
+- [Fenugreek — methi leaves and seed](crops/fenugreek.md): Common fenugreek with separate leafy and mature-seed purposes.
+- [Fig](crops/fig.md): Ficus carica with an initial UK container route and explicit pollination-type boundaries.
+- [Finger millet (ragi)](crops/finger-millet.md): Ugandan field establishment with East African blast guidance and separately scoped Indian harvest evidence.
+- [Flax for seed](crops/flax.md): Temperate seed-flax production with distinct field and hand-harvest routes.
+- [Food pumpkin](crops/pumpkin.md): Culinary fruit pumpkins with named New England Pie and Tamil Nadu evidence branches.
+- [Foxtail millet for grain](crops/foxtail-millet.md): Setaria italica with Indian field routes and explicit household processing and global coverage gaps.
+- [Gai lan (Chinese broccoli)](crops/gai-lan.md): Leaf and flowering-shoot crop with separate ground and baby-leaf pot routes.
+- [Garden chervil](crops/chervil.md): Leaf-purpose chervil with distinct UK and supplier sowing methods.
+- [Garden cress](crops/garden-cress.md): Lepidium sativum salad leaves, with a named soil-grown selection and regional evidence limits.
+- [Garden nasturtium](crops/nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
+- [Garden orach](crops/orach.md): Culinary Atriplex hortensis for repeated young-leaf harvest.
+- [Garlic](crops/garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
+- [Garlic chives (Chinese chives; nira)](crops/garlic-chives.md): Perennial leaf crop with a named Japanese establishment and repeated-harvest route.
+- [Gboma eggplant](crops/gboma-eggplant.md): Species-specific leaf and fruit purpose selection; initial establishment evidence and shoot harvest.
+- [Ginger](crops/ginger.md): Edible ginger rhizomes: Florida containers, regional soil guidance and distinct harvest stages.
+- [Globe artichoke](crops/globe-artichoke.md): Flower-bud crop with separate first-year Imperial Star and perennial establishment purposes.
+- [Good King Henry](crops/good-king-henry.md): Perennial leaves and young shoots, with UK supplier guidance and Nordic grower evidence.
+- [Grain amaranth](crops/grain-amaranth.md): Mature-seed amaranth group with an initial Peruvian kiwicha cultivar route.
+- [Grain sorghum](crops/sorghum-grain.md): Mature grain with scoped African field establishment, care and hand-harvest guidance.
+- [Grapes: fruit and culinary leaves](crops/grape.md): Multi-species cultivated grape hub with Oregon establishment and a separate leaf collection task.
+- [Greater galangal for fresh rhizomes](crops/galangal.md): Species-resolved galangal with Florida growing and selective home harvest routes.
+- [Greater yam (Dioscorea alata), ubi / ube](crops/yam-dioscorea-alata.md): A shared species hub with an initial Philippine tuber-production route.
+- [Ground cherry](crops/ground-cherry.md): Cultivated husk cherries with an initial Aunt Molly’s and Minnesota garden route.
+- [Guar (cluster bean)](crops/guar.md): Vegetable-pod guar with Florida and Tamil Nadu establishment branches.
+- [Head lettuce](crops/head-lettuce.md): Hearting lettuce with a Minnesota direct-sown bed route and type-specific harvest cues.
+- [Heading broccoli](crops/broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
+- [Heading cabbage](crops/cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+- [Herb fennel: leaves and seed](crops/herb-fennel.md): A shared herb-fennel hub with separate leaf and seed harvest choices.
+- [Holy basil (Ocimum tenuiflorum)](crops/holy-basil.md): Culinary leaf reference with named Rama propagation and explicit tulsi identity boundaries.
+- [Horned melon / kiwano](crops/horned-melon.md): Cultivated Cucumis metuliferus with a warm-season seed route.
+- [Horse gram](crops/horse-gram.md): Mature horse-gram grain with initial Tamil Nadu and Karnataka cultivation evidence.
+- [Horseradish](crops/horseradish.md): Pungent perennial root crop with a UK container route and regional evidence limits.
+- [Huacatay](crops/huacatay.md): Culinary Tagetes minuta with supplier sowing and leaf-harvest guidance.
+- [Hyacinth bean (lablab)](crops/hyacinth-bean.md): Young vegetable pods with separate regional establishment branches and food-preparation limits.
+- [Indian long pepper](crops/long-pepper.md): Piper longum spice spikes with regional bed guidance and reproductive gaps.
+- [Ivy gourd for young culinary fruit](crops/ivy-gourd.md): Coccinia grandis with local suitability boundaries and a rooted-cutting route.
+- [Jack bean](crops/jack-bean.md): Canavalia ensiformis: initial warm-season ground guidance with unresolved food processing.
+- [Jalapeño peppers](crops/jalapeno-pepper.md): Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
+- [Japanese plum](crops/japanese-plum.md): Initial Japanese-type fruit collection with California tasks and a separate UK cultivar context.
+- [Jerusalem artichoke (sunchoke)](crops/jerusalem-artichoke.md): Outdoor tuber crop guidance, including an explicitly provisional grow-bag route.
+- [Jicama / bang kwang](crops/jicama.md): Pachyrhizus erosus root crop with Singapore soil guidance and a separate supplier seed-starting route.
+- [Jute mallow](crops/jute-mallow.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified transplants.
+- [Kale](crops/kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
+- [Katuk (cekur manis)](crops/katuk.md): Perennial leaf and shoot vegetable with Singapore growing guidance and a cooked-use boundary.
+- [Kodo millet / varagu](crops/kodo-millet.md): Indian field grain guidance with maturity cues and an explicitly incomplete food-processing route.
+- [Kohlrabi](crops/kohlrabi.md): Edible swollen-stem crop with a UK direct-sown route and explicit US care and harvest transfers.
+- [Komatsuna — 小松菜](crops/komatsuna.md): Japanese leafy Brassica crop, with a named Wakami soil-bed route and separate container research.
+- [Land cress / upland cress](crops/land-cress.md): Barbarea verna for repeated leaves or whole rosettes, with separate Florida and supplier sowing routes.
+- [Large / black cardamom](crops/large-cardamom.md): Himalayan capsule spice with a Sikkim field route and separate curing requirements.
+- [Leaf amaranth](crops/leaf-amaranth.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained from the supplier label.
+- [Leaf lettuce](crops/leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
+- [Leek](crops/leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Lemon balm](crops/lemon-balm.md): Culinary lemon balm with a UK container route and seed-spread management.
+- [Lemon verbena](crops/lemon-verbena.md): Culinary foliage with an Illinois movable-container care route and explicit winter limits.
+- [Lemongrass — West Indian culinary stalks](crops/lemongrass.md): Cymbopogon citratus with divided-stock, container and California field branches.
+- [Lentil for dry grain](crops/lentil.md): Initial grain-lentil collection with US field guidance and UK hand-harvest evidence.
+- [Lima bean](crops/lima-bean.md): Phaseolus lunatus for shelling or dry seed, with temperate and Hawaiian evidence boundaries.
+- [Lion's mane mushrooms](crops/lions-mane.md): Cultivated Hericium food mushrooms with an initial supplier-specific indoor kit route.
+- [Little millet / samai](crops/little-millet.md): Panicum sumatrense grain with Indian field guidance and attributed postharvest observations.
+- [Lotus rhizome](crops/lotus-rhizome.md): Nelumbo nucifera for edible rhizomes, with initial container establishment and production-evidence limits.
+- [Lovage](crops/lovage.md): Perennial culinary leaf crop with seedling, ground and container branches.
+- [Lowland rice for grain](crops/lowland-rice.md): Paddy-rice production grouping with regional nursery, field-care and harvest routes and explicit remaining gaps.
+- [Lupins for food: species and selected cultivars](crops/lupin-edible-cultivars.md): Food-purpose lupin navigation with an initial white-lupin field route and batch-assessment requirement.
+- [Magenta spreen (tree spinach)](crops/magenta-spreen.md): Culinary Chenopodium giganteum with a direct-sown leaf-harvest route.
+- [Magenta spreen microgreens](crops/magenta-spreen-microgreens.md): True-leaf-stage Chenopodium giganteum in a scoped substrate-tray adaptation.
+- [Maize for mature food grain](crops/maize-grain.md): Initial mature-grain scope with Minnesota field guidance and flour-corn food context.
+- [Makrut lime leaves](crops/makrut-lime-leaves.md): Citrus hystrix for culinary foliage in tropical gardens and movable containers.
+- [Malabar spinach](crops/malabar-spinach.md): Climbing leaf crop with separate supplier and Wisconsin establishment routes.
+- [Mashua](crops/mashua.md): Andean tuber crop with distinct Peruvian and maritime field guidance.
+- [Medlar](crops/medlar.md): Common medlar with UK ground establishment and harvest-to-bletting guidance.
+- [Melon: cantaloupe-style and honeydew fruit](crops/melon.md): Cucumis melo with a UK container route and type-specific harvest decisions.
+- [Mexican tarragon](crops/mexican-tarragon.md): Tagetes lucida culinary leaf crop with a direct-sown outdoor route.
+- [Mibuna (壬生菜)](crops/mibuna.md): Japanese leafy vegetable with a shared, explicitly supported UK small-leaf growing route.
+- [Mizuna](crops/mizuna.md): Japanese leaf vegetable with a UK small-leaf route and separately scoped Japanese supplier guidance.
+- [Moringa leaves](crops/moringa-leaves.md): Moringa oleifera leaf-purpose collection with Taiwan and Senegal production contexts.
+- [Moringa stenopetala leaves](crops/moringa-stenopetala.md): East African vegetable tree kept distinct from Moringa oleifera production guidance.
+- [Moth bean](crops/moth-bean.md): Matki or moth bean for mature grain, with initial western Indian dryland guidance.
+- [Mungbean (green gram)](crops/mungbean.md): Grain-purpose mungbean with distinct regional establishment and harvest evidence.
+- [Mustard greens](crops/mustard-greens.md): Leaf-purpose mustards, initially Brassica juncea, with a scoped Utah garden route.
+- [Myoga (Japanese ginger)](crops/myoga.md): Aromatic flower-bud crop with a Japanese planter route and pre-flowering harvest.
+- [Mâche (corn salad)](crops/mache.md): Cool-season leaf and rosette crop with separate harvest and sowing alternatives.
+- [Napa cabbage](crops/napa-cabbage.md): Heading Chinese cabbage with UK direct-sown bed guidance and distinct regional bolting context.
+- [Naranjilla / lulo](crops/naranjilla.md): Shared Solanum quitoense fruit profile with linked nursery, field planting, care and harvest tasks, scoped sources and unresolved regional/system needs.
+- [Nectarine](crops/nectarine.md): Smooth-skinned peach fruit, with initial California establishment and UK harvest guidance.
+- [New Zealand spinach (warrigal greens)](crops/new-zealand-spinach.md): Cultivated warm-season leaves with Utah and Australian supplier routes.
+- [Nutmeg and mace](crops/nutmeg-and-mace.md): True nutmeg identity, planting-stock and pollen planning, and ripe-fruit harvest.
+- [Oat for food grain](crops/oat.md): Oat crop navigation with a small-scale hulless harvest method and separate Minnesota field guidance.
+- [Oca (Oxalis tuberosa)](crops/oca.md): Initial temperate-maritime tuber-growing route with photoperiod and frost limits.
+- [Oilseed rape and canola](crops/oilseed-rape.md): Food-oil identity and an initial winter-canola route for the Southern Great Plains.
+- [Okra](crops/okra.md): Immature-pod okra with warm-soil and protected-pot routes and Indian cultivar context.
+- [Oregano — Origanum vulgare](crops/oregano.md): Culinary Origanum vulgare with a UK young-plant growing route.
+- [Ostrich fern fiddleheads](crops/fiddlehead-ostrich-fern.md): Identified Matteuccia struthiopteris for spring shoots, with harvest and cooking tasks.
+- [Paddy straw mushroom](crops/paddy-straw-mushroom.md): Volvariella volvacea: initial Indian cultivation references and physical harvest task.
+- [Pak choi (bok choy)](crops/pak-choi.md): Non-heading leafy brassica for repeated baby leaves or whole rosettes.
+- [Pansy edible flowers](crops/pansy-edible-flowers.md): Garden pansy flowers, initially using a named supplier mix and transplant route.
+- [Papaya](crops/papaya.md): Carica papaya fruit with Florida nursery establishment and Hawaii home-harvest guidance.
+- [Parsley for leaves](crops/parsley.md): Leaf-purpose parsley with ground and container routes and flowering-stage investigation.
+- [Parsnip](crops/parsnip.md): Cultivated parsnip roots with UK direct-sowing guidance and scoped US evidence.
+- [Pea eggplant / turkey berry](crops/pea-eggplant.md): Solanum torvum identity and cultivation orientation with unresolved food-selection evidence.
+- [Pea shoots](crops/pea-shoots.md): Edible Pisum sativum shoots with distinct tray and repeated field-tip harvest routes.
+- [Peach](crops/peach.md): Peach fruit with Georgia ground establishment and separately scoped UK care and harvest guidance.
+- [Peanut (groundnut)](crops/peanut.md): Food peanut with Utah and Japanese soil-grown routes and named boiled-peanut cultivar context.
+- [Pearl millet](crops/pearl-millet.md): Food-grain crop with scoped Indian field guidance and explicit regional and processing gaps.
+- [Perilla for culinary seed and oil](crops/perilla-seed.md): Seed-purpose perilla with Korean guidance and separate Japanese regional evidence.
+- [Pigeon pea](crops/pigeon-pea.md): Cajanus cajan for shelled green seeds and dry grain, with Kenyan and Tamil Nadu branches.
+- [Pointed gourd](crops/pointed-gourd.md): Trichosanthes dioica with planting-material and protected-cultivation evidence boundaries.
+- [Pole snap bean](crops/pole-bean.md): Climbing common beans for tender pods, with separate UK and California establishment routes.
+- [Pomegranate](crops/pomegranate.md): Fruiting Punica granatum with a ground route and regional climate limits.
+- [Popcorn](crops/popcorn.md): Mature-kernel corn with scoped outdoor establishment and drying guidance.
+- [Potatoes](crops/potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
+- [Proso millet for grain](crops/proso-millet.md): Panicum miliaceum with Indian establishment and Great Plains harvest/emergence evidence.
+- [Pápalo](crops/papalo.md): Fresh-leaf Porophyllum ruderale with supplier sowing and scoped garden care.
+- [Quince](crops/quince.md): Common quince for fruit, with a UK ground route and separately attributed Toronto harvest practice.
+- [Quinoa for mature seed](crops/quinoa.md): Home-garden establishment, maturity and seed cleaning with regional climate limits.
+- [Radicchio](crops/radicchio.md): Heading chicory with distinct sowing, transplant, care and harvest references.
+- [Radish](crops/radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
+- [Rakkyo](crops/rakkyo.md): Allium chinense with a Japanese container route and separate young/mature harvest purposes.
+- [Raspberry](crops/raspberry.md): Cultivated raspberry hub with an initial red/yellow compact-container route.
+- [Redcurrant](crops/redcurrant.md): Fruit-bush identity, Ontario ground route and separately scoped RHS bush/container guidance.
+- [Rhubarb](crops/rhubarb.md): Perennial culinary stalk crop with an initial UK crown route and Minnesota care context.
+- [Rice bean](crops/rice-bean.md): Grain-purpose rice bean with an initial Nepal research branch.
+- [Ridge gourd / angled loofah](crops/ridge-gourd.md): Young-fruit Luffa acutangula with explicit cultivar and harvest-stage boundaries.
+- [Rocoto / Capsicum pubescens peppers](crops/capsicum-pubescens-peppers.md): Rocoto fruit production with an initial Arequipa field route.
+- [Romanesco cauliflower](crops/romanesco.md): Peaked green cauliflower heads; named Veronica field route and unresolved source differences.
+- [Root parsley](crops/root-parsley.md): Storage-root purpose with supplier establishment and Polish root-development checks.
+- [Roselle — karkade, leaves and calyces](crops/roselle.md): Food Hibiscus sabdariffa with separate leaf and calyx routes and regional flowering evidence.
+- [Rosemary](crops/rosemary.md): Culinary rosemary with an initial UK bed and container route from purchased plants.
+- [Runner bean](crops/runner-bean.md): Runner beans for tender pods, with a UK climbing ground/container route and explicit hybrid boundaries.
+- [Russet potatoes](crops/russet-potato.md): Russet-type Solanum tuberosum for tubers; the actual cultivar remains unspecified.
+- [Rutabaga (swede)](crops/rutabaga.md): A cool-season root crop with an initial Iowa soil-grown route.
+- [Rye for food grain](crops/rye.md): Cereal rye with initial Irish hybrid winter-grain establishment and harvest guidance.
+- [Safflower for seed oil](crops/safflower.md): Regional safflower establishment and hand seed harvest, with food-processing gaps.
+- [Saffron](crops/saffron.md): Crocus sativus grown for dried stigmas, with regional soil routes and post-harvest handling.
+- [Salsify](crops/salsify.md): Pale-rooted Tragopogon porrifolius, with a UK ground and container route.
+- [Sand ginger — kencur and cekur](crops/sand-ginger.md): Tropical culinary leaves and rhizomes with separate Singapore pot and Kerala bed routes.
+- [Sansho](crops/sansho.md): Japanese pepper for young foliage, green fruit and mature fruit peel.
+- [Savoy cabbage](crops/savoy-cabbage.md): Crinkled heading-cabbage collection with cultivar-dependent seasons and an initial UK winter branch.
+- [Scorzonera / black salsify](crops/scorzonera.md): Black-rooted crop with a qualified Utah ground route.
+- [Sea kale](crops/sea-kale.md): Crambe maritima with Vermont flower-shoot and separate blanched-shoot routes.
+- [Sesame](crops/sesame.md): Seed-purpose sesame with regional establishment and hand-recovery guidance.
+- [Shallot](crops/shallot.md): Bulb shallots with a UK spring-set route for ground and pots.
+- [Shelling pea](crops/shelling-pea.md): Fresh garden pea seeds with a Utah bed route and Tamil Nadu evidence boundaries.
+- [Shiitake](crops/shiitake.md): Cultivated shiitake with a scoped outdoor hardwood-log route.
+- [Shiso (green and red leaf types)](crops/shiso.md): Japanese culinary leaf shiso with a seedling-to-harvest pot route and qualified seed guidance.
+- [Shum African eggplant leaves (nakati)](crops/shum-eggplant-leaves.md): Leaf-purpose African eggplant with initial layout and harvest evidence.
+- [Sichuan pepper](crops/sichuan-pepper.md): Chinese huajiao with separate red Dahongpao and green-selection branches.
+- [Skirret](crops/skirret.md): Perennial root vegetable with a partial UK crown and division route.
+- [Small green cardamom](crops/cardamom.md): Seed-spice crop with a Malabar-type field branch and explicit protected-fruiting limits.
+- [Smooth loofah for food](crops/smooth-loofah.md): Immature-fruit Luffa aegyptiaca, separately scoped from ridge gourd and fiber production.
+- [Snake gourd for immature fruit](crops/snake-gourd.md): Culinary snake gourd with scoped Tamil Nadu and Singapore guidance.
+- [Snow pea](crops/snow-pea.md): Flat edible pea pods with UK ground and container routes and regional evidence limits.
+- [Sour cherry](crops/sour-cherry.md): Tree-form tart cherries with initial Minnesota establishment and Iowa harvest guidance.
+- [Soybean for mature grain](crops/soybean-grain.md): Mature soybean production with Tamil Nadu establishment and Japanese hand-harvest guidance.
+- [Spelt for food grain](crops/spelt.md): Hulled wheat with initial NSW field establishment and harvest guidance.
+- [Spider plant (leaf vegetable)](crops/spider-plant.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Cleome gynandra leaf crop; starting route is identified seedlings.
+- [Spinach](crops/spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
+- [Sprouting broccoli](crops/sprouting-broccoli.md): Repeated shoot harvest, distinct from heading broccoli, with initial UK soil-bed guidance.
+- [Stalk celery](crops/celery.md): Outdoor stalk celery from transplants, with type selection and moisture-sensitive care.
+- [Stevia](crops/stevia.md): Sweet-leaf crop with a supplier-scoped seed and annual transplant route.
+- [Strawberry](crops/strawberry.md): Garden strawberries from nursery plants/runners; bearing-type branches, UK ground route, and Iowa annual containers.
+- [Sugar snap peas](crops/sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
+- [Summer savory](crops/summer-savory.md): Satureja hortensis leaf crop with species-specific establishment and scoped shared care.
+- [Sunflower shoots](crops/sunflower-shoots.md): Young annual-sunflower shoots harvested before the true-leaf stage.
+- [Sweet basil](crops/sweet-basil.md): Scoped entry point for Ocimum basilicum guidance.
+- [Sweet cherry](crops/sweet-cherry.md): Fresh-fruit cherry with initial California establishment and UK care context.
+- [Sweet corn](crops/sweet-corn.md): Fresh-ear corn with an outdoor soil route and explicit pollination decisions.
+- [Sweet marjoram](crops/marjoram.md): Sweet marjoram with an initial UK outdoor container and bed route.
+- [Sweet pepper](crops/sweet-pepper.md): Sweet culinary peppers with bed and container transplant routes.
+- [Sweet potatoes](crops/sweet-potato.md): Ipomoea batatas for storage roots, with a separate leaf-production guide and harvest task; cultivar unspecified.
+- [Sweet sorghum for stalk juice](crops/sweet-sorghum.md): Syrup-purpose sorghum with Kentucky field and named supplier establishment branches.
+- [Swiss chard](crops/swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
+- [Sword bean](crops/sword-bean.md): Canavalia gladiata, distinguishing a general climbing form from TNAU’s SBS 1 selection.
+- [Taro](crops/taro.md): Colocasia esculenta with an initial Hawaiʻi upland planting and harvest route.
+- [Tatsoi](crops/tatsoi.md): Baby-leaf soil route with Ontario field context and explicit protected-system gaps.
+- [Tea](crops/tea.md): Camellia sinensis for harvested young shoots; growing and finished-tea processing remain separate tasks.
+- [Teff for grain](crops/teff.md): Eragrostis tef food-grain reference with an A. L. White home-scale pilot and Ethiopian postharvest context.
+- [Tepary bean](crops/tepary-bean.md): Phaseolus acutifolius for dry seed, with Sonoran growing guidance and named lineage.
+- [Thai basil for culinary leaves](crops/thai-basil.md): Thai-basil identity and a named Siam Queen route linked to maintained basil tasks.
+- [Tiger nut (chufa)](crops/tiger-nut.md): Food tubers with separate Quebec, New Jersey, Valencian and Togolese evidence contexts.
+- [Tomatillo](crops/tomatillo.md): Husked culinary fruit with bed and container transplant routes.
+- [Tomato](crops/tomato.md): Species-level navigation for fruit types, seedlings and habit-specific training.
+- [True cinnamon](crops/cinnamon.md): Cinnamomum verum grown for bark, with a Sri Lankan field and peeling route.
+- [Turmeric](crops/turmeric.md): Culinary turmeric rhizomes: Florida containers and Indian field guidance.
+- [Turnip](crops/turnip.md): Root-purpose turnip with UK sowing and explicit U.S. care/harvest transfers.
+- [Udo](crops/udo.md): Aralia cordata young shoots, separating outdoor crown growth from blanched production.
+- [Ulluco](crops/ulluco.md): Andean tuber crop with a conditional maritime route and UK plant-health qualification.
+- [Upland rice for food grain](crops/upland-rice.md): Initial Nigerian direct-sowing route and a distinct northern US cultivar example.
+- [Urdbean (black gram)](crops/urdbean.md): Warm-season dry pulse with Indian field routes and a named regional cultivar.
+- [Vanilla planifolia](crops/vanilla.md): Vanilla vine establishment, hand pollination and green-pod collection.
+- [Vietnamese coriander (rau ram / laksa leaf)](crops/vietnamese-coriander.md): Persicaria odorata leaf crop with a tropical cutting route and distinct temperate shelter branch.
+- [Walking onion](crops/walking-onion.md): Top-setting perennial onion with propagation and distinct harvest purposes.
+- [Wasabi for stems and leaves](crops/wasabi.md): Cool shaded soil and pot growing, with a separate Japanese water-system reference.
+- [Water spinach (kangkong)](crops/water-spinach.md): Identified leaf-and-shoot crop with initial Nepal moist-bed guidance and explicit system boundaries.
+- [Watercress](crops/watercress.md): Nasturtium officinale container growing, with water-source and harvest-safety boundaries.
+- [Waterleaf](crops/waterleaf.md): Waterleaf leaves: Singapore garden guidance and African cutting-production and culinary context.
+- [Watermelon](crops/watermelon.md): Sweet mature fruit with a regional seeded ground route and explicit seedless boundary.
+- [Wax gourd / winter melon](crops/wax-gourd.md): Benincasa hispida for young or mature fruit, with a named seed route.
+- [White fonio](crops/fonio.md): Digitaria exilis grain with West African field and postharvest guidance.
+- [White Guinea yam (Dioscorea rotundata)](crops/yam-dioscorea-rotundata.md): Initial West African production orientation and limited care/harvest tasks.
+- [Whitecurrant](crops/whitecurrant.md): Pale-fruited currant navigation with UK bush tasks and explicit shared pruning owners.
+- [Wild rocket](crops/wild-rocket.md): Perennial leaf crop with a UK garden route and separate dense-cutting evidence.
+- [Wine cap mushroom](crops/wine-cap.md): Cultivated wine cap with a supplier-scoped outdoor wood-chip bed route.
+- [Winged bean](crops/winged-bean.md): Young-pod winged bean with supplier establishment and Singapore/Florida context.
+- [Winter savory](crops/winter-savory.md): Satureja montana leaf crop with species-specific establishment and scoped shared care.
+- [Winter squash](crops/winter-squash.md): Mature-fruit squash with an initial outdoor bed route and type-dependent curing.
+- [Yacon](crops/yacon.md): Smallanthus sonchifolius with initial maritime growing and Peruvian harvest guidance.
+- [Yardlong bean](crops/yardlong-bean.md): Long-podded cowpea for immature pods, with separate Singapore, Florida and Sri Lankan guidance.
+- [Zucchini](crops/zucchini.md): Outdoor zucchini for immature fruit; Astia is the compact container example, provisionally adapted to fabric.
 
 ## Cultivars
 
-- [Yukon Gold potato](cultivars/yukon-gold-potato.md) — Named Yukon Gold cultivar; “Yukon potatoes” is interpreted as Yukon Gold pending an actual planting label.
+- [Adzuki Tamba Dainagon — Takii](cultivars/adzuki-tamba-dainagon.md): Supplier-specific seed character and grouped-plant layout.
+- [African Rose Japanese plum](cultivars/african-rose-japanese-plum.md): South African dessert cultivar with model-specific chilling and linked pollination evidence.
+- [Ajwain Ajmer 93 (AA-93)](cultivars/ajwain-ajmer93.md): Early-maturing selection with conflicting institutional duration reports.
+- [Ajwain Gujarat 3](cultivars/ajwain-gujarat3.md): Named field selection with separately scoped sowing and flowering evidence.
+- [Aka Ōba Takana (赤大葉高菜)](cultivars/mustard-aka-oba-takana.md): Takii large-leaf mustard selection with a named transplant-stage and bed-layout branch.
+- [Aklamkpa seed gourd](cultivars/aklamkpa.md): Named Benin seed selection with a fragile mature pericarp.
+- [Amarela de Senador Amaral arracacha](cultivars/arracacha-amarela-senador-amaral.md): Named Brazilian arracacha selection with breeder origin, root description and qualified harvest timing.
+- [ARC-NE-2 nectarine](cultivars/arc-ne-2-nectarine.md): South African nectarine selection with model-specific chilling and fruit-use descriptors.
+- [Arka Anamika okra](cultivars/okra-arka-anamika.md): Breeder-scoped pod and disease-tolerance description; regional growing settings unresolved.
+- [Berggarten culinary sage](cultivars/sage-berggarten.md): Named culinary sage selection with Iowa extension habit and hardiness guidance.
+- [Bhagwa pomegranate](cultivars/bhagwa-pomegranate.md): Named Indian fruiting selection with a conditional fruit-set maturity interval.
+- [Blackcurrant Ben Sarek](cultivars/blackcurrant-ben-sarek.md): A compact named blackcurrant with source-specific descriptive traits.
+- [BlackGold sweet cherry](cultivars/blackgold-sweet-cherry.md): Named self-fertile selection with a scoped pollen-donor recommendation.
+- [Blue Tit European plum](cultivars/blue-tit-european-plum.md): Compact cultivar distinguished from the rootstock that controls its growth.
+- [Bonarda sprouting broccoli](cultivars/broccoli-bonarda.md): Named late-sprouting selection with a quantified supplier cold requirement.
+- [Broadview walnut](cultivars/broadview-walnut.md): English-walnut selection with qualified fertility and habit information.
+- [BRS Rubia 41 arracacha](cultivars/arracacha-brs-rubia-41.md): Named Brazilian arracacha selection with breeder origin, root description and qualified harvest timing.
+- [Budo sansho](cultivars/budo-sansho.md): Japanese fruit-oriented selection with clonal identity requirements.
+- [Bulb fennel Orazio F1](cultivars/bulb-fennel-orazio.md): Named hybrid with explicit direct-sown maturity basis and a conditional coastal-winter example.
+- [Burgundy sprouting broccoli](cultivars/broccoli-burgundy.md): Named early-sprouting selection; exact cold requirement remains unresolved.
+- [Cardon argenté épineux de Plainpalais](cultivars/cardoon-argente-epineux-plainpalais.md): Spiny Geneva cardoon selection described in the regional product specification.
+- [Celeriac Brilliant](cultivars/celeriac-brilliant.md): Named celeriac selection with a supplier maturity estimate.
+- [Celery Tango](cultivars/celery-tango.md): Named open-pollinated stalk celery with supplier seedling instructions and maturity basis.
+- [Celtuce: Summer 38](cultivars/celtuce-summer38.md): Preliminary Davis seasonal observations for a named stem-lettuce cultivar.
+- [Chia: Mexican White (Strictly Medicinal Seeds)](cultivars/chia-mexican-white.md): Supplier-defined white-seeded selection with scoped establishment directions.
+- [Convoy F1 savoy cabbage](cultivars/cabbage-convoy-f1.md): Breeder-identified savoy selection with seasonal positioning and unresolved local growing inputs.
+- [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
+- [Dakota Black popcorn](cultivars/dakota-black-popcorn.md): Named supplier ground route with scoped maturity and container limits.
+- [Dill Mammuth — Runåbergs selection](cultivars/dill-mammuth.md): Named Swedish supplier selection with purpose-specific ground layout.
+- [Duborskian upland rice](cultivars/rice-duborskian.md): Named northern-growing example with attributed seed lineage and limited Maine observations.
+- [Dwarf Grey Sugar pea for shoots](cultivars/dwarf-grey-sugar-pea-shoots.md): Named supplier material for the green tray-shoot route.
+- [E Biqi 2 (鄂荸荠2号) water chestnut](cultivars/water-chestnut-e-biqi2.md): Named Chinese water chestnut cultivar identified in Hubei regional guidance.
+- [E2 lotus](cultivars/lotus-e2.md): A named edible-rhizome lotus selection studied in Alabama, with unresolved harvest timing.
+- [Edamame Beer Friend](cultivars/edamame-beer-friend.md): Supplier-described compact vegetable soybean; local maturity unestablished.
+- [Embrapa-36 annatto](cultivars/embrapa-36-annatto.md): Named Pará selection; regional soil applicability retained.
+- [Emmer Nilgiri Khapli (HW 1098)](cultivars/emmer-nilgiri-khapli.md): Indian cultivar identity and historical irrigated-production scope.
+- [Endive Benefine](cultivars/endive-benefine.md): Named frisée selection with conflicting supplier maturity estimates.
+- [Escarole Eros](cultivars/escarole-eros.md): Named compact escarole with a transplant-based supplier maturity estimate.
+- [Evergreen Hardy White bunching onion](cultivars/evergreen-hardy-white-bunching-onion.md): Named supplier reference with an explicit availability and lifecycle caveat.
+- [Eşme quince](cultivars/esme-quince.md): A named Turkish quince selection with regional label ambiguity and scoped harvest timing.
+- [Fengxian Dahongpao Sichuan pepper](cultivars/fengxian-dahongpao.md): Named red-pepper material with accession provenance and regional harvest guidance.
+- [Fenugreek CO 1](cultivars/fenugreek-co1.md): A TNAU dual-purpose fenugreek selection.
+- [Florida Broadleaf mustard — Starke Ayres](cultivars/mustard-florida-broadleaf.md): Named supplier selection with limited direct-sowing evidence from packaging artwork.
+- [Forcing chicory Bingo](cultivars/chicory-bingo.md): Named supplier selection with root maturity separated from chicon harvest.
+- [Franquette walnut](cultivars/franquette-walnut.md): French English-walnut selection with Oregon flowering and pollination limits.
+- [Garden Aprigold apricot](cultivars/garden-aprigold-apricot.md): Named compact apricot selection with UK container guidance.
+- [Garden orach: Aurora](cultivars/orach-aurora.md): Breeder-attributed multicoloured orach with unresolved regional performance.
+- [Gboma Côte d’Ivoire (BenGbo-02)](cultivars/gboma-cote-divoire.md): Named Benin gboma selection with regional descriptive traits and linked growing decisions.
+- [Giant Bullet Head wax melon](cultivars/giant-bullet-head-wax-melon.md): Supplier-scoped culinary wax melon selection, Baker Creek WX111.
+- [Goldrich apricot](cultivars/goldrich-apricot.md): A named apricot requiring explicit pollen-partner planning.
+- [Green Road garlic chives](cultivars/garlic-chives-green-road.md): Sakata’s グリーンロード leaf selection, with cultivar-specific growing instructions.
+- [Groninger Brussels sprouts](cultivars/brussels-sprouts-groninger.md): Polish supplier selection and field-layout guidance, with a mild-winter qualification.
+- [Guelph Millennium asparagus](cultivars/asparagus-guelph-millennium.md): Named Canadian hybrid identity with cold-climate breeding context and a supplier nursery reference.
+- [Guiti 3 (桂蹄3号) water chestnut](cultivars/water-chestnut-guiti3.md): Named Chinese water chestnut cultivar identified in Hubei regional guidance.
+- [Hacıhaliloğlu apricot](cultivars/hacihaliloglu-apricot.md): Malatya drying-purpose cultivar, distinguished from its documented seed-rootstock role.
+- [Hickman black walnut](cultivars/hickman-black-walnut.md): Nut-purpose breeder selection with explicit flowering and performance limits.
+- [Honey Beat Japanese plum](cultivars/honey-beat-japanese-plum.md): Japanese breeder guidance on pollen requirements and ripening damage.
+- [Iliana pomegranate](cultivars/iliana-pomegranate.md): A named IVIA hybrid with an early-maturity observation from the Castellón trial.
+- [Imperial Star globe artichoke](cultivars/artichoke-imperial-star.md): Named green selection for a first-year flower-bud production branch.
+- [Indian Flour Corn — Hoss selection](cultivars/maize-indian-flour-hoss.md): Supplier-specific flour-corn identity and navigation to its garden layout.
+- [Invernale Mantovano savoy cabbage](cultivars/cabbage-invernale-mantovano.md): Named large winter selection with supplier layout and harvest, retaining seasonal uncertainty.
+- [Jade Gem lettuce](cultivars/lettuce-jade-gem.md): Named supplier selection for small whole-head harvest, with unresolved container layout.
+- [Joi Choi F1 pak choi](cultivars/pak-choi-joi-choi.md): Supplier-scoped full-rosette selection with an explicit maturity-clock qualification.
+- [Jubileum European plum](cultivars/jubileum-european-plum.md): Swedish-origin plum with Nordic pollination and fruit-cluster guidance.
+- [Juliet dwarf sour cherry](cultivars/juliet-dwarf-sour-cherry.md): Named USask hybrid with a directly inspected ripeness card.
+- [Kawanakajima Hakuto peach](cultivars/kawanakajima-hakuto-peach.md): Japanese peach selection with a specific pollen-source requirement.
+- [Kiwano Rund horned melon](cultivars/kiwano-rund.md): Supplier-defined selection whose skin color differs from orange-fruited descriptions.
+- [Kodagu Cardamom-Suvasini](cultivars/kodagu-cardamom-suvasini.md): Named small-cardamom selection with regional adoption and propagation scope.
+- [Kohlrabi Rasko](cultivars/kohlrabi-rasko.md): Named supplier selection with separate outdoor and greenhouse layouts.
+- [Komatsuna Wakami — わかみ](cultivars/komatsuna-wakami.md): Named Sakata komatsuna selection; supplier claims and growing branches retain their scope.
+- [Kpinman (BenGbo-01) gboma](cultivars/gboma-kpinman.md): Named Benin gboma selection with regional descriptive traits and linked growing decisions.
+- [Marinada almond](cultivars/marinada-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
+- [Mashua Ken Aslet](cultivars/mashua-ken-aslet.md): Earlier-season grower observations with unresolved stock-health evidence.
+- [Masui Dauphine fig](cultivars/masui-dauphine-fig.md): Japanese fig cultivar with maturity and established horizontal-arm shoot guidance.
+- [Meteor sour cherry](cultivars/meteor-sour-cherry.md): Named pie cherry with no required second cultivar.
+- [Miyashige daikon](cultivars/miyashige-daikon.md): Fall-harvest selection with supplier-defined root dimensions and maturity basis.
+- [Mizuna Kyomizore (京みぞれ)](cultivars/mizuna-kyomizore.md): Named Japanese supplier selection with separate baby-leaf and larger-plant targets.
+- [Monmouth hazelnut](cultivars/monmouth-hazelnut.md): Rutgers nut-purpose selection with regional habit, bloom and tolerance evidence.
+- [Morello sour cherry](cultivars/morello-sour-cherry.md): Named cooking cherry with UK wall-fan guidance.
+- [Mshumaa (DB3) African eggplant](cultivars/african-eggplant-mshumaa-db3.md): Tanzanian release-name crosswalk and navigation to partial DB3 growing tasks.
+- [Mungbean CO 9](cultivars/mungbean-co-9.md): A named Tamil Nadu selection with a distinct harvest habit.
+- [Mâche Vit](cultivars/mache-vit.md): Named rosette selection with a supplier sowing-based maturity estimate.
+- [Nana culinary sage](cultivars/sage-nana.md): Named culinary sage selection with Iowa extension habit and hardiness guidance.
+- [Nativa 1 achira ecotype](cultivars/achira-nativa-1.md): Named Colombian starch-crop material with collection provenance and reproductive observations.
+- [NCRIACH 1 black fonio](cultivars/ncriach-1.md): NCRI-listed black-fonio selection and unresolved maturity interpretation.
+- [Nectarella nectarine](cultivars/nectarella-nectarine.md): Named compact nectarine with UK advisory context and explicit nursery-input gaps.
+- [New England Pie pumpkin](cultivars/new-england-pie-pumpkin.md): Named culinary pumpkin identity and direct-seeded maturity estimate.
+- [Nigella Tena](cultivars/nigella-tena.md): Named Ethiopian selection with regionally scoped release evidence.
+- [Nikonicot apricot](cultivars/nikonicot-apricot.md): Japanese apricot selection with a cultivar-specific crop-load caution.
+- [Nordis F1 savoy cabbage](cultivars/cabbage-nordis-f1.md): Breeder-identified savoy selection with seasonal positioning and unresolved local growing inputs.
+- [Oca INIA 407 K’eny Rojo](cultivars/oca-inia407-keny-rojo.md): Historical Puno cultivar identity and regional management settings.
+- [Ohisamacot apricot](cultivars/ohisamacot-apricot.md): Japanese fresh-fruit selection with explicit identity and regional limits.
+- [On Deck Hybrid sweet corn](cultivars/on-deck-sweet-corn.md): Supplier-specific container dimensions and distinct seed versus plant counts.
+- [Panchami black pepper](cultivars/panchami-black-pepper.md): Named regional selection with clonal and drought constraints.
+- [Peanut Oomasari Neo (おおまさりネオ)](cultivars/peanut-oomasari-neo.md): A Chiba selection for boiled peanuts, kept distinct from original Oomasari.
+- [Pigeon pea BSR 1](cultivars/pigeon-pea-bsr-1.md): TNAU perennial kitchen-garden selection; cultivar and seasonal applicability remain explicit.
+- [Plein Blanc Inerme cardoon — Vilmorin](cultivars/cardoon-plein-blanc-inerme.md): Named French selection with tied-stalk blanching and moisture-care evidence.
+- [Porto Spineless cardoon](cultivars/cardoon-porto-spineless.md): Named stalk-purpose selection; reduced spines do not establish complete absence of spines.
+- [Quarantina cima di rapa — Ingegnoli](cultivars/raab-quarantina-ingegnoli.md): Named supplier stock with retained calendar and unresolved cutting branches.
+- [Radicchio Leonardo F1](cultivars/radicchio-leonardo.md): Supplier head form and explicitly based maturity estimate for a named radicchio.
+- [Rama Tulsi — supplier-scoped selection](cultivars/rama-tulsi.md): Rama planting material and distinctions from other tulsi labels.
+- [Raritan hazelnut](cultivars/raritan-hazelnut.md): Rutgers nut-purpose selection with regional habit, bloom and tolerance evidence.
+- [Raspberry Shortcake (NR7)](cultivars/raspberry-shortcake.md): Named compact raspberry with supplier-specific container and cane-retention guidance.
+- [Roselle Thai Red](cultivars/roselle-thai-red.md): Named roselle selection with supplier-scoped seasonal and nursery evidence.
+- [Runner bean Moonlight](cultivars/runner-bean-moonlight.md): Named runner/French hybrid; supplier pollination claims remain attributed.
+- [Salad Musume / Tegaru burdock](cultivars/salad-musume-burdock.md): A named Japanese short-rooted selection with a separate loose-seed route.
+- [Sawney large cardamom](cultivars/sawney-large-cardamom.md): Regional cultivar selection without inferred yield superiority.
+- [Sessantina cima di rapa — Franchi](cultivars/raab-sessantina-franchi.md): Named supplier selection with a separately scoped sowing calendar.
+- [Shiro Japanese plum](cultivars/shiro-japanese-plum.md): Named fruit and pollination context without an inferred universal donor.
+- [Shu-Lin water chestnut](cultivars/water-chestnut-shu-lin.md): Taiwanese cultivar identified in historical Australian research, with scoped comparative findings.
+- [Siam Queen Thai basil](cultivars/siam-queen-thai-basil.md): Named leaf-basil selection with supplier-specific establishment.
+- [Sree Nakshathra arrowroot](cultivars/arrowroot-sree-nakshathra.md): Named Indian clonal selection with region-specific breeder guidance.
+- [Sree Subhra white yam](cultivars/white-yam-sree-subhra.md): A Kerala cultivar entry with regional scope and an incomplete growing route.
+- [Stella sweet cherry](cultivars/stella-sweet-cherry.md): Self-fertile sweet cherry with a documented wet-weather splitting limitation.
+- [Suvarna turmeric](cultivars/turmeric-suvarna.md): Named Indian turmeric selection with scoped duration and unresolved quality figures.
+- [Sword bean SBS 1](cultivars/sword-bean-sbs-1.md): TNAU’s named bushy sword-bean selection and regional field settings.
+- [Tarraco almond](cultivars/tarraco-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
+- [Tepary bean Serawi](cultivars/tepary-bean-serawi.md): Mayo/Yoreme seed lineage with an explicit distinction between variety and accession.
+- [Tiny Shushu napa cabbage](cultivars/napa-tiny-shushu.md): Named mini napa with system-specific transplant stages and field layout.
+- [TNAU Coccinia CO 1](cultivars/tnau-coccinia-co1.md): Named culinary ivy-gourd selection documented by TNAU.
+- [UCU-Nakati 1](cultivars/ucu-nakati-1.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
+- [UCU-Nakati 2](cultivars/ucu-nakati-2.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
+- [UCU-Nakati 3](cultivars/ucu-nakati-3.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
+- [Ulluco Puca Melloco](cultivars/ulluco-puca-melloco.md): Named Ecuadorian selection with historical identity and linked establishment guidance.
+- [Ulluco Quillu Melloco](cultivars/ulluco-quillu-melloco.md): Named Ecuadorian selection with historical identity and linked establishment guidance.
+- [Urdbean IPU 17-1](cultivars/urdbean-ipu-17-1.md): An institute-described regional urdbean selection for dal.
+- [Vairo almond](cultivars/vairo-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
+- [Verde o Lisa achira ecotype](cultivars/achira-verde-o-lisa.md): Named Colombian starch-crop material with collection provenance and reproductive observations.
+- [Veronica F1 Romanesco](cultivars/romanesco-veronica.md): Named cauliflower selection with supplier season preference and head-readiness cue.
+- [Viswasree nutmeg](cultivars/viswasree-nutmeg.md): Named Indian clonal selection with unresolved published yield discrepancies.
+- [Westerveld medlar](cultivars/westerveld-medlar.md): Named supplier material with Quince A labeling and an explicit scion-rooting planting intent.
+- [Whitecurrant Blanka](cultivars/whitecurrant-blanka.md): Named pale-fruited selection with source-described relative season.
+- [WhiteGold sweet cherry](cultivars/whitegold-sweet-cherry.md): Named self-fertile selection with a scoped pollen-donor recommendation.
+- [Windsor fava bean](cultivars/fava-windsor.md): Supplier-scoped Windsor identity, habit and distinct spring/fall maturity clocks.
+- [Winged bean Urizun Japanese](cultivars/winged-bean-urizun.md): Original Japanese Urizun evidence alongside a separately attributed commercial description.
+- [Yabukita tea](cultivars/yabukita-tea.md): Named Japanese material with explicitly preliminary Hawai‘i applicability.
+- [Yacon — New Zealand](cultivars/yacon-new-zealand.md): Named yacon clone distinguished from its variable seed progeny and uncertain geographic history.
+- [Yacon — Quinault](cultivars/yacon-quinault.md): Breeder-origin yacon selection with scoped traits and explicit comparison limits.
+- [Yardlong bean Red Noodle](cultivars/yardlong-bean-red-noodle.md): A red-podded selection that requires cultivar-specific harvest interpretation.
+- [Yukon Gold potato](cultivars/yukon-gold-potato.md): Named Yukon Gold cultivar; “Yukon potatoes” is interpreted as Yukon Gold pending an actual planting label.
+- [Łutówka sour cherry](cultivars/lutowka-sour-cherry.md): Polish processing-oriented cultivar with a distinct unresolved pruning input.
 
 ## Procedures
 
-- [Care for and investigate cherry tomatoes](procedures/care-for-cherry-tomato.md) — Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
-- [Care for container basil](procedures/care-for-container-basil.md) — Moisture and feeding guidance for basil in containers, with indoor and outdoor schedules separated.
-- [Care for and investigate dwarf citrus](procedures/care-for-dwarf-citrus.md) — Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
-- [Care for and investigate jalapeño peppers](procedures/care-for-jalapeno-pepper.md) — Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
-- [Care for Jerusalem artichokes](procedures/care-for-jerusalem-artichoke.md) — Observe moisture and stability, manage weeds, and distinguish container feeding from ground fertility.
-- [Care for and investigate culinary mint](procedures/care-for-mint.md) — Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
-- [Care for and investigate nasturtiums](procedures/care-for-nasturtium.md) — Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
-- [Care for and investigate potatoes](procedures/care-for-potato.md) — Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
-- [Care for and investigate sugar snap peas](procedures/care-for-sugar-snap-pea.md) — Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
-- [Care for and investigate sunflowers](procedures/care-for-sunflower.md) — Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
-- [Care for and investigate sweet potatoes](procedures/care-for-sweet-potato.md) — Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
-- [Prune and harvest basil](procedures/harvest-basil.md) — Harvest leaves while retaining foliage and avoiding wet-weather cuts.
-- [Harvest cherry tomatoes](procedures/harvest-cherry-tomato.md) — Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
-- [Harvest dwarf lemons and limes](procedures/harvest-dwarf-citrus.md) — Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
-- [Harvest jalapeño peppers](procedures/harvest-jalapeno-pepper.md) — Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
-- [Harvest and store Jerusalem artichokes](procedures/harvest-jerusalem-artichoke.md) — Lift tubers, handle a grow-bag harvest, retain planting material, and record usable yield.
-- [Harvest culinary mint](procedures/harvest-mint.md) — Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
-- [Harvest nasturtium leaves and flowers](procedures/harvest-nasturtium.md) — Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
-- [Harvest and store potatoes](procedures/harvest-potato.md) — Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
-- [Harvest sugar snap peas](procedures/harvest-sugar-snap-pea.md) — Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
-- [Harvest sunflower seeds or flowers](procedures/harvest-sunflower.md) — Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
-- [Harvest and cure sweet potatoes](procedures/harvest-sweet-potato.md) — Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
-- [Investigate basil symptoms](procedures/investigate-basil-symptoms.md) — Check for basil downy mildew while distinguishing symptoms from diagnosis.
-- [Investigate Jerusalem artichoke problems](procedures/investigate-jerusalem-artichoke.md) — Distinguish observations from candidate causes in beds and grow bags.
-- [Plant cherry tomatoes](procedures/plant-cherry-tomato.md) — Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
-- [Establish dwarf citrus in containers](procedures/plant-dwarf-citrus.md) — Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
-- [Plant jalapeño peppers](procedures/plant-jalapeno-pepper.md) — Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
-- [Plant Jerusalem artichokes](procedures/plant-jerusalem-artichoke.md) — Establish tubers in garden soil or an outdoor grow bag with distinct source contexts.
-- [Plant culinary mint](procedures/plant-mint.md) — Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
-- [Plant garden nasturtiums](procedures/plant-nasturtium.md) — Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
-- [Plant potatoes in soil or grow bags](procedures/plant-potato.md) — Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
-- [Plant sugar snap peas](procedures/plant-sugar-snap-pea.md) — Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
-- [Plant annual sunflowers](procedures/plant-sunflower.md) — Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
-- [Plant sweet-potato slips](procedures/plant-sweet-potato.md) — Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
-- [Propagate basil from cuttings](procedures/propagate-basil.md) — Root nonflowering basil shoots in water using RHS guidance.
-- [Review garden observations](procedures/review-garden-observations.md) — Separate observations from explanations, choose a next check, and record the outcome.
-- [Save basil seed and plan seasonal continuity](procedures/save-basil-seed.md) — Recognize mature basil seed, clean it and record identity limitations.
-- [Plan basil propagation in rockwool](procedures/sow-basil-in-rockwool.md) — Inputs needed before selecting a product-specific rockwool propagation method.
-- [Sow basil in growing medium](procedures/sow-basil.md) — Separate Minnesota outdoor sowing from the RHS indoor starting method.
-- [Transplant basil](procedures/transplant-basil.md) — Pot and acclimate basil using a scoped RHS container route.
+- [Assess an aeroponic root chamber before planting](procedures/assess-aeroponic-root-chamber.md): An evidence and equipment readiness check; incomplete inputs remain explicit stop conditions.
+- [Assess an aquaponic media bed before planting](procedures/assess-aquaponic-media-bed-readiness.md): Readiness gate for adding lettuce to an operating fish–plant system.
+- [Assess and harvest arracacha in the Peruvian field route](procedures/harvest-arracacha-peru.md): INIA sampling, lifting and root-separation guidance with maturity limits retained.
+- [Assess and harvest durum wheat](procedures/harvest-durum-wheat.md): Saskatchewan swathing and direct-harvest alternatives with unresolved moisture-method inputs.
+- [Assess and harvest hulless barley](procedures/harvest-hulless-barley.md): Mechanical harvest considerations with unresolved maturity measurement, hand harvesting and postharvest decisions.
+- [Assess and harvest oca tubers](procedures/harvest-oca-tubers.md): Late-season harvest decisions without a universal calendar or post-frost delay.
+- [Assess and harvest proso millet grain](procedures/harvest-proso-millet.md): Regional readiness cues, swathing and explicit household separation and storage gaps.
+- [Assess and harvest tannia cormels](procedures/harvest-tannia-cormels.md): Regional readiness cues with an editorial small-garden lifting sequence.
+- [Assess and harvest upland taro corms](procedures/harvest-upland-taro.md): Regional maturity cues and an explicitly editorial home-garden lifting method.
+- [Assess and monitor stored barley](procedures/assess-and-monitor-stored-barley.md): Cleaning, moisture assessment and monitoring with separately scoped Minnesota storage guidance.
+- [Assess grain-maize maturity](procedures/assess-grain-maize-maturity.md): Recognize the physiological endpoint while retaining harvest and drying gaps.
+- [Assess harvest and processing of little millet](procedures/harvest-and-process-little-millet.md): Attributed cutting and separation methods with maturity and processing decisions still incomplete.
+- [Blanch and harvest cardoon stalks](procedures/blanch-and-harvest-cardoon.md): Light exclusion followed by basal cutting, with readiness and postharvest limits retained.
+- [Blanch and harvest myoga-take: Sapporo branch](procedures/harvest-myoga-take-sapporo.md): Light-excluded young-shoot production with a regional finishing stage and first-year restriction.
+- [Blanch mature endive heads](procedures/blanch-endive.md): Exclude light from dry mature leaves, monitor quality and harvest promptly.
+- [Boil culinary white puna yam](procedures/boil-white-puna-yam.md): A Nigerian preparation method for identified food-market white puna yam.
+- [Boil taro corm pieces](procedures/boil-taro-corm-pieces.md): A Pacific Community preparation route for identified culinary Colocasia corms.
+- [Build a paddy straw mushroom bed: Odisha branch](procedures/build-paddy-straw-mushroom-bed-odisha.md): A regional straw-bundle sequence with supplement and thermal-control prerequisites.
+- [Care for a tea plant in a UK garden or pot](procedures/care-for-tea-uk.md): Temperate home care for established plants; container setup remains partial.
+- [Care for a wine cap bed](procedures/care-for-wine-cap-bed.md): Observe moisture and establishment in an inoculated outdoor bed.
+- [Care for adzuki bean](procedures/care-for-adzuki-bean.md): Water management and cultivar-aware flowering and feeding decisions.
+- [Care for an asparagus bed](procedures/care-for-asparagus.md): Maintain crowns and ferns and investigate bent spears without assuming a single cause.
+- [Care for and harvest choy sum](procedures/care-and-harvest-choy-sum.md): Water-stress checks and separate leaf versus flowering-stem harvest branches.
+- [Care for and harvest gai lan](procedures/care-and-harvest-gai-lan.md): Moisture, caterpillar checks and distinct baby-leaf, floret and stalk harvest branches.
+- [Care for and harvest land cress](procedures/care-and-harvest-land-cress.md): Investigate moisture and leaf damage, then choose repeated picking or a terminal rosette cut.
+- [Care for and harvest tatsoi baby leaves](procedures/care-and-harvest-tatsoi.md): Maintain moisture, investigate pest or flowering changes and cut leaves while retaining the base.
+- [Care for and investigate arugula (salad rocket)](procedures/care-for-arugula.md): Annual salad rocket for repeated leaf picking; UK ground route and partial container setup. Wild rocket requires a separate profile.
+- [Care for and investigate beet](procedures/care-for-beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
+- [Care for and investigate bulb fennel](procedures/care-for-bulb-fennel.md): Maintain moisture and investigate bolting or split stalks in outdoor Florence fennel.
+- [Care for and investigate bulb onion](procedures/care-for-bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
+- [Care for and investigate bush bean](procedures/care-for-bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Care for and investigate carrot](procedures/care-for-carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
+- [Care for and investigate cauliflower](procedures/care-for-cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
+- [Care for and investigate celeriac](procedures/care-for-celeriac.md): Moisture, crown exposure and diagnostic checks for outdoor celeriac.
+- [Care for and investigate cherry tomatoes](procedures/care-for-cherry-tomato.md): Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
+- [Care for and investigate cilantro (coriander leaf)](procedures/care-for-cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
+- [Care for and investigate cowpea](procedures/care-for-cowpea.md): Moisture, crop purpose and observable pest checks for regional soil-bed routes.
+- [Care for and investigate cucumber](procedures/care-for-cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
+- [Care for and investigate culinary mint](procedures/care-for-mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
+- [Care for and investigate dwarf citrus](procedures/care-for-dwarf-citrus.md): Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
+- [Care for and investigate eggplant (aubergine)](procedures/care-for-eggplant.md): Outdoor Little Prince F1 fruit crop from seed/transplants; supplier ground and pot route supplemented with Minnesota care and harvest actions.
+- [Care for and investigate endive](procedures/care-for-endive.md): Moisture, optional feeding and distinct bolting or emergence checks.
+- [Care for and investigate fava beans](procedures/care-for-fava-bean.md): Moisture, support, container feeding and observable pest/disease branches.
+- [Care for and investigate garlic](procedures/care-for-garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
+- [Care for and investigate grain buckwheat](procedures/care-for-buckwheat.md): Follow establishment, moisture, flowering and lodging without treating cover growth as grain success.
+- [Care for and investigate heading broccoli](procedures/care-for-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
+- [Care for and investigate heading cabbage](procedures/care-for-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+- [Care for and investigate jalapeño peppers](procedures/care-for-jalapeno-pepper.md): Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
+- [Care for and investigate kale](procedures/care-for-kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
+- [Care for and investigate kohlrabi](procedures/care-for-kohlrabi.md): Maintain moisture and inspect crop stress and injury in the initial outdoor route.
+- [Care for and investigate komatsuna](procedures/care-for-komatsuna.md): Soil-bed moisture, netting and diagnosis with regional applicability retained.
+- [Care for and investigate leaf lettuce](procedures/care-for-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
+- [Care for and investigate leek](procedures/care-for-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Care for and investigate nasturtiums](procedures/care-for-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
+- [Care for and investigate okra](procedures/care-for-okra.md): Separate soil and pot moisture/nutrition, with mite and poor-cropping checks.
+- [Care for and investigate potatoes](procedures/care-for-potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
+- [Care for and investigate radish](procedures/care-for-radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
+- [Care for and investigate spinach](procedures/care-for-spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
+- [Care for and investigate stalk celery](procedures/care-for-celery.md): Maintain moisture, manage weeds and assess stalk quality in the initial outdoor route.
+- [Care for and investigate strawberry](procedures/care-for-strawberry.md): Garden strawberries from nursery plants/runners; bearing-type branches, UK ground route, and Iowa annual containers.
+- [Care for and investigate sugar snap peas](procedures/care-for-sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
+- [Care for and investigate sunflowers](procedures/care-for-sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
+- [Care for and investigate sweet potatoes](procedures/care-for-sweet-potato.md): Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
+- [Care for and investigate swiss chard](procedures/care-for-swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
+- [Care for and investigate zucchini](procedures/care-for-zucchini.md): Outdoor zucchini for immature fruit; Astia is the compact container example, provisionally adapted to fabric.
+- [Care for and pick Vietnamese coriander leaves](procedures/care-and-harvest-vietnamese-coriander.md): Moisture and regional exposure choices through light household leaf harvest.
+- [Care for and repeatedly harvest waterleaf](procedures/care-and-harvest-waterleaf.md): Check wilt causes, manage visible pests and pick leaves without assuming a fixed yield.
+- [Care for arabica coffee under glass](procedures/care-for-arabica-under-glass.md): A UK protected-container maintenance route for an established arabica plant.
+- [Care for Bambara groundnut and investigate poor pod formation](procedures/care-for-bambara-groundnut.md): Pod-zone access, genotype-sensitive timing and preliminary symptom checks.
+- [Care for biennial caraway and collect seed](procedures/care-and-harvest-caraway.md): Temperate outdoor maintenance, lifecycle investigation and physical seed collection with drying limits.
+- [Care for blackcurrants and investigate swollen buds](procedures/care-for-blackcurrant.md): Manage regional moisture needs and distinguish bud symptoms.
+- [Care for cacao under glass](procedures/care-for-cacao-under-glass.md): Partial protected maintenance guidance with explicit container and climate inputs.
+- [Care for camelina and investigate patchy decline](procedures/care-for-camelina.md): Establishment and winter observations with a stem-health diagnostic route.
+- [Care for capers under glass](procedures/care-for-capers-under-glass.md): RHS protected-care branch for an established potted common caper.
+- [Care for chayote and investigate missing fruit](procedures/care-for-chayote.md): Moisture, drainage, local nutrient decisions and flowering-versus-set checks.
+- [Care for chervil](procedures/care-for-chervil.md): Manage moisture and the flowering endpoint of a cultivated leaf crop.
+- [Care for chia and investigate delayed flowering](procedures/care-for-chia.md): Separate seasonal flowering fit from moisture, fertility and establishment problems.
+- [Care for chickpea](procedures/care-for-chickpea.md): Manage moisture and investigate empty pods or plant decline.
+- [Care for claytonia through cool-season growth](procedures/care-for-claytonia.md): Check moisture, investigate leaf damage and distinguish winter holding from active regrowth.
+- [Care for collards and investigate wilting](procedures/care-for-collards.md): Moisture, fertility and flowering checks for soil-grown collards.
+- [Care for condiment mustard and inspect seedling losses](procedures/care-for-condiment-mustard.md): Distinguish wet-root conditions, feeding injury and missing plants.
+- [Care for container basil](procedures/care-for-container-basil.md): Moisture and feeding guidance for basil in containers, with indoor and outdoor schedules separated.
+- [Care for container watercress](procedures/care-for-watercress-container.md): Maintain wet medium and distinguish pest signs from water or nutrient problems.
+- [Care for culantro and investigate declining leaves](procedures/care-for-culantro.md): Shade, root-zone moisture, flower removal and preliminary leaf-damage investigation.
+- [Care for culinary sorrel](procedures/care-for-sorrel.md): Stage-specific moisture care and a flowering-versus-water-stress investigation.
+- [Care for cumin and collect seed heads](procedures/care-and-harvest-cumin.md): Historical Rajasthan field care, symptom investigation and a Canadian supplier seed-head harvest route.
+- [Care for dill and investigate early flowering](procedures/care-for-dill.md): Maintain the selected harvest purpose while checking moisture, weeds and changing growth stage.
+- [Care for edamame and investigate yellowing or poor pod fill](procedures/care-for-edamame.md): Stage-aware watering and distinguishing nutrient/season checks.
+- [Care for egusi melon and investigate decline](procedures/care-for-egusi-melon.md): Ground-vine care with explicit weather and fruit-condition observations.
+- [Care for egusi-itoo and investigate fruit loss](procedures/care-for-egusi-itoo.md): Supported-vine observations, fruit damage checks and storage-pest awareness.
+- [Care for established water chestnut in the Hubei field route](procedures/care-water-chestnut-hubei.md): Regional water-stage management and hand weeding, with local fertility and diagnosis inputs required.
+- [Care for Ethiopian kale leaf crops](procedures/care-for-ethiopian-kale.md): Moisture, drainage and local nutrient decisions with a preliminary flowering check.
+- [Care for fenugreek and investigate seedling collapse](procedures/care-for-fenugreek.md): Regional nutrition/water guidance with a moisture and stem-base check.
+- [Care for finger millet and investigate blast symptoms](procedures/care-for-finger-millet.md): Thin, weed and distinguish leaf/head symptoms with a follow-up plan.
+- [Care for garden cress and investigate decline](procedures/care-for-garden-cress.md): Maintain moisture and distinguish dry-root stress, flowering and insect feeding.
+- [Care for garlic chives and assess clump renewal](procedures/care-for-garlic-chives.md): Recovery between cuts, nutrient inputs and investigation of declining leaf quality.
+- [Care for ginger and investigate decline](procedures/care-for-ginger.md): Water, feeding, shade and initial root-health checks for the Florida container route.
+- [Care for globe artichoke and investigate absent buds](procedures/care-for-globe-artichoke.md): Utah moisture and weed guidance with a flowering-history check.
+- [Care for grain lentils](procedures/care-for-lentil.md): Observe weeds, water stress and distinct disease signs in a grain crop.
+- [Care for grain mungbean](procedures/care-for-mungbean.md): Manage water and weeds, and investigate poor growth, leaf lesions and insect injury.
+- [Care for grain sorghum and investigate damaged shoots](procedures/care-for-sorghum-grain.md): Scope fertilizer products, mechanical weeding and flowering-stage water needs.
+- [Care for grain soybean and investigate yellowing](procedures/care-for-soybean-grain.md): Moisture and weed care with a scoped iron-chlorosis investigation.
+- [Care for ground cherries](procedures/care-for-ground-cherry.md): Moisture, harvest access and observation-led poor-fruiting checks.
+- [Care for growing melons](procedures/care-melon.md): Moisture, feeding, support and scoped fruit-set investigation.
+- [Care for guar and investigate leaf damage](procedures/care-for-guar.md): Root-zone observation and leaf-lesion referral with a retained support uncertainty.
+- [Care for horse gram and investigate decline](procedures/care-for-horse-gram.md): Regional weed care plus distinct pod and root symptom checks.
+- [Care for hyacinth bean](procedures/care-for-hyacinth-bean.md): Support and site care with preliminary flowering and plant-health checks.
+- [Care for Jerusalem artichokes](procedures/care-for-jerusalem-artichoke.md): Observe moisture and stability, manage weeds, and distinguish container feeding from ground fertility.
+- [Care for leaf parsley](procedures/care-for-parsley.md): Moisture, conditional fertility and flowering-stage checks.
+- [Care for lemongrass and investigate leaf damage](procedures/care-for-lemongrass.md): Moisture, nutrient decisions and distinguishing observations for rust versus mites.
+- [Care for lima beans and investigate failed pod production](procedures/care-for-lima-bean.md): Root-zone moisture, weed control and preliminary flower/pod checks.
+- [Care for lovage and investigate leaf damage](procedures/care-for-lovage.md): Moisture, leaf-purpose management and an internal-mining versus scorch check.
+- [Care for Malabar spinach](procedures/care-for-malabar-spinach.md): Support, moisture checks and investigation of slow growth or flowering.
+- [Care for mizuna or mibuna and investigate decline](procedures/care-for-mizuna.md): Moisture, flowering, pest exclusion and a preliminary basal-rot check.
+- [Care for moth bean and investigate mosaic symptoms](procedures/care-for-moth-bean.md): Water-context and symptom checks with explicit local diagnosis and response needs.
+- [Care for mâche and investigate poor emergence](procedures/care-for-mache.md): Moisture and weed management with separate seed-temperature and flowering checks.
+- [Care for New Zealand spinach](procedures/care-for-new-zealand-spinach.md): Moisture, fertility decisions, containment and leaf-damage investigation.
+- [Care for outdoor popcorn](procedures/care-for-popcorn.md): Nutrient planning, water and weed management with a stage-specific drying transition.
+- [Care for pak choi and investigate flowering](procedures/care-for-pak-choi.md): Moisture, stage-specific bolting observations and early pest exclusion.
+- [Care for parsnip](procedures/care-for-parsnip.md): Maintain the root crop and distinguish establishment or root-quality problems.
+- [Care for peanut and investigate poor pod filling](procedures/care-for-peanut.md): Peg access, root-zone conditions and cultivar-specific empty-pod checks.
+- [Care for pearl millet and investigate head abnormalities](procedures/care-for-pearl-millet.md): Maintain the selected field route and keep suspect heads separate from food harvest.
+- [Care for pigeon pea and investigate wilt or pod damage](procedures/care-for-pigeon-pea.md): Early weed control, stage-aware moisture and preliminary symptom differentiation.
+- [Care for pole snap beans and investigate poor pod set](procedures/care-for-pole-bean.md): Watering, system-specific feeding, training and a preliminary flowering investigation.
+- [Care for purslane and contain unwanted spread](procedures/care-for-purslane.md): Regional moisture and cold-response guidance, with growth and unwanted-spread checks.
+- [Care for radicchio and investigate poor heading](procedures/care-for-radicchio.md): Moisture, feeding and preliminary flowering or emergence checks.
+- [Care for redcurrants and investigate leaf loss](procedures/care-for-redcurrant.md): Separate ground/container water decisions, labeled feeding and an initial sawfly investigation.
+- [Care for rhubarb](procedures/care-for-rhubarb.md): Water, soil care and preliminary decline investigation for outdoor plants.
+- [Care for rice bean and investigate leaf symptoms](procedures/care-for-rice-bean.md): Drainage and support observations with a bounded rust investigation.
+- [Care for root parsley and investigate root defects](procedures/care-for-root-parsley.md): Moisture, fertility and weed care with separate physiological and pest checks.
+- [Care for roselle and investigate missing flowers](procedures/care-for-roselle.md): Manage moisture and nutrition while distinguishing vegetative harvest from calyx production.
+- [Care for rosemary indoors over winter](procedures/overwinter-rosemary-indoors.md): Iowa rosemary care with a disclosed general-herb supplemental-light branch.
+- [Care for runner beans and investigate failed pod set](procedures/care-for-runner-bean.md): Moisture, container feeding and an observation-led flowering investigation.
+- [Care for rutabaga and investigate root quality](procedures/care-for-rutabaga.md): Fertility, soil moisture and a conservative diagnostic workflow.
+- [Care for saffron through its seasonal cycle](procedures/care-for-saffron.md): Separate active growth, dormancy and damage checks in soil-grown saffron.
+- [Care for seed flax](procedures/care-for-flax.md): Weed, nutrition and damage checks without assuming a universal irrigation regime.
+- [Care for seed perilla and investigate absent seed](procedures/care-for-seed-perilla.md): Separate establishment, flowering and shoot-damage checks.
+- [Care for sesame](procedures/care-for-sesame.md): Moisture, weeds and emergence checks with regional boundaries.
+- [Care for shelling peas](procedures/care-for-shelling-peas.md): Support, moisture and a first investigation of flower loss.
+- [Care for shiso and investigate tough leaves](procedures/care-for-shiso.md): Container watering, summer light, branching and a label-dependent feed plan.
+- [Care for snow peas](procedures/care-for-snow-pea.md): Moisture, weed control and distinguishing checks for poor pod set and leaf symptoms.
+- [Care for summer and winter savory](procedures/care-for-savory.md): Shared rooted-plant setup, moisture checks and species-specific seasonal investigation.
+- [Care for sweet corn and investigate poor ear fill](procedures/care-for-sweet-corn.md): Moisture, nutrients, weed control and a scoped pollination investigation.
+- [Care for sweet peppers and investigate flower loss](procedures/care-for-sweet-pepper.md): Moisture, container feeding, structural support and heat checks.
+- [Care for tepary beans and investigate poor growth or pod set](procedures/care-for-tepary-bean.md): Establishment moisture, cautious irrigation interpretation and local pest referral.
+- [Care for tomatillos and investigate empty husks](procedures/care-for-tomatillo.md): Support, moisture, pollinator access and observation-led fruit-set checks.
+- [Care for turmeric and investigate decline](procedures/care-for-turmeric.md): Scoped container feeding and moisture observation, with separate field fertility inputs.
+- [Care for turnips and investigate poor roots](procedures/care-for-turnip.md): Moisture, fertility and distinguishing observations for soil-grown turnips.
+- [Care for urdbean](procedures/care-for-urdbean.md): Moisture and non-herbicide weed management with diagnostic limits.
+- [Care for watermelon and investigate failed fruit set](procedures/care-watermelon.md): Ground moisture, weed control and scoped pollination checks.
+- [Care for white lupin and investigate anthracnose](procedures/care-for-white-lupin.md): Early weed management and a scoped disease investigation route.
+- [Care for whitecurrants](procedures/care-for-whitecurrant.md): UK moisture, mulch and flowering-frost decisions with linked shared pest and feeding guidance.
+- [Care for winged bean](procedures/care-for-winged-bean.md): Water, drainage, vine care and first checks for missing flowers or damaged seedlings.
+- [Care for winter canola and investigate poor emergence](procedures/care-for-winter-canola.md): Separate seedbed failure, physical damage and later winter loss before choosing a response.
+- [Care for winter squash](procedures/care-for-winter-squash.md): Bed moisture, fertility and investigation of fruit-set failure.
+- [Care for yardlong beans and investigate wilting](procedures/care-for-yardlong-bean.md): Separate dry-root stress from wet-root or stem-base problems before changing irrigation.
+- [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
+- [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
+- [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
+- [Clean and boil culinary ulluco](procedures/boil-culinary-ulluco.md): Whole-tuber cooking with an observable texture endpoint.
+- [Clean and boil ostrich fern fiddleheads](procedures/cook-ostrich-fern-fiddleheads.md): Full boiling preparation, distinct from freezing blanching and subsequent recipe cooking.
+- [Collect a naranjilla field-soil sample](procedures/sample-naranjilla-soil.md): A source-specific composite sampling task to support laboratory interpretation before nutrient planning.
+- [Collect and clean nakati seed](procedures/collect-nakati-seed.md): Mature-fruit seed collection and initial drying, with storage and purity limits.
+- [Collect and dry home-orchard hazelnuts](procedures/collect-and-dry-hazelnuts.md): Oregon home-orchard collection and drying with a kernel-based endpoint.
+- [Collect and thresh mature moth bean](procedures/harvest-moth-bean.md): Supported physical collection with unresolved home drying and storage endpoints.
+- [Collect and thresh perilla seed](procedures/harvest-perilla-seed.md): Maturity, shedding reduction and a disclosed hand-scale collection sequence.
+- [Collect anise seed-spice harvest](procedures/harvest-anise.md): Keep differing maturity cues explicit and collect mature heads.
+- [Collect black-pepper spikes by intended use](procedures/harvest-black-pepper-spikes.md): Fresh green and black-pepper processing endpoints kept separate.
+- [Collect coffee cherries for Hawaiian wet processing](procedures/collect-coffee-cherries-hawaii.md): Cultivar-aware selection and prompt delivery to the chosen pulping operation.
+- [Collect epazote seasoning leaves](procedures/harvest-epazote-leaves.md): Physical repeated harvest with explicit food-purpose limits.
+- [Collect grape leaves for culinary preparation](procedures/harvest-grape-leaves.md): Tender-leaf picking and initial cleaning, with vine and preservation limits.
+- [Collect Indian long-pepper spikes](procedures/harvest-indian-long-pepper-spikes.md): Stage-based collection with explicit processing limits.
+- [Collect mature rice-bean pods](procedures/harvest-rice-bean.md): Stage-based pod collection with unresolved drying and storage endpoints.
+- [Collect mature vanilla pods](procedures/harvest-vanilla-pods.md): Readiness-based green-pod harvest before curing.
+- [Collect ripe black walnuts](procedures/collect-ripe-black-walnuts.md): Small-scale collection ending at prompt handoff to a prepared hulling process.
+- [Collect ripe ground cherries](procedures/harvest-ground-cherry.md): Repeated collection with ripe-fruit checks and end-of-season cleanup.
+- [Collect sand ginger leaves and rhizomes](procedures/harvest-sand-ginger.md): Separate repeated fresh picking and regional mature-rhizome endpoints.
+- [Collect tea shoots in the Myanmar route](procedures/collect-tea-shoots-myanmar.md): Retained foliage, dry-weather collection and clean handling before processing.
+- [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
+- [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
+- [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
+- [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.
+- [Dig and handle long-form nagaimo at harvest](procedures/harvest-nagaimo-japan.md): JA Saitama Chuo long-form nagaimo harvest guidance in Japanese garden soil; not all yam shape groups or climates.
+- [Dig culinary burdock roots](procedures/harvest-burdock-roots.md): First-year root purpose, careful excavation and seed-spread control.
+- [Direct sow anise](procedures/sow-anise.md): Select a local season and retain supplier depth and thinning settings.
+- [Direct sow bitter gourd: Taiwan lowland reference](procedures/direct-sow-bitter-gourd-taiwan.md): A separately scoped direct-seed alternative from AVRDC’s 2003 guide.
+- [Direct sow bulb fennel](procedures/sow-bulb-fennel.md): Establish an outdoor Florence fennel crop, with a partial container branch.
+- [Direct sow celtuce](procedures/sow-celtuce.md): Seed covering, emergence checks and thinning for enlarged-stem lettuce.
+- [Direct sow culinary nigella](procedures/sow-culinary-nigella.md): Establish the Adaptive Seeds seed-spice route without mixing supplier spacings.
+- [Direct sow endive and escarole](procedures/sow-endive.md): Establish mature Cichorium endivia heads using a UK outdoor layout.
+- [Direct sow food pumpkins](procedures/sow-food-pumpkin.md): Named supplier spacing and direct-seed settings for New England Pie.
+- [Direct sow garden orach](procedures/sow-orach.md): Supplier seed depth and final spacing for leaf production.
+- [Direct sow Good King Henry](procedures/sow-good-king-henry.md): Chiltern direct-sowing branch with retained dormancy and thinning uncertainties.
+- [Direct sow huacatay](procedures/sow-huacatay.md): Supplier seed depth, thinning and emergence follow-up.
+- [Direct sow magenta spreen](procedures/sow-magenta-spreen.md): Supplier spring sowing with explicit density and germination gaps.
+- [Direct sow winter squash](procedures/sow-winter-squash.md): Establish a labeled culinary winter-squash selection in a warm outdoor bed.
+- [Direct-sow broccoli raab](procedures/sow-broccoli-raab.md): Supplier sowing branch with separately attributed RHS site and watering guidance.
+- [Direct-sow Burgundy sprouting broccoli](procedures/sow-burgundy-broccoli.md): Named field sowing and thinning route with local season and nutrient inputs.
+- [Direct-sow collards](procedures/sow-collards.md): Establish a fall collard soil-bed crop while preserving distinct regional depth recommendations.
+- [Direct-sow head lettuce in Minnesota beds](procedures/sow-head-lettuce-minnesota.md): Regional soil-bed establishment and care; exact cultivar and local nutrient plan remain required inputs.
+- [Direct-sow McGregor’s water spinach](procedures/sow-water-spinach-mcgregor.md): Named product depth, sowing interval and thinning for a warm, moist soil bed.
+- [Direct-sow moringa for leaves](procedures/direct-sow-moringa-leaves.md): Taiwan leaf-row establishment with unresolved local care inputs.
+- [Direct-sow napa cabbage in UK beds](procedures/sow-napa-cabbage-uk.md): Heading-crop sowing, thinning and care with local seed and nutrient inputs.
+- [Direct-sow seeded watermelon in Iowa gardens](procedures/sow-watermelon-iowa.md): One regional hill-sowing branch with temperature, depth, layout and thinning.
+- [Direct-sow sweet marjoram in Poland](procedures/direct-sow-marjoram-poland.md): Field seed placement and early care from a Polish institute report.
+- [Direct-sow Veronica Romanesco](procedures/sow-veronica-romanesco.md): Named field spacing with direct-sowing settings and colored-head care boundary.
+- [Dry and refrigerate home-grown almonds](procedures/dry-and-refrigerate-almonds.md): Air-drying endpoint and cold storage for hulled sweet almonds.
+- [Dry and store saffron stigmas](procedures/dry-saffron.md): A monitored dehydrator route with separate ambient-air advice and quality limitations.
+- [Dry buckwheat grain and choose storage conditions](procedures/dry-buckwheat-grain.md): Monitor actual grain moisture and preserve differing regional storage recommendations.
+- [Dry upland rice paddy and prepare for milling](procedures/dry-upland-rice-paddy.md): Nigerian paddy-drying reference with explicit moisture and mill-input gaps.
+- [Establish a climbing black-pepper vine in a pot](procedures/grow-black-pepper-vine-in-a-pot.md): Singapore-informed container route with unresolved mature geometry and feeding.
+- [Establish a lotus rhizome in a submerged pot](procedures/establish-lotus-rhizome-pot.md): Supplier-scoped rhizome placement and water adjustment, ending at establishment.
+- [Establish a wine cap bed](procedures/establish-wine-cap-bed.md): Inoculate an outdoor hardwood-chip bed using a labeled North Spore spawn bag.
+- [Establish and care for a clove tree](procedures/establish-and-care-for-clove.md): Regional seedling field route with moisture and decline checks.
+- [Establish and care for allspice trees](procedures/establish-and-care-for-allspice.md): Jamaican field layout and young-tree care, with explicit pollen uncertainty.
+- [Establish and care for annatto](procedures/establish-and-care-for-annatto.md): Brazilian field establishment from identified nursery stock; drainage-focused follow-up.
+- [Establish and care for bitter gourd](procedures/establish-care-bitter-gourd.md): Supplier nursery route and regional maintenance with a pollination investigation.
+- [Establish and care for jicama in Singapore](procedures/grow-jicama-singapore.md): A soil-grown tropical route with explicit seed-depth, feeding and container-layout inputs.
+- [Establish and care for luffas](procedures/grow-ridge-gourd.md): Shared Rutgers ground-crop guidance for smooth and ridged luffas, with local cultivar inputs.
+- [Establish and care for nutmeg trees](procedures/establish-and-care-for-nutmeg.md): Regional field establishment with documented stock and a pollen plan.
+- [Establish and care for sansho](procedures/establish-and-care-for-sansho.md): Dormant nursery-tree field route with moisture and pollen planning.
+- [Establish and care for skirret crowns](procedures/establish-care-skirret-crowns.md): Partial UK ground route requiring planting-stock depth and timing instructions.
+- [Establish and monitor dry peas](procedures/establish-dry-peas.md): Garden planting route, separate field density and a nodulation check.
+- [Establish and monitor Indian long pepper](procedures/establish-indian-long-pepper.md): TNAU plains branch with explicit planting and water limitations.
+- [Establish and monitor large cardamom in Sikkim](procedures/establish-large-cardamom-in-sikkim.md): Sawney field branch with explicit source conflicts and disease-screening limits.
+- [Establish and monitor true cinnamon](procedures/establish-true-cinnamon.md): Sri Lankan flat-land vegetative-stock branch for repeated stem harvest.
+- [Establish and observe jack bean through mature collection](procedures/grow-jack-bean.md): Partial ground route: food-purpose planting layout, seasonal observations and mature collection.
+- [Establish and observe sword bean for tender pods](procedures/grow-sword-bean.md): Partial ground establishment with an explicitly separate SBS 1 harvest branch.
+- [Establish and tend sweet sorghum](procedures/establish-sweet-sorghum.md): Separate historical Kentucky field and Sugar Drip supplier direct-sowing branches.
+- [Establish and tend upland rice](procedures/establish-upland-rice.md): Separate Nigerian dibble-sowing and northern supplier transplant branches.
+- [Establish and train a vanilla cutting](procedures/establish-and-train-vanilla.md): South Florida support-and-substrate route with environmental limits.
+- [Establish black pepper on living supports](procedures/establish-black-pepper-on-living-supports.md): Panniyur 1 field branch with local soil inputs and wilt investigation.
+- [Establish Brussels sprouts: Swedish supplier branch](procedures/start-brussels-sprouts-sweden.md): Runåbergs sowing and transplant method with cold and nitrogen cautions.
+- [Establish cacao in a Florida landscape](procedures/establish-cacao-florida.md): Planting purchased stock in a locally assessed protected site.
+- [Establish capers in the field](procedures/establish-capers-in-the-field.md): California nursery-seedling route with drainage and transplant follow-up.
+- [Establish choy sum](procedures/establish-choy-sum.md): Singapore nursery/container branch and a separately scoped direct-sown field alternative.
+- [Establish claytonia for leaves or rosettes](procedures/establish-claytonia.md): Separate direct rosette sowing from a partial module route and local winter timing.
+- [Establish coffee in a Florida landscape](procedures/establish-coffee-florida.md): Nursery-stock selection, rootball placement and establishment observations.
+- [Establish culantro from nursery plugs](procedures/establish-culantro.md): Puerto Rican seedling and field branches, with explicit nursery inputs still to resolve.
+- [Establish culinary sorrel](procedures/establish-sorrel.md): Direct sow for bunching or plant labeled young sorrel in ground or a container.
+- [Establish cultivated ground cherries](procedures/establish-ground-cherry.md): Named seed depth with regional nursery, hardening and bed placement.
+- [Establish cumin for seed](procedures/establish-cumin.md): Select a regional seed route and establish Cuminum cyminum; home care and field depth gaps remain explicit.
+- [Establish curry leaf in the Tamil Nadu field route](procedures/establish-curry-leaf-tamil-nadu.md): Planting layout, establishment water and branching with explicit nutrient-plan gaps.
+- [Establish Dahongpao Sichuan pepper](procedures/establish-dahongpao-sichuan-pepper.md): Regional nursery-tree field route with drainage and planting-window decisions.
+- [Establish DB3 African eggplant transplants](procedures/establish-db3-african-eggplant.md): Northern Tanzania nursery and field establishment with explicit layout inputs.
+- [Establish dwarf citrus in containers](procedures/plant-dwarf-citrus.md): Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
+- [Establish epazote and care for the leaf crop](procedures/establish-and-care-for-epazote.md): Supplier row sowing with moisture, spread and leaf-damage checks.
+- [Establish food einkorn](procedures/establish-food-einkorn.md): Initial field layout and seed-delivery decisions; local care remains incomplete.
+- [Establish food emmer](procedures/establish-food-emmer.md): Hulled-seed establishment decisions and lodging risk from LTZ guidance.
+- [Establish food spelt](procedures/establish-food-spelt.md): Initial field sowing and crop-risk decisions from NSW organic guidance.
+- [Establish garlic chives from seed](procedures/plant-garlic-chives.md): Green Road nursery and field-clump route with stage-aware planting.
+- [Establish ginger from planting rhizomes](procedures/establish-ginger.md): Presprout and establish a Florida container crop from prepared healthy planting stock.
+- [Establish greater galangal and maintain the rhizome crop](procedures/establish-and-care-for-galangal.md): Warm-season field and nursery-container branches with explicit nutrient and climate limits.
+- [Establish ivy gourd from rooted cuttings](procedures/establish-ivy-gourd-rooted-cuttings.md): Partial regional field route requiring local suitability and planting-stock details.
+- [Establish JA-style bucket rice](procedures/establish-japanese-bucket-rice.md): Presprouting, shallow sowing and selection of a central seedling group.
+- [Establish kacholam in Kerala-style beds](procedures/establish-kacholam-in-kerala-beds.md): Regional field branch kept separate from Singapore container settings.
+- [Establish lemongrass from rooted stock](procedures/establish-lemongrass.md): Divide known culinary clumps or plant nursery stock into a pot or field.
+- [Establish lovage](procedures/establish-lovage.md): Raise seedlings for a ground layout or plant one rooted lovage in a stable pot.
+- [Establish maize for food grain](procedures/establish-grain-maize.md): Regional field establishment decisions with cultivar and garden-layout gaps.
+- [Establish melons in UK greenhouse containers](procedures/establish-melon-uk-containers.md): Nursery sowing and a defined final-pot branch for a locally suitable cultivar.
+- [Establish pigeon pea: Kenyan planning and sowing decisions](procedures/plant-pigeon-pea-kenya.md): Duration-specific layout and rainfed timing with depth and nutrition conflicts left explicit.
+- [Establish Rama Tulsi and investigate early decline](procedures/establish-rama-tulsi.md): Surface sowing, field layout and observation-based care for a named holy-basil selection.
+- [Establish seed-purpose perilla](procedures/establish-seed-perilla.md): Separate Korean direct-sowing and nursery-transplant branches.
+- [Establish shiso in a pot or garden bed](procedures/establish-shiso.md): Purchased seedling route plus seed handling with an unresolved temperature conflict.
+- [Establish Siam Queen basil and begin leaf production](procedures/establish-siam-queen-basil.md): Named seed route, ground care and a disclosed general-basil container adaptation.
+- [Establish small cardamom and investigate clump decline](procedures/establish-and-care-for-small-cardamom.md): Malabar-type field setup with distinct protected-growing limits.
+- [Establish snake gourd in a pit-grown field route](procedures/establish-snake-gourd-pits.md): A partial Tamil Nadu ground route with separate local care decisions.
+- [Establish sprouting broccoli in UK beds](procedures/plant-sprouting-broccoli.md): RHS module-to-field branch with cultivar and soil-plan inputs.
+- [Establish summer savory](procedures/establish-summer-savory.md): Direct sow a frost-relative ground crop or plant rooted nursery stock.
+- [Establish supported egusi-itoo vines](procedures/establish-egusi-itoo.md): A disclosed combination of regional trial placement and species-specific support guidance.
+- [Establish Tamil Nadu SRI rice](procedures/establish-tamil-nadu-sri-rice.md): Seed and nursery-water sequence with remaining substrate and transplant-placement inputs.
+- [Establish tea in a Hawai‘i field](procedures/establish-tea-hawaii.md): Regional nursery-stock route with acidic soil, moisture and wind protection.
+- [Establish water spinach in a moist Nepal-style bed](procedures/establish-water-spinach-nepal.md): Initial climate, soil moisture and seed preparation guidance; sowing details remain partial.
+- [Establish watercress in a container](procedures/establish-watercress-container.md): A dimensioned potting-mix route with explicit seed and water-source prerequisites.
+- [Establish waterleaf in soil or a container](procedures/establish-waterleaf.md): Singapore seed/container guidance and partial African cutting preparation, with missing planting inputs retained.
+- [Establish winter savory](procedures/establish-winter-savory.md): Raise perennial savory transplants or begin with rooted nursery stock.
+- [Fit fruit bags to Kawanakajima Hakuto peaches](procedures/bag-kawanakajima-hakuto-peaches.md): JA Green Nagano branch-cutout bag method with product-specific closure and later removal decisions.
+- [Force and harvest chicory chicons](procedures/force-chicory-chicons.md): Dark pot forcing of prepared roots using the RHS home-garden branch.
+- [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
+- [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
+- [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
+- [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
+- [Germinate naranjilla seed in protected containers](procedures/germinate-naranjilla-seed.md): Supplier-specific sowing with explicit conflicts and an early-seedling endpoint.
+- [Grow and harvest a Mori enoki kit](procedures/grow-mori-enoki-kit.md): Leaflet-specific setup, casing, cool conditions and harvest, with website differences retained.
+- [Grow and harvest a Mori nameko kit](procedures/grow-mori-nameko-kit.md): Illustrated supplier route for a cased nameko kit, distinct from uncased seasonal blocks.
+- [Grow and harvest French tarragon](procedures/grow-french-tarragon.md): Regional ground and pot branches with moisture investigation and fresh shoot-tip harvest.
+- [Grow and harvest tiger nut: New Jersey field method](procedures/grow-tiger-nut-new-jersey.md): An experimental field method with local fertility, nursery and irrigation inputs still required.
+- [Grow and lift achira in the Huila field route](procedures/grow-harvest-achira-huila.md): Initial Colombian field establishment, maintenance and manual rhizome harvest for starch production.
+- [Grow and lift arrowroot in the Indian field route](procedures/grow-arrowroot-india.md): Rhizome-piece establishment and rainfed field care with supplemental irrigation and manual harvest.
+- [Grow and lift water chestnut in Singapore](procedures/grow-harvest-water-chestnut-singapore.md): Loam-based shallow-water establishment, care and manual harvest from NParks, with setup gaps retained.
+- [Grow and lift yacon in a maritime garden](procedures/grow-yacon-maritime.md): Initial Pacific Northwest grower route from potted crown rhizome to lifting storage roots.
+- [Grow and pick Mexican tarragon leaves](procedures/grow-mexican-tarragon.md): A direct-sown Tagetes lucida garden route with scoped care and diagnostic follow-up.
+- [Grow arugula microgreens in substrate trays](procedures/grow-arugula-microgreens.md): Protected sowing through cutting, using disclosed general supplier instructions.
+- [Grow bay in a container](procedures/grow-bay-container.md): Purchased-plant establishment, moisture, renewal and winter planning.
+- [Grow Black Oil sunflower shoots](procedures/grow-sunflower-shoots.md): One green-shoot substrate crop with gentle seed-coat handling.
+- [Grow borage in the ground](procedures/grow-borage-in-ground.md): A UK direct-sown cultivation route; food-use clearance is a separate unresolved decision.
+- [Grow broccoli microgreens in coir trays](procedures/grow-broccoli-microgreens.md): One indoor broccoli microgreen crop using USU settings and explicit general-care additions.
+- [Grow BSR 1 pigeon pea in a Tamil Nadu garden](procedures/grow-pigeon-pea-bsr-1.md): Named perennial garden establishment, with missing depth and product grade kept as inputs.
+- [Grow calendula for fresh petals](procedures/grow-calendula-for-petals.md): Direct sowing, maintenance and investigation for a UK spring garden planting.
+- [Grow collards in containers](procedures/grow-collards-in-containers.md): A North Carolina container route combining collard geometry with general transplant and care instructions.
+- [Grow coriander for seed spice](procedures/grow-coriander-seed.md): Establish a seed-purpose layout and retain flowering plants.
+- [Grow corn shoots in substrate trays](procedures/grow-corn-shoots.md): An explicit supplier-based sequence with remaining environment and food-handling inputs.
+- [Grow culinary bottle gourd](procedures/grow-culinary-bottle-gourd.md): Named seed settings with regional maintenance and unresolved container inputs.
+- [Grow dry common beans: Washington garden route](procedures/grow-dry-common-bean-washington.md): Ground establishment and care through pod dry-down, with local stock and irrigation inputs.
+- [Grow Dwarf Grey Sugar pea shoots in trays](procedures/grow-dwarf-grey-sugar-pea-shoots.md): One green-shoot tray crop; supplier-specific soaking with its general sowing guidance.
+- [Grow edamame in a planter](procedures/grow-edamame-planter.md): Takii container route with illustrated sowing and disclosed geometry limits.
+- [Grow fennel microgreens in substrate trays](procedures/grow-fennel-microgreens.md): Protected Bronze fennel tray growing with explicit generic guidance and handling dependencies.
+- [Grow flowering Roman chamomile](procedures/grow-roman-chamomile.md): Perennial ground establishment and maintenance, with a partial dwarf-container branch.
+- [Grow German chamomile for flowers](procedures/grow-german-chamomile.md): RHS garden sowing, transplanting and maintenance with supplier differences retained.
+- [Grow herb fennel in ground or a stable pot](procedures/grow-herb-fennel.md): Direct sowing and system-specific care for leaf or seed purposes.
+- [Grow horseradish in UK containers](procedures/grow-horseradish-containers-uk.md): Root-piece planting and container care, with product-specific feeding inputs.
+- [Grow Jade Gem lettuce for small heads](procedures/grow-jade-gem-lettuce.md): Supplier seed-to-head sequence with labeled fertilizer input and explicit container limitations.
+- [Grow jute mallow for leaves](procedures/grow-jute-mallow.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified transplants.
+- [Grow leaf amaranth for leaves](procedures/grow-leaf-amaranth.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained from the supplier label.
+- [Grow leaf lettuce in aerated deep-water culture](procedures/grow-lettuce-aerated-dwc.md): Small home aerated deep-water culture, conventional hydroponic fertilizer, leafy lettuce; Cornell 2020 guidance, with separately identified UMN hygiene/harvest additions.
+- [Grow leaf lettuce in an established aquaponic media bed](procedures/grow-lettuce-aquaponic-media-bed.md): Crop establishment and harvest after documented fish–plant system readiness.
+- [Grow lemon balm in a container](procedures/grow-lemon-balm-container.md): Establish a purchased plant, maintain moisture and manage seed spread.
+- [Grow loose-seed Salad Musume burdock](procedures/grow-salad-musume-burdock.md): Japanese supplier layout, stage-based thinning and careful short-root harvest.
+- [Grow magenta spreen microgreens in substrate trays](procedures/grow-magenta-spreen-microgreens.md): General extension tray method with explicit crop-specific unknowns.
+- [Grow makrut lime for culinary leaves](procedures/grow-makrut-lime-for-leaves.md): Nursery-tree container care with tropical and seasonal-climate branches.
+- [Grow nameko with plug spawn on outdoor logs](procedures/grow-nameko-on-logs.md): Supplier-scoped inoculation, moisture care and harvest with log-size and identification limits.
+- [Grow nursery feijoa for fruit](procedures/grow-feijoa-fruit.md): Choose fruiting material, plant small nursery stock and monitor establishment and cropping.
+- [Grow oca in pots: Yates New Zealand route](procedures/grow-oca-pots-nz.md): Supplier-specific pot establishment and care with explicit feeding and depth inputs.
+- [Grow pansies for flowers](procedures/grow-pansy-for-flowers.md): Raise labeled pansy seed, transplant to a garden bed, and maintain for edible-flower harvest.
+- [Grow pea shoots in beds](procedures/grow-pea-shoots-in-beds.md): Pacific Northwest field row route for a shoot-first crop.
+- [Grow radish microgreens indoors](procedures/grow-radish-microgreens.md): One early true-leaf radish crop in a shallow substrate tray; not mature roots or sprouts.
+- [Grow roots for forcing chicory](procedures/grow-forcing-chicory-roots.md): UK root establishment with explicitly attributed supplier soil and cultivation guidance.
+- [Grow sand ginger in a tropical pot](procedures/grow-sand-ginger-in-pots.md): Singapore container setup with moisture and heat checks.
+- [Grow small mizuna plants in Japanese planters](procedures/grow-mizuna-in-japanese-planters.md): An explicitly combined Japanese container route with source-specific layout and unresolved feeding inputs.
+- [Grow snow peas in a container](procedures/grow-snow-pea-container.md): Dwarf mangetout container establishment with an explicit rooting-depth gap.
+- [Grow spider plant (leaf vegetable) for leaves](procedures/grow-spider-plant.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Cleome gynandra leaf crop; starting route is identified seedlings.
+- [Grow stevia transplants for leaves](procedures/grow-stevia-transplants.md): Annual ground route and a partial container branch from supplier guidance.
+- [Grow ulluco in a cool maritime bed](procedures/grow-ulluco-maritime.md): Conditional field establishment with unresolved local nutrition and harvest timing.
+- [Grow wasabi in shaded soil or a container](procedures/grow-wasabi-in-shaded-soil.md): Rooted-plant establishment and care with distinct moisture, heat and pest checks.
+- [Grow water chestnut through the Australian season](procedures/grow-water-chestnut-australia.md): Seasonal planting, water transitions and pre-harvest draining; final lifting and full container design require a continuation.
+- [Grow watercress with a floating cover](procedures/grow-watercress-floating-cover.md): Partial single-crop hydroponic route with explicit commissioning and food-safety prerequisites.
+- [Grow yardlong beans: Singapore soil and container branch](procedures/grow-yardlong-bean-singapore.md): Direct-sowing layout and tropical care, with packet depth and product dose required.
+- [Hand harvest hulless oats](procedures/hand-harvest-hulless-oats.md): Small-scale cutting, curing, hand threshing and winnowing from a documented grower method.
+- [Hand-harvest sesame seed](procedures/harvest-sesame.md): TNAU capsule-readiness, plant recovery and drying method with storage limits.
+- [Hand-pick ripe hazelnut clusters in the Turkish system](procedures/pick-hazelnut-clusters-turkey.md): Collect accessible mature clusters without stripping bearing shoots.
+- [Hand-pollinate a vanilla flower](procedures/hand-pollinate-vanilla.md): Morning pollen transfer and recorded fruit-set checks.
+- [Hand-pollinate apricot flowers in the UK route](procedures/hand-pollinate-apricot-uk.md): Supplement pollen transfer among accessible open flowers.
+- [Hand-pollinate bagged grain-maize ears](procedures/hand-pollinate-grain-maize.md): Controlled pollen application from the Native Seeds/SEARCH seed-stewardship handout.
+- [Hand-pollinate cacao flowers](procedures/hand-pollinate-cacao.md): Compatibility-aware pollen transfer and fruit-set observation.
+- [Hand-pollinate Japanese pear with prepared dry pollen](procedures/hand-pollinate-japanese-pear.md): A Japanese extension-based application task separating pollen preparation from flower treatment.
+- [Hand-pollinate Japanese plum by alternating flowers](procedures/hand-pollinate-japanese-plum-alternating-flowers.md): A disclosed adaptation of Gunma college practice for overlapping donor and recipient bloom.
+- [Hand-pollinate nectarines: UK route](procedures/hand-pollinate-nectarines-uk.md): Transfer pollen between open flowers and observe subsequent set.
+- [Hand-pollinate peaches with fresh donor pollen in Japan](procedures/hand-pollinate-peaches-japan.md): Direct donor-flower transfer and two bloom-stage passes for pollen-deficient peaches.
+- [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
+- [Harvest adzuki grain by hand](procedures/harvest-adzuki-bean.md): Mature-pod picking, drying, threshing and sorting for a small crop.
+- [Harvest African nightshade leaves and tender shoots](procedures/harvest-african-nightshade-leaves.md): Physical repeated-picking route for an identified cultivated leaf vegetable.
+- [Harvest Aji Rico peppers](procedures/harvest-aji-rico.md): Choose mature-green or ripe-red fruit and cut without tearing branches.
+- [Harvest almonds in a California home orchard](procedures/harvest-almonds-california.md): Hull-split harvest ending at collection and hulling, with postharvest work still required.
+- [Harvest an Ontario annual stevia crop](procedures/harvest-stevia-ontario-annual.md): One terminal whole-crop cut, distinct from selective leaf picking.
+- [Harvest and air-dry English walnuts](procedures/harvest-and-dry-english-walnuts.md): Collect, hull and assess drying without declaring a complete food-storage process.
+- [Harvest and assess mature soybean grain](procedures/harvest-soybean-grain.md): Physical hand collection, drying/threshing and explicit storage-assessment limits.
+- [Harvest and assess rye grain](procedures/harvest-and-assess-rye-grain.md): Irish mechanical-harvest considerations and inspection, with unresolved home processing and storage.
+- [Harvest and begin processing white fonio](procedures/harvest-and-process-fonio.md): Cutting and handling guidance with readiness and food-processing endpoints still partial.
+- [Harvest and blet medlars](procedures/harvest-and-blet-medlars.md): UK picking followed by monitored ripening, retaining a source conflict about frost timing.
+- [Harvest and clean chia seed](procedures/harvest-chia-seed.md): Hand-scale seedhead collection with distinct capsule and seed maturity observations.
+- [Harvest and clean dry tepary beans](procedures/harvest-tepary-beans.md): Individual dry pods or whole plants, with shattering and storage boundaries.
+- [Harvest and clean lentils](procedures/harvest-lentil.md): Hand-scale grain removal with explicit drying and storage limits.
+- [Harvest and clean quinoa seed](procedures/harvest-and-clean-quinoa.md): Physical harvest and initial cleaning, with food-storage boundaries.
+- [Harvest and clean teff grain](procedures/harvest-and-clean-teff-grain.md): Physical collection and small-batch cleaning; storage moisture and food processing remain separate research tasks.
+- [Harvest and cure sweet potatoes](procedures/harvest-sweet-potato.md): Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
+- [Harvest and dehull einkorn](procedures/harvest-and-dehull-einkorn.md): Field maturity cues and processing boundary, with household and storage gaps.
+- [Harvest and dehull emmer](procedures/harvest-and-dehull-emmer.md): Initial mechanical harvest and hull-removal decisions, with home-processing gaps.
+- [Harvest and divide skirret](procedures/harvest-divide-skirret.md): Dormant lifting, root selection and retention of living planting material.
+- [Harvest and dry-clean naranjilla](procedures/harvest-naranjilla.md): Ecuadorian market-stage picking and initial handling; direct-use maturity and storage remain separate decisions.
+- [Harvest and hang-dry Japanese bucket rice](procedures/harvest-japanese-bucket-rice.md): JA bucket harvest actions with approximate cues and distinct pre/postharvest intervals.
+- [Harvest and peel true-cinnamon stems](procedures/harvest-and-peel-true-cinnamon.md): Readiness-based stem cutting and inner-bark collection.
+- [Harvest and prepare New Zealand spinach leaves](procedures/harvest-new-zealand-spinach.md): Repeated cutting and a sourced blanching direction with explicit evidence limits.
+- [Harvest and process spelt](procedures/harvest-and-process-spelt.md): Mechanical-harvest checks and the dehulling boundary for mature spelt grain.
+- [Harvest and renew common chives](procedures/harvest-renew-chives.md): Repeat leaf clipping and division of established crowded clumps.
+- [Harvest and renew container horseradish](procedures/harvest-horseradish-containers.md): UK partial-root harvest with a separate Minnesota quality warning.
+- [Harvest and separate bread wheat](procedures/harvest-bread-wheat.md): Spring-grain readiness and cutting, with an attributed small-plot threshing example.
+- [Harvest and separate clove bud clusters](procedures/harvest-clove-bud-clusters.md): Color-stage selection and careful hand collection.
+- [Harvest and separate grain amaranth](procedures/harvest-grain-amaranth.md): Peruvian hand method and Ontario mechanical-harvest context with processing gaps.
+- [Harvest and separate safflower seed](procedures/harvest-safflower-seed.md): Maturity observations, hand cutting and separation before unresolved food processing.
+- [Harvest and shell dry common beans](procedures/harvest-and-shell-dry-common-bean.md): Pod readiness, manual collection and seed separation; storage acceptance remains a separate decision.
+- [Harvest and shell fresh peas](procedures/harvest-shelling-peas.md): Choose fresh-seed readiness and separate harvest cooling from preservation.
+- [Harvest and sort ulluco: INIA Andean route](procedures/harvest-ulluco-andes.md): Regional maturity assessment, careful lifting and pre-storage sorting.
+- [Harvest and store Jerusalem artichokes](procedures/harvest-jerusalem-artichoke.md): Lift tubers, handle a grow-bag harvest, retain planting material, and record usable yield.
+- [Harvest and store potatoes](procedures/harvest-potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
+- [Harvest and thresh ajwain](procedures/harvest-ajwain.md): Observe maturity, cut plants and separate the culinary fruits.
+- [Harvest and thresh common buckwheat](procedures/harvest-buckwheat.md): Judge seed maturity and shattering, cut, and separate grain from plants.
+- [Harvest and thresh dry pigeon peas](procedures/harvest-dry-pigeon-peas.md): Dry-pod selection, collection and initial seed cleaning; storage acceptance remains separate.
+- [Harvest and thresh fenugreek seed](procedures/harvest-fenugreek-seed.md): Collect mature seed using a scoped cut, bundle, dry and thresh method.
+- [Harvest and thresh finger millet](procedures/harvest-finger-millet.md): Collect mature heads and distinguish threshing readiness from unresolved storage conditions.
+- [Harvest and thresh grain sorghum](procedures/harvest-sorghum-grain.md): Cut mature heads, dry on a protected surface and separate grain.
+- [Harvest and thresh Tamil Nadu paddy rice](procedures/harvest-tamil-nadu-paddy-rice.md): Panicle and grain maturity checks followed by cutting and grain separation.
+- [Harvest and thresh upland rice](procedures/harvest-upland-rice.md): Nigerian maturity, stem cutting and clean threshing surface, with timing conflict retained.
+- [Harvest annatto capsules](procedures/harvest-annatto-capsules.md): Cluster selection, cutting and gentle handling before drying and seed separation.
+- [Harvest apples by hand](procedures/harvest-apples.md): Judge maturity and remove accessible apples while retaining the fruiting spur.
+- [Harvest arugula (salad rocket)](procedures/harvest-arugula.md): Annual salad rocket for repeated leaf picking; UK ground route and partial container setup. Wild rocket requires a separate profile.
+- [Harvest asparagus and end the picking season](procedures/harvest-asparagus.md): Age-gated spear harvest followed by fern recovery in a Minnesota outdoor planting.
+- [Harvest baby or mature ginger](procedures/harvest-ginger.md): Choose the rhizome stage and physically lift, trim and clean the crop.
+- [Harvest Bambara groundnut pods](procedures/harvest-bambara-groundnut.md): Mature-seed lifting with a separate immature-seed purpose and postharvest limits.
+- [Harvest barnyard millet and plan dehulling](procedures/harvest-barnyard-millet.md): Field maturity cues and cutting with small-batch food processing still partial.
+- [Harvest bay leaves for cooking](procedures/harvest-bay-leaves.md): Fresh leaf picking and removal of whole leaves from finished food.
+- [Harvest beet](procedures/harvest-beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
+- [Harvest blackcurrants](procedures/harvest-blackcurrant.md): Pick ripe fruit while preserving cultivar differences in bunch maturity.
+- [Harvest broccoli raab greens and shoots](procedures/harvest-broccoli-raab.md): UF/IFAS cutting branch with a bud-closure cue and explicit regrowth uncertainty.
+- [Harvest bulb fennel](procedures/harvest-bulb-fennel.md): Recognize the selected size cue and physically remove Florence fennel bases.
+- [Harvest bulb onion](procedures/harvest-bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
+- [Harvest bunching onions by purpose](procedures/harvest-bunching-onions.md): Separate whole-plant lifting from repeated leaf harvest.
+- [Harvest bush bean](procedures/harvest-bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Harvest cacao pods](procedures/harvest-cacao-pods.md): Cultivar-aware ripeness and physical removal that preserves flowering tissue.
+- [Harvest calendula petals](procedures/harvest-calendula-petals.md): Select open unfaded flowers and separate petals for immediate culinary use.
+- [Harvest caper buds](procedures/harvest-caper-buds.md): Hand collection of unopened flower buds for a separately specified curing process.
+- [Harvest carrot](procedures/harvest-carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
+- [Harvest cauliflower](procedures/harvest-cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
+- [Harvest celeriac](procedures/harvest-celeriac.md): Assess swollen-base size and lift plants with winter-soil limits retained.
+- [Harvest chamomile flowers](procedures/harvest-chamomile-flowers.md): Selective flower-head collection from correctly identified flowering plants.
+- [Harvest cherry tomatoes](procedures/harvest-cherry-tomato.md): Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
+- [Harvest chervil leaves](procedures/harvest-chervil.md): Selective picking or a measured bulk cut with conditional regrowth.
+- [Harvest Chinese water chestnut by hand](procedures/harvest-water-chestnut-by-hand.md): Sample maturity, recover corms from a backyard plot or sand container, wash and inspect.
+- [Harvest cilantro (coriander leaf)](procedures/harvest-cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
+- [Harvest claytonia leaves or whole rosettes](procedures/harvest-claytonia.md): Select a repeated leaf-picking route or a terminal whole-rosette cut.
+- [Harvest collard leaves repeatedly](procedures/harvest-collards.md): Leaf readiness and physical picking for an ongoing soil-bed harvest.
+- [Harvest common thyme sprigs](procedures/harvest-thyme.md): Physical picking with a separate drying-purpose harvest cue.
+- [Harvest condiment mustard using class-specific seed cues](procedures/harvest-condiment-mustard.md): Stage-based cutting with a disclosed hand-scale adaptation and drying limits.
+- [Harvest coriander spice seed](procedures/harvest-coriander-seed.md): Cut browning heads and catch released seed during drying.
+- [Harvest cowpea leaves, pods or seeds](procedures/harvest-cowpea.md): Purpose-specific readiness and physical harvest; storage and cooking need separate protocols.
+- [Harvest cucamelon for fresh use](procedures/harvest-cucamelon.md): Small-fruit selection and cutting to avoid twisting the vine.
+- [Harvest cucumber](procedures/harvest-cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
+- [Harvest culantro leaves or established rosettes](procedures/harvest-culantro.md): Separate household leaf picking from a Puerto Rican commercial regrowth route.
+- [Harvest culinary lemongrass stalks](procedures/harvest-lemongrass.md): Separate repeated outside-stalk picking from whole-clump field harvest.
+- [Harvest culinary mint](procedures/harvest-mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
+- [Harvest culinary nigella seeds](procedures/harvest-culinary-nigella.md): Collect dry heads and separate seed from capsule debris.
+- [Harvest culinary sorrel leaves](procedures/harvest-sorrel.md): Pick early side leaves and preserve the crown when cutting established plants.
+- [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
+- [Harvest cultivated purslane leaves and stems](procedures/harvest-purslane.md): Physical picking with a retained base and separately scoped leaf-age flavour guidance.
+- [Harvest cultivated watercress shoots](procedures/harvest-watercress.md): Keep harvest height, retained stems and food-safety decisions separate.
+- [Harvest cultivated wine caps](procedures/harvest-wine-cap.md): Separate identification from harvest readiness and physical removal.
+- [Harvest curry leaves for fresh use](procedures/harvest-curry-leaf.md): Field timing context and explicitly editorial small-scale leaf picking.
+- [Harvest dill leaves, krondill or ripe seed](procedures/harvest-dill.md): Separate physical picking and cutting tasks for three culinary purposes.
+- [Harvest dwarf lemons and limes](procedures/harvest-dwarf-citrus.md): Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
+- [Harvest edamame at the fresh-seed stage](procedures/harvest-edamame.md): Readiness plus pod clipping or whole-plant collection.
+- [Harvest eggplant (aubergine)](procedures/harvest-eggplant.md): Outdoor Little Prince F1 fruit crop from seed/transplants; supplier ground and pot route supplemented with Minnesota care and harvest actions.
+- [Harvest established udo shoots](procedures/harvest-udo-shoots.md): Young-shoot harvest with retained growth and a disclosed cutting-method adaptation.
+- [Harvest Ethiopian kale leaves or whole plants](procedures/harvest-ethiopian-kale.md): Separate repeated leaf picking and one-time dense-crop uprooting.
+- [Harvest European plums for fresh use](procedures/harvest-european-plums.md): Assess maturity and detach fruit without damaging future fruit buds.
+- [Harvest feijoa for fresh use](procedures/harvest-feijoa.md): Recognize mature fruit and detach gently without confusing premature drop with ripeness.
+- [Harvest fenugreek leaves or thinning greens](procedures/harvest-fenugreek-leaves.md): Young leafy harvest with explicit limits on repeated cutting.
+- [Harvest field pea shoots for regrowth](procedures/harvest-field-pea-shoots.md): Tip cutting from a shoot-first bed while preserving a leaf node.
+- [Harvest food pumpkins](procedures/harvest-food-pumpkin.md): Mature-fruit checks and a pumpkin-specific stem cut.
+- [Harvest foxtail millet grain](procedures/harvest-foxtail-millet.md): Dry-head cutting and documented mechanical separation, with household processing still incomplete.
+- [Harvest fresh apricots](procedures/harvest-apricots.md): Assess ripeness and detach fruit while preserving the bearing spur.
+- [Harvest fresh greater galangal rhizomes](procedures/harvest-galangal-rhizomes.md): Selective clump-edge lifting with purpose-specific readiness and regrowth observation.
+- [Harvest fresh lemon-verbena leaves](procedures/harvest-lemon-verbena.md): Leaf picking from labeled cultivated plants.
+- [Harvest fresh nectarines](procedures/harvest-nectarines.md): Assess ripeness, lift fruit gently and revisit the remaining crop.
+- [Harvest fresh or dry fava beans](procedures/harvest-fava-bean.md): Separate fresh-shell readiness from dry-seed collection and postharvest gaps.
+- [Harvest fresh sweet-corn ears](procedures/harvest-sweet-corn.md): Check milk-stage maturity, detach the ear and handle promptly.
+- [Harvest garlic](procedures/harvest-garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
+- [Harvest garlic chives and allow recovery](procedures/harvest-garlic-chives.md): Named Green Road cutting route with separate regional and supplier limits.
+- [Harvest gboma leafy shoots](procedures/harvest-gboma-leafy-shoots.md): Initial shoot-picking task for established cultivated leaf-purpose gboma.
+- [Harvest globe artichoke buds](procedures/harvest-globe-artichoke.md): Readiness and physical cutting for an established flower-bud production route.
+- [Harvest green allspice berries](procedures/harvest-green-allspice-berries.md): Stage selection and small-batch collection before measured processing.
+- [Harvest green or dry chickpeas](procedures/harvest-chickpea.md): Separate fresh green-pod picking from mature-seed recovery.
+- [Harvest green pigeon peas for shelling](procedures/harvest-green-pigeon-peas.md): Hand-picked green pods and shelled seeds, with complete cooking and storage still unresolved.
+- [Harvest green tender pointed gourd](procedures/harvest-pointed-gourd.md): Food-stage selection and careful stalk cutting.
+- [Harvest head lettuce](procedures/harvest-head-lettuce.md): Recognize the selected head type and cut the whole plant.
+- [Harvest heading broccoli](procedures/harvest-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
+- [Harvest heading cabbage](procedures/harvest-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+- [Harvest herb fennel leaves or seed](procedures/harvest-herb-fennel.md): Separate repeated foliage picking from retained flowering stems.
+- [Harvest horned melon without spine damage](procedures/harvest-horned-melon.md): Selection-specific maturity and careful cutting and placement.
+- [Harvest Hot Paper Lantern peppers](procedures/harvest-hot-paper-lantern.md): Choose named maturity stage and remove fruit without tearing branches.
+- [Harvest immature bitter gourd](procedures/harvest-bitter-gourd.md): Cultivar-aware picking and physical cutting for fruit-food use.
+- [Harvest immature snake gourd](procedures/harvest-snake-gourd.md): Select the food stage and cut the fruit stalk with clean tools.
+- [Harvest individual Brussels sprouts](procedures/harvest-brussels-sprouts.md): Readiness and physical picking from the bottom of the stalk upward.
+- [Harvest jalapeño peppers](procedures/harvest-jalapeno-pepper.md): Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
+- [Harvest Japanese plums for fresh use](procedures/harvest-japanese-plums.md): Combine crop-specific maturity guidance with disclosed general stone-fruit handling.
+- [Harvest kale](procedures/harvest-kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
+- [Harvest kodo millet and assess processing needs](procedures/harvest-kodo-millet.md): Observable field cues and cutting, with drying, dehulling and food-lot assessment still unresolved.
+- [Harvest kohlrabi stems](procedures/harvest-kohlrabi.md): Choose an ordinary-size or mini endpoint and remove the plant.
+- [Harvest komatsuna leafy plants](procedures/harvest-komatsuna.md): Whole-plant harvesting with distinct named-cultivar and regional size cues.
+- [Harvest large-cardamom spikes](procedures/harvest-large-cardamom-spikes.md): Sikkim maturity preparation and capsule collection, before validated drying.
+- [Harvest leaf lettuce](procedures/harvest-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
+- [Harvest leek](procedures/harvest-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Harvest lemon balm shoots](procedures/harvest-lemon-balm.md): Fresh stem picking with recovery checks.
+- [Harvest lima beans for shelling or dry seed](procedures/harvest-lima-beans.md): Two seed-harvest stages with physical handling and explicit food-processing gaps.
+- [Harvest lovage leaves](procedures/harvest-lovage-leaves.md): Retain the source disagreement about first harvest and pick conservatively.
+- [Harvest makrut lime leaves](procedures/harvest-makrut-lime-leaves.md): Selective culinary leaf collection from an identified healthy plant.
+- [Harvest Malabar spinach leaves and stems](procedures/harvest-malabar-spinach.md): Repeated hand picking with visible growth-stage cues.
+- [Harvest mashua: INIA Andean route](procedures/harvest-mashua-andes.md): Regional maturity assessment and careful physical lifting.
+- [Harvest mature endive heads](procedures/harvest-endive.md): Select the intended head endpoint and cut above the root attachment.
+- [Harvest mature European pears](procedures/harvest-european-pears.md): Select the correct maturity stage and remove accessible fruit without confusing picking with eating ripeness.
+- [Harvest mature horse-gram grain](procedures/harvest-horse-gram.md): Stage-based whole-plant collection and seed extraction, with storage limits.
+- [Harvest mature urdbean pods](procedures/harvest-urdbean.md): Readiness and selective picking, with postharvest decisions explicitly incomplete.
+- [Harvest mature winter squash](procedures/harvest-winter-squash.md): Select mature fruit and cut it for type-specific postharvest handling.
+- [Harvest melons according to type](procedures/harvest-melon-by-type.md): Separate easy-detaching muskmelons from non-slipping honeydew and other types.
+- [Harvest mizuna or mibuna leaves or rosettes](procedures/harvest-mizuna.md): Physical picking methods with different retained growth points.
+- [Harvest moringa leaves](procedures/harvest-moringa-leaves.md): Physical leaf picking and dense-stand cutting kept as separate branches.
+- [Harvest mungbean grain](procedures/harvest-mungbean.md): Repeated picking for uneven maturity, followed by seed recovery and cleaning.
+- [Harvest myoga flower buds](procedures/harvest-myoga-buds.md): Pre-flowering bud cutting with establishment and crowding checks.
+- [Harvest mâche leaves or whole rosettes](procedures/harvest-mache.md): Distinct cutting methods and observable harvest stages.
+- [Harvest nagaimo from buried pipes](procedures/harvest-nagaimo-pipes.md): Recognize the supplier’s harvest stage and remove tubers from the buried equipment.
+- [Harvest napa cabbage heads](procedures/harvest-napa-cabbage.md): Firmness cue and whole-head cutting; prompt harvest differs from standing winter cabbage.
+- [Harvest nasturtium leaves and flowers](procedures/harvest-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
+- [Harvest nutmeg fruit and separate mace](procedures/harvest-nutmeg-and-mace.md): Ripe-fruit selection and clean separation before a researched drying process.
+- [Harvest oca in the INIA Andean conservation route](procedures/harvest-oca-andes.md): A regional harvest decision that retains the oca-weevil reason for avoiding complete stem drying.
+- [Harvest ostrich fern fiddleheads](procedures/harvest-ostrich-fern-fiddleheads.md): Crown eligibility, retained growth and physical spring picking.
+- [Harvest outdoor rhubarb stalks](procedures/harvest-rhubarb.md): Age and readiness gates, physical picking and recovery for unforced UK plants.
+- [Harvest pak choi leaves or whole rosettes](procedures/harvest-pak-choi.md): Different physical actions for repeated leaves and a whole-plant harvest.
+- [Harvest pansy flowers](procedures/harvest-pansy-flowers.md): Select and collect fresh open pansy flowers from a known food-grown planting.
+- [Harvest papaya for ripe home use](procedures/harvest-papaya.md): Hawaii home-harvest stage and room-temperature ripening, with handling boundaries.
+- [Harvest parsley leaves](procedures/harvest-parsley.md): Use leaf size and outer-stalk selection for physical harvest.
+- [Harvest parsnip](procedures/harvest-parsnip.md): Recognize the UK harvest stage and loosen roots for fresh use.
+- [Harvest peanut for the selected use](procedures/harvest-peanut.md): Purpose-specific pod inspection and lifting, with drying and preparation gaps.
+- [Harvest pearl millet and plan grain drying](procedures/harvest-pearl-millet.md): Cut mature heads and separate grain while retaining processing and storage limits.
+- [Harvest pole snap beans](procedures/harvest-pole-snap-bean.md): Recognize tender pods, detach without tearing the vine and continue picking.
+- [Harvest pomegranates](procedures/harvest-pomegranates.md): Recognize cultivar-dependent ripeness and clip fruit without tearing it from the tree.
+- [Harvest popcorn and assess drying](procedures/harvest-popcorn.md): Maturity, ear drying, test-popping and shelling with explicit food-storage limits.
+- [Harvest quince fruit](procedures/harvest-quince.md): UK readiness cues combined explicitly with a Toronto grower’s stem-cutting method.
+- [Harvest radicchio heads](procedures/harvest-radicchio.md): Head firmness, over-maturity cues and the physical cutting action.
+- [Harvest radish](procedures/harvest-radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
+- [Harvest red Sichuan pepper clusters](procedures/harvest-red-sichuan-pepper.md): Baoji Dahongpao stage selection and gentle collection before processing.
+- [Harvest redcurrant trusses](procedures/harvest-redcurrant.md): Physical picking action based on fruit readiness rather than a universal calendar.
+- [Harvest ripe figs](procedures/harvest-figs.md): On-tree readiness and stalk-held picking of reachable ripe figs.
+- [Harvest ripe raspberries](procedures/harvest-raspberries.md): Recognize easy release and collect delicate berries without deep stacking.
+- [Harvest rocoto fruit](procedures/harvest-rocoto.md): Use accession-specific color development, careful cutting and shaded handling.
+- [Harvest roselle leaves or fleshy calyces](procedures/harvest-roselle.md): Pick the intended part and separate calyx from capsule without confusing food harvest with seed maturity.
+- [Harvest rosemary sprigs](procedures/harvest-rosemary.md): Physical picking for fresh culinary use from a labeled plant.
+- [Harvest runner-bean pods](procedures/harvest-runner-bean-pods.md): Tender-pod readiness and two-handed picking, with the cooked-food boundary.
+- [Harvest rutabaga roots](procedures/harvest-rutabaga.md): Full-size root cues and a physical digging method with winter limits.
+- [Harvest saffron flowers and stigmas](procedures/harvest-saffron.md): Pick clean flowers and separate the culinary red stigmas.
+- [Harvest sansho leaves and fruit for distinct uses](procedures/harvest-sansho-leaves-and-fruit.md): Stage selection for kinome, green fruit and mature peel.
+- [Harvest savory leaves](procedures/harvest-savory-leaves.md): Physical fresh-shoot picking with species and source-specific boundaries.
+- [Harvest sea kale flower shoots](procedures/harvest-sea-kale-flower-shoots.md): Picking unopened flowering shoots using Vermont project methods and explicit recovery limits.
+- [Harvest seed flax](procedures/harvest-flax.md): Distinct maturity cues and a small-scale cutting and threshing method.
+- [Harvest seed tubers from yam leaf-bud propagation](procedures/harvest-leaf-bud-yam-seed-tubers.md): Separate container and field readiness branches for yam planting-stock harvest.
+- [Harvest shiitake](procedures/harvest-shiitake.md): Identify and pick cultivated shiitake with an explicit cooking requirement.
+- [Harvest shiso leaves for the intended use](procedures/harvest-shiso.md): Repeated green-leaf picking or a distinct red whole-plant harvest.
+- [Harvest Shum leafy shoots](procedures/harvest-shum-shoots.md): Distinct repeat-picking and whole-plant harvest choices for established Shum.
+- [Harvest snow peas](procedures/harvest-snow-peas.md): Recognize flat-pod readiness and separate picking from preservation tasks.
+- [Harvest sour cherries](procedures/harvest-sour-cherries.md): Judge flavour and softness and choose handling for intended use.
+- [Harvest spinach](procedures/harvest-spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
+- [Harvest sprouting broccoli shoots](procedures/harvest-sprouting-broccoli.md): Repeated central and side-shoot cutting before bud opening.
+- [Harvest stalk celery](procedures/harvest-celery.md): Whole-plant harvest and an explicitly separate outer-stalk option.
+- [Harvest stevia leaves](procedures/harvest-stevia-leaves.md): Selective leaf collection with a distinct pre-flowering supplier route.
+- [Harvest strawberry](procedures/harvest-strawberry.md): Garden strawberries from nursery plants/runners; bearing-type branches, UK ground route, and Iowa annual containers.
+- [Harvest sugar snap peas](procedures/harvest-sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
+- [Harvest sunflower seeds or flowers](procedures/harvest-sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
+- [Harvest sweet cherries for fresh use](procedures/harvest-sweet-cherries.md): Assess ripe fruit and detach using the stalk while limiting bruising.
+- [Harvest sweet pepper fruit](procedures/harvest-sweet-pepper.md): Choose maturity, clip stems and preserve the fruit-bearing plant.
+- [Harvest sweet sorghum stalks for processing](procedures/harvest-sweet-sorghum-stalks.md): Cultivar-qualified harvest cues and a physical stalk harvest, ending at processor handoff.
+- [Harvest sweet-potato leaves and shoots](procedures/harvest-sweet-potato-leaves.md): Physical cutting and follow-up with an explicit root-production tradeoff.
+- [Harvest swiss chard](procedures/harvest-swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
+- [Harvest tender chayote fruit](procedures/harvest-chayote.md): Readiness, physical detachment and gentle handling without a universal days-to-harvest claim.
+- [Harvest tender culinary bottle gourds](procedures/harvest-culinary-bottle-gourd.md): Young-fruit picking, clean cuts and exclusion of unexpectedly bitter fruit.
+- [Harvest tender guar pods](procedures/harvest-guar-pods.md): Repeated vegetable-pod collection with an explicit preparation boundary.
+- [Harvest tender okra pods](procedures/harvest-okra.md): Use cultivar and market stage, cut the stalk, and investigate tough pods.
+- [Harvest tender ridge gourd](procedures/harvest-ridge-gourd.md): Texture-based food picking kept separate from mature loofah fiber.
+- [Harvest tomatillos](procedures/harvest-tomatillo.md): Use cultivar-specific maturity and cut without damaging branches.
+- [Harvest tree-ripe Asian pears](procedures/harvest-asian-pears.md): Use taste and cultivar color with gentle lift-and-twist picking; no European pear conditioning recipe.
+- [Harvest tree-ripe peaches](procedures/harvest-peaches.md): UK readiness cues and gentle hand picking for identified peach fruit.
+- [Harvest turmeric rhizomes](procedures/harvest-turmeric.md): Recognize maturity, lift and clean rhizomes, then select their intended use.
+- [Harvest turnip roots and selected greens](procedures/harvest-turnip.md): Root-size cues, physical lifting and conservative leaf picking.
+- [Harvest ubi tubers](procedures/harvest-ubi-tubers.md): Philippine readiness cues and hand-tool lifting of culinary Dioscorea alata.
+- [Harvest USask dwarf sour cherries](procedures/harvest-usask-dwarf-sour-cherries.md): Combine named-cultivar colour with flavour before picking.
+- [Harvest walking onions by plant part](procedures/harvest-walking-onions.md): Leaf clipping, top-set collection and underground bulb harvest with retained stock.
+- [Harvest wasabi leaves or stems and retain plantlets](procedures/harvest-wasabi-stems-and-leaves.md): Partial leaf picking and destructive stem harvest are separate choices.
+- [Harvest water-spinach shoots for regrowth](procedures/harvest-water-spinach-shoots.md): Physical cutting guidance for a managed moist-soil crop, with spread and food-use boundaries.
+- [Harvest wax gourd at the intended food stage](procedures/harvest-wax-gourd.md): Separate young-fruit use from mature-fruit cues and cut the stalk carefully.
+- [Harvest white Guinea yam tubers carefully](procedures/harvest-white-yam-tubers.md): Manual lifting and separation adapted from IITA harvest management.
+- [Harvest white-lupin grain for assessment](procedures/harvest-white-lupin.md): Harvest-stage recognition, labeled collection and postharvest limits.
+- [Harvest whitecurrants](procedures/harvest-whitecurrant.md): Cultivar-dependent whole-truss or individual-fruit picking.
+- [Harvest yacon storage roots in the Peruvian field route](procedures/harvest-yacon-andes.md): INIA field readiness and manual separation of edible roots from propagation crowns.
+- [Harvest yardlong-bean pods](procedures/harvest-yardlong-bean-pods.md): Immature-stage selection and careful physical picking across explicitly separate source contexts.
+- [Harvest young aibika tips](procedures/harvest-aibika-tips.md): Repeated shoot-tip harvest from an established identified edible-leaf plant.
+- [Harvest young hyacinth-bean pods](procedures/harvest-hyacinth-bean-pods.md): Tender-pod collection with explicit cooking and mature-seed boundaries.
+- [Harvest young ivy-gourd fruit](procedures/harvest-ivy-gourd.md): Stage observation and stalk cutting for known non-bitter culinary stock.
+- [Harvest young or mature rakkyo](procedures/harvest-rakkyo.md): Purpose-specific Japanese harvest windows with an explicit source disagreement.
+- [Harvest young smooth loofah for food](procedures/harvest-smooth-loofah-food.md): Immature-fruit selection and careful stalk cutting.
+- [Harvest young winged-bean pods](procedures/harvest-winged-bean-pods.md): Young-pod picking with mature seeds and roots kept as separate food tasks.
+- [Harvest zucchini](procedures/harvest-zucchini.md): Outdoor zucchini for immature fruit; Astia is the compact container example, provisionally adapted to fabric.
+- [Harvest, dry and clean garden peas](procedures/harvest-dry-peas.md): Mature-seed harvest with drying, shelling and winnowing steps.
+- [Head Soldam long fruiting shoots: Yamanashi branch](procedures/head-soldam-fruiting-shoots-yamanashi.md): A scoped cut-selection task with cultivar and vigor prerequisites.
+- [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
+- [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
+- [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
+- [Inspect and lift daikon roots](procedures/harvest-daikon.md): Use cultivar size and a sample root, then loosen and lift carefully.
+- [Inspect and lift jicama roots](procedures/lift-jicama.md): Root-stage inspection, manual lifting and damage checks without a storage-life promise.
+- [Inspect purchased paddy straw mushroom spawn](procedures/inspect-paddy-straw-mushroom-spawn.md): Thai extension quality checks before using a labeled cultivated spawn batch.
+- [Investigate basil symptoms](procedures/investigate-basil-symptoms.md): Check for basil downy mildew while distinguishing symptoms from diagnosis.
+- [Investigate curled bay leaves for bay sucker](procedures/investigate-bay-sucker.md): Inspect characteristic leaf-edge changes and insects before choosing a response.
+- [Investigate Ethiopian kale leaf damage](procedures/investigate-ethiopian-kale-leaf-damage.md): Distinguish lesion, mosaic and insect-feeding patterns before choosing a response.
+- [Investigate Jerusalem artichoke problems](procedures/investigate-jerusalem-artichoke.md): Distinguish observations from candidate causes in beds and grow bags.
+- [Investigate suspected rust on oregano](procedures/investigate-oregano-rust.md): Observe rust-like signs, obtain identification and choose a scoped response.
+- [Lift and prepare forcing-chicory roots](procedures/prepare-chicory-for-forcing.md): Select, trim and hold outdoor-grown roots for the RHS home forcing route.
+- [Lift and renew saffron corms](procedures/divide-saffron-corms.md): Recover sound dormant planting stock from an established saffron bed.
+- [Lift arracacha storage roots in the Brazilian field route](procedures/lift-arracacha-brazil.md): Manual harvest handling after a separately established readiness decision.
+- [Lift root parsley](procedures/harvest-root-parsley.md): Physical lifting at a chosen root size with damage inspection.
+- [Lift salsify roots carefully](procedures/harvest-salsify-roots.md): Regional harvest timing and a physical method that limits breakage.
+- [Lift scorzonera roots](procedures/harvest-scorzonera.md): Seasonal readiness and careful whole-root removal.
+- [Lift shallot bulbs](procedures/harvest-shallot-bulbs.md): Observe maturity, lift clusters and separate the harvest.
+- [Lower young Masui Dauphine fig arms](procedures/lower-young-masui-dauphine-fig-arms.md): Second-spring conversion of two overwintered candidates into horizontal arms.
+- [Maintain culinary herbs indoors](procedures/maintain-culinary-herbs-indoors.md): Shared household care for sage, oregano, thyme and sweet marjoram.
+- [Make the first cut on an unbranched apple maiden](procedures/prune-unbranched-apple-maiden.md): Initial UK bush-form pruning of a dormant unfeathered maiden, with M27 exception and next-stage handoff.
+- [Make the first cut on an unbranched pear maiden](procedures/prune-unbranched-pear-maiden.md): Initial dormant bush-form heading and handoff to pear framework training.
+- [Manage water and weeds in Tamil Nadu SRI rice](procedures/tend-tamil-nadu-sri-rice.md): Stage-dependent irrigation and physical weeding, without imported nutrient doses.
+- [Net sweet cherries against birds](procedures/net-sweet-cherries-against-birds.md): Install and maintain supported netting over reachable fruit.
+- [Open Japanese plum anthers at room temperature](procedures/open-japanese-plum-anthers-room-temperature.md): Release pollen from previously separated anthers using the Yamanashi room-temperature branch.
+- [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
+- [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
+- [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
+- [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
+- [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
+- [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
+- [Pick mustard greens](procedures/harvest-mustard-greens.md): Outer-leaf harvesting with a flowering endpoint for the initial Utah route.
+- [Pick oregano shoots](procedures/harvest-oregano.md): Fresh picking with a distinct Greek oregano leaf-retention branch.
+- [Pick ripe coffee cherries](procedures/pick-coffee-cherries.md): A fresh-cherry collection task before separately controlled processing.
+- [Pick small-cardamom capsules for spice processing](procedures/harvest-small-cardamom-capsules.md): Readiness-based repeat collection with separate curing requirements.
+- [Pick sweet marjoram leaves](procedures/harvest-sweet-marjoram.md): Fresh shoot picking and a separate regional maturity cue.
+- [Pick wild rocket leaves repeatedly](procedures/harvest-wild-rocket.md): Distributed leaf picking and a perennial-specific flowering response.
+- [Pick young tea shoots](procedures/pick-tea-shoots.md): Selective tip picking while preserving supporting foliage; processing follows separately.
+- [Pinch and harvest Burgundy broccoli](procedures/harvest-burgundy-broccoli.md): Named pinching decision and repeated physical shoot harvest.
+- [Plan a dryland moth-bean planting](procedures/plan-moth-bean-planting.md): Resolve cultivar, soil, season and missing establishment inputs before sowing.
+- [Plan Aklamkpa establishment and ground care](procedures/plan-aklamkpa-establishment.md): Trial layout and species-level care with unresolved seed-placement and local inputs.
+- [Plan Aklamkpa seed harvest and handling](procedures/plan-aklamkpa-seed-harvest.md): Selection-specific maturity context with explicit processing and transfer limits.
+- [Plan and sow Bambara groundnut](procedures/plant-bambara-groundnut.md): Seed identity and soil-specific establishment decisions; stand density remains a local input.
+- [Plan basil propagation in rockwool](procedures/sow-basil-in-rockwool.md): Inputs needed before selecting a product-specific rockwool propagation method.
+- [Plan black-fonio grain collection](procedures/plan-black-fonio-harvest.md): Physical harvest action with unresolved maturity and storage endpoints.
+- [Plan black-fonio sowing and early care](procedures/plan-black-fonio-establishment.md): Partial Nigerian field route; placement and local inputs must be resolved.
+- [Plan camelina seed harvest and handling](procedures/plan-camelina-harvest.md): A partial hand-scale adaptation of field collection, with unresolved maturity and processing inputs.
+- [Plan condiment-mustard planting](procedures/plan-condiment-mustard-planting.md): Separate seed mass by condiment class and resolve missing establishment inputs.
+- [Plan egusi fruit collection and seed processing](procedures/plan-egusi-seed-harvest.md): Maturity assessment and a partial collection plan, with food-processing decisions still open.
+- [Plan egusi-itoo fruit collection and seed handling](procedures/plan-egusi-itoo-harvest.md): Maturity cue and hand-collection adaptation with unfinished food processing.
+- [Plan rice-bean planting](procedures/plan-rice-bean-planting.md): Resolve local grain-purpose material and missing establishment inputs before sowing.
+- [Plan strawberry winter protection](procedures/overwinter-strawberry.md): Separate Iowa ground protection, annual containers, and unresolved fabric-bag carryover.
+- [Plan winter canola seed harvest](procedures/plan-winter-canola-harvest.md): Direct-harvest readiness and collection planning with unresolved household processing.
+- [Plant a bare-root almond in California](procedures/plant-bare-root-almond-california.md): Initial placement and establishment checks for identified grafted nursery stock.
+- [Plant a bare-root apricot in ground](procedures/plant-bare-root-apricot.md): Establish a dormant nursery tree without burying the graft or folding roots.
+- [Plant a bare-root Asian pear in Maryland](procedures/plant-asian-pear.md): A regional establishment task distinguishing root flare, graft union and nursery-stock inputs.
+- [Plant a bare-root black walnut in Missouri](procedures/plant-bare-root-black-walnut-missouri.md): Place suitable nursery stock and follow establishment moisture.
+- [Plant a bare-root European plum: Minnesota branch](procedures/plant-bare-root-european-plum-minnesota.md): Place labeled dormant nursery stock and follow establishment moisture.
+- [Plant a bare-root nectarine: California route](procedures/plant-bare-root-nectarine.md): Establish dormant nursery stock without burying its graft.
+- [Plant a blackcurrant bush](procedures/plant-blackcurrant.md): Establish an ordinary bush in ground or a large container.
+- [Plant a compact raspberry in a container](procedures/plant-compact-raspberry-container.md): A scoped RHS pot route for a nursery selection labeled suitable for containers.
+- [Plant a European pear in the ground](procedures/plant-european-pear.md): UK quince-rooted free-standing pear establishment with explicit general-tree adaptations.
+- [Plant a grapevine: Oregon establishment](procedures/plant-grape-vine-oregon.md): Young-vine planting and initial support, with type-specific layout and explicit training limits.
+- [Plant a nursery apple tree](procedures/plant-apple-tree.md): Minnesota ground-planting route for a selected grafted tree, with establishment checks.
+- [Plant a nursery papaya in Florida sandy soil](procedures/plant-papaya-florida.md): Healthy stock selection and final rootball placement in well-drained ground.
+- [Plant a nursery pomegranate in the ground](procedures/plant-pomegranate-ground.md): Site, spacing and root placement for a named fruiting nursery plant.
+- [Plant a peach tree in Georgia](procedures/plant-peach-georgia.md): Site and nursery-stock decisions through ground planting, with ongoing care still requiring a local plan.
+- [Plant a quince tree in the ground](procedures/plant-quince.md): UK dormant planting with general tree-depth guidance explicitly applied to common quince.
+- [Plant a redcurrant bush](procedures/plant-redcurrant.md): Ontario ground establishment and limited UK container inputs, with regional layout differences.
+- [Plant a whitecurrant bush](procedures/plant-whitecurrant.md): UK site/layout and a disclosed general-shrub planting application; container setup remains partial.
+- [Plant a young fig in a container](procedures/plant-fig-container.md): Initial RHS container choice with a separately attributed nursery-depth instruction.
+- [Plant aibika cuttings directly in a field bed](procedures/plant-aibika-field-cuttings.md): Historical Pacific field-cutting route with site, placement and sprouting follow-up.
+- [Plant an English walnut in a UK garden](procedures/plant-english-walnut-uk.md): Nursery-tree placement with material-specific preparation and root-flare checks.
+- [Plant and care for Aji Rico peppers](procedures/plant-and-care-for-aji-rico.md): Ground establishment from hardened stock, support, moisture and a scoped failure check.
+- [Plant and care for container rakkyo in Japan](procedures/plant-care-rakkyo-container-japan.md): Takii planting geometry with explicitly incomplete fertilizer specification.
+- [Plant and care for mashua: INIA Andean route](procedures/plant-care-mashua-andes.md): Regional physical establishment and earthing operations with local nutrient inputs required.
+- [Plant and care for mashua: maritime ground route](procedures/plant-care-mashua-maritime.md): Pacific Northwest grower layout with local climate and stock decisions.
+- [Plant and care for nagaimo in Japanese garden soil](procedures/plant-care-nagaimo-japan.md): Takii Japanese long-form nagaimo ground route; locally permitted cultivation, not jinenjo or all yam species.
+- [Plant and care for oca in a maritime garden](procedures/plant-care-oca-maritime.md): A whole-tuber field route based on Pacific Northwest grower instructions.
+- [Plant and care for oca in the INIA conservation-field route](procedures/plant-care-oca-andes.md): Grouped-tuber planting and physical crop care from the Andean conservation manual.
+- [Plant and care for pre-sprouted ubi in Philippine conditions](procedures/plant-care-ubi-philippines.md): Prepared-stock route with individual stakes and local nutrient inputs.
+- [Plant and care for rooted chive clumps](procedures/plant-care-chive-clumps.md): Ground and container setup with separate moisture and nutrient decisions.
+- [Plant and care for spring shallot sets in the UK](procedures/plant-care-shallot-sets-uk.md): Set-specific layout and separate ground and container care.
+- [Plant and care for tannia in Kerala conditions](procedures/plant-care-tannia-kerala.md): Cormel planting in moist, drained tropical soil; local stock and nutrient inputs required.
+- [Plant and care for upland taro in Hawaiʻi](procedures/plant-care-upland-taro-hawaii.md): Prepared-huli route in unflooded soil, with local nutrient and planting inputs.
+- [Plant and care for walking-onion top-sets](procedures/plant-care-walking-onion-topsets.md): A partial northern ground route with explicit planting-depth uncertainty.
+- [Plant and care for yacon crown pieces in Peruvian field conditions](procedures/plant-care-yacon-andes.md): Peruvian field yacon; explicit synthesis of CIP/UNC 2003 crown/layout guidance and INIA 2019 placement/care, not one tested combined protocol.
+- [Plant and earth up ulluco: INIA Andean route](procedures/plant-care-ulluco-andes.md): Conservation-field physical operations with nutrition and full layout unresolved.
+- [Plant and establish a medlar tree](procedures/plant-medlar.md): UK ground planting and early care with general tree-depth guidance clearly identified.
+- [Plant and harvest couve using IAC field guidance](procedures/grow-couve-sao-paulo.md): A São Paulo-oriented route starting with rooted transplants and retaining local soil and irrigation inputs.
+- [Plant and tend myoga in a planter](procedures/plant-myoga-planter.md): JA Atsugi rhizome placement and moisture care with nutrient and geometry inputs retained.
+- [Plant annual sunflowers](procedures/plant-sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
+- [Plant arugula (salad rocket)](procedures/plant-arugula.md): Annual salad rocket for repeated leaf picking; UK ground route and partial container setup. Wild rocket requires a separate profile.
+- [Plant asparagus crowns](procedures/plant-asparagus-crowns.md): Prepare a permanent bed and establish crowns using the Minnesota field branch.
+- [Plant bare-root Japanese plum: California branch](procedures/plant-bare-root-japanese-plum-california.md): Place and water grafted dormant nursery stock using scoped UC guidance.
+- [Plant bare-root sour cherry in Minnesota](procedures/plant-bare-root-sour-cherry-minnesota.md): Place dormant nursery stock and check it after watering.
+- [Plant bare-root sweet cherry: California branch](procedures/plant-bare-root-sweet-cherry-california.md): Position dormant nursery roots and establish initial moisture.
+- [Plant beet](procedures/plant-beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
+- [Plant bulb onion](procedures/plant-bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
+- [Plant bush bean](procedures/plant-bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Plant carrot](procedures/plant-carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
+- [Plant cassava stakes: Nigerian field branch](procedures/plant-cassava-stakes-nigeria.md): Preparation and horizontal establishment in draining loam, with source-age and production-purpose limits.
+- [Plant cauliflower](procedures/plant-cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
+- [Plant chayote from a whole fruit](procedures/plant-chayote.md): Regional planting orientation, timing, soil and support decisions.
+- [Plant cherry tomatoes](procedures/plant-cherry-tomato.md): Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
+- [Plant chia for a seed crop](procedures/plant-chia.md): Named supplier establishment with a separate frost-relative regional branch.
+- [Plant cilantro (coriander leaf)](procedures/plant-cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
+- [Plant Citrullus egusi melon for seed](procedures/plant-egusi-melon.md): Direct sowing and thinning in a sole-crop ground plot.
+- [Plant climbing French beans: UK direct-sowing route](procedures/plant-pole-bean-uk.md): Establish supported common snap beans in ground or a large stable container.
+- [Plant common buckwheat for grain](procedures/plant-buckwheat.md): Select a grain purpose, regional season and complete field layout before sowing.
+- [Plant common thyme](procedures/plant-thyme.md): UK outdoor planting from rooted plants, in soil or a draining pot.
+- [Plant cowpea for the selected harvest](procedures/plant-cowpea.md): Direct-sown regional branches; choose purpose and growth habit before combining settings.
+- [Plant cucumber](procedures/plant-cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
+- [Plant culinary mint](procedures/plant-mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
+- [Plant culinary oregano](procedures/plant-oregano.md): UK soil and container establishment from purchased young plants.
+- [Plant culinary sage](procedures/plant-culinary-sage.md): UK planting from outdoor-ready stock in soil or a container.
+- [Plant dill for a chosen harvest](procedures/plant-dill.md): Direct-sown soil and compact-container establishment; preserve regional and purpose-specific layouts.
+- [Plant edamame: Kyoto and Saga ground branches](procedures/plant-edamame-japan.md): Regional maturity selection and distinct sowing/thinning instructions.
+- [Plant edamame: Utah ground route](procedures/plant-edamame-utah.md): Direct sowing after frost with the original regional spacing.
+- [Plant eggplant (aubergine)](procedures/plant-eggplant.md): Outdoor Little Prince F1 fruit crop from seed/transplants; supplier ground and pot route supplemented with Minnesota care and harvest actions.
+- [Plant European hazelnut in a UK garden](procedures/plant-european-hazelnut-uk.md): Establish nursery-prepared bare-root nut-purpose stock using RHS planting guidance.
+- [Plant fava beans for food](procedures/plant-fava-bean.md): Direct sow a selected regional soil route; retain partial dwarf-container coverage.
+- [Plant fenugreek for the chosen harvest](procedures/plant-fenugreek.md): Keep regional seed and leafy establishment decisions separate.
+- [Plant finger millet in rows](procedures/plant-finger-millet.md): Establish a scoped Ugandan grain crop while retaining unresolved seed-rate and depth inputs.
+- [Plant garden nasturtiums](procedures/plant-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
+- [Plant garlic](procedures/plant-garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
+- [Plant grain sorghum](procedures/plant-sorghum-grain.md): Select a regional field route and retain depth and density differences.
+- [Plant heading broccoli](procedures/plant-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
+- [Plant heading cabbage](procedures/plant-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+- [Plant horse gram using a scoped regional plan](procedures/plant-horse-gram.md): Separate Tamil Nadu timing from a documented PHG-9 establishment method.
+- [Plant hyacinth bean: choose a regional branch](procedures/plant-hyacinth-bean.md): Separate supplier establishment and Tamil Nadu bush/pandal layouts.
+- [Plant jalapeño peppers](procedures/plant-jalapeno-pepper.md): Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
+- [Plant Jerusalem artichokes](procedures/plant-jerusalem-artichoke.md): Establish tubers in garden soil or an outdoor grow bag with distinct source contexts.
+- [Plant kale](procedures/plant-kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
+- [Plant leaf lettuce](procedures/plant-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
+- [Plant leek](procedures/plant-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Plant lima beans in a temperate garden](procedures/plant-lima-bean.md): Direct-sowing layout with local frost, cultivar and fertility inputs.
+- [Plant myoga rhizomes in a bed](procedures/plant-myoga-bed.md): Saga planting-stock and bed dimensions with explicitly combined Oita site and moisture guidance.
+- [Plant nagaimo above prepared pipe receivers](procedures/plant-nagaimo-pipe-bed.md): Place identified nagaimo planting stock in a mapped buried-pipe bed and arrange emergence support.
+- [Plant naranjilla in ground and check establishment](procedures/plant-naranjilla-in-ground.md): A field-transplanting task with explicit material, climate, nutrient and drainage prerequisites.
+- [Plant nursery-grown sumac](procedures/plant-nursery-sumac.md): A disclosed general shrub-planting adaptation for small container-grown Rhus coriaria.
+- [Plant okra in warm soil or protected pots](procedures/plant-okra.md): Two distinct entry routes: outdoor direct seed and young plants for protected pots.
+- [Plant own-root USask dwarf sour cherries](procedures/plant-own-root-usask-sour-cherries.md): Place container-grown hybrid shrubs using the breeder-program planting branch.
+- [Plant peanut: Utah and Chiba branches](procedures/plant-peanut.md): Direct sowing with regional layouts and explicit seed-versus-stand distinctions.
+- [Plant pearl millet for grain](procedures/plant-pearl-millet.md): Select grain material, season and a regional field layout.
+- [Plant pole snap beans: California route](procedures/plant-pole-bean-california.md): Soil-temperature gate and trellis establishment; local timing and fertility remain site inputs.
+- [Plant potatoes in soil or grow bags](procedures/plant-potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
+- [Plant Puca and Quillu melloco: Ecuadorian release guidance](procedures/plant-melloco-ecuador.md): Historical named-cultivar layout and seasonal cue, with current local inputs required.
+- [Plant purchased rosemary in a bed or pot](procedures/plant-rosemary.md): RHS UK placement and container branch for a nursery-grown plant.
+- [Plant radish](procedures/plant-radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
+- [Plant raspberry ground rows in the Minnesota route](procedures/plant-raspberry-ground-rows-minnesota.md): Distinct bare-root and plug placement in prepared accessible rows.
+- [Plant rhubarb crowns](procedures/plant-rhubarb-crowns.md): UK crown establishment, with planting depth kept separate from Minnesota instructions.
+- [Plant rhubarb in a container](procedures/plant-rhubarb-in-containers.md): Container geometry, medium and moisture branch with nutrient and winter inputs unresolved.
+- [Plant roselle for leaves or calyces](procedures/plant-roselle.md): Choose material and season before selecting a direct-seed or nursery-to-soil route.
+- [Plant runner beans: UK direct-sowing route](procedures/plant-runner-bean-uk.md): Climbing tender-pod runners in prepared ground or a large stable container.
+- [Plant saffron corms](procedures/plant-saffron.md): Establish labeled saffron corms using a regional soil layout.
+- [Plant sea kale root cuttings](procedures/plant-sea-kale-root-cuttings.md): Vermont direct-bed root-cutting establishment, retaining its distinct planting depth.
+- [Plant shelling peas: Utah ground route](procedures/plant-shelling-peas-utah.md): Spring direct sowing with a complete source layout and site-specific nutrient input.
+- [Plant short snow peas: UK ground route](procedures/plant-snow-pea-uk.md): Direct sowing of short flat-podded varieties with regional temperature and layout scope.
+- [Plant soybean for mature grain](procedures/plant-soybean-grain.md): Scoped Tamil Nadu establishment with cultivar and soil inputs kept explicit.
+- [Plant spinach](procedures/plant-spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
+- [Plant stalk-celery transplants](procedures/plant-celery.md): Establish labeled self-blanching or green celery in outdoor prepared ground.
+- [Plant strawberry](procedures/plant-strawberry.md): Garden strawberries from nursery plants/runners; bearing-type branches, UK ground route, and Iowa annual containers.
+- [Plant sugar snap peas](procedures/plant-sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
+- [Plant sweet marjoram](procedures/plant-sweet-marjoram.md): Outdoor placement from young plants, with a movable container option.
+- [Plant sweet pepper transplants](procedures/plant-sweet-pepper.md): Separate Minnesota bed and RHS UK pot branches for hardened own-root stock.
+- [Plant sweet-potato slips](procedures/plant-sweet-potato.md): Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
+- [Plant swiss chard](procedures/plant-swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
+- [Plant tepary beans in a Southwest garden](procedures/plant-tepary-bean.md): Summer-rain establishment with a retained source-depth conflict.
+- [Plant tomatillo transplants](procedures/plant-tomatillo.md): Separate bed layout and container options for hardened own-root plants.
+- [Plant turmeric rhizomes](procedures/plant-turmeric.md): Florida container and separate Tamil Nadu field establishment branches.
+- [Plant urdbean: separate Indian field routes](procedures/plant-urdbean.md): Season-specific line sowing with TNAU alternatives kept distinct.
+- [Plant vegetable-purpose guar](procedures/plant-guar.md): Keep Florida direct seeding and Tamil Nadu ridge guidance separately scoped.
+- [Plant white lupin: Lower Saxony field settings](procedures/plant-white-lupin.md): White-lupin establishment with viable-seed density and regional timing kept explicit.
+- [Plant winged bean: supplier ground route](procedures/plant-winged-bean.md): General Baker Creek direct sowing with explicit seed-preparation limits.
+- [Plant winter camelina using a scoped supplier route](procedures/plant-winter-camelina.md): Shallow establishment with separated supplier and Wisconsin timing guidance.
+- [Plant winter canola in a prepared seedbed](procedures/plant-winter-canola.md): Regional establishment settings with explicit local timing and garden-layout inputs.
+- [Plant yardlong beans: Florida raised-bed branch](procedures/plant-yardlong-bean-florida.md): A source-specific layout, with local season and fertility decisions kept explicit.
+- [Plant zucchini](procedures/plant-zucchini.md): Outdoor zucchini for immature fruit; Astia is the compact container example, provisionally adapted to fabric.
+- [Pot on naranjilla seedlings and plan acclimation](procedures/pot-on-naranjilla-seedlings.md): A disclosed general seedling-handling adaptation with lulo-specific outdoor eligibility.
+- [Pre-root arracacha in a Brazilian nursery bed](procedures/preroot-arracacha-nursery-brazil.md): Soil-nursery management and transplant selection from prepared offsets, with remaining setup inputs.
+- [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
+- [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
+- [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
+- [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
+- [Process a small black-walnut harvest](procedures/process-black-walnuts-home-scale.md): Source-based home hulling, washing, air drying, cracking and freezer storage.
+- [Propagate and establish Vietnamese coriander](procedures/propagate-vietnamese-coriander.md): Stem-tip nursery propagation followed by a separate field layout.
+- [Propagate basil from cuttings](procedures/propagate-basil.md): Root nonflowering basil shoots in water using RHS guidance.
+- [Propagate globe artichoke from offsets](procedures/propagate-globe-artichoke-offsets.md): Detach rooted spring offsets and establish a perennial planting using the RHS UK branch.
+- [Propagate katuk from stem cuttings](procedures/propagate-katuk-cuttings.md): Growing-medium propagation with source-specific setup and disclosed general-care adaptations.
+- [Propagate pointed gourd from leaf-bud cuttings](procedures/propagate-pointed-gourd-leaf-buds.md): A regional shaded-nursery method with transplant details still requiring local instructions.
+- [Propagate rosemary from stem-tip cuttings](procedures/propagate-rosemary-cuttings.md): An extension stem-tip method explicitly including rosemary, through individual potting.
+- [Protect accessible apricot blossom from overnight frost](procedures/protect-apricot-blossom-uk.md): A temporary UK covering task with daytime pollen access restored.
+- [Protect nectarine blossom: UK route](procedures/protect-nectarine-blossom-uk.md): Temporary overnight covering of accessible flowers during forecast frost.
+- [Prune a pomegranate after harvest in the TNAU routine](procedures/prune-pomegranate-after-harvest-tamil-nadu.md): Scoped annual bearing-tree pruning with the removed shoot fraction explicit.
+- [Prune an established acid-cherry fan: UK branch](procedures/prune-established-acid-cherry-fan-uk.md): Replace fruited wood while retaining suitable young shoots.
+- [Prune an established apple tree in winter](procedures/prune-established-apple.md): A simple UK routine for accessible established bush and standard trees, with cut placement and overpruning checks.
+- [Prune an established container fig bush in the UK](procedures/prune-fig-container-bush-uk.md): Selective spring renewal and early-summer pinching while retaining fruit-bearing shoot tips.
+- [Prune an established pear in winter](procedures/prune-established-pear.md): A scoped UK maintenance task for established bush and standard pears, with cut-placement and regrowth checks.
+- [Prune and harvest basil](procedures/harvest-basil.md): Harvest leaves while retaining foliage and avoiding wet-weather cuts.
+- [Prune blackcurrants by age and regional method](procedures/prune-blackcurrant.md): Separate initial cutting from annual renewal of mature bushes.
+- [Prune red and yellow raspberries by crop type](procedures/prune-red-yellow-raspberries.md): Remove the appropriate canes while preserving the chosen fruiting strategy.
+- [Prune redcurrant and whitecurrant bushes](procedures/prune-redcurrant.md): Separate Ontario renewal and RHS short-stem framework methods; not blackcurrant pruning.
+- [Prune sweet cherries on productive rootstocks: PNW branch](procedures/prune-productive-rootstock-sweet-cherries-pnw.md): Manage fruiting wood and shoot renewal with an explicitly scoped dormant-season method.
+- [Raise and establish African nightshade for leaves](procedures/raise-african-nightshade.md): WorldVeg nursery and home-garden branch with a separate Kenyan field layout.
+- [Raise and transplant Chinese water chestnut nursery plants](procedures/raise-water-chestnut-transplants.md): Corm-derived nursery plants, root handling and transplant establishment from an Australian manual.
+- [Raise and transplant kohlrabi using German supplier guidance](procedures/transplant-kohlrabi-german.md): Seedling establishment branch with explicit cultivar, temperature and calendar inputs.
+- [Raise and transplant paddy rice: Vermont example](procedures/raise-and-transplant-vermont-rice.md): Akaogi nursery-to-field sequence with explicit missing nursery inputs.
+- [Raise and transplant radicchio](procedures/transplant-radicchio.md): Supplier nursery and shallow field planting with disclosed RHS watering transfer.
+- [Raise bulb fennel transplants](procedures/raise-bulb-fennel-transplants.md): Supplier nursery settings and readiness checks for Florence fennel seedlings.
+- [Raise celery seedlings for outdoor planting](procedures/raise-celery-seedlings.md): Johnny’s Tango product-page nursery route, with explicit outdoor handoff.
+- [Raise clove seedlings from fresh seed](procedures/raise-clove-seedlings.md): Shaded nursery route, separate from culinary buds and field-stock age.
+- [Raise couve seedlings using Epagri nursery guidance](procedures/raise-couve-seedlings.md): A Brazilian regional adaptation of shared vegetable nursery instructions to seed-grown leaf couve.
+- [Raise endive and escarole transplants](procedures/raise-endive-transplants.md): A supplier flat-sown nursery route with explicit field-establishment gaps.
+- [Raise Ethiopian kale for transplanting](procedures/raise-ethiopian-kale.md): African nursery and field-layout guidance with local sowing and transplant details still required.
+- [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
+- [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
+- [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.
+- [Refrigerate dried English walnuts](procedures/refrigerate-dried-english-walnuts.md): Packaging and refrigerated quality storage after the drying endpoint.
+- [Remove peach bags and manage leaf cover in Nagano](procedures/unbag-kawanakajima-hakuto-peaches.md): Fruit-stage decisions and staged bag removal from the Nagano cultivar manual.
+- [Renew a young Masui Dauphine fig framework](procedures/renew-young-masui-dauphine-fig-framework.md): Separate annual fruiting-branch renewal from continuing permanent-arm extension.
+- [Renew USask dwarf sour-cherry shrubs by pruning](procedures/prune-usask-dwarf-sour-cherry-shrubs.md): Selectively replace old branches while retaining shrub structure.
+- [Review garden observations](procedures/review-garden-observations.md): Separate observations from explanations, choose a next check, and record the outcome.
+- [Root aibika cuttings in potting mix](procedures/root-aibika-cuttings.md): Supplier-specific nursery propagation with final-site and rooting-readiness gaps.
+- [Root French tarragon stem cuttings](procedures/root-french-tarragon-cuttings.md): A source-supported cutting sequence with unresolved rooting-environment and product inputs.
+- [Root prepared yam leaf-bud cuttings](procedures/root-yam-leaf-bud-cuttings.md): Protected-nursery planting and moisture care for already prepared propagation cuttings.
+- [Save basil seed and plan seasonal continuity](procedures/save-basil-seed.md): Recognize mature basil seed, clean it and record identity limitations.
+- [Save garden orach seed](procedures/save-orach-seed.md): Separate seed production, staged branch harvest and careful cleaning.
+- [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
+- [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
+- [Separate and clean dried cumin seed](procedures/clean-and-dry-cumin-seed.md): Manual seed separation and batch handling; drying endpoint and storage validation remain unresolved.
+- [Shell and winnow dried flour corn](procedures/shell-and-winnow-grain-maize.md): Small-batch removal of kernels and cob debris, with drying and food acceptance kept separate.
+- [Simmer culinary oca tubers](procedures/simmer-culinary-oca.md): A New Zealand cooking route for identified food-market oca.
+- [Sow adzuki bean](procedures/sow-adzuki-bean.md): Local cultivar selection followed by ground or partial container establishment.
+- [Sow ajwain in the Indian field route](procedures/sow-ajwain-india.md): Region- and water-system-specific seedbed layout.
+- [Sow and care for bunching onions](procedures/sow-care-bunching-onions.md): Direct-sown bands with explicit layout and regional limits.
+- [Sow and care for cucamelon](procedures/sow-care-cucamelon.md): A UK nursery route with disclosed cross-source spacing and care.
+- [Sow and care for Giant Bullet Head wax melon](procedures/sow-care-giant-bullet-head.md): Warm-soil sowing, moisture and support for a named culinary selection.
+- [Sow and care for horned melon](procedures/sow-care-horned-melon.md): General supplier ground route, with unresolved packet and nutrient inputs.
+- [Sow and care for Miyashige daikon](procedures/sow-care-miyashige-daikon.md): Supplier ground layout with explicitly supplemental Minnesota depth and care guidance.
+- [Sow and care for salsify in UK ground or containers](procedures/sow-care-salsify-uk.md): A coherent RHS sowing layout with differentiated moisture care.
+- [Sow and care for scorzonera in Utah ground](procedures/sow-care-scorzonera-utah.md): A published detailed-section route with unresolved source spacing conflict.
+- [Sow and establish chickpea](procedures/sow-chickpea.md): Supplier nursery method with explicit regional and spacing limitations.
+- [Sow and establish komatsuna](procedures/plant-komatsuna.md): Named Wakami soil-bed route, with Osaka alternatives and partial planter inputs.
+- [Sow and establish Malabar spinach](procedures/sow-malabar-spinach.md): Separate direct-seed and transplant routes for cultivated leaf production.
+- [Sow and maintain a regional barnyard-millet crop](procedures/sow-and-maintain-barnyard-millet.md): Separate Indian field settings with species, cultivar, moisture and nutrient decisions retained.
+- [Sow and maintain a small teff grain plot](procedures/sow-teff-grain.md): Named supplier bunch layout with disclosed establishment guidance transfer and unresolved grain-season inputs.
+- [Sow and maintain bread wheat](procedures/sow-and-maintain-bread-wheat.md): Choose spring or winter material and retain regional settings and unresolved inputs.
+- [Sow and maintain durum wheat](procedures/sow-and-maintain-durum-wheat.md): Northern NSW sowing settings and distinct North Dakota rotation guidance.
+- [Sow and maintain food barley](procedures/sow-and-maintain-food-barley.md): Initial spring hulless field establishment and care; local cultivar, timing and input decisions still required.
+- [Sow and maintain food oats](procedures/sow-and-maintain-food-oats.md): Hulless-oat garden layout and separately scoped Minnesota field-management decisions.
+- [Sow and maintain foxtail millet for grain](procedures/sow-and-maintain-foxtail-millet.md): Indian regional establishment options with unresolved depth and site-specific inputs.
+- [Sow and maintain grain amaranth](procedures/sow-and-maintain-grain-amaranth.md): Peruvian cultivar, Kenyan experimental and Ontario field branches with separate gaps.
+- [Sow and maintain grain rye](procedures/sow-and-maintain-grain-rye.md): Initial Irish hybrid winter-rye branch, with establishment and grain-quality risk checks.
+- [Sow and maintain kodo millet](procedures/sow-and-maintain-kodo-millet.md): An Indian line-sown field route with local nutrient and irrigation inputs still required.
+- [Sow and maintain little millet](procedures/sow-and-maintain-little-millet.md): Tamil Nadu line route with disclosed ICAR supplements and local input gaps.
+- [Sow and maintain proso millet for grain](procedures/sow-and-maintain-proso-millet.md): Separate regional depth choices and a field establishment route with local input decisions.
+- [Sow and maintain quinoa for seed](procedures/sow-and-maintain-quinoa.md): Regional garden establishment and a seed-set investigation with climate limits.
+- [Sow and maintain safflower](procedures/sow-and-maintain-safflower.md): Separate Tamil Nadu and Utah field settings with an emergence investigation.
+- [Sow and maintain white fonio](procedures/sow-and-maintain-fonio.md): Rainfed field orientation with separate sowing options and local input gaps.
+- [Sow and plant celeriac](procedures/sow-and-plant-celeriac.md): Raise celeriac seedlings and transplant to a prepared outdoor bed.
+- [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
+- [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
+- [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
+- [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
+- [Sow gai lan for leaves or flowering shoots](procedures/sow-gai-lan.md): Choose a harvest purpose before selecting the ground or baby-leaf container route.
+- [Sow garden cress for leaf picking](procedures/sow-garden-cress.md): Named seed depth and spacing, with local season and nutrient decisions explicit.
+- [Sow grain lentils](procedures/sow-lentil.md): Select seed and establish a scoped spring field-style grain crop.
+- [Sow heading radicchio](procedures/sow-radicchio.md): UK direct-sowing route with partial container geometry.
+- [Sow kohlrabi outdoors](procedures/sow-kohlrabi.md): Establish ordinary-size kohlrabi in prepared ground or a large container.
+- [Sow land cress in a soil bed](procedures/sow-land-cress.md): Choose a regional sowing route and preserve its depth and spacing.
+- [Sow mizuna or mibuna for repeated leaf picking](procedures/sow-mizuna.md): Direct sowing with a UK small-leaf layout and separately attributed germination context.
+- [Sow mungbean for grain](procedures/sow-mungbean.md): Choose a regional field route before setting depth and density.
+- [Sow mustard greens in Utah garden beds](procedures/sow-mustard-greens.md): Direct-sowing branch with soil-test fertility and seedling care.
+- [Sow mâche](procedures/sow-mache.md): Cool-season direct sowing with source-specific calendar and density branches.
+- [Sow New Zealand spinach](procedures/sow-new-zealand-spinach.md): Choose a complete direct-sowing layout and record emergence.
+- [Sow or plant leaf parsley](procedures/sow-parsley.md): Distinct supplier ground, RHS pot and nursery-plant routes.
+- [Sow pak choi for the intended harvest](procedures/sow-pak-choi.md): Separate RHS baby/full-rosette establishment from the Joi Choi supplier route.
+- [Sow papaya in a Kerala raised seedbed](procedures/sow-papaya-kerala-seedbed.md): KAU raised-bed sowing settings, with nursery preparation and regional limits.
+- [Sow parsnip](procedures/sow-parsnip.md): Establish a UK outdoor root crop from fresh direct-sown seed.
+- [Sow popcorn outdoors](procedures/sow-popcorn.md): Select a local-season cultivar and pollen context, then direct sow a block.
+- [Sow pápalo using the POR01 supplier route](procedures/sow-papalo.md): Direct sowing with retained product identity and local frost timing.
+- [Sow root parsley](procedures/sow-root-parsley.md): Direct seed with source-specific final root spacing.
+- [Sow rutabaga for autumn roots](procedures/sow-rutabaga.md): Direct-sown Iowa ground route, with local timing kept explicit.
+- [Sow seed flax](procedures/sow-flax.md): Separate field depth and stand targets from a Pacific Northwest grower layout.
+- [Sow sesame](procedures/sow-sesame.md): Choose a regional method and retain its seed-depth and layout settings.
+- [Sow sweet corn outdoors](procedures/sow-sweet-corn.md): Choose material and pollen context before establishing a soil-grown block.
+- [Sow Takinogawa Long burdock and maintain the young crop](procedures/sow-care-takinogawa-burdock.md): One supplier sowing branch with disclosed supplemental care.
+- [Sow tatsoi for baby leaves](procedures/sow-tatsoi.md): Prepare a soil bed and choose a harvest-purpose-specific seed layout.
+- [Sow turnips for roots](procedures/sow-turnip.md): A UK direct-sown ground route with harvest-purpose spacing.
+- [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
+- [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
+- [Start and lift tiger nut: Quebec supplier route](procedures/start-and-lift-tiger-nut-quebec.md): Supplier establishment and physical harvest tasks; intervening care remains incomplete.
+- [Start Brussels sprouts for a Minnesota fall crop](procedures/start-brussels-sprouts-minnesota.md): Indoor sowing and transplanting with stage-specific instructions and fertility inputs.
+- [Start common sage from seed for transplanting](procedures/start-culinary-sage-seed.md): Supplier sowing, thinning and outdoor-spacing route with explicit nursery inputs.
+- [Start common thyme from seed indoors](procedures/sow-thyme-indoors.md): UK seed-to-transplant route with stage-based potting and explicit regional limits.
+- [Start curry leaf from fresh seed](procedures/start-curry-leaf-fresh-seed.md): Fruit selection and prompt sowing, with nursery depth and care inputs still required.
+- [Start Hot Paper Lantern seedlings](procedures/start-hot-paper-lantern.md): Named supplier seedling route with separate germination and post-emergence conditions.
+- [Start Imperial Star artichoke](procedures/start-imperial-star-artichoke.md): Named supplier sowing, cold exposure and transplant settings with required local nursery inputs.
+- [Start lemon balm from seed](procedures/start-lemon-balm-seed.md): UK indoor spring sowing followed by acclimation and container establishment.
+- [Start Pinetree W558 jicama indoors](procedures/start-jicama-pinetree.md): Product-scoped seed starting and transplant timing, with later root-production limits.
+- [Start Porto Spineless cardoon](procedures/start-porto-spineless-cardoon.md): Named sowing and transplant settings with an explicit field-care handoff.
+- [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
+- [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
+- [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
+- [Store chicory roots before forcing](procedures/store-chicory-roots.md): A supplier cold-storage branch with humidity, packaging and inspection controls.
+- [Sun-dry and inspect rice paddy: Philippine guidance](procedures/dry-rice-paddy-philippines.md): A threshed-paddy drying and monitoring route with explicit measurement limits.
+- [Sun-dry partially dried shelled maize on a sheet](procedures/sun-dry-shelled-grain-maize.md): FAO smallholder drying actions with local conditions and endpoint requirements left explicit.
+- [Support naranjilla plants and fruiting branches](procedures/support-naranjilla.md): Individual supports for Ecuadorian field-grown juice naranjilla, with a separate branch-propping option.
+- [Support young Masui Dauphine fruiting shoots](procedures/support-young-masui-dauphine-fruiting-shoots.md): Seasonal support and tipping after young horizontal arms have been established.
+- [Tend ajwain through establishment](procedures/tend-ajwain-india.md): Weeding, thinning and moisture checks without invented field-to-pot conversions.
+- [Tend and harvest celtuce stems](procedures/tend-and-harvest-celtuce.md): Moisture and nutrient decisions followed by single stem harvest.
+- [Tend and harvest DB3 African eggplant fruit](procedures/tend-and-harvest-db3-african-eggplant.md): Regional moisture priorities and physical cutting with selected market stage.
+- [Tend and harvest fresh pápalo](procedures/tend-and-harvest-papalo.md): Moisture checks, repeated leaf picking and follow-up on growth.
+- [Tend and harvest huacatay leaves](procedures/tend-and-harvest-huacatay.md): Fresh-leaf cutting with explicit nutrient and regrowth gaps.
+- [Tend and inspect common thyme](procedures/tend-thyme.md): Watering, light pruning and preliminary decline investigation.
+- [Tend and inspect culinary sage](procedures/tend-culinary-sage.md): Water, feeding, light pruning and preliminary decline checks.
+- [Tend and investigate African nightshade](procedures/tend-african-nightshade.md): Soil-led care and a scoped seedling-damage investigation for cultivated leaf crops.
+- [Tend and investigate oregano](procedures/tend-oregano.md): Stage-specific watering, product-dependent feeding and decline checks.
+- [Tend and pick garden orach leaves](procedures/tend-and-pick-orach.md): Dry-weather care and repeated young-leaf picking.
+- [Tend and pick magenta spreen](procedures/tend-and-pick-magenta-spreen.md): Support inspection and repeated leaf harvest with moisture and nutrition gaps.
+- [Tend and protect sweet marjoram](procedures/tend-sweet-marjoram.md): Watering, pruning and winter planning with explicit input gaps.
+- [Tend Brussels sprouts and investigate loose buds](procedures/tend-brussels-sprouts.md): Moisture, support and preliminary quality checks with regional source scope.
+- [Tend container-grown lemon verbena](procedures/tend-lemon-verbena-container.md): Seasonal care of an established potted plant, with indoor winter protection.
+- [Tend culinary nigella for seed](procedures/tend-culinary-nigella.md): Maintain site conditions and preserve the seed-bearing stages.
+- [Tend curry leaf under cover](procedures/tend-curry-leaf-under-cover.md): Protected placement and observation for an already rooted potted plant.
+- [Tend gboma nursery and field beds: Benin guidance](procedures/tend-gboma-benin.md): Nursery transition, watering and weeding, with historical fertility evidence and local decisions.
+- [Tend Japanese bucket rice through heading](procedures/tend-japanese-bucket-rice.md): Stage-specific water management and kit-feeding limits in JA’s soil-container route.
+- [Tend rosemary and investigate decline](procedures/tend-rosemary.md): Scoped watering, feeding, trimming and wet-winter checks.
+- [Tend seed-spice anise](procedures/tend-anise.md): Maintain the chosen site and investigate lodging and uneven development.
+- [Thin excess Asian pear fruit](procedures/thin-asian-pear-fruit.md): Penn State cluster thinning with an explicit clipping method distinct from ripe harvest.
+- [Thin excess European pear fruit](procedures/thin-european-pear-fruit.md): A UK crop-load route with form-specific counts and an explicitly adapted hand-removal method.
+- [Thin heavily set apricots: UK route](procedures/thin-apricot-fruit-uk.md): Select and remove excess young fruit using the RHS stage, spacing and cutting method.
+- [Thin Japanese plums: California branch](procedures/thin-japanese-plums-california.md): Reduce crowded developing fruit with source-scoped spacing and priorities.
+- [Thin red-fleshed plums: Yilan branch](procedures/thin-red-fleshed-plums-yilan.md): Purpose-specific fruit-load adjustment for the local 紅肉李 material.
+- [Thin young apple fruit](procedures/thin-apple-fruit.md): Choose a regional fruitlet-thinning branch and remove excess apples for fruit size and quality.
+- [Thin young nectarines: UK route](procedures/thin-nectarine-fruit-uk.md): Assess retained crop and remove excess fruit at the source-specific developmental stage.
+- [Thresh and hull a small bucket-rice harvest](procedures/thresh-and-hull-bucket-rice.md): JA manual threshing and pestle-based hull removal with processing limits.
+- [Train a tomato as a cordon](procedures/train-cordon-tomato.md): Support and side-shoot removal with an explicit determinate-plant boundary.
+- [Train a young apple bush framework](procedures/train-apple-bush-framework.md): Staged UK framework selection for branched nursery apples and previously headed maidens.
+- [Train a young peach to an open centre in Georgia](procedures/train-peach-open-centre-georgia.md): Initial heading, scaffold selection and second-season crop removal in the UGA standard-spacing route.
+- [Train a young pear bush framework](procedures/train-pear-bush-framework.md): Successive dormant stages for branched pear stock and previously headed maidens.
+- [Train established white-yam vines and repair mounds](procedures/train-white-yam-vines.md): Limited field-care task adapted from IITA trial management.
+- [Train first-year Masui Dauphine fig arms](procedures/train-first-year-masui-dauphine-fig.md): Select and guide two young framework candidates in the Saitama horizontal-arm system.
+- [Transplant African leafy vegetables into soil beds](procedures/transplant-african-leafy-vegetables.md): Shared root-handling route for the linked South African leafy-vegetable collections.
+- [Transplant and care for arracacha in Brazilian field beds](procedures/transplant-care-arracacha-brazil.md): Initial pre-rooted transplant route with placement, moisture and ridge-care distinctions.
+- [Transplant basil](procedures/transplant-basil.md): Pot and acclimate basil using a scoped RHS container route.
+- [Transplant bulb fennel to a bed](procedures/transplant-bulb-fennel.md): Italian supplier layout with disclosed RHS hardening and planting-depth instructions.
+- [Transplant endive soil blocks](procedures/transplant-endive-blocks.md): Supplier-specific planting depth, spacing and establishment care for Italian endive transplants.
+- [Transplant gboma: GBioS Benin branch](procedures/transplant-gboma-gbios.md): Regional transplant stage, layout and watering with explicit local handling inputs.
+- [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
+- [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
+- [Transplant tea in a Myanmar field](procedures/transplant-tea-myanmar.md): Regional nursery-stock readiness, contour layout and post-planting checks.
+- [Transplant water chestnut in the Hubei field route](procedures/transplant-water-chestnut-hubei.md): Select nursery tillers, prepare final field layout and transition to established-field care.
+- [Treat and inoculate prepared paddy-straw mushroom compost](procedures/treat-paddy-straw-mushroom-compost.md): Historical indoor thermal-treatment sequence with operational prerequisites retained.
 
 ## Growing systems
 
-- [Indoor basil in containers](systems/indoor-basil-containers.md) — Arrange drained containers, starting space and lighting for indoor basil.
-- [Jerusalem artichokes in grow bags](systems/jerusalem-artichoke-grow-bags.md) — Outdoor fabric containers, their constraints, and limits of the evidence.
-- [Outdoor grow bags](systems/outdoor-grow-bags.md) — A shared fabric-container arrangement with crop-specific establishment and care links.
+- [Aerated deep-water culture](systems/aerated-deep-water-culture.md): Home floating-support hydroponics with continuous mechanical aeration.
+- [Aeroponic root chambers](systems/aeroponic-root-chambers.md): Sprayed suspended-root systems, equipment dependencies and crop-specific commissioning limits.
+- [Aquaponic media beds](systems/aquaponic-media-beds.md): Linked fish, biofilter and plant production; established-system crop route, not a construction plan.
+- [Cacao agroforestry](systems/cacao-agroforestry.md): Cacao with companion trees, locally selected for canopy, water and management conditions.
+- [Chinese water chestnut in sand containers](systems/water-chestnut-sand-containers.md): A documented Australian soilless arrangement, with complete nutrient and setup decisions still unresolved.
+- [Hazelnut ocak planting](systems/hazelnut-ocak-planting.md): Traditional Turkish grouped hazelnut planting, distinct from single-tree orchard rows.
+- [In-ground figs in an unheated high tunnel](systems/in-ground-fig-high-tunnel.md): A regional research arrangement with supplementary winter-cover options and unfinished operating design.
+- [In-ground raspberries in a high tunnel](systems/in-ground-raspberry-high-tunnel.md): Protected soil-grown rows with bearing-type support and seasonal operating constraints.
+- [Indoor basil in containers](systems/indoor-basil-containers.md): Arrange drained containers, starting space and lighting for indoor basil.
+- [Indoor microgreen substrate trays](systems/indoor-microgreen-trays.md): Shallow substrate trays for a short seedling crop under controlled indoor conditions.
+- [Indoor mushroom fruiting blocks](systems/indoor-mushroom-fruiting-blocks.md): A fruiting arrangement for already colonized mushroom substrate blocks.
+- [Japanese bucket rice in soil](systems/japanese-bucket-rice.md): JA educational container method with controlled standing water and a soil substrate.
+- [Jerusalem artichokes in grow bags](systems/jerusalem-artichoke-grow-bags.md): Outdoor fabric containers, their constraints, and limits of the evidence.
+- [Maine rice paddies: published farm example](systems/maine-rice-paddies.md): Gravity-fed paddy arrangement and limits of transferring a farm account.
+- [Outdoor grow bags](systems/outdoor-grow-bags.md): A shared fabric-container arrangement with crop-specific establishment and care links.
+- [Outdoor mushroom beds](systems/outdoor-mushroom-beds.md): Layered outdoor substrate inoculated with cultivated mushroom spawn.
+- [Outdoor mushroom logs](systems/outdoor-mushroom-logs.md): A shaded laying yard for incubating and fruiting inoculated hardwood logs.
+- [Raspberry greenhouse pots: Swedish advisory route](systems/raspberry-greenhouse-pots-sweden.md): Historical protected-container production decisions with unresolved cultivar and operating details.
+- [Stevia in ebb-and-flow culture](systems/stevia-ebb-and-flow.md): Reported rockwool-based hydroponic arrangement and missing operational inputs.
+- [Tamil Nadu SRI rice: regional extension route](systems/tamil-nadu-sri-rice.md): Soil-based mat nursery and irrigated field sequence, with separately owned tasks.
+- [Tatamiishi beds for water-grown wasabi](systems/wasabi-tatamiishi-beds.md): Regional Japanese flow-through arrangement and boundaries of home-system transfer.
+- [Unheated greenhouses](systems/unheated-greenhouses.md): General light, ventilation and monitoring requirements for a covered growing space.
+
+## Measurement methods
+
+- [Assess Japanese pear pollen germination](methods/assess-japanese-pear-pollen-germination.md): Tottori project assay conditions and scoring, with laboratory preparation inputs still required.
+- [Measure grain moisture with a grain meter](methods/measure-grain-moisture.md): Sampling, repeated readings and reference comparison, with instrument-specific limits.
+- [Measure liquid Brix with ATAGO PAL-3](methods/measure-brix-pal3.md): Model-specific zero check, sample handling and reading workflow for a liquid sample.
+- [Measure long-paddy moisture with Kett PM-450 Version 4501](methods/measure-long-paddy-kett-pm450.md): Manufacturer-scoped loading and measurement workflow, without a storage-safety claim.
 
 ## Guides
 
-- [Basil growing conditions](guides/basil-growing-conditions.md) — Choose an outdoor site or container route and distinguish lamp settings from sun exposure.
-- [Learn to grow basil](guides/basil-learning-guide.md) — A practical learning sequence from planting to harvest and replacement.
-- [Basil use and storage options](guides/basil-storage.md) — A sourced dehydrator route for basil leaves; other preservation methods remain separate.
-- [Choose a basil selection](guides/basil-varieties.md) — Distinguish botanical identity, habit and disease-specific resistance.
+- [Adzuki establishment: Kyoto, Ontario and the Columbia Basin](guides/adzuki-regional-establishment.md): Compare regional calendars, cultivar identities and stand targets before sowing.
+- [Aeroponic lettuce: what the published systems establish](guides/aeroponic-lettuce-evidence.md): Compare actual research methods and identify the missing inputs before choosing a home-growing protocol.
+- [African eggplant establishment evidence](guides/african-eggplant-establishment-evidence.md): Interpret a Tanzanian transplant study without turning experimental inputs into universal advice.
+- [African leaf-mustard production branches](guides/mustard-african-leaf-production.md): PROTA transplant and repeated-leaf-harvest guidance with unresolved local inputs.
+- [African moringa leaf care: regional decisions](guides/moringa-african-leaf-care.md): Establishment, branching, seasonal irrigation and fresh-leaf handling with unresolved input rates.
+- [African Rose: interpreting pollination evidence](guides/african-rose-pollination-evidence.md): Separate compatibility, pollen transfer and regional fruit-set observations.
+- [Apricot care and fruit-set investigation](guides/apricot-care-and-fruit-set.md): Separate root-zone care, flowering failure and regional pruning risk.
+- [Apricot container care in the UK route](guides/apricot-container-care-uk.md): Pot, moisture, feed and seasonal shelter decisions with remaining setup inputs.
+- [Apricot site and nursery decisions in Turkish guidance](guides/apricot-turkey-site-and-stock.md): Regional material, frost-site and measured-input decisions for orchard establishment.
+- [Arugula microgreens: Brazilian subirrigation evidence](guides/arugula-microgreens-brazil-subirrigation.md): Folha Larga tray fill, timing and substrate-dependent feeding evidence from Porto Alegre.
+- [Arugula microgreens: Milan floating-system evidence](guides/arugula-microgreens-floating-evidence.md): Experimental growing conditions and their limits for adapting a home hydroponic route.
+- [Assess direct sowing versus transplanting in Maine rice](guides/lowland-rice-maine-establishment.md): A failed-establishment-aware reading of the Wild Folk Farm trial.
+- [Assess lupin grain before food use](guides/lupin-food-assessment.md): Separate low-alkaloid breeding, harvested-batch testing, processing and allergy considerations.
+- [Assess the DeBay passive hydroponic chayote method](guides/chayote-passive-hydroponic-assessment.md): A credited cool-season grower account with explicit barriers to a reproducible nutrient and refill procedure.
+- [Basil growing conditions](guides/basil-growing-conditions.md): Choose an outdoor site or container route and distinguish lamp settings from sun exposure.
+- [Basil use and storage options](guides/basil-storage.md): A sourced dehydrator route for basil leaves; other preservation methods remain separate.
+- [Bele layout in Fiji school gardens](guides/aibika-fiji-layout.md): A visually checked crop-table reference with planting-method limits retained.
+- [Bele leaves in two Team Fiji recipes](guides/aibika-fiji-culinary-uses.md): Credited culinary examples and preparation gaps for harvested edible-leaf hibiscus.
+- [Belgian endive: Pennsylvania forcing evidence](guides/chicory-forcing-pennsylvania-evidence.md): Reported recirculating-water forcing, unsuccessful interventions and root-quality limitations.
+- [Blackcurrant: interpreting Swedish trial evidence](guides/blackcurrant-swedish-trial-evidence.md): Northern-site injury evidence and limits on transferring a high-density field trial to home gardens.
+- [Borage food-use evidence](guides/borage-food-use-evidence.md): Distinguish reported flower use, intrinsic alkaloids and unresolved serving evidence.
+- [Brazilian couve: crop and growing context](guides/couve-brazil.md): Brazilian leaf-couve terminology, culinary context and historical establishment guidance.
+- [Brussels sprout topping and Swedish winter holding](guides/brussels-sprouts-sweden-harvest.md): A supplier single-harvest option with its cold-exposure tradeoff retained.
+- [Buckwheat: grain, processing and regional choices](guides/buckwheat-grain-and-regions.md): Connect Ontario and Polish production evidence to the separate harvest and food-processing tasks.
+- [Bulb fennel in Italy](guides/bulb-fennel-italy.md): Italian supplier planting windows, water and harvest references with regional limits.
+- [Cacao regional production systems](guides/cacao-regional-production-systems.md): Attributed regional examples that guide further cultivation and processing research.
+- [Care decisions for Turkish hazelnut ocak plantings](guides/hazelnut-ocak-care-turkey.md): Maintain the grouped structure while separating replacement shoots from unwanted growth.
+- [Care for newly planted Asian pears](guides/asian-pear-establishment-care.md): Maryland moisture, mulch and nutrient decisions with young-tree crop-load boundaries.
+- [Cassava leaves: harvest and processing boundaries](guides/cassava-leaf-use.md): Young-leaf purpose, regional use and separate evidence requirements for safe preparation.
+- [Celeriac harvest and storage evidence](guides/celeriac-storage-evidence.md): Polish storage conditions with commercial and household applicability kept distinct.
+- [Celeriac in Poland](guides/celeriac-poland.md): Regional field-transplant and care evidence for an autumn celeriac crop.
+- [Celtuce production evidence and transfer limits](guides/celtuce-production-evidence.md): Hydroponic treatment evidence and seasonal cultivar selection without an invented recipe.
+- [Chaya establishment and harvest evidence](guides/chaya-establishment-and-harvest.md): Source-specific starting and collection guidance, with incomplete rooting and food-preparation decisions.
+- [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
+- [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
+- [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
+- [Choose a peach training system before combining instructions](guides/peach-training-system-decisions.md): Separates standard-spacing open-centre establishment from UGA perpendicular-V planning.
+- [Choose a tomato growing route](guides/tomato-growing-routes.md): Habit, container and protected-crop decisions with explicit unfinished production routes.
+- [Choose a water-spinach sowing branch](guides/water-spinach-sowing-branches.md): Separate product and field-guide layouts instead of mixing depths and plant populations.
+- [Choose a yam food or seed-production route](guides/yam-food-and-seed-production.md): Distinguish table-yam cultivation from nursery multiplication before using instructions.
+- [Choose an achira food-preparation route](guides/achira-food-pathways.md): Separate cooked rhizomes, extracted starch and the evidence needed to complete either method.
+- [Choose an African-nightshade culinary source](guides/african-nightshade-culinary-sources.md): Tanzanian recipe context and an educational leaflet, with species and recipe ambiguities retained.
+- [Choose and care for a container apple](guides/apple-container-care.md): UK pot-selection and active-growth care decisions with unresolved planting and repotting details.
+- [Choose and care for a container pear](guides/pear-container-care.md): UK container dimensions, rootstocks, moisture and feeding with open potting and repotting decisions.
+- [Choose and care for a container quince](guides/quince-container-care.md): Quince C pot dimensions, medium, moisture, feeding and drainage with explicit synthesis limits.
+- [Choose apple planting material](guides/apple-material-selection.md): Separate cultivar, rootstock, pollination and site decisions before buying nursery trees.
+- [Choose apricot pollen partners from cultivar evidence](guides/apricot-pollination-compatibility.md): Separate genetic compatibility, local flowering overlap and pollen transfer.
+- [Choose Bambara seed and interpret regional growing evidence](guides/bambara-groundnut-regional-selection.md): Ghanaian cultural context, Nigerian methods and limits of glasshouse transfer.
+- [Choose bitter gourd for the intended kitchen or market](guides/bitter-gourd-market-selection.md): A local trial informs questions without prescribing one cultural preference.
+- [Choose culinary sage for an Iowa garden](guides/sage-iowa-selection.md): Cultivar and container distinctions for cold-season planning.
+- [Choose evidence for nagaimo pipe cultivation](guides/nagaimo-pipe-decisions.md): Distinguish buried pipe methods, yam identity, incompatible fill directions and reported failures.
+- [Choose feijoa material and layout](guides/feijoa-material-and-layout.md): Separate pollination, maturity and planting geometry when planning a fruiting planting.
+- [Choose pear material and harvest type](guides/pear-material-and-harvest-type.md): Resolve nursery identity and harvest category before applying pear picking or ripening guidance.
+- [Choose pollen arrangements for IRTA almonds](guides/irta-almond-pollination.md): Resolve named cultivar compatibility before applying general almond advice.
+- [Choose sour-cherry pruning guidance for Poland](guides/sour-cherry-pruning-context-poland.md): Separate tree stage, cultivar and orchard system before selecting cuts.
+- [Choosing a sumac propagation route](guides/sumac-propagation-evidence.md): Evidence for nursery-stock questions and unresolved Rhus coriaria seed protocols.
+- [Coffee wet-processing decisions](guides/coffee-wet-processing-decisions.md): Stages, equipment and measurements to resolve before authoring a complete bean-processing procedure.
+- [Collards in a Washington winter trial](guides/collards-washington-winter.md): Historical field evidence with a uniformity endpoint and unresolved evaluation-date discrepancy.
+- [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
+- [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
+- [Container nectarine care: UK guidance](guides/nectarine-container-care-uk.md): Position, moisture and one labeled feeding branch for compact nectarines.
+- [Corn shoots: substrate-tray evidence](guides/corn-shoots-production.md): Blanching, substrate and cutting guidance with unresolved soak and food-handling decisions.
+- [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
+- [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
+- [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
+- [Dry pea storage: evidence and unresolved endpoints](guides/dry-pea-storage.md): Distinguish harvest moisture, drying and storage monitoring without inventing shelf life.
+- [Early care of USask dwarf sour cherries](guides/usask-sour-cherry-early-care.md): Manage moisture and competing vegetation after own-root shrub planting.
+- [Endive and escarole in Italy](guides/endive-italy.md): Regional transplant windows linked to a supplier-specific soil-block procedure.
+- [Endive in German home gardens](guides/endive-germany.md): Season and seedling-stage guidance from a German seed supplier, with remaining transplant decisions.
+- [English-walnut care and cropping decisions](guides/english-walnut-care-and-cropping.md): Keep regional care inputs separate and investigate a poor crop by stage.
+- [European plum selection and care decisions](guides/european-plum-care-and-selection.md): Distinguish cultivar compatibility, regional site advice and fruit loss.
+- [Fava beans: regional evidence and purpose](guides/fava-regional-evidence.md): Choose the crop purpose and preserve regional and historical limits.
+- [Feldsalat in Bavarian autumn gardens](guides/mache-bavaria.md): Regional sowing and planting windows with explicit protected-crop gaps.
+- [Fennel microgreens in floating hydroponics](guides/fennel-microgreens-floating-evidence.md): Interpret a Zagreb experiment without transferring its settings to mature bulb production.
+- [Fenugreek purposes and regional evidence](guides/fenugreek-regional-evidence.md): Separate regional growing guidance from trial results and future system routes.
+- [Fig care and maturity in Japanese advisory guidance](guides/fig-japan-care.md): Regional moisture and ripeness decisions alongside cultivar-specific shoot training.
+- [Fig cold-storage decisions](guides/fig-cold-storage-decisions.md): Distinguishing a reported cooler setting from household shelter and cultivar tolerances.
+- [Fig container care and fruiting checks](guides/fig-container-care.md): Feeding, seasonal shelter and investigation of dropped or unripe fruit.
+- [French direct-sown cardoon branch](guides/cardoon-french-direct-sowing.md): Seed-station establishment and dry-season care with unresolved density and harvest details.
+- [Gboma establishment decisions](guides/gboma-establishment.md): Keep leaf and fruit layouts distinct and identify missing nursery inputs.
+- [Geneva cardoon blanching branches](guides/cardoon-geneva-blanching.md): Field and protected light-exclusion methods with source-specific quality criteria.
+- [Ginger regional production routes](guides/ginger-regional-routes.md): Keep Florida containers, Delaware baby ginger and Tamil Nadu soil guidance distinct.
+- [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
+- [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
+- [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
+- [Grow sweet potato for leaves](guides/sweet-potato-leaf-production.md): Leaf-purpose decisions and care, linked to the existing species hub and a scoped harvest task.
+- [Growing Capsicum chinense: regional decisions](guides/capsicum-chinense-growing.md): Oregon orientation, site checks and unresolved system decisions.
+- [Hazelnut pollination and empty nuts](guides/hazelnut-pollination-and-empty-nuts.md): Separate pollen compatibility from later kernel-development failure.
+- [Hazelnut resistance evidence from New Jersey](guides/hazelnut-resistance-trial-new-jersey.md): Interpret regional disease trials before transferring cultivar recommendations.
+- [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
+- [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
+- [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
+- [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
+- [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
+- [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
+- [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
+- [Interpreting stevia hydroponic evidence](guides/stevia-hydroponic-evidence.md): Separate reported cultivation conditions from unresolved treatment and product claims.
+- [Investigate irregular apple cropping](guides/apple-irregular-cropping.md): Separate fruit-size management from diagnosis of alternating heavy and light crops.
+- [Italian seasonal routes for broccoli raab](guides/raab-italian-seasonal-routes.md): Separate regional and named-supplier choices for cima di rapa.
+- [Jack bean and sword bean: food evidence boundaries](guides/canavalia-food-boundaries.md): Distinguish crop production from a validated preparation pathway.
+- [Japanese apricot material and crop-load decisions](guides/apricot-japan-material-and-crop-load.md): Harvest purpose, frost-site choice and bounded thinning evidence.
+- [Japanese mustard harvest-size choices](guides/mustard-japanese-harvest-sizes.md): Staged thinning and whole-plant harvest distinct from repeated outer-leaf picking.
+- [Japanese napa establishment distinctions](guides/napa-japanese-establishment.md): Keep season, nursery system, maturity class and nutrient basis separate when selecting a route.
+- [Japanese peach pollination, bagging and harvest decisions](guides/peach-japan-crop-care.md): Regional crop-care guidance with cultivar requirements and explicit source conflicts.
+- [Japanese plum care and fruit-set investigation](guides/japanese-plum-care.md): Separate moisture, inadequate set and excessive fruit load.
+- [Japanese plum pollination: Japanese source context](guides/japanese-plum-pollination-japan.md): Directed donor matches and handling prerequisites from a regional advisory.
+- [Japanese plum pruning: Yamanashi cultivar distinctions](guides/japanese-plum-pruning-yamanashi.md): Assess cultivar and vigor before choosing cuts or framework changes.
+- [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
+- [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
+- [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
+- [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
+- [Lemon verbena propagation evidence from Chile](guides/lemon-verbena-chile.md): A Chilean project summary, its rooting limits and seasonal context.
+- [Lentil in Indian rice-fallow systems](guides/lentil-india-rice-fallow.md): Choose between relay and sequential establishment while retaining unresolved local inputs.
+- [Lifted-crown rhubarb forcing: evidence and gaps](guides/rhubarb-lifted-crown-forcing.md): Protected forcing branch with unresolved chilling and physical setup inputs.
+- [Lima beans in Hawaiʻi: habit and establishment limits](guides/lima-bean-hawaii.md): Regional perennial habit, direct sowing and unresolved pole-vine footprint.
+- [Lulo historical production evidence](guides/lulo-historical-production-evidence.md): Use an older Colombian manual without mistaking provisional settings for a complete current route.
+- [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
+- [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
+- [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
+- [Microgreen water and handling decisions](guides/microgreen-water-and-handling.md): Production water checks and the distinction between packaging and immediate-use washing.
+- [Moringa leaf beds in Senegal](guides/moringa-senegal-leaf-beds.md): Published grower experience with explicit input, season and transfer limits.
+- [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
+- [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
+- [Myanmar tea: beverage and edible products](guides/myanmar-tea-products.md): Regional product distinctions and the evidence needed for processing instructions.
+- [Nameko long logs: Japanese seasonal management](guides/nameko-japanese-log-management.md): Kinokkusu incubation and harvest decisions, with cross-supplier differences retained.
+- [Naranjilla greenhouse reproduction decisions](guides/naranjilla-greenhouse-pollination.md): Pollination and seasonal-light evidence, with boundaries for planning protected fruit production.
+- [Naranjilla maintenance decisions](guides/naranjilla-maintenance-decisions.md): Weed management, root disturbance and grafted-plant distinctions from Ecuadorian field guidance.
+- [Naranjilla material and establishment decisions](guides/naranjilla-material-and-establishment.md): Distinguish seed, hybrid and grafted material before applying Ecuadorian layout guidance.
+- [Naranjilla nutrition and yellowing decisions](guides/naranjilla-nutrition-decisions.md): Use soil and stage information before converting regional nutrient guidance into a treatment.
+- [Nectarine care and fruit-problem investigation](guides/nectarine-care-and-fruit-problems.md): Observe root-zone conditions and distinguish fruit set, loss and pit disorders.
+- [New Zealand spinach: boiling evidence](guides/new-zealand-spinach-preparation-evidence.md): A primary study distinguishes reduced soluble concentration from complete removal or a validated household recipe.
+- [Nigella: interpreting the Amhara field trials](guides/nigella-amhara-trials.md): Regional trial context for choosing planting evidence without inventing a complete protocol.
+- [Observe climate around protected raspberries](guides/raspberry-protected-climate-observation.md): Sensor placement and interpretation before selecting local operating settings.
+- [Okra: regional and protected-growing evidence](guides/okra-regional-evidence.md): Keep regional thresholds, cultivar claims and protected-culture limits distinct.
+- [Ontario flax: field establishment and harvest cues](guides/flax-ontario.md): Scoped Ontario field settings with distinct swathing and combining endpoints.
+- [Ostrich fern cultivation orientation](guides/ostrich-fern-cultivation.md): Forest-bed conditions and division, with setup details requiring further evidence.
+- [Papaya ground-care and decline checks](guides/papaya-ground-care.md): Distinguishing moisture problems and fruit lesions before choosing a response.
+- [Papaya nursery decisions in Indian regional guidance](guides/papaya-india-nursery-decisions.md): Separate Kerala and Tamil Nadu nursery settings and Goa protection advice.
+- [Papaya seedlings and sex selection in East African guidance](guides/papaya-east-africa-seedlings.md): Partial field-establishment guidance with flowering-stage selection and unresolved nursery inputs.
+- [Pea eggplant: growing boundaries and next decisions](guides/pea-eggplant-growing-boundaries.md): Cultivation orientation without inventing a complete seed-to-food route.
+- [Peach care decisions in the UK](guides/peach-uk-care.md): Compact-tree container care, flowering support and a scoped failed-set investigation.
+- [Peanut in Hokkaido: seedling and tunnel alternative](guides/peanut-hokkaido.md): Short-season regional orientation without inventing a complete protected-system protocol.
+- [Plan an indoor paddy straw mushroom crop](guides/paddy-straw-mushroom-indoor-planning.md): Stage-specific reference conditions and unresolved controls for a warm-room crop.
+- [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
+- [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
+- [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
+- [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
+- [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
+- [Polish oilseed flax: separate establishment routes](guides/flax-poland.md): Organic institute and breeder methods with explicit seed-count and stand distinctions.
+- [Pomegranate ground care and investigation](guides/pomegranate-ground-care.md): Moisture, split-fruit and young-fruit-drop decisions with regional boundaries.
+- [Pomegranate growing decisions in Turkish guidance](guides/pomegranate-turkey-growing-decisions.md): Cultivar purpose, seasonal planting, moisture and training-form choices from Alata.
+- [Pomegranate planting material and seasons in India](guides/pomegranate-india-material-and-seasons.md): Nursery evidence and regional timing before choosing a propagation or pruning route.
+- [Protected winged bean: Japanese trial evidence](guides/winged-bean-protected-japan.md): Ogasawara protected production and an unsuccessful shade treatment, with replication limits.
+- [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Study context and nutrient-comparison limits before designing a home hydroponic route.
+- [Pápalo: interpreting germination evidence](guides/papalo-germination-evidence.md): Mexican accession evidence for investigating variable seed establishment.
+- [Quince ground care and leaf-spot investigation](guides/quince-ground-care.md): Establishment moisture, mulch and preliminary leaf-blight checks for a UK ground-grown tree.
+- [Quince orchard planning in Turkey](guides/quince-turkey-orchard-planning.md): Yalova guidance on layout, season, pollination, irrigation and cultivar-label ambiguity.
+- [Radicchio: Washington winter trial evidence](guides/radicchio-washington-winter-evidence.md): Historical outdoor trial context and cultivar harvestability, with limits on transfer.
+- [Raritan and Monmouth pollen pairing](guides/raritan-monmouth-pollination.md): A named compatibility example with regional bloom and orchard limits.
+- [Raspberry care and cane-decline checks](guides/raspberry-care-and-cane-decline.md): Container moisture/feed decisions and a first distinction for dying canes.
+- [Raspberry ground water and nutrient decisions](guides/raspberry-ground-water-and-nutrients.md): Use local measurements to choose irrigation and feeding for soil-grown rows.
+- [Raspberry Shortcake container care decisions](guides/raspberry-shortcake-container-care.md): Supplier-specific pot, cane and winter decisions with remaining operating inputs.
+- [Raspberry tunnel seasonal management](guides/raspberry-tunnel-seasonal-management.md): Bearing strategy and winter cover decisions for a cold-region soil-grown tunnel.
+- [Rocoto field care and wilt investigation](guides/rocoto-field-care.md): Separate commercial support and local watering from research-plot practices.
+- [Root parsley storage evidence](guides/root-parsley-storage-evidence.md): Polish cold-storage conditions and limits of transfer to home equipment.
+- [Roselle: select purpose, material and regional season](guides/roselle-regional-evidence.md): Compare regional evidence before transferring a flowering calendar, irrigation interval or production system.
+- [Rutabaga in Ontario field production](guides/rutabaga-ontario.md): Regional establishment and harvest controls, with a retained storage-source conflict.
+- [Sea kale blanching and forcing](guides/sea-kale-blanching.md): Light-excluded vegetative shoots, kept separate from the flower-shoot harvest.
+- [Seasonal care decisions for European pears](guides/pear-seasonal-care.md): UK water, mulch, nutrient and pruning decisions linked to establishment and harvest.
+- [Select almonds and investigate poor fruiting in southern Utah](guides/almond-selection-and-fruiting-utah.md): Separate cultivar identity, winter survival and actual nut production.
+- [Select apples for north and north-central Florida](guides/apple-florida-selection.md): Named warm-winter selections and pollination partners, with explicit chill and rootstock limits.
+- [Select pollen for named Japanese pear cultivars](guides/japanese-pear-pollen-compatibility.md): Directional compatibility examples from Japanese primary guidance, separate from bloom timing and pollination method.
+- [Select sweet cherries for Iowa](guides/sweet-cherry-selection-iowa.md): Compare survival, flowering frost risk and usable crops before choosing stock.
+- [Select sweet-cherry rootstocks: Pacific Northwest evidence](guides/sweet-cherry-rootstock-selection-pnw.md): Resolve soil, support and scion interactions before choosing nursery stock.
+- [Selecting black-walnut pollen sources](guides/black-walnut-pollen-selection.md): Interpret flowering records before choosing orchard partners.
+- [Selecting Shum material: preference evidence](guides/shum-variety-selection.md): Distinguish local farmer priorities, consumer taste and experimental establishment settings.
+- [Sesame in Sudan: regional establishment](guides/sesame-sudan.md): Irrigated and rainfed branches with explicit limits on transferring field settings.
+- [Sesame postharvest moisture: evidence and limits](guides/sesame-postharvest-evidence.md): Distinguish commercial cutting and storage targets from a complete household protocol.
+- [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
+- [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
+- [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
+- [Stevia recirculating trial: methods and limits](guides/stevia-recirculating-trial.md): Taiwan study conditions and the decisions still needed for a reproducible growing route.
+- [Stevia regional evidence decisions](guides/stevia-regional-evidence.md): How Ontario observations change cold, pest, harvest and nutrient assumptions.
+- [Sumac fruiting and selection evidence](guides/sumac-fruiting-and-selection.md): Primary studies clarify pollinizer planning while leaving maturity and cultivar performance unresolved.
+- [Sunflower shoot hull-removal evidence](guides/sunflower-shoot-hull-evidence.md): A limited hydroponic study and the decisions it does not resolve.
+- [Swedish oilseed flax: establishment evidence](guides/flax-sweden.md): Historical organic field settings and supplier seedbed guidance with local gaps.
+- [Swedish rutabaga establishment and harvest context](guides/rutabaga-sweden.md): Swedish garden and archived field guidance, with source-specific layouts and remaining local inputs.
+- [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
+- [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
+- [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
+- [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
+- [Tiger nut: interpreting the New Jersey hoop-house trial](guides/tiger-nut-hoop-house-evidence.md): Protected pot evidence with unresolved nursery feeding and environmental transfer.
+- [Tiger nut: Valencian production context](guides/tiger-nut-valencia-production.md): Regional soil, ridge and season settings, with commercial operations kept distinct from home practice.
+- [Turkish sumac field-production evidence](guides/sumac-turkish-field-evidence.md): Regional field guidance and remaining decisions before planting or harvesting a spice crop.
+- [Turmeric regional and postharvest decisions](guides/turmeric-production-boundaries.md): Regional calendars, fresh versus dried purpose and remaining system gaps.
+- [Turnip in Japanese field and container guidance](guides/turnip-japan.md): Takii small-turnip branches with distinct spacing, moisture and harvest decisions.
+- [Udo cultivation and blanching routes](guides/udo-cultivation.md): Outdoor orientation and Japanese crown/forcing distinctions, with incomplete setup decisions.
+- [Understand grain-maize drying decisions](guides/grain-maize-drying.md): Separate grain moisture, regional bin drying and home-scale drying gaps.
+- [Use the Spanish almond rootstock trial in planting decisions](guides/almond-rootstock-trial-spain.md): Interpret cultivar-specific size and management evidence without exporting a universal stock ranking.
+- [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
+- [Walnut pollen and rootstock choices in Oregon](guides/walnut-pollination-and-rootstocks-oregon.md): Separate flowering overlap from graft-rootstock suitability.
+- [Water chestnut: choose nursery season and day length](guides/water-chestnut-season-and-daylength.md): Stage-specific interpretation of historical Australian temperature and light guidance.
+- [Water chestnut: planting-stock and nutrition decisions](guides/water-chestnut-stock-and-nutrition.md): Avoid overinterpreting trade names, trial rankings and unresolved historical nutrient calculations.
+- [Water chestnut: Vietnam container and seasonal evidence](guides/water-chestnut-vietnam-container-evidence.md): What a Can Tho container experiment supports, and why its settings and yields need careful transfer.
+- [Water spinach in a Bangladesh aquaponic experiment](guides/water-spinach-aquaponic-bangladesh.md): Reported media-bed planting and harvest, with replication and operating gaps retained.
+- [Water spinach in NSW still-solution hydroponics](guides/water-spinach-still-solution-nsw.md): A documented winter-greenhouse case study with system-selection and monitoring limitations.
+- [Water spinach in Singapore soil containers](guides/water-spinach-singapore-soil.md): NParks container and care guidance, with remaining sowing and feeding inputs explicit.
+- [What Western Australian burdock trials establish](guides/burdock-western-australia-trials.md): Regional evidence for questioning soaking, bed-shape and spacing assumptions.
+- [Wild rocket soilless evidence: Foggia trial](guides/wild-rocket-soilless-evidence.md): Experimental system and salinity context, scoped yield comparisons and unresolved nutrient-formula mapping.
+- [Winged bean in Japan: Okinawa and Nara routes](guides/winged-bean-japan.md): Regional season and training guidance without conflating cultivar or climate.
+- [Yardlong bean in Sri Lanka: regional production decisions](guides/yardlong-bean-sri-lanka.md): Local seasons and growth habits with unresolved multilingual irrigation and fertilizer timing.
+- [Young Japanese pear trees: framework and establishment care](guides/japanese-pear-young-tree-management.md): Saga trellis-orchard guidance for shoot selection, early crop restriction and separate young-tree water care.
 
 ## Sources
 
-- [Basil research sources](sources/basil-research.md) — Inspected source passages, applicability and evidence limits for basil.
-- [Garden crop source catalog](sources/garden-crop-research.md) — Inspected extension and RHS sources for the expanded crop and grow-bag collection.
-- [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md) — Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.
+- [Achira: initial source review](sources/achira-research.md): Colombian field manual and Kew name reconciliation, with processing and regional gaps.
+- [Adzuki bean: inspected sources](sources/adzuki-bean-research.md): Japanese cultivar, home-growing and seasonal evidence with explicit limits.
+- [Aeroponic systems: source inspection and transfer limits](sources/aeroponic-systems-research.md): Primary lettuce methods and CIP equipment guidance; incomplete recipes remain unresolved.
+- [African eggplant identity and establishment sources](sources/african-eggplant-research.md): Inspected species boundaries and primary Tanzanian methods; production guidance still incomplete.
+- [African leafy vegetables: inspected production guidance](sources/african-leafy-vegetables-research.md): South African manual, inspected crop and shared handling passages, with irrigation and transfer limits.
+- [African nightshade research sources](sources/african-nightshade-research.md): East African originals, species-group boundaries and unresolved establishment and food-use decisions.
+- [African Rose Japanese plum research](sources/japanese-plum-african-rose-research.md): South African cultivar advisory and an original Spanish pollination experiment.
+- [Aibika research sources](sources/aibika-research.md): Inspected naming, cutting propagation and harvest references with regional limits.
+- [Ajwain research sources](sources/ajwain-research.md): Indian field evidence and unresolved quantitative/source differences.
+- [Allspice: Jamaican and Indian production branches](sources/allspice-research.md): Source scope, functional sex and unresolved numeric conflicts.
+- [Almond drying and refrigerated-storage research](sources/almond-postharvest-research.md): Inspection of the revised UC home-orchard nut-handling publication.
+- [Almond initial research](sources/almond-research.md): Western US extension passages, retained disagreements and research boundaries.
+- [Anise research sources](sources/anise-research.md): Source-specific settings, harvest differences and unresolved system coverage.
+- [Annatto research: regional field and harvest guidance](sources/annatto-research.md): Inspected identity, Pará selection and Brazilian production passages.
+- [Apple: container-care evidence](sources/apple-container-research.md): Apple-specific and general RHS container guidance, with retained differences and missing setup inputs.
+- [Apple: Florida selection evidence](sources/apple-florida-research.md): UF/IFAS regional cultivar and pollination guidance with unresolved chill and recommendation differences.
+- [Apple: initial regional research](sources/apple-research.md): Inspected UK and Minnesota guidance, applicability decisions and remaining original-research needs.
+- [Apple: routine pruning evidence](sources/apple-pruning-research.md): RHS scope, simplified pruning and general cut placement; unsupported training transfers excluded.
+- [Apple: thinning and irregular-cropping evidence](sources/apple-thinning-research.md): Regional retention targets, physical removal and limits of fruit thinning.
+- [Apple: young-tree training evidence](sources/apple-young-training-research.md): Initial unbranched-maiden branch, source stage boundaries and unresolved framework steps.
+- [Apricot container and blossom-protection sources](sources/apricot-container-research.md): Named RHS dwarf selection and regional pot-care decisions.
+- [Apricot fruit-thinning research](sources/apricot-thinning-research.md): RHS execution guidance with Utah and Japanese context kept separate.
+- [Apricot pollination research evidence](sources/apricot-pollination-research.md): Original cultivar compatibility methods and a named Goldrich record.
+- [Apricot research sources](sources/apricot-research.md): Initial Utah, UK and California passages with unresolved regional differences.
+- [Aquaponic lettuce: source inspection and system boundaries](sources/aquaponic-lettuce-research.md): FAO Technical Paper 589, selected inspected sections and constraints on transfer.
+- [Arracacha: Brazilian source review](sources/arracacha-research.md): Original Embrapa passages, route distinctions and unresolved coverage.
+- [Arrowroot: Indian source review](sources/arrowroot-research.md): CTCRI production guidance, a regional cultivar and retained differences in a national compilation.
+- [Arugula floating-system research source](sources/arugula-floating-research.md): Inspection scope and reproducibility limits of the Milan microgreen substrate experiment.
+- [Arugula microgreen research sources](sources/arugula-microgreens-research.md): Inspected supplier guidance, generic instruction boundaries and remaining evidence needs.
+- [Asian pear establishment: Maryland evidence](sources/asian-pear-establishment-research.md): General tree-fruit planting adapted explicitly to Asian pear, with input and pollination conflicts retained.
+- [Asian pear: initial research and regional limits](sources/asian-pear-research.md): Identity, pollination uncertainty and distinct thinning/harvest actions in inspected extension guidance.
+- [Asparagus research sources](sources/asparagus-research.md): Inspected Minnesota and UK guidance, retained differences and container limits.
+- [Bambara groundnut: inspected sources and unresolved routes](sources/bambara-groundnut-research.md): Identity, African context, source-specific methods and incomplete agronomy.
+- [Bamboo-shoot research sources](sources/bamboo-shoots-research.md): Tropical species cultivation, containment orientation and current market-food preparation.
+- [Barley: inspected sources](sources/barley-research.md): Identity, southern Idaho spring food-barley guidance and Mid-Atlantic hulless harvesting boundaries.
+- [Barnyard millet: inspected sources](sources/barnyard-millet-research.md): Cultivated-species boundaries, regional alternatives and postharvest gaps.
+- [Basil research sources](sources/basil-research.md): Inspected source passages, applicability and evidence limits for basil.
+- [Bay laurel research sources](sources/bay-laurel-research.md): Inspected passages and limits for the initial container collection.
+- [Bitter-gourd research sources](sources/bitter-gourd-research.md): Regional growing directions, local market evidence and inaccessible primary leads.
+- [Black fonio: Nigerian sources and unresolved inputs](sources/black-fonio-research.md): Inspected sources, outdated claims and limits of reported farmer practice.
+- [Black pepper: source scope and growing-form distinctions](sources/black-pepper-research.md): Inspected tropical sources with harvest and container limitations.
+- [Black-walnut flowering reference](sources/black-walnut-flowering-research.md): Inspected definitions and regional limits for pollen-source decisions.
+- [Black-walnut initial research](sources/black-walnut-research.md): Missouri nut-orchard guidance with explicit postharvest limits.
+- [Blackcurrant: inspected sources and regional differences](sources/blackcurrant-research.md): UK ordinary-bush/container guidance, Ontario renewal and diagnostic limits.
+- [Borage: inspected sources](sources/borage-research.md): Original gardening directions and food-use qualifications; flower-specific study remains a lead.
+- [Brazilian arugula microgreen research source](sources/arugula-brazil-research.md): Inspected methods and tables, statistical boundaries and source inconsistencies.
+- [Bread wheat: inspected sources](sources/bread-wheat-research.md): Source scopes, inconsistent seed rates and partial hand-harvest evidence.
+- [Broccoli microgreen research](sources/broccoli-microgreens-research.md): USU broccoli table and Maryland care passages; differences and transfers retained.
+- [Broccoli raab research sources](sources/broccoli-raab-research.md): Identity, distinct density branches and regional harvest scope.
+- [Brussels sprouts research sources](sources/brussels-sprouts-research.md): Inspected US and UK cultivation passages and unresolved regional differences.
+- [Buckwheat: inspected sources](sources/buckwheat-research.md): Regional production, harvest and moisture disagreements with source lineage.
+- [Bulb fennel research sources](sources/bulb-fennel-research.md): Inspected UK and Utah prose, regional differences and retained route gaps.
+- [Bunching onion research sources](sources/bunching-onion-research.md): Species identity, named supplier reference and separate harvest methods.
+- [Cacao farming-systems research](sources/cacao-systems-research.md): Inspection scope and limitations of the 2022 global synthesis.
+- [Cacao research](sources/cacao-research.md): Original horticultural source inspection and retained taxonomic, numerical and scope differences.
+- [Calendula research](sources/calendula-research.md): Inspected identity, seed-growing and edible-petal guidance with regional and purpose limits.
+- [Camelina: inspected establishment and handling sources](sources/camelina-research.md): Winter supplier guidance, regional differences and food-oil processing limits.
+- [Caper research: field and protected branches](sources/capers-research.md): Inspected UC and RHS guidance with nursery, spacing and processing limits.
+- [Capsicum baccatum research sources](sources/capsicum-baccatum-research.md): Aji Rico evidence, support conflict and uncompleted regional routes.
+- [Capsicum chinense research sources](sources/capsicum-chinense-research.md): Named supplier instructions and regional extension boundaries.
+- [Caraway: inspected sources](sources/caraway-research.md): Evidence scope for biennial caraway and the regional home-garden synthesis.
+- [Cardoon research sources](sources/cardoon-research.md): Named stalk-production evidence and explicit taxonomy, readiness and system gaps.
+- [Cassava research sources](sources/cassava-research.md): Initial species, Nigerian establishment and FAO leaf-processing evidence, with age and scope limits.
+- [Castellón pomegranate trial research sources](sources/pomegranate-castellon-research.md): Original 2021 paper and poster, with visual checks and unresolved numerical conflicts.
+- [Celeriac research sources](sources/celeriac-research.md): Inspected RHS and Brilliant supplier guidance with explicit scope and transfers.
+- [Celery research sources](sources/celery-research.md): Inspected RHS and Utah guidance with summary inconsistencies and excluded claims recorded.
+- [Celtuce research sources](sources/celtuce-research.md): Supplier instructions and Ontario scope, with unresolved regional production.
+- [Chamomile research](sources/chamomile-research.md): Inspected species distinctions, garden instructions and unresolved source differences.
+- [Chaya research sources](sources/chaya-research.md): Current Singapore species guidance, archived Florida advice and an Ethiopian nursery experiment.
+- [Chayote research sources](sources/chayote-research.md): Inspected regional and grower guidance with orientation, timing and source-quality boundaries.
+- [Chervil: inspected sources](sources/chervil-research.md): Sowing-cover conflict, lifespan terminology and remaining production questions.
+- [Chia: inspected seed-production sources](sources/chia-research.md): Regional frost/flowering limits, supplier material and small-scale harvest evidence.
+- [Chickpea: inspected sources](sources/chickpea-research.md): Garden establishment, harvest purposes and unresolved soil and regional differences.
+- [Chinese water chestnut: inspected evidence](sources/chinese-water-chestnut-research.md): Singapore and Australian regional instructions with cooking qualification and explicit route gaps.
+- [Chinese yam: Japanese nagaimo source review](sources/chinese-yam-research.md): Inspected identity, Japanese ground-route guidance and regional invasive-plant limits.
+- [Choy sum: inspected sources](sources/choy-sum-research.md): Identity, regional route differences and unadopted timing and nutrient claims.
+- [Claytonia: inspected sources and gaps](sources/claytonia-research.md): Supplier routes, UK botanical/pest guidance and winter-production boundaries.
+- [Clove: seed, bud and regional route distinctions](sources/clove-research.md): Inspected tropical cultivation sources and unfinished processing scope.
+- [Cocoyam / tannia research](sources/cocoyam-research.md): KAU regional guidance with PROSEA identity context and genebank qualifications.
+- [Coffee research](sources/coffee-research.md): Inspected horticultural sources, scope distinctions and excluded numerical claims.
+- [Collard research sources](sources/collard-research.md): Inspected regional evidence, depth disagreement and missing growing-system coverage.
+- [Common chive research sources](sources/chives-research.md): Rooted-clump establishment, system-specific care and repeated harvest.
+- [Common thyme research sources](sources/thyme-research.md): Inspection scope and limits for the initial common thyme collection.
+- [Compact nectarine and pollen-transfer research](sources/nectarine-container-research.md): RHS Nectarella identity and crop-level container and pollination directions.
+- [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
+- [Container pear: inspected guidance and limits](sources/pear-container-research.md): Pear-specific dimensions and care compared with general container-fruit guidance.
+- [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
+- [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.
+- [Cowpea: inspected regional guidance](sources/cowpea-research.md): Source passages, harvest-purpose distinctions and unresolved transfer decisions.
+- [Cucamelon research sources](sources/cucamelon-research.md): Species-specific seed guidance and retained retailer/template conflicts.
+- [Culantro: inspected sources](sources/culantro-research.md): Puerto Rican production references, Florida home guidance and unresolved system inputs.
+- [Culinary bottle-gourd research sources](sources/bottle-gourd-research.md): Food-stage boundaries and regional production evidence.
+- [Culinary burdock research sources](sources/burdock-research.md): Supplier-specific sowing, supplemental care and regional research leads.
+- [Culinary nigella research sources](sources/nigella-research.md): Inspected species-specific sources and remaining regional/system decisions.
+- [Culinary sage research sources](sources/sage-research.md): Inspection scope and limits for the initial culinary sage collection.
+- [Culinary sumac research](sources/sumac-research.md): Lebanese identity and propagation sources, with unresolved nursery efficacy and production gaps.
+- [Cultivated enoki research](sources/enoki-research.md): Mori kit evidence, instruction-version differences and FDA cooking context.
+- [Cumin: inspected sources](sources/cumin-research.md): Source locators, regional limits and unresolved production inputs for cumin.
+- [Curry leaf research sources](sources/curry-leaf-research.md): Identity, Tamil Nadu language differences and protected-culture limits.
+- [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
+- [Dill: inspected sources and applicability](sources/dill-research.md): Swedish cultivar and culinary context alongside UK and Utah growing guidance.
+- [Dry common bean: inspected sources](sources/dry-common-bean-research.md): Regional production, drying uncertainty and distinct kidney-bean food-safety evidence.
+- [Dry pea research sources](sources/dry-pea-research.md): Inspected garden and Canadian pulse-production guidance with storage limits.
+- [Durum wheat: inspected sources](sources/durum-wheat-research.md): Regional scope and limits of initial sowing and grain-handling guidance.
+- [Edamame: inspected regional sources](sources/edamame-research.md): Japanese source translation, illustrated planter guidance and Utah differences.
+- [Egusi melon: identity, production and Benin field study](sources/egusi-melon-research.md): Inspected originals and boundaries between Citrullus egusi and other seed crops.
+- [Egusi-itoo: taxonomy and growing evidence](sources/egusi-itoo-research.md): Current synonymy, regional field methods and unresolved supplier identity.
+- [Einkorn: inspected sources](sources/einkorn-research.md): Initial German field evidence and unresolved regional and household tasks.
+- [Emmer: inspected sources](sources/emmer-research.md): German field guidance, Vermont trial evidence and Ethiopian household emmer-processing context.
+- [Endive research sources](sources/endive-research.md): Inspected identity, UK outdoor guidance and supplier alternatives.
+- [English-walnut initial research](sources/english-walnut-research.md): UK and Utah source scope and retained disagreements.
+- [Epazote: source scope and food-purpose boundary](sources/epazote-research.md): Inspected growing guidance, differing layouts and incomplete container/processing decisions.
+- [Ethiopian kale research sources](sources/ethiopian-kale-research.md): African leaf-crop and Swedish supplier evidence with oilseed and nutrition boundaries.
+- [European hazelnut research](sources/european-hazelnut-research.md): Regional source inspections, planting-depth differences and remaining identity work.
+- [European pear thinning: source comparison](sources/pear-thinning-research.md): Separate UK cluster targets from OSU spur targets and record method adaptation.
+- [European plum container research](sources/european-plum-container-research.md): RHS Blue Tit profile and crop/container advice with unresolved stock placement.
+- [European plum initial research](sources/european-plum-research.md): RHS and UMN originals with species, cultivar and regional distinctions.
+- [Fava bean: inspected sources](sources/fava-bean-research.md): Source scope, regional transfer boundaries and retained pruning disagreement.
+- [Feijoa material and layout sources](sources/feijoa-layout-research.md): Nursery flowering qualifications and regional geometry, with unadopted secondary estimates.
+- [Feijoa: inspected sources](sources/feijoa-research.md): Florida, New Zealand and general shrub-planting evidence with explicit transfer limits.
+- [Fennel microgreens research source](sources/fennel-microgreens-research.md): Inspection scope, experimental limitations and unresolved harvest timing.
+- [Fenugreek research sources](sources/fenugreek-research.md): Inspected regional guidance, named selection and limited trial evidence.
+- [Fig high-tunnel research sources](sources/fig-tunnel-research.md): Visually inspected UNH research brief and table, with unavailable full-report details.
+- [Fig Japanese research sources](sources/fig-japan-research.md): JA Kyoto and Saitama prose plus visually inspected mature-arm training diagrams.
+- [Fig pruning research sources](sources/fig-pruning-research.md): RHS bush-specific prose inspection and limits of seasonal transfer.
+- [Fig research sources](sources/fig-research.md): UK container and US type/care evidence with unresolved regional differences.
+- [Fig winter-storage research sources](sources/fig-winter-research.md): New England guidance and research handling alongside Pennsylvania advice.
+- [Finger millet: inspected sources and conflicts](sources/finger-millet-research.md): Ugandan direct-sowing guidance, East African blast management and separate Indian harvest methods.
+- [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
+- [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
+- [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
+- [Forcing chicory research sources](sources/chicory-forcing-research.md): Source inspection and distinct home/supplier forcing branches.
+- [Foxtail millet: inspected sources](sources/foxtail-millet-research.md): Indian production guidance and US identity context with retained regional differences.
+- [Fruit-tree chilling model research](sources/fruit-tree-chilling-model-research.md): Model labels, daily aggregation and explicit limits on numerical implementation.
+- [Gai lan: inspected sources](sources/gai-lan-research.md): Regional scope, harvest differences and unresolved systems for Chinese broccoli.
+- [Garden cress: inspected evidence and conflicts](sources/garden-cress-research.md): Keep crop identities, leaf and seed purposes, and regional source differences distinct.
+- [Garden crop source catalog](sources/garden-crop-research.md): Inspected extension and RHS sources for the expanded crop and grow-bag collection.
+- [Garden orach research sources](sources/orach-research.md): Inspected culinary supplier and RHS guidance with explicit coverage limits.
+- [Garlic chives: inspected Japanese guidance](sources/garlic-chives-research.md): Named and general leaf routes, establishment-year distinctions and retained gaps.
+- [Gboma research sources](sources/gboma-research.md): Original species account, secondary inconsistencies and uncompleted growing decisions.
+- [Ginger: inspected research sources](sources/ginger-research.md): Source passages, regional applicability and unresolved storage conflict.
+- [Globe artichoke research sources](sources/globe-artichoke-research.md): Annual/perennial distinctions, inspected source scope and unresolved container inputs.
+- [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
+- [Grain amaranth: inspected sources](sources/grain-amaranth-research.md): Peruvian cultivar and general kiwicha guidance, with a separate attributed food-use reference.
+- [Grain maize: inspected sources](sources/maize-grain-research.md): Initial source scope and unresolved regional, garden and processing decisions.
+- [Grain moisture instrument sources](sources/grain-moisture-instruments.md): Manufacturer manuals and limits of their applicability to crop-processing routes.
+- [Grain sorghum: inspected sources and boundaries](sources/sorghum-grain-research.md): Nigerian establishment, Ugandan handling and FiBL method alternatives.
+- [Grape research sources](sources/grape-research.md): Oregon table-vine establishment and Canadian culinary leaf collection, with separate preservation scope.
+- [Greater galangal: inspected evidence and species boundaries](sources/galangal-research.md): Scope of Singapore, Florida and Australian growing guidance.
+- [Greater yam / ubi research](sources/greater-yam-research.md): Philippine planting, harvest and preparation with retained regional alternatives.
+- [Ground-cherry research sources](sources/ground-cherry-research.md): Named stock, species boundaries and ripe fallen-fruit harvest.
+- [Guar: inspected vegetable-production sources](sources/guar-research.md): Regional packages, botanical synthesis and unresolved support and food-processing details.
+- [Hawaii coffee research](sources/hawaii-coffee-research.md): Production-manual and moisture-measurement inspection with retained processing limits.
+- [Hazelnut EFB: 2026 evidence update](sources/hazelnut-efb-2026-research.md): Current institutional findings that qualify historical cultivar-resistance descriptions.
+- [Head lettuce research sources](sources/head-lettuce-research.md): Inspected regional extension guidance, distinct harvest purposes and remaining system gaps.
+- [Herb fennel research sources](sources/herb-fennel-research.md): Leaf/seed purpose boundaries, UK pot route and regional evidence gaps.
+- [Hickman black-walnut breeder research](sources/hickman-black-walnut-research.md): Cultivar identity and traits from the breeder description, with evaluation limits.
+- [Holy basil: identity and Rama route evidence](sources/holy-basil-research.md): Source inspections, tulsi trade-name boundaries and harvest-purpose differences.
+- [Home hydroponic lettuce: inspected sources and method boundaries](sources/home-hydroponic-lettuce-research.md): Source-scoped aerated DWC guidance and unresolved transfer questions.
+- [Home-scale black-walnut postharvest research](sources/black-walnut-postharvest-research.md): Inspected Iowa handling sequence with unresolved drying and storage precision.
+- [Horned melon research sources](sources/horned-melon-research.md): Inspected identity, cultivation and harvest evidence with color and scope limits.
+- [Horse gram: inspected regional sources](sources/horse-gram-research.md): Species, regional establishment, disease descriptions and harvest evidence.
+- [Horseradish research sources](sources/horseradish-research.md): Container guidance and Minnesota ground-production comparison.
+- [Huacatay research sources](sources/huacatay-research.md): Inspected farm instructions and historical Peruvian evidence boundaries.
+- [Hyacinth bean research sources](sources/hyacinth-bean-research.md): Inspected sources, distinct purposes and unresolved regional and preparation inputs.
+- [Indian long pepper: evidence scope and reproductive gaps](sources/long-pepper-research.md): Botanical identity and regional production evidence for Piper longum.
+- [Indoor culinary herb research](sources/indoor-culinary-herbs-research.md): Scope and limitations of shared indoor maintenance guidance.
+- [Indoor microgreens: inspected sources](sources/indoor-microgreens-research.md): Source scope and conflicting feeding/harvest-stage guidance for indoor microgreen trays.
+- [IRTA almond cultivar and pollination research](sources/irta-almond-research.md): Original breeder evidence and an unresolved overview discrepancy.
+- [Ivy-gourd research sources](sources/ivy-gourd-research.md): Regional suitability, culinary stock and incomplete propagation evidence.
+- [Jack bean and sword bean: inspected sources](sources/canavalia-research.md): Species/cultivar scope, conflicting food framing and incomplete cultivation routes.
+- [Japanese apricot cultivar and regional research](sources/apricot-japan-research.md): Original breeder evidence and Nagano advisory context for material selection.
+- [Japanese bucket-rice research sources](sources/japanese-bucket-rice-research.md): JA Group original Japanese guidance and unresolved kit/lifecycle inputs.
+- [Japanese nameko log guidance: inspected evidence](sources/nameko-japanese-research.md): Kinokkusu source scope and unresolved differences from the North American supplier route.
+- [Japanese peach hand-pollination sources](sources/peach-pollination-research.md): Fresh donor transfer from a dated JA bulletin and scoped weather advice from Yamanashi.
+- [Japanese peach research sources](sources/peach-japan-research.md): Original Japanese advisory text and illustrated Nagano manuals with inspection and translation boundaries.
+- [Japanese pear hand pollination: source scope](sources/japanese-pear-hand-pollination-research.md): Saga application guidance with separately bounded pollen preparation and Niigata practice context.
+- [Japanese pear pollen testing: inspected evidence](sources/japanese-pear-pollen-testing-research.md): Primary assay source, visual inspection, rejected cross-crop leads and unresolved preparation inputs.
+- [Japanese pear pollination: inspected primary guidance](sources/japanese-pear-pollination-research.md): NARO/Kochi compatibility tables and a directional Narumi exception with method and translation limits.
+- [Japanese plum initial research](sources/japanese-plum-research.md): Original advisory sources, shared UC wording and unresolved regional routes.
+- [Japanese plum pollination methods research](sources/japanese-plum-pollination-methods.md): Original institutional practice and a visually inspected anther-preparation sheet.
+- [Japanese plum pruning research: Yamanashi](sources/japanese-plum-pruning-japan-research.md): A dated regional cultivar sheet with visually inspected heading diagrams.
+- [Japanese plum research: Japanese breeder and regional guidance](sources/japanese-plum-japan-research.md): NARO cultivar prose and a visually inspected Yamanashi compatibility matrix.
+- [Japanese plum research: Yilan red-fleshed plum](sources/japanese-plum-yilan-research.md): Ministry-hosted regional thinning guidance with explicit material and harvest-purpose scope.
+- [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md): Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.
+- [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
+- [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
+- [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
+- [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
+- [Komatsuna: Japanese sources and regional alternatives](sources/komatsuna-japan-research.md): Inspected Japanese-language guidance, translation choices, container gaps and source-specific practices.
+- [Land cress: inspected sources and route limits](sources/land-cress-research.md): Florida archival production, current supplier instructions and UK botanical/salad guidance.
+- [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
+- [Lemon balm research sources](sources/lemon-balm-research.md): Inspection scope and limits for the initial container collection.
+- [Lemon verbena research sources](sources/lemon-verbena-research.md): Identity reconciliation, inspected care passages and regional limits.
+- [Lemongrass: inspected sources](sources/lemongrass-research.md): Regional rooted-stock routes, divergent propagation advice and harvest purposes.
+- [Lentil: inspected sources](sources/lentil-research.md): Taxonomy, field-to-garden boundaries and actual UK harvest limitations.
+- [Lima bean: inspected sources and regional limits](sources/lima-bean-research.md): Temperate and Hawaiian guidance, source inconsistencies and remaining research.
+- [Lion’s mane: inspected sources](sources/lions-mane-research.md): Supplier kit route, species scope and unresolved rehydration differences.
+- [Little millet: inspected sources](sources/little-millet-research.md): Indian agronomic guidance and attributed farmer-reported processing constraints.
+- [Lotus rhizome: initial source review](sources/lotus-rhizome-research.md): Plant identity, Australian establishment advice and a Kentucky container trial with retained limitations.
+- [Lovage: inspected sources](sources/lovage-research.md): Seedling routes, leaf-harvest disagreement and leaf-miner evidence.
+- [Lowland-rice research sources](sources/lowland-rice-research.md): Maine farm account and later trial, preserving lineage, failures and uncertainty.
+- [Lulo: historical Colombian source audit](sources/lulo-research.md): Attribution, scan structure, unit problems and limits of the first inspected production source.
+- [Magenta spreen microgreen research sources](sources/magenta-spreen-microgreens-research.md): Explicit edible-stage support and generic tray guidance, with remaining method gaps.
+- [Magenta spreen research sources](sources/magenta-spreen-research.md): Identity, direct sowing and leaf picking with nursery and winter-system gaps.
+- [Makrut lime: leaf production and care boundaries](sources/makrut-lime-research.md): Species guidance, seasonal citrus adaptation and a bounded Indonesian pruning study.
+- [Malabar spinach: inspected sources](sources/malabar-spinach-research.md): Source scopes, nomenclature and regional establishment differences.
+- [Mashua research](sources/mashua-research.md): Inspected regional sources, conflicts and outstanding system coverage.
+- [Mature soybean: inspected regional sources](sources/soybean-grain-research.md): Tamil Nadu, Japanese home-garden and Minnesota evidence with distinct applicability.
+- [Medlar nursery planting-depth sources](sources/medlar-nursery-research.md): Current supplier instructions distinguished by stock identity and intended scion rooting.
+- [Medlar research sources](sources/medlar-research.md): UK growing and bletting guidance, botanical naming and a retained harvest-timing conflict.
+- [Melon research sources](sources/melon-research.md): Regional container guidance and cultivar-dependent harvest limits.
+- [Mexican tarragon: inspected sources](sources/mexican-tarragon-research.md): Tagetes lucida identity, direct-sown route and remaining care/harvest limits.
+- [Mibuna research sources](sources/mibuna-research.md): Inspection scope and boundaries for a shared UK leaf-harvest route.
+- [Microgreen handling: source inspection](sources/microgreen-handling-research.md): Source passages for production water and consumer preparation, kept distinct.
+- [Mizuna research sources](sources/mizuna-research.md): Inspected UK and Japanese guidance with crop-stage and container boundaries.
+- [Morello and established-fan pruning research](sources/morello-fan-pruning-research.md): UK cultivar and maintenance evidence with training-form limits.
+- [Mori nameko kit: inspected instructions](sources/nameko-kit-research.md): Supplier leaflet inspection, kit boundaries and unresolved food-preparation detail.
+- [Moringa leaf research sources](sources/moringa-leaves-research.md): Taiwan extension guidance and Senegal grower account, with uninspected evidence retained.
+- [Moringa stenopetala research sources](sources/moringa-stenopetala-research.md): Species identity and an Ethiopian trial with deliberately limited adoption.
+- [Moth bean: inspected dryland sources](sources/moth-bean-research.md): Historical CAZRI cultivation, later Rajasthan demonstrations and a national synthesis.
+- [Mungbean: inspected sources](sources/mungbean-research.md): Regional evidence, historical limits and next research for grain mungbean.
+- [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.
+- [Myanmar tea research](sources/myanmar-tea-research.md): ILO regional guide inspection with separated cultivation and processing claims.
+- [Myoga research sources](sources/myoga-research.md): Japanese planter and bud-harvest references with translated scope and source differences.
+- [Mâche research sources](sources/mache-research.md): Inspected supplier routes, differences and system coverage limits.
+- [Nagano peach bag-removal research](sources/peach-colour-research.md): Inspected colour-management manual with diagram, timing and transfer limits.
+- [Nameko block cultivation: inspected Kinokkusu evidence](sources/nameko-block-research.md): Fruiting sequence and explicit boundaries around substrate production and yield.
+- [Nameko research sources](sources/nameko-research.md): Supplier identity and original outdoor-log instruction inspection with contradictions retained.
+- [Napa cabbage research sources](sources/napa-research.md): Regional route distinctions, harvest purpose and unresolved operational inputs.
+- [Naranjilla: Bayreuth greenhouse evidence](sources/naranjilla-pollination-research.md): Original pollination, photoperiod and seasonal fruit-quality manuscripts with explicit method and applicability limits.
+- [Naranjilla: Colombian pollination source audit](sources/naranjilla-colombian-pollination-research.md): Original thesis inspection and limits of cross-environment pollination comparisons.
+- [Naranjilla: INIAP establishment source audit](sources/naranjilla-establishment-research.md): Inspected propagation and planting chapter, material-specific layouts and excluded older treatment claims.
+- [Naranjilla: INIAP harvest source audit](sources/naranjilla-iniap-research.md): Original 2010 edition, inspected chapter passages and limits of Ecuadorian market-harvest guidance.
+- [Naranjilla: INIAP maintenance source audit](sources/naranjilla-maintenance-research.md): Original maintenance chapter inspection, support instructions and graft-specific exclusions.
+- [Naranjilla: INIAP nutrition source audit](sources/naranjilla-nutrition-research.md): Inspected soil, sampling and nutrient passages, preliminary tables and unresolved liming differences.
+- [Naranjilla: nursery transition sources](sources/naranjilla-nursery-transition-research.md): General handling adaptation, existing hardening task and supplier temperature boundary.
+- [Naranjilla: supplier seed and hygiene sources](sources/naranjilla-seed-research.md): Inspection scope, product/blog disagreements and limits of general seedling adaptations.
+- [Nectarine initial research](sources/nectarine-research.md): Original US and UK guidance with regional and task boundaries retained.
+- [New Jersey hazelnut resistance trial](sources/hazelnut-new-jersey-resistance-research.md): Original study inspection supporting regional limits on resistance claims.
+- [New Zealand spinach: inspected sources](sources/new-zealand-spinach-research.md): Source scopes and unresolved seed, feeding and food-preparation differences.
+- [Next crop collection: inspected sources](sources/next-crops-research.md): Source passages, applicability, and research limits for ten crop collections.
+- [Nordic European plum cultivar research](sources/european-plum-nordic-research.md): Swedish and Norwegian Jubileum guidance with experimental and regional boundaries.
+- [Nutmeg and mace: stock, sex and source conflicts](sources/nutmeg-research.md): Inspected botanical and Indian production references with unresolved cultivar yield and processing.
+- [Oat: inspected sources](sources/oat-research.md): Source scope and unresolved taxonomy, geography and processing decisions for food oats.
+- [Oca research](sources/oca-research.md): Inspected identity, maritime cultivation and conflicting seasonal guidance.
+- [Oilseed rape and canola: inspected sources](sources/oilseed-rape-research.md): Food-oil identity and Oklahoma winter field guidance with unresolved household routes.
+- [Okra: inspected sources](sources/okra-research.md): Source passages, regional differences and outstanding production contexts.
+- [Ontario stevia research](sources/ontario-stevia-research.md): Historical provincial production profile and its limits for modern local adaptation.
+- [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
+- [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
+- [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.
+- [Oyster mushroom: inspected sources](sources/oyster-mushroom-research.md): Source scope, inspected passages and unresolved kit-rehydration conflict.
+- [Paddy straw mushroom research sources](sources/paddy-straw-mushroom-research.md): Inspected Indian institutional guidance and retained method boundaries.
+- [Pak choi: inspected sources](sources/pak-choi-research.md): Source scope, distinct sowing depths, maturity clocks and hydroponic evidence boundary.
+- [Pansy: inspected sources](sources/pansy-research.md): Named supplier route, regional care adaptation and retained source differences.
+- [Papaya East African research sources](sources/papaya-east-africa-research.md): Inspected Biovision agronomy and harvest prose, with limits of the advisory compilation.
+- [Papaya Indian nursery research sources](sources/papaya-india-research.md): Inspected university and ICAR nursery guidance, with regional conflicts and excluded instructions.
+- [Papaya research sources](sources/papaya-research.md): Florida nursery establishment and Hawaii home-harvest evidence with retained source limitations.
+- [Parsley: inspected sources](sources/parsley-research.md): Source-specific establishment and care guidance for leaf parsley.
+- [Parsnip: inspected sources](sources/parsnip-research.md): Regional source scope, soil-preparation differences and unclosed storage/container questions.
+- [Pea eggplant research sources](sources/pea-eggplant-research.md): Singapore horticultural orientation and an explicit food-selection evidence gap.
+- [Pea shoot research: trays and field tips](sources/pea-shoots-research.md): Separate source-backed harvest purposes, cover choices and regrowth conditions.
+- [Peach research sources](sources/peach-research.md): Georgia and UK source inspection with unresolved regional differences and production gaps.
+- [Peach training research sources](sources/peach-training-research.md): Inspected UGA open-centre and perpendicular-V instructions with system and version boundaries.
+- [Peanut research sources](sources/peanut-research.md): Inspected Japanese and US sources, retained branch differences and unassessed postharvest evidence.
+- [Pear pruning: inspected scope](sources/pear-pruning-research.md): Direct pear applicability of shared RHS pruning guidance and limits of the simplified routine.
+- [Pear: care and pollination evidence](sources/pear-care-and-pollination-research.md): RHS care and named compatibility exceptions alongside supplier Conference partner advice.
+- [Pear: cultivar ripening evidence](sources/pear-ripening-research.md): OSU Table 2 and storage/ripening prose, with absence codes and stage limits preserved.
+- [Pear: ground-establishment evidence](sources/pear-establishment-research.md): UK rootstock layout and pear care combined with disclosed general-tree planting guidance.
+- [Pear: initial selection and harvest research](sources/pear-research.md): Regional guidance, named exceptions and unadopted care and storage claims.
+- [Pearl millet: inspected sources and regional boundaries](sources/pearl-millet-research.md): Taxonomy, Indian field guidance and separately scoped Georgia grain evidence.
+- [Pigeon pea: inspected regional sources](sources/pigeon-pea-research.md): Kenyan spacing/nutrition differences, Tamil Nadu cultivar branches and incomplete postharvest evidence.
+- [Pointed-gourd research sources](sources/pointed-gourd-research.md): Original regional reports and limits on propagation and protected-culture transfer.
+- [Pole snap bean: inspected sources](sources/pole-bean-research.md): Species and purpose boundaries, regional establishment alternatives and care limitations.
+- [Polish sour-cherry selection and pruning research](sources/sour-cherry-poland-research.md): Inspected INHORT producer-manual passages with stage-specific boundaries.
+- [Pomegranate Indian research sources](sources/pomegranate-india-research.md): ICAR nursery/season guidance and TNAU postharvest pruning with retained protocol gaps.
+- [Pomegranate research sources](sources/pomegranate-research.md): Inspected US regional growing, nursery planting and physical harvest guidance.
+- [Pomegranate Turkish research source](sources/pomegranate-turkey-research.md): Alata’s 2022 original brochure, with growing and harvest passages inspected.
+- [Popcorn: inspected sources](sources/popcorn-research.md): Upper Midwest guidance with separate planting and drying contexts.
+- [Productive-rootstock cherry pruning: research](sources/sweet-cherry-productive-rootstock-pruning-research.md): Inspection of PNW 592, with age, cut-type and seasonal limits.
+- [Proso millet: inspected sources](sources/proso-millet-research.md): Indian and Great Plains field guidance with historical food-use context.
+- [Purslane: sources, regional alternatives and hydroponic limits](sources/purslane-research.md): Supplier, California, Pacific-atoll and Cyprus evidence with preserved conflicts.
+- [Pápalo research sources](sources/papalo-research.md): Species/product identity, inspected instructions and unresolved regional production.
+- [Quince container research sources](sources/quince-container-research.md): Book geometry and current RHS care, with source differences preserved.
+- [Quince research sources](sources/quince-research.md): Inspected UK and Toronto guidance, explicit transfers and remaining regional coverage.
+- [Quinoa: inspected sources](sources/quinoa-research.md): Regional garden and Utah trial guidance with unresolved Andean and processing coverage.
+- [Radicchio research sources](sources/radicchio-research.md): Inspected crop and cultivar passages, alternatives and remaining evidence needs.
+- [Rakkyo research sources](sources/rakkyo-research.md): Japanese-language botanical and cultivation sources with translation and method limits.
+- [Raspberry ground-planting research sources](sources/raspberry-ground-research.md): UMN row-establishment and measured water/nutrient decisions, with stock-type distinctions.
+- [Raspberry high-tunnel research source](sources/raspberry-tunnel-research.md): Inspected regional advisory and boundaries on protected-crop transfer.
+- [Raspberry research sources](sources/raspberry-research.md): Inspected RHS, Minnesota and Maryland guidance with bearing-type and regional limits.
+- [Raspberry Shortcake research sources](sources/raspberry-shortcake-research.md): Supplier identity and care passages for a named compact raspberry.
+- [Redcurrant: sources and route differences](sources/redcurrant-research.md): Inspected regional guidance, bush-training alternatives and unresolved pot setup.
+- [Refractometer research sources](sources/refractometer-research.md): Inspected instrument manuals and boundaries of application to crop measurements.
+- [Regional medlar research sources](sources/medlar-regional-research.md): WSU and MSU inspection scope, older recommendations and source lineage.
+- [Rhubarb research sources](sources/rhubarb-research.md): Inspected UK and Minnesota guidance, retained differences and further research decisions.
+- [Rice bean: inspected Nepal source](sources/rice-bean-research.md): Original source scope and unresolved establishment evidence.
+- [Ridge-gourd research sources](sources/ridge-gourd-research.md): Species, photoperiod and food-stage evidence with regional limits.
+- [Rocoto research sources](sources/rocoto-research.md): Peruvian field guidance, context boundaries and retained research gaps.
+- [Romanesco research sources](sources/romanesco-research.md): Named route, reused cauliflower tasks and unresolved covering and repeat-head claims.
+- [Root parsley: inspected sources](sources/root-parsley-research.md): Supplier, RHS and Polish field-production evidence with scope boundaries.
+- [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Eight documentary sources spanning regional cultivation and crop-purpose decisions.
+- [Rosemary research sources](sources/rosemary-research.md): Original RHS identity and UK cultivation guidance with remaining regional gaps.
+- [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
+- [Rutabaga research sources](sources/rutabaga-research.md): Inspected US, UK, Ontario and Swedish rutabaga guidance with regional differences retained.
+- [Rutgers Raritan and Monmouth research](sources/rutgers-hazelnut-pair-research.md): Named selection and pairing evidence with a retained harvest-date discrepancy.
+- [Rye: inspected sources](sources/rye-research.md): Irish hybrid winter-rye evidence and botanical/food-use context.
+- [Safflower: inspected sources](sources/safflower-research.md): Regional field guidance, scope distinctions and unresolved food processing.
+- [Saffron research sources](sources/saffron-research.md): Inspected regional cultivation and post-harvest evidence, with retained differences.
+- [Salsify research sources](sources/salsify-research.md): UK ground/container guidance, supplier comparison and scope limits.
+- [Sand ginger: regional evidence and unresolved differences](sources/sand-ginger-research.md): Inspected Singapore and Kerala instructions without cross-species inheritance.
+- [Sansho: species, products and conflicting source scope](sources/sansho-research.md): Inspected Japanese cultivation and food references, with an ornamental-source conflict.
+- [Savory: inspected sources](sources/savory-research.md): Annual/perennial scope, establishment routes and harvest/pruning differences.
+- [Savoy cabbage research sources](sources/savoy-research.md): Source scope, reused task ownership and unresolved fertilizer/calendar decisions.
+- [Scorzonera research sources](sources/scorzonera-research.md): Name mapping, a regional ground branch and retained source contradictions.
+- [Sea kale research sources](sources/sea-kale-research.md): Vermont field methods, UK identity guidance and conflicting planting/forcing branches.
+- [Second crop batch: inspected sources](sources/next-crops2-research.md): Source contexts and inspected passages for the second ten-crop batch.
+- [Seed perilla: Korean route and regional distinctions](sources/perilla-seed-research.md): Original source inspections, thinning conflict and incomplete food handling.
+- [Seed-purpose bottle gourd: Aklamkpa evidence](sources/seed-bottle-gourd-research.md): Named material, Benin trial methods and limits on generic harvest transfer.
+- [Sesame: inspected sources](sources/sesame-research.md): Regional source passages, harvest-type boundaries and incomplete routes.
+- [Shallot research sources](sources/shallot-research.md): UK set route, Utah comparison and excluded uncertain material.
+- [Shelling pea research sources](sources/shelling-pea-research.md): Original regional sources and limits of the initial fresh-seed collection.
+- [Shiitake research sources](sources/shiitake-research.md): Inspected log-cultivation guidance, wax disagreement and food-use boundary.
+- [Shiso: inspected Japanese guidance](sources/shiso-research.md): Japanese-language sources, translated claim scope and unresolved seed-temperature disagreement.
+- [Shum leaf-crop research sources](sources/shum-research.md): Inspected source scope and distinction between leafy harvest and seed production.
+- [Sichuan pepper: species and regional harvest branches](sources/sichuan-pepper-research.md): Inspected Chinese germplasm identities and forestry production guidance.
+- [Skirret research sources](sources/skirret-research.md): Original horticultural guidance, grower propagation account and retained gaps.
+- [Small cardamom: source scope and harvest terminology](sources/cardamom-research.md): Regional field evidence, named selection and protected-fruiting limits.
+- [Smooth-loofah food research sources](sources/smooth-loofah-research.md): Shared luffa growing evidence and a distinct immature-fruit harvest branch.
+- [Snake-gourd research sources](sources/snake-gourd-research.md): Original identity and regional cultivation sources, with unresolved routes retained.
+- [Snow pea research sources](sources/snow-pea-research.md): Inspected original regional guidance, disagreements and remaining route inputs.
+- [Sorrel: inspected sources](sources/sorrel-research.md): Identity, regional route choices and incomplete perennial/container inputs.
+- [Sour-cherry initial research](sources/sour-cherry-research.md): Minnesota and Iowa prose supporting an initial tree-form growing route.
+- [South African nectarine material research](sources/nectarine-south-africa-research.md): Original ARC-NE-2 descriptors and uninspected regional production leads.
+- [Spanish almond rootstock trial research](sources/almond-rootstock-research.md): Original experimental methods and cultivar-specific results.
+- [Spelt: inspected sources](sources/spelt-research.md): Identity, food purpose and scoped NSW production evidence.
+- [Sprouting broccoli research sources](sources/sprouting-broccoli-research.md): UK branch distinctions and retained sowing/layout differences.
+- [Stella and cherry bird-protection research](sources/stella-and-cherry-bird-protection-research.md): Original RHS cultivar and protection passages, with implementation limits.
+- [Stevia hydroponic research](sources/stevia-hydroponic-research.md): Full-paper method inspection with unresolved experimental reporting differences.
+- [Stevia research](sources/stevia-research.md): Supplier and extension source inspection with retained harvest, cold and product distinctions.
+- [Sumac primary studies and Iranian food context](sources/sumac-primary-studies.md): Inspected phenology, selection research and an Iranian cultural nomination, with unresolved data conflicts.
+- [Sunflower shoot research](sources/sunflower-shoots-research.md): Product-specific harvest and hull handling with bounded hydroponic evidence.
+- [Swedish protected raspberry research source](sources/raspberry-sweden-research.md): Historical SLU advisory on tunnels, greenhouse pots and climate observation.
+- [Sweet cherry initial research](sources/sweet-cherry-research.md): RHS and UC originals with climate, planting and pruning distinctions.
+- [Sweet cherry selection in Iowa: research](sources/sweet-cherry-iowa-research.md): Regional extension evidence and cultivar-promoter claims, with boundary differences.
+- [Sweet corn: inspected sources](sources/sweet-corn-research.md): Source passages, regional disagreements and remaining systems coverage.
+- [Sweet marjoram research sources](sources/marjoram-research.md): Inspection scope and boundaries for the initial sweet marjoram collection.
+- [Sweet pepper research sources](sources/sweet-pepper-research.md): Cool-temperate transplant routes, maturity choices and scoped temperature settings.
+- [Sweet-cherry rootstock research](sources/sweet-cherry-rootstock-research.md): Two related extension publications with an unresolved soil-adaptation disagreement.
+- [Sweet-potato leaf research sources](sources/sweet-potato-leaves-research.md): Singapore guidance and an archived Ethiopia-project presentation, with explicit lineage and scope.
+- [Sweet-sorghum research sources](sources/sweet-sorghum-research.md): Inspected Kentucky originals and named supplier guidance, with processing gaps retained.
+- [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
+- [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.
+- [Tarragon: inspected sources](sources/tarragon-research.md): French/Russian scope and regional planting, watering and winter boundaries.
+- [Tatsoi: inspected sources and route limits](sources/tatsoi-research.md): Supplier baby-leaf directions, northeastern US and Ontario guidance, and UK identification/pest context.
+- [Tea research: Hawai‘i field and UK home routes](sources/tea-research.md): Initial crop, cultivar, care and picking guidance with regional limits.
+- [Teff: inspected sources](sources/teff-research.md): Ethiopian postharvest authorship, named grain supplier and forage-to-grain establishment limits.
+- [Tepary bean: inspected sources and unresolved settings](sources/tepary-bean-research.md): Sonoran guidance, seed lineage, source conflicts and food-preparation leads.
+- [Thai basil: Siam Queen and shared basil evidence](sources/thai-basil-research.md): Original source inspections and deliberate reuse of maintained basil procedures.
+- [Tiger nut: inspected sources](sources/tiger-nut-research.md): Original passages, regional distinctions and unresolved production inputs.
+- [Tomatillo research sources](sources/tomatillo-research.md): Regional transplant methods, pollination and cultivar-specific harvest.
+- [Tomato research expansion sources](sources/tomato-research.md): Species navigation, seedling stages and habit-specific support beyond the cherry route.
+- [True cinnamon: regional evidence and bark-harvest boundaries](sources/cinnamon-research.md): Identity, field establishment and peeling with explicit regional differences.
+- [Turkish apricot site and material research](sources/apricot-turkey-research.md): Malatya orchard context, Ankara planting season and Hacıhaliloğlu source-role distinctions.
+- [Turkish hazelnut system and harvest research](sources/hazelnut-turkey-research.md): Original Turkish extension passages with translation and transfer limits.
+- [Turkish quince research source](sources/quince-turkey-research.md): Yalova farmer-brochure inspection, translation choices and unreviewed production details.
+- [Turkish sumac research](sources/sumac-turkey-research.md): Inspection record for the 2022 ministry production and investment guide.
+- [Turmeric: inspected sources](sources/turmeric-research.md): Inspected extension and breeder evidence, with source errors and unresolved composition differences.
+- [Turnip research sources](sources/turnip-research.md): Inspected regional growing guidance and the limits of the initial root route.
+- [Udo research sources](sources/udo-research.md): Japanese home and commercial routes, UK identity/site guidance, and translation limits.
+- [Ulluco research](sources/ulluco-research.md): Inspected guidance and unresolved regional evidence for ulluco.
+- [Upland rice research sources](sources/upland-rice-research.md): Inspected original guidance and observations, with regional and lifecycle gaps.
+- [Urdbean research sources](sources/urdbean-research.md): Inspected Indian advisory and cultivar sources with branch and postharvest limits.
+- [USask dwarf sour-cherry research](sources/usask-dwarf-sour-cherry-research.md): Hybrid scope, original breeder descriptions and Juliet visual maturity evidence.
+- [USask own-root cherry establishment research](sources/usask-sour-cherry-establishment-research.md): Planting and early-care passages with material-specific depth and remaining inputs.
+- [USask sour-cherry shrub pruning: research](sources/usask-sour-cherry-pruning-research.md): Original pruning prose and visual layout inspected, with measurement limits.
+- [Vanilla: source scope and reproductive stages](sources/vanilla-research.md): Florida growing evidence and Indian harvest guidance, with retained conflicts.
+- [Vietnamese coriander: inspected sources](sources/vietnamese-coriander-research.md): Identity, Singapore food use, regional propagation and partial care routes.
+- [Walking onion research sources](sources/walking-onion-research.md): Extension identity and propagation guidance with a grower harvest comparison.
+- [Wasabi: species, home growing and water-system evidence](sources/wasabi-research.md): Inspected primary publisher guidance with scope and numerical exclusions.
+- [Water-spinach research sources](sources/water-spinach-research.md): Nepal production, Pacific identity and current U.S. eligibility references, with failed-source leads kept separate.
+- [Watercress: inspected sources and safety boundaries](sources/watercress-research.md): Home pot guidance, water-management differences and limits of educational hydroponic leads.
+- [Waterleaf: inspected sources](sources/waterleaf-research.md): Singapore garden sources, African PROTA production account and retained identity and route differences.
+- [Watermelon research sources](sources/watermelon-research.md): Original regional guidance and limits of the initial sweet-fruit collection.
+- [Wax-gourd research sources](sources/wax-gourd-research.md): Identity, named seed guidance and regional evidence boundaries.
+- [White fonio: inspected sources](sources/fonio-research.md): Cultivated identity and scoped West African agronomy with postharvest gaps.
+- [White Guinea yam research](sources/white-yam-research.md): IITA identity, production-purpose boundaries and trial care/harvest sources.
+- [Whitecurrant: inspected evidence and shared task scope](sources/whitecurrant-research.md): RHS crop and cultivar evidence, general-shrub adaptation, and bounded reuse of shared procedures.
+- [Wild rocket research sources](sources/wild-rocket-research.md): Lifecycle labels, garden versus dense-cutting layouts and retained system gaps.
+- [Wine cap: inspected sources](sources/wine-cap-research.md): Source passages, product scope and unresolved differences for outdoor wine cap beds.
+- [Winged bean Japanese research sources](sources/winged-bean-japan-research.md): Original Japanese cultivar and regional evidence, including protected-crop failures.
+- [Winged bean research sources](sources/winged-bean-research.md): Inspected originals, contradictory timelines and separated food purposes.
+- [Winter-squash research sources](sources/winter-squash-research.md): Regional establishment and postharvest evidence with explicit type exceptions.
+- [Yacon: initial source review](sources/yacon-research.md): Inspected Peruvian manual and maritime grower guidance with unadopted claims and unresolved units.
+- [Yardlong bean: inspected sources and conflicts](sources/yardlong-bean-research.md): Regional alternatives, cultivar color and multilingual discrepancies remain visible.
+- [Young fig training research sources](sources/fig-young-training-research.md): Original Saitama first- and second-year guidance, with checked training diagrams.
+- [Young Japanese pear management: inspected Saga evidence](sources/japanese-pear-young-tree-research.md): Primary regional guidance, schematic inspection and intentionally separate management decisions.
+- [Young pear training: source scope](sources/pear-young-training-research.md): Direct pear applicability, stage interpretation and unavailable source figures.

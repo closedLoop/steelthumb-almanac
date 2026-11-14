@@ -1,0 +1,48 @@
+---
+type: Source
+title: Ethiopian kale research sources
+description: African leaf-crop and Swedish supplier evidence with oilseed and nutrition boundaries.
+status: draft
+sources:
+- id: aiv-mustard
+  title: Ojiewo and colleagues — Ethiopian mustard chapter, Good Agricultural Practices for African Indigenous
+    Vegetables, ISHS 2012
+  resource: https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa
+- id: infonet-ethiopian
+  title: Infonet Biovision — Ethiopian Kale (Kanzira/Kansera)
+  resource: https://infonet-biovision.org/crops-fruits-vegetables/ethiopian-kale-kanzirakansera-new
+- id: runaberg-gomenzer
+  title: Runåbergs Fröer — Gomenzer, product 1370
+  resource: https://en.runabergsfroer.se/?p=1026
+- id: aiv-pest-management
+  title: Mathew M. Abang, Agnes W. Kihurani and R. Srinivasan — Managing Diseases and Pests of Indigenous
+    Vegetables for GAP Compliance in Sub-Saharan Africa, ISHS 2012
+  resource: https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+---
+
+# Ethiopian kale research sources
+
+Inspected 2026-09-28. Original summaries are MIT; source prose/images retain their own rights. No field report, yield result or medical claim created.
+
+- ISHS Good Agricultural Practices for African Indigenous Vegetables: author-uploaded full-text chapter read through ResearchGate, especially printed pp. 107–110 nursery, fertilizer, drainage and harvest prose. The volume states November 2012; the ResearchGate listing says January 2013. Source locators use printed pages. Search snippets included spiderplant text from another chapter; no such guidance was assigned to Ethiopian mustard. Tables/figures were not adopted.
+- Infonet Biovision: actual scientific/local names and planting prose. Used crop identity and explicit field-spacing axes. This compiled account overlaps earlier African references and is not independent corroboration of each practice. Nutrition/medical sections and apparent table inconsistencies were not adopted; composition needs direct food-table inspection.
+- Runåbergs: actual Gomenzer product 1370 information, facts and spacing instructions. Supplier directions are not comparative performance evidence. Dense young greens and unheated-house suggestions remain distinct from large African transplants.
+
+The African chapter’s field-sowing depth differs from the Swedish product instruction and from its own general thin-cover wording; nursery depth is left to inspected local seed instructions. No universal sowing depth, fertilizer rate, maturity date or optimum density is synthesized. Oilseed calendars, defoliation effects on seed yield and industrial cultivars need their own evidence and purpose boundaries.
+
+[Crop hub](../crops/ethiopian-kale.md) links tasks and [Swedish guidance](../guides/gomenzer-sweden.md). African local nursery completion, exact cultivars, pots/bags, greenhouse controls and hydro/aqua/aeroponic methods remain open.
+
+
+[^aiv-mustard]: [Ojiewo and colleagues — Ethiopian mustard chapter, Good Agricultural Practices for African Indigenous Vegetables, ISHS 2012](https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa).
+[^infonet-ethiopian]: [Infonet Biovision — Ethiopian Kale (Kanzira/Kansera)](https://infonet-biovision.org/crops-fruits-vegetables/ethiopian-kale-kanzirakansera-new).
+[^runaberg-gomenzer]: [Runåbergs Fröer — Gomenzer, product 1370](https://en.runabergsfroer.se/?p=1026).
+
+
+## Crop-specific damage investigation
+
+Read Abang, Kihurani and Srinivasan’s separate pest-management chapter, author heading on printed p. 191 and Ethiopian mustard prose on pp. 207–211. The [investigation procedure](../procedures/investigate-ethiopian-kale-leaf-damage.md) adopts symptom descriptions and nonchemical prevention only. No figure-based identification, treatment efficacy percentage, pesticide guidance or universal regional pest ranking adopted. This shares the same volume as the agronomy chapter and is not counted as an independent trial.
+
+[^aiv-pest-management]: [Mathew M. Abang, Agnes W. Kihurani and R. Srinivasan — Managing Diseases and Pests of Indigenous Vegetables for GAP Compliance in Sub-Saharan Africa, ISHS 2012](https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa).

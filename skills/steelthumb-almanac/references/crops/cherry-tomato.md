@@ -36,6 +36,8 @@ Cherry tomatoes include both dwarf and tall-growing cultivars; small fruit does 
 
 Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
 
+For species-level seedling and habit guidance, see [tomato](tomato.md).
+
 ## Quick reference
 
 Seed-packet-style summary; linked claims retain the source and growing conditions.

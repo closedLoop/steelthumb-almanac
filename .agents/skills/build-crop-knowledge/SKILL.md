@@ -25,6 +25,8 @@ Use [information coverage and research strategies](references/research.md) to ch
 
 Track each relevant topic as supported, conflicting, unresolved, or out of scope. For each unresolved decision, state what is missing and the next source or observation that could resolve it. Research blocking decisions first; keep general evidence limitations in shared source notes.
 
+For batches, use the [route coverage guidance](references/research.md#batch-route-coverage) to expose missing task inputs before expanding the pilot. A request for a future backlog produces research questions and evidence targets; it does not itself authorize researching and authoring every candidate.
+
 **Complete when:** the requested coverage has a concrete research path and missing information has not been silently treated as universal, false, or zero.
 
 ## 3. Inspect evidence before drafting claims

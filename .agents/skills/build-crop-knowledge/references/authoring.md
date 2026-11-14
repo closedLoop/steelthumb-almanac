@@ -12,6 +12,8 @@ Use the checkout's [ontology](../../../../docs/ontology.md), [evidence contract]
 
 Several claims can cite one source; a claim can cite several sources. A bibliography at the bottom does not substitute for statement-level attribution. Split a sentence if its clauses need different support. Evidence for one step does not automatically support every step in a procedure.
 
+Apply the same citation rule to prerequisites, follow-up, and troubleshooting prose. An editorial label covers an observation sequence or an explicit adaptation; new causal assertions, treatments, and numerical settings still need support. When using a batch generator, review its rendered claims, source titles, card links, and crop-specific branches after regeneration; template consistency does not establish source fidelity.
+
 ## Structural example
 
 This is a **synthetic example**, not growing advice or an actual source. Its fictional claim, URL, dates, and scope must not enter the live bundle. It demonstrates how an observed outcome differs from a general recommendation.
@@ -109,6 +111,8 @@ Keep a concise review result outside the OKF bundle when a batch warrants a dura
 Write each consequential gap as **missing fact → affected decision → next evidence or observation**. For example: “Minimum bag volume is unestablished for this cultivar; choose a supported container route or obtain a cultivar-specific container recommendation before selecting the bag.” Do not disguise an invented setting as a resolved gap.
 
 Keep crop-specific limitations beside the affected decision. Consolidate general draft status, lack of field trials, attribution, and excluded nutrition/yield/preservation work in shared source notes, linked once from each document. Retain food-use and treatment cautions where they directly affect the action. Research a blocking gap before treating a collection as complete; report any remaining block plainly.
+
+Locate each adaptation at the decision it changes: identify the source system and what is being transferred, such as pot dimensions to fabric or ground spacing to a pot layout. Shared source notes can explain the general evidence limit once; a repeated disclaimer in every follow-up section adds no task guidance.
 
 ## Sources, reports, and revision history
 

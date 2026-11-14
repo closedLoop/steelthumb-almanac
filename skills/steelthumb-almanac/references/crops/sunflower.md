@@ -68,3 +68,5 @@ Full instructions: [plant](../procedures/plant-sunflower.md), [care and investig
 
 For **Junior**, see [container dimensions and planting density](../procedures/plant-sunflower.md#packet-container). This adds a named pot route adaptable to a grow bag; dimensions and density for other selections still need their own packet or trial.
 
+
+For the separate early shoot-harvest purpose, see [sunflower shoots](sunflower-shoots.md).

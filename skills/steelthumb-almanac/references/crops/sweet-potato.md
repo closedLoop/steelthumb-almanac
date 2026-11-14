@@ -1,7 +1,8 @@
 ---
 type: Crop
 title: Sweet potatoes
-description: Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
+description: Ipomoea batatas for storage roots, with a separate leaf-production guide and harvest task;
+  cultivar unspecified.
 status: draft
 sources:
 - id: umd-sweet
@@ -64,3 +65,8 @@ Full instructions: [plant](../procedures/plant-sweet-potato.md), [care and inves
 [Evidence scope, source context, and attribution](../sources/garden-crop-research.md).
 
 [^umd-sweet]: [Growing Sweet Potatoes in a Home Garden — Maryland Extension](https://extension.umd.edu/resource/growing-sweet-potatoes-home-garden).
+
+
+## Leaf and shoot production
+
+For the same species grown as a leafy vegetable, use [leaf-production decisions and care](../guides/sweet-potato-leaf-production.md) and [leaf harvest](../procedures/harvest-sweet-potato-leaves.md). The root card above remains scoped to roots. Leaf harvesting and feeding decisions need their own purpose-specific evidence; the new route preserves the possible root-growth tradeoff and unresolved intensive-production settings. [Leaf evidence scope](../sources/sweet-potato-leaves-research.md).

@@ -1,0 +1,65 @@
+---
+type: Crop
+title: Heading cabbage
+description: Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability
+  unresolved.
+status: draft
+sources:
+- id: ncsu-cabbage
+  title: Brassica oleracea Cabbage Group — NC State Extension Gardener Plant Toolbox
+  resource: https://plants.ces.ncsu.edu/plants/brassica-oleracea-cabbage-group/
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+  identity:
+    scientific_name: Brassica oleracea
+  claims:
+  - id: identity
+    kind: descriptive
+    statement: Heading cabbage belongs to Brassica oleracea Cabbage Group and forms a dense head of leaves.
+    applicability:
+      conditions: Heading cabbage.
+    evidence:
+    - source_id: ncsu-cabbage
+      relation: supports
+      locator: Description
+---
+
+# Heading cabbage
+
+<a id="identity"></a>
+Heading cabbage belongs to Brassica oleracea Cabbage Group and forms a dense head of leaves.[^ncsu-cabbage]
+
+Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+
+## Quick reference
+
+Each value links to its owning claim. Select one regional/material route before using its settings.
+
+| Decision | Guidance |
+| --- | --- |
+| Material / light | [Season-suited seed or plants; sun; fertile drained soil](../procedures/plant-cabbage.md#site) |
+| Seed / readiness | [1 cm in modules](../procedures/plant-cabbage.md#seed); [10–15 cm tall, 5–6 true leaves](../procedures/plant-cabbage.md#transplant) |
+| Ground spacing | [Utah: 12–18 inches × 2–3 feet](../procedures/plant-cabbage.md#spacing) |
+| Pot | [Compact summer: 1 in 30 cm or ≤3 in deep 50 cm pot](../procedures/plant-cabbage.md#pot) |
+| Bag | [RHS exclusion; fabric applicability unresolved](../procedures/plant-cabbage.md#bag-limit) |
+| Care / failure | [Regular pot watering](../procedures/care-for-cabbage.md#water); [check moisture swings if heads split](../procedures/care-for-cabbage.md#splitting) |
+| Harvest | [Firm head; cut below with wrapper leaves](../procedures/harvest-cabbage.md#cut) |
+| Timing | Use the cultivar packet’s planting season and maturity basis; no general interval is asserted. |
+
+## Growing tasks
+
+[Plant](../procedures/plant-cabbage.md) · [Care and investigate](../procedures/care-for-cabbage.md) · [Harvest](../procedures/harvest-cabbage.md) · [Grow-bag setup](../systems/outdoor-grow-bags.md).
+
+## Remaining decisions
+
+RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.
+
+The pot passage also lacks numeric depth. Obtain depth and nutrient-charge/product guidance for the selected compact cultivar; pot setup remains partial. UK seed/transplant steps paired with Utah field spacing are an editorial route, not a combined trial. The UK source offers other cultivar-dependent spacings, which are not averaged into the Utah values.
+
+[Source context and shared evidence limits](../sources/next-crops2-research.md).
+
+[^ncsu-cabbage]: [Brassica oleracea Cabbage Group — NC State Extension Gardener Plant Toolbox](https://plants.ces.ncsu.edu/plants/brassica-oleracea-cabbage-group/).
+
+
+For crinkled winter types and named seasonal guidance, see [savoy cabbage](savoy-cabbage.md).

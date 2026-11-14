@@ -1,0 +1,59 @@
+# Roselle: regional leaf and calyx route review
+
+Codex author review, 2026-09-27, uncommitted working tree. Seven new concepts: [crop](../../../skills/steelthumb-almanac/references/crops/roselle.md), Thai Red cultivar, planting/care/harvest procedures, regional evidence guide and source catalog. Thirty claims, eight inspected sources. No independent review, field execution or global coverage assertion.
+
+## Identity, registry and source review
+
+The existing `roselle-leaves-and-calyces` and `hibiscus-sabdariffa-calyces` candidates refer to the same food species in inspected NParks, UF and Rutgers guidance. Both now link one crop hub; discovery purposes remain visible. The inventory grows by one distinct linked profile, not two. Rutgers's Indian Green kenaf (Hibiscus cannabinus) remains outside the roselle identity and does not inherit this route.
+
+Read eight publisher sources listed in the [catalog](../../../skills/steelthumb-almanac/references/sources/roselle-research.md): UF Gardening Solutions; FAO actual PDF; Ibrahim et al.'s Sudan study methods; Southern Exposure actual one-page PDF; Hawai‘i supplier page; NParks; Rutgers FS1298; and SARE ONE11-151 methods/results. Southern Exposure PDF also visually inspected. Reviewed every retained claim against its cited passage, including all ten principal quantities and their clocks, units, purpose and system. No result-table coefficient or yield figure from the Sudan study was adopted. UDC factsheet access failed and the old UF MV126 endpoint returned 410; neither supplied claims through search snippets.
+
+The prior turn made progress by adding dill. This turn adds new regional and purpose coverage while keeping the complete global objective active.
+
+## Findings that changed the draft
+
+- **Flowering:** preserve Rutgers's late material, SARE's earlier southern New Jersey calyx observations, Southern Exposure's Virginia Thai Red report and the Hawai‘i supplier's tentative day-length assertion separately. No universal photoperiod threshold or maturity deadline is assigned.
+- **Sudan:** the inspected historical trial was irrigated on heavy clay in 1998/99 and 1999/00, not a generic rainfed karkade protocol. Its interval is descriptive, with water volume unresolved. No current Sudan production calendar or seed availability is inferred.
+- **Failed production:** SARE's wet-year root-rot losses remain visible; later demonstration/replicated arrangements differ. No unconditional mulch advantage or causal conclusion is derived from the summary. The 2014 harvest-weight comparison included woody stems and unsuccessful reseeding; it is not clean edible-leaf yield evidence.
+- **Food parts:** sepals are separated from the capsule. Leaves, shoots, whole fruit, separated calyces and dry product must not share a yield basis. Routine food harvest does not establish seed maturity or preservation safety.
+- **Corrections:** removed an overbroad reference to failed regrowth where SARE reported failed reseeding; promoted the numeric Singapore soil-depth lead into a scoped claim record. Rutgers's conflicting storage conversion and historical pesticide registration language are excluded. FAO's outdated legal/trade assertions are excluded.
+
+## Reader task walk
+
+**Choose material:** identify cultivated H. sabdariffa and leaf/calyx purpose. Preserve supplier/lot even where both use Thai Red. Choose a local season in which the actual material can reach the intended stage.
+
+**Establish:** FAO direct-seed branch retains its own depth and layout; Hawai‘i nursery depth, Singapore seedling care and Virginia transplant layout may be combined only as an explicitly disclosed adaptation. Regional fertilizer decisions use soil assessment. No fixed irrigation dose, seedling temperature or guaranteed emergence interval is invented. A nursery under cover does not complete a greenhouse production route.
+
+**Maintain:** inspect moisture and drainage, weed, retain nutrient purpose, and account for local cold before calyx harvest. Excessive nitrogen warning is source-scoped; missing flowers is not automatically a deficiency.
+
+**Harvest:** choose leaf picking with stems retained or tender/plump calyces, physically detach, remove capsule, use clean handling. The leaf clock preserves direct-sown versus transplanted starting events. No final drying, storage or recipe route is claimed.
+
+**Investigate:** distinguish healthy vegetative plants without buds, failed calyx development after flowering, and general decline. Check identity/season, water and inputs before responding; observe later bud/calyx or new-leaf development and obtain diagnosis for persistent decline. This is a bounded diagnostic route, not a comprehensive pest manual.
+
+Soil: usable scoped draft with disclosed cross-source adaptation and local season/material inputs. Pot/fabric: **partial**, because the Singapore depth lead does not resolve pot width, stability, mature density or nutrient supply. Sudan local recommendations, greenhouse controls, microgreens, hydroponics, aquaponics and aeroponics remain unfinished. None of the regional queues is closed.
+
+## Entity rubric
+
+Ratings use [the project rubric](../../../.agents/skills/build-crop-knowledge/references/RUBRIC.md), I/S/F/C/Q/T/D/G/O/N with weights 10/10/15/5/10/15/10/5/10/10. Source and guide usefulness is scored for their defined roles. No release blocker found for the explicitly scoped drafts; partial systems remain partial regardless of scores.
+
+| Entity | Ratings | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deductions → next evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | Cultivar/local flowering and pot setup missing → identified regional material and complete container guidance. |
+| Thai Red cultivar | 3/4/4/3/3/3/3/4/4/4 | 36.25 | 31.25 | 20 | 87.5 | Supplier lot equivalence and day-length mechanism unresolved → identity trace and controlled flowering evidence. |
+| Plant procedure | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | Nursery/field synthesis is untested; pot layout incomplete → complete same-material local protocol and container dimensions. |
+| Care procedure | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | No cultivar-specific nutrient/irrigation amounts or full decline differential → local soil/water guidance and diagnosis evidence. |
+| Harvest procedure | 4/4/4/4/3/3/3/4/4/4 | 40 | 31.25 | 20 | 91.25 | Leaf removal height/fraction and market quality unresolved → comparable repeated-cut/calyx trials and postharvest task. |
+| Regional guide | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Historical Sudan methods do not select a current local route; named northern climate transfer uncertain → local extension/cultivar work. |
+| Source catalog | 4/4/4/4/4/4/3/4/4/4 | 40 | 37.5 | 20 | 97.5 | Differences and access failures recorded, but UDC primary copy and source error resolution remain open. |
+
+Full fidelity ratings apply to the retained assertions and inspected passages, not all statements in the external works. Navigation/structure ratings refer to actual checks below. No greenhouse, geographic or cultural completeness is implied by a high catalog score.
+
+## Validation
+
+- Repository and standalone-copy bundle checker: **PASS — 199 documents, 646 claims, 1713 local references**.
+- New collection: **30** claim/body matches and **10** principal quantities checked; all seven pages remain draft.
+- Contributor links: **PASS — 18** relative file links across this review and the global README.
+- Registry: **PASS — 440 candidates, 42 linked profiles, 22 system queues**. Explicitly checked that both roselle purpose rows share one profile and retain unassessed global coverage.
+- `git diff --check`: **PASS**.
+
+Checks do not establish full OKF/PROV conformance, independent source review or field efficacy. The full global objective remains incomplete and active.

@@ -1,0 +1,90 @@
+version: 1
+status: active
+meaning: Research queues, not suitability assertions or an OKF taxonomy.
+systems:
+  - outdoor-ground-bed
+  - raised-bed
+  - outdoor-container
+  - indoor-window
+  - indoor-controlled-light
+  - greenhouse-unheated
+  - greenhouse-heated-cooled
+  - hydroponic-nutrient-film
+  - hydroponic-deep-water
+  - hydroponic-substrate-drip
+  - hydroponic-noncirculating
+  - aquaponic-media-bed
+  - aquaponic-raft
+  - aquaponic-nutrient-film
+  - aeroponic-root-chamber
+  - microgreen-substrate-tray
+  - microgreen-mat
+  - mushroom-indoor-substrate
+  - mushroom-outdoor-log
+  - mushroom-outdoor-bed
+  - perennial-orchard-agroforestry
+  - aquatic-food-culture
+climate_research_queues:
+  - humid-tropical-lowland
+  - tropical-monsoon
+  - seasonally-dry-tropical
+  - tropical-highland
+  - hot-arid-irrigated
+  - hot-semiarid
+  - warm-mediterranean
+  - cool-mediterranean
+  - humid-subtropical
+  - subtropical-highland
+  - temperate-oceanic
+  - humid-continental
+  - cold-continental
+  - subarctic-short-season
+  - alpine-high-altitude
+  - coastal-saline-windy
+  - controlled-indoor-environment
+regional_cultural_queues:
+  - {id: california-pacific, anchors: [Oakland], status: unassessed}
+  - {id: japan, anchors: [Osaka], status: unassessed}
+  - {id: east-africa, anchors: [Nairobi], status: unassessed}
+  - {id: canada, anchors: [Ontario], status: unassessed}
+  - {id: nordic, anchors: [Sweden], status: unassessed}
+  - {id: northeast-africa, anchors: [Sudan], status: unassessed}
+  - {id: central-europe, anchors: [Poland], status: unassessed}
+  - {id: east-mediterranean, anchors: [Cyprus], status: unassessed}
+  - {id: north-africa-maghreb, status: unassessed}
+  - {id: west-africa-sahel, status: unassessed}
+  - {id: west-africa-humid, status: unassessed}
+  - {id: central-africa, status: unassessed}
+  - {id: southern-africa, status: unassessed}
+  - {id: western-europe-atlantic, status: unassessed}
+  - {id: southern-europe, status: unassessed}
+  - {id: eastern-europe-caucasus, status: unassessed}
+  - {id: west-asia-arabia-iran, status: unassessed}
+  - {id: central-asia, status: unassessed}
+  - {id: south-asia-himalaya, status: unassessed}
+  - {id: china-taiwan, status: unassessed}
+  - {id: korea, status: unassessed}
+  - {id: southeast-asia-mainland, status: unassessed}
+  - {id: southeast-asia-maritime, status: unassessed}
+  - {id: australia-new-zealand, status: unassessed}
+  - {id: pacific-islands, status: unassessed}
+  - {id: north-america-interior-east, status: unassessed}
+  - {id: mexico-mesoamerica, status: unassessed}
+  - {id: caribbean, status: unassessed}
+  - {id: andes, status: unassessed}
+  - {id: amazon-tropical-south-america, status: unassessed}
+  - {id: southern-cone, status: unassessed}
+  - {id: arctic-indigenous-food-contexts, status: unassessed}
+required_route_evidence:
+  - identity-and-edible-purpose
+  - local-names-and-contributor-attribution
+  - cultivar-starting-material
+  - site-season-system-operating-context
+  - establishment-action-and-spacing
+  - medium-water-nutrients-support
+  - harvest-readiness-and-physical-action
+  - failure-observation-cause-check-response-followup
+  - processing-constraints-if-needed-for-food
+  - claim-source-passages-and-conflicts
+  - ten-dimension-rubric-and-task-walk
+  - standalone-structure-and-navigation
