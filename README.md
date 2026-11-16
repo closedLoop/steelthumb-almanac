@@ -8,11 +8,11 @@ The central idea is simple: **debug the garden.** Observe a real plant, identify
 
 This repository starts with that reference layer: readable, linked documents that people can keep, contribute to, and use with the AI tools of their choice. The initial goal is to document the plants in a real garden well, then expand through contributions from other gardeners and agents.
 
-> **Project status:** The installable skill and Codex plugin include an [OKF knowledge bundle](skills/steelthumb-almanac/references/index.md), the garden-observation workflow, and [crop guidance](skills/steelthumb-almanac/references/index.md) organized into crop profiles, procedures, growing systems, guides, and sources. The crop references are drafts with scoped source guidance and explicit research gaps. The field-report contribution format is documented; no real field reports or validated growing outcomes have been added.
+> **Project status:** The web edition at [steelthumb.com/almanac](https://steelthumb.com/almanac/) (alongside `/almanac/llms.txt` and `/almanac/raw/index.md`), installable skill, and Codex plugin include an [OKF knowledge bundle](skills/steelthumb-almanac/references/index.md), the garden-observation workflow, and [crop guidance](skills/steelthumb-almanac/references/index.md) organized into crop profiles, procedures, growing systems, guides, and sources. The crop references are drafts with scoped source guidance and explicit research gaps. The field-report contribution format is documented; no real field reports or validated growing outcomes have been added.
 
 ## Installation
 
-Choose one of these two methods for your agent environment. Both include the same offline-readable OKF knowledge bundle.
+Browse online at [https://steelthumb.com/almanac/](https://steelthumb.com/almanac/) (or rebuild locally to `dist/almanac/` with `python3 scripts/build_web.py`), or install offline into your agent environment using one of these two methods. Both installers carry the same offline-readable OKF knowledge bundle.
 
 ### Agent skill with `npx skills`
 
@@ -60,7 +60,7 @@ A **crop** is a practical category of plants or cultivated fungi grown for a pur
 
 ### Browse the crop collections
 
-The [global food research registry](docs/research/global-food/README.md) tracks the expansion across crops, cultures, climates and growing systems. Its candidate list is a research queue, not a claim of complete global coverage.
+The [global food research registry](docs/research/global-food/README.md) tracks the expansion across crops, cultures, climates and growing systems. Its expanded registry now links **485 draft crop profiles** (**496 of 497** candidate food, beverage, brewing, herbal infusion, spice, sweetener, aquatic/halophyte, cultivated-fungi, and microgreen entries—`99.8%`, leaving only the generic `currant` umbrella row queued); this reflects broad initial draft coverage (`status: draft`, `global_coverage: unassessed`), not completed global regional/system validation.
 
 The [next-crop research results](docs/research/next-crops.md) add draft collections for radish, carrot, beet, leaf lettuce, spinach, kale, bush bean, cucumber, zucchini, and strawberry. Each has source-linked growing tasks and explicit remaining research decisions. The [second batch](docs/research/next-crops2.md) adds bulb onion, garlic, leek, heading broccoli, cauliflower, heading cabbage, Swiss chard, salad rocket, eggplant, and cilantro, with separate ground/container scopes and an [author review](docs/research/next-crops2-review.md).
 
@@ -86,7 +86,7 @@ skills/steelthumb-almanac/
       licenses/
 ```
 
-The cultivar directory contains Yukon Gold; a field-report directory will be added when real supplied reports exist. [Basil source notes](skills/steelthumb-almanac/references/sources/basil-research.md) document inspected passages and limits. The separate [ontology examples](docs/ontology-examples/README.md) are development fixtures, not additional installed guidance or observed garden results.
+The cultivar directory contains named selections (such as Yukon Gold) where supported differences warrant a dedicated page; a field-report directory will be added when real supplied reports exist. [Basil source notes](skills/steelthumb-almanac/references/sources/basil-research.md) document inspected passages and limits. The separate [ontology examples](docs/ontology-examples/README.md) are development fixtures, not additional installed guidance or observed garden results.
 
 Food uses, nutrition, calories, yields, and practical tips can be included where they are supported. Quantities should identify their basis: for example, edible fresh weight versus dry weight, or yield per plant versus per unit area over a specified period.
 

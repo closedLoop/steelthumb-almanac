@@ -150,6 +150,15 @@ Fenugreek joins leaf and seed targets at one crop hub, with CO 1 and separate re
 
 [Adzuki review](adzuki-bean-review.md) records six draft concepts and thirteen claims, including Takii Tamba Dainagon. Japanese cultivar/season differences and generic-versus-supplier feeding remain visible. The pot route is partial; local nutrition, pests, calibrated storage and controlled systems remain open. The registry now links 70 crop profiles, without closing any global coverage axis.
 
+### Global food, beverage, fungi and microgreen expansion, 2026-11-14
+
+The target registry expanded from 458 to **497 candidate rows** (+39 additional citrus, brewing, caffeinated/herbal infusion, aperitif, spice, sweetener, coastal, and regional staple crops) and added **159 scoped-draft crop collections** (`blueberry` and `hops` pilots plus five coordinated authoring waves).
+
+- **Registry coverage**: **496 / 497** candidate rows (**99.8%**) link to **485** distinct crop profiles in [targets.csv](targets.csv) (accounting for 11 shared-hub purpose/synonym pairs and keeping only the generic `currant` umbrella discovery row intentionally `queued`).
+- **Bundle scale & verification**: **2,700** indexed concepts (`bundle_index.py`) across **2,701** OKF documents, **8,878** claims, and **16,459** local references (`check_bundle.py`).
+- **Disambiguations**: [Identity decisions](identity-decisions.md) records explicit splits for `safou` vs. `african-plum`, `agretti` vs. `land-seaweed-salsola`, `chestnut-mushroom-cultivated-pholiota` vs. `chestnut` vs. `button-cremini-portobello`, `chicory-root` vs. `chicory-forcing`, `cape-gooseberry` vs. `ground-cherry`, `kapoor-temperate-tulsi` / `vana-tulsi` vs. `holy-basil`, and the `currant` umbrella.
+- **Draft & unassessed boundaries**: All added collections remain `status: draft` with `global_coverage: unassessed`. Reaching >=95% breadth across the expanded food-and-drink registry provides initial sourced establishment, care/diagnostic, and harvest/processing routes, not completed global regional/system coverage or real field-report validation.
+
 
 ## Complete bundle navigation
 

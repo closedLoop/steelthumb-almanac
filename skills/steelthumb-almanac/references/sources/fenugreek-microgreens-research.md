@@ -1,0 +1,102 @@
+---
+type: Source
+title: 'Research Inventory: Fenugreek Microgreens (Trigonella foenum-graecum)'
+status: draft
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+sources:
+  - id: ars_grin_fenugreek
+    title: 'Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy'
+    resource: 'https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=40421'
+  - id: psu_abcs
+    title: 'The ABCs of Microgreens - Penn State Extension'
+    resource: 'https://extension.psu.edu/the-abcs-of-microgreens'
+  - id: psu_marketing
+    title: 'Marketing Microgreens - Penn State Extension'
+    resource: 'https://extension.psu.edu/marketing-microgreens'
+  - id: purdue_home
+    title: 'Grow Microgreens at Home - Purdue Extension'
+    resource: 'https://extension.purdue.edu/news/county/allen/2022/02/grow-microgreens-at-home.html'
+  - id: purdue_foodlink
+    title: 'Microgreens FoodLink Safety & Handling - Purdue Extension'
+    resource: 'https://extension.purdue.edu/foodlink/food.php?food=microgreens'
+  - id: johnnys_8079
+    title: 'Microgreens Production Tech Sheet (8079) - Johnny''s Selected Seeds'
+    resource: 'https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf'
+  - id: johnnys_2870
+    title: 'Fenugreek Organic Sprouting Seeds (2870) - Johnny''s Selected Seeds'
+    resource: 'https://www.johnnyseeds.com/vegetables/sprouts/fenugreek-organic-sprouting-seeds-2870.html'
+  - id: mumms_fenugreek
+    title: 'Fenugreek Sprouting & Microgreen Guide - Mumm''s Sprouting Seeds'
+    resource: 'https://sprouting.com/products/fenugreek'
+  - id: seedmart_fenugreek
+    title: 'How to Grow Fenugreek Microgreens - Seedmart Australia'
+    resource: 'https://seedmart.com.au/how-to-grow-fenugreek-microgreens/'
+  - id: urbanharvest_fenugreek
+    title: 'Fenugreek Microgreens Research Summary - Urban Harvest Lab'
+    resource: 'https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/'
+  - id: demirci_2025
+    title: 'Effect of Different Pre-Soaking Durations on Fenugreek Microgreens - Demirci, Dogan & Emsen (2025)'
+    resource: 'https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708'
+  - id: pmc12546169_jambor
+    title: 'Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum microgreens - Jambor et al. (2025)'
+    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/'
+  - id: pmc9182856_visuvanathan
+    title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan et al. (2022)'
+    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/'
+  - id: pmc4325032_pandey
+    title: 'Effect of processing techniques on nutritional composition of fenugreek seed - Pandey & Awasthi (2015)'
+    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/'
+  - id: pmc2894366_faeste
+    title: 'Characterization of potential allergens in fenugreek using patient sera and MS proteomics - Faeste et al. (2010)'
+    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/'
+  - id: pmc11260561_takei
+    title: 'Fenugreek allergy caused by cross-reactivity with peanut: in vitro and OFC analysis - Takei et al. (2024)'
+    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/'
+---
+
+# Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
+
+Verified primary taxonomic, clinical allergen, controlled microgreen cultivation, and commercial seed references supporting [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) (contrasted with mature [Fenugreek](../crops/fenugreek.md)).
+
+## Primary Taxonomic & Experimental Cultivation Studies
+
+- **USDA ARS GRIN-Global (`ars_grin_fenugreek`)** — Confirms accepted taxonomy *Trigonella foenum-graecum* L. (Fabaceae)[^ars_grin_fenugreek].
+- **Demirci, Dogan & Emsen 2025 (`demirci_2025`)** — Controlled vermiculite germination trial testing `0, 12, 24, 48, 72 h` pre-soak durations: shows `0-12 h` sustains `~6 cm` shoot length and `~5.2 cm` radicle growth, whereas `>=24 h` depresses root length and `48-72 h` severely reduces germination via anoxia[^demirci_2025].
+- **Jambor et al. 2025 (`pmc12546169_jambor`)** — Standardized controlled-environment cultivation (`22-24 C`, `45-50% RH`, `16/8 h` light) cutting fenugreek microgreens at **Day 6 (`5-6 cm`, expanded cotyledons)** and quantifying rutin, quercetin, and p-coumaric acid content[^pmc12546169_jambor].
+- **Visuvanathan et al. 2022 (`pmc9182856_visuvanathan`) & Pandey & Awasthi 2015 (`pmc4325032_pandey`)** — Detail `~28%` galactomannan seed mucilage, steroidal saponins (`0.6-1.7%`), and trigonelline (`0.2-0.38%`), plus soaking/germination leaching of bitter astringents and phytic acid[^pmc9182856_visuvanathan][^pmc4325032_pandey].
+
+## Clinical Allergen Cross-Reactivity Evidence
+
+- **Faeste et al. 2010 (`pmc2894366_faeste`)** — Patient sera immunoblotting + MS peptide sequencing establish conserved IgE cross-reactivity linking fenugreek 7S-vicilin and 11S-legumin proteins to peanut `Ara h 1` and `Ara h 3`[^pmc2894366_faeste].
+- **Takei et al. 2024 (`pmc11260561_takei`)** — Oral food challenge elicited systemic vomiting, urticaria, and throat pain at **`16 mg` fenugreek protein** in a peanut-allergic child via `~50 kDa` **`Tri fg 1`**, citing clinical peanut-allergic cohorts with `66%` fenugreek sensitization and `10%` symptomatic allergy and warning about unlisted "spice" labeling[^pmc11260561_takei].
+
+## University Extension & Commercial Specialist Guides
+
+- **Penn State & Purdue Extension (`psu_abcs`, `psu_marketing`, `purdue_home`, `purdue_foodlink`)** — Classify fenugreek microgreens in above-media legume production requiring untreated seed, dry-cut `~1/4 in` shears, rising bitterness with late true-leaf holds, unwashed `2-5 C` cold shelf life, immediate pre-serving running-water rinse, and curry garnish use[^psu_abcs][^psu_marketing][^purdue_home][^purdue_foodlink].
+- **Johnny's Selected Seeds (`johnnys_8079`, `johnnys_2870`), Mumm's (`mumms_fenugreek`), Seedmart (`seedmart_fenugreek`) & Urban Harvest Lab (`urbanharvest_fenugreek`)** — Provide pathogen-tested `~34,600 seeds/lb` seed lots (`johnnys_2870`), document `6-12 h` vs `4-6 h` vs direct moist sowing, clarify `2-4 d` light cover/blackout without crushing weights, highlight genuine density divergence (`15 g` vs `25 g / 1020`, `30 g` damp crowding), flag elevated shoot nitrate (`684.55 mg/kg`) on rich vermicompost vs clean coir, and reinforce cutting early (`~7-10 d` / cotyledons) to avoid true-leaf bitterness[^johnnys_8079][^johnnys_2870][^mumms_fenugreek][^seedmart_fenugreek][^urbanharvest_fenugreek].
+
+## Key Open Evidence Gaps
+
+1. Side-by-side replicated `1020` tray biomass yield (`g/tray`) comparing **`15 g` vs `25 g` per `1020`** on sterile coconut coir under controlled RH (`45%` vs `70%`) tracking gray mold loss vs harvest weight.
+2. Blind sensory panel profiling bitterness (`trigonelline/saponins`) vs maple sweetness (`sotolon`) daily between **Day 6 (cotyledon)** and **Day 14 (true leaf)** under defined LED spectra.
+
+## Footnotes
+
+[^ars_grin_fenugreek]: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=40421
+[^psu_abcs]: https://extension.psu.edu/the-abcs-of-microgreens
+[^psu_marketing]: https://extension.psu.edu/marketing-microgreens
+[^purdue_home]: https://extension.purdue.edu/news/county/allen/2022/02/grow-microgreens-at-home.html
+[^purdue_foodlink]: https://extension.purdue.edu/foodlink/food.php?food=microgreens
+[^johnnys_8079]: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
+[^johnnys_2870]: https://www.johnnyseeds.com/vegetables/sprouts/fenugreek-organic-sprouting-seeds-2870.html
+[^mumms_fenugreek]: https://sprouting.com/products/fenugreek
+[^seedmart_fenugreek]: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
+[^urbanharvest_fenugreek]: https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/
+[^demirci_2025]: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
+[^pmc12546169_jambor]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+[^pmc9182856_visuvanathan]: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
+[^pmc4325032_pandey]: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
+[^pmc2894366_faeste]: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/
+[^pmc11260561_takei]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/

@@ -57,6 +57,16 @@ codex plugin add steelthumb-almanac@steelthumb
 
 The catalog carries no MCP server, app connection, or hook. Its standard authentication policy does not introduce service credentials into this file-only package. Start a new session after installation to pick up the skill.
 
+## Static web edition
+
+Build a self-contained static web bundle (HTML pages, client search index, verbatim `raw/` OKF Markdown files, `manifest.json`, and `llms.txt`) locally with:
+
+```bash
+python3 scripts/build_web.py --out dist/almanac --site-url https://steelthumb.com --base-path /almanac
+```
+
+`steelthumb.com/almanac/` consumes a pinned commit SHA of this repository during its static Pages build rather than duplicating bundle Markdown across repositories.
+
 ## Local verification before publication
 
 From another project directory, replacing `/path/to/steelthumb-almanac` with this checkout:
