@@ -81,6 +81,14 @@ For disagreements, keep separate claims and their applicability. Convert units t
 
 For an unsourced tip, identify a falsifiable outcome: what would the gardener observe, when, and compared with what if a comparison is feasible? A suggested experiment remains a proposal, and designing operational experiment contracts belongs in SteelThumb rather than this reference bundle.
 
+## Check quantitative transfers before authoring
+
+A number can be accurately copied but answer the wrong question. Distinguish introductory background, experimental settings, measured outcomes and tested operating recommendations. A laboratory drying temperature or processing-moisture figure does not by itself establish a household drying schedule, shelf life or microbial safety threshold. For a storage endpoint, inspect the material form, wet/dry basis, measurement method, equipment, packaging and storage conditions actually supported. Leave missing acceptance criteria unresolved rather than turning a study setting into a safety guarantee.
+
+Check dimensional consistency before converting layout into density. For one plant per position on an ideal rectangular grid, plants per hectare = 10,000 / (row distance in metres × within-row distance in metres). State exclusions such as headlands and paths; do not assume this formula applies to staggered layouts, multi-plant hills or gross land area. Preserve both layout dimensions instead of compressing them into one distance range. Arithmetic agreement does not prove an agronomic optimum.
+
+If the source itself is inconsistent, retain the discrepancy, identify any calculation as editorial and seek clarification or better evidence. Do not silently repair its recommendation. When correcting existing material, inspect the owning claim, quantity basis, readable instructions, crop card and source summary together. Preserve useful incoming anchors, explain any changed meaning, and state which surrounding claims remain unreviewed.
+
 ## Starting points
 
 The following official entry points were consulted on 2026-09-27. Use them to find specific records; cite the record supporting a claim rather than the directory homepage. Prefer appropriate institutions in the user's region; these examples do not make United States conditions the default.

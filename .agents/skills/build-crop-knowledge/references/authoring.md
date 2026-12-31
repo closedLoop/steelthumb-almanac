@@ -131,7 +131,7 @@ Treat `status` as lifecycle, `verified` as an actual content check under OKF, an
 | Identity and scope | Crop/species/cultivar/product distinctions are explicit; unspecified conditions stay unspecified |
 | Requested coverage | Each requested topic has useful supported content, a clear limitation, or an identified evidence gap |
 | Citation fidelity | The inspected passage supports the actual sentence; locators and source IDs resolve |
-| Quantities | Units, original precision, starting event, mass/area/time basis, and conversions agree in YAML and prose |
+| Quantities | Units, original precision, starting event, mass/area/time basis, dimensions and conversions agree in YAML and prose; check [quantitative transfers](research.md#check-quantitative-transfers-before-authoring) separately |
 | Conflicts and inference | Disagreement is retained; synthesized recommendations and reported outcomes remain distinguishable |
 | Provenance | Contributors, source versions, actual attempts, and reviews are represented only when known |
 | Packaging | Index and crop links resolve; required resources remain inside the installed skill; contributor templates remain outside |

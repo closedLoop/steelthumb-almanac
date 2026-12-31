@@ -34,7 +34,7 @@ Score against the declared claim and route. Supplier instructions can be fit evi
 ## Release blockers
 
 - A gardening assertion is presented as established without support, or the inspected source contradicts the sentence without a retained qualification.
-- A quantitative setting loses a consequential unit, temperature type, growth stage, starting event, cultivar, or system distinction, making the instruction misleading.
+- A quantitative setting loses a consequential unit, temperature type, growth stage, starting event, cultivar, or system distinction, making the instruction misleading. This includes presenting a laboratory setting as a validated storage endpoint or treating incompatible layout/density values as equivalent.
 - A source, firsthand observation, outcome, contributor, verification event, or review has been fabricated.
 - Broken evidence joins, malformed YAML, unresolved required links/claim anchors, or escaped bundle paths prevent interpretation or standalone use.
 - Plant identity or food-use scope is ambiguous enough that following the instructions could apply them to a different plant or inappropriate edible part.
