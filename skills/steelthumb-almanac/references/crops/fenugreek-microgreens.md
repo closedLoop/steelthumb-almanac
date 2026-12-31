@@ -12,29 +12,20 @@ steelthumb:
   - Fenugreek microgreens
   - Methi microgreens
   - Culinary fenugreek shoots
-  variety_type: Fast-growing Fabaceae aromatic culinary microgreen stage
+  variety_type: Culinary microgreen stage
   summary: Fenugreek grown for culinary microgreen shoots. Named home-tray establishment and harvest
     guidance are linked below; sensory, yield and global applicability remain under review.
   claims:
   - id: fenugreek-mg-identity-stage
     kind: descriptive
-    statement: Fenugreek microgreens are young indoor tray shoots of Trigonella foenum-graecum L.
-      (Fabaceae) severed above the substrate using untreated pathogen-tested microgreen/sprout seed,
-      strictly separate from immersed whole sprouts and from mature field-grown fenugreek foliage
-      or dry spice seed.
-    confidence: high
+    statement: Fenugreek microgreens are young Trigonella foenum-graecum seedlings harvested above
+      their growing medium, distinct from whole sprouts and mature leaf or spice-seed harvests.
+    confidence: medium
     evidence:
-    - source_id: ars_grin_fenugreek
+    - source_id: seedmart_fenugreek
       relation: supports
-      note: Confirms accepted taxonomy Trigonella foenum-graecum L. (Fabaceae).
-    - source_id: psu_abcs
-      relation: supports
-      note: Categorizes fenugreek as a legume microgreen cut above substrate from untreated pathogen-free
-        seed.
-    - source_id: johnnys_2870
-      relation: supports
-      note: Organic sprouting/microgreen lot (~34,600 seeds/lb) tested negative for E. coli O157
-        and Salmonella.
+      note: What Are Fenugreek Microgreens? and Fenugreek Sprouts vs Fenugreek Microgreens; crop
+        and harvest-stage identity.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -79,8 +70,8 @@ sources:
     et al. (2022)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
 - id: pmc4325032_pandey
-  title: Effect of processing techniques on nutritional composition of fenugreek seed - Pandey &
-    Awasthi (2015)
+  title: Effect of processing techniques on nutritional composition and antioxidant activity of fenugreek
+    (Trigonella foenum-graecum) seed flour — Pandey and Awasthi (2015 issue; published online 2013)
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
 - id: pmc2894366_faeste
   title: Characterization of potential allergens in fenugreek using patient sera and MS proteomics
@@ -96,7 +87,9 @@ sources:
 > This profile covers culinary tray shoots, separate from mature [fenugreek](../crops/fenugreek.md) and whole-eaten sprouts. Read the [clinical allergy scope](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) before interpreting spice evidence as microgreen evidence.
 
 <a id="fenugreek-mg-identity-stage"></a>
-Fenugreek microgreens are thick-stemmed, emerald-leafed shoots of *Trigonella foenum-graecum* L. (Fabaceae) grown from untreated pathogen-tested seed lots (`~34,600 seeds/lb`) and valued for savory herbal-maple aroma without the hard crunch of raw dried seeds[^ars_grin_fenugreek][^psu_abcs][^johnnys_2870].
+These are young *Trigonella foenum-graecum* seedlings grown for an above-medium harvest. Mature methi leaves, dry spice seed and whole sprouts are different harvest products.[^seedmart_fenugreek]
+
+Seed material specifications belong to particular suppliers and lots. See the [sprouting-seed product scope](../sources/fenugreek-microgreens-research.md#johnnys-fenugreek-material-scope); a negative pathogen test is not a claim that the resulting crop is pathogen-free.
 
 ## Quick Reference
 

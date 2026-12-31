@@ -33,3 +33,13 @@ Added linked study scopes, corrected Jambor's bibliographic title and publisher 
 The full collection remains incomplete: identity/material, seed-versus-microgreen composition, original sensory and clinical cohort/proteomics evidence still require review. All collection dimensions remain NR, with structural validation reported separately. Source scope is improved; no field validation or global coverage is claimed.
 
 Study follow-up checks passed: bundle and standalone copy (2,724 documents, 8,975 claims, 16,898 local references), inventory (497 candidates, 485 linked profiles, 22 system queues), and diff whitespace. Manual review checked the new method statements against original passages and the yield/harvest values against the rendered table. No indexed title or description changed.
+
+## Material and seed-composition follow-up, 2026-12-31
+
+Inspected Johnny's 2870 description/specifications/growing information, Pandey and Awasthi original Materials and methods/Germination/Analysis, and Visuvanathan §2. Direct PMC retrieval returned the Pandey full article despite the browser challenge. Seedmart's previously inspected identity/stage sections support the simplified crop identity claim.
+
+Removed taxonomy-to-growing-stage overreach, a universal seed-count implication, and the seed-galactomannan attribution error. The source note now distinguishes supplier sprouting specifications, dried Pusa Early Bunching seed flour and review-level plant-part chemistry from tray microgreens. No comparative cultivar or sensory claim is inferred. The GRIN record remains explicitly unreviewed, rather than described as confirmed.
+
+Remaining work: complete original sensory/density comparisons and cohort/proteomics audits; characterize climate and system transfer. Collection evaluation remains incomplete (NR); this repair does not certify global coverage.
+
+Material follow-up checks passed: bundle and standalone copy (2,724 documents, 8,977 claims, 16,899 local references), inventory and diff whitespace. Manual source checks covered changed assertions; source title was expanded to the original title and online/issue dates after structural checks. Indexed titles/descriptions did not change.

@@ -48,6 +48,26 @@ steelthumb:
       relation: supports
       note: Original PDF Table 3, p.6 visually inspected; methods §§2.3–2.4 and statistics §2.10.
         Sampling-to-tray-yield mapping is unclear.
+  - id: johnnys-fenugreek-material-scope
+    kind: descriptive
+    statement: Johnny's product 2870 is sold as organic sprouting seed with an average 34,600 seeds/lb;
+      its growing information says the seed is untreated and has tested negative for E. coli and
+      Salmonella.
+    confidence: medium
+    evidence:
+    - source_id: johnnys_2870
+      relation: supports
+      note: Product description, Specs and Growing Information inspected 2026-12-31. Supplier statement,
+        not a batch certificate or harvested-crop test.
+  - id: pandey-seed-flour-scope
+    kind: descriptive
+    statement: Pandey and Awasthi studied raw and processed Pusa Early Bunching seed flours, including
+      germinated seeds dried and milled for analysis, rather than light-grown microgreen shoots.
+    confidence: medium
+    evidence:
+    - source_id: pmc4325032_pandey
+      relation: supports
+      note: Materials and methods, Germination and Analysis sections; full original HTML inspected.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -92,8 +112,8 @@ sources:
     et al. (2022)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
 - id: pmc4325032_pandey
-  title: Effect of processing techniques on nutritional composition of fenugreek seed - Pandey &
-    Awasthi (2015)
+  title: Effect of processing techniques on nutritional composition and antioxidant activity of fenugreek
+    (Trigonella foenum-graecum) seed flour — Pandey and Awasthi (2015 issue; published online 2013)
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
 - id: pmc2894366_faeste
   title: Characterization of potential allergens in fenugreek using patient sera and MS proteomics
@@ -114,7 +134,7 @@ Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) 
 
 ## Primary Taxonomic & Experimental Cultivation Studies
 
-- **USDA ARS GRIN-Global (`ars_grin_fenugreek`)** — Confirms accepted taxonomy *Trigonella foenum-graecum* L. (Fabaceae)[^ars_grin_fenugreek].
+- **USDA ARS GRIN-Global:** retained taxonomic reference; the linked record has not been re-inspected in this audit.[^ars_grin_fenugreek]
 <a id="demirci-soak-scope"></a>
 - **Demirci, Dogan & Emsen 2025:** Methods (p.105) describe vermiculite, three replicates and 16/8-hour lighting, but omit cultivar, seed count, harvest age and numerical temperature/humidity. Figure 1 (p.106) labels germination groups 0/12/24 hours `a`, 48 hours `ab`, and 72 hours `b` (Duncan test). The prose also calls 72 hours different from all other groups, conflicting with its shared letter with 48 hours. Oxygen deficiency is a proposed explanation, not a measured mechanism. Neither this experiment nor its tested intervals establish a universal safety ceiling or a mucilage-rinsing benefit.[^demirci_2025]
 
@@ -128,7 +148,15 @@ The study dried and crushed plant material for aqueous-ethanol extraction, chemi
 
 Table 3 reports harvest at 13.67 ± 0.58 days in sand and 11.68 ± 0.58 in rockwool. The fresh-weight observations above have different significance letters (`a`, `d`; Tukey HSD, p≤0.05). Methods describe cutting above substrate but also uprooting 20-plant samples; the mapping to whole-tray edible yield is unclear. Irrigation volume, exact soak hours and matched-age yield are unresolved. This is not evidence for outdoor desert performance or arbitrary local sand.[^nishanth_2025]
 
-- **Visuvanathan et al. 2022 (`pmc9182856_visuvanathan`) & Pandey & Awasthi 2015 (`pmc4325032_pandey`)** — Detail `~28%` galactomannan seed mucilage, steroidal saponins (`0.6-1.7%`), and trigonelline (`0.2-0.38%`), plus soaking/germination leaching of bitter astringents and phytic acid[^pmc9182856_visuvanathan][^pmc4325032_pandey].
+## Seed material and composition boundaries
+
+<a id="johnnys-fenugreek-material-scope"></a>
+Johnny's product 2870 specifications are recorded above. Its maturity, volumetric yield and jar instructions concern sprouts; they are not tray-microgreen benchmarks. The product's hydroponic badge supplies no executable NFT, aquaponic or aeroponic method. Negative seed tests do not establish a pathogen-free harvested crop.[^johnnys_2870]
+
+<a id="pandey-seed-flour-scope"></a>
+Pandey and Awasthi's germination treatment used overnight-soaked seeds in dark muslin for 24 hours at 27 ± 2°C, followed by oven drying and milling. The analyses concern those flours, not fresh shoots. Introductory bitterness statements cite earlier literature; the methods supply no microgreen sensory panel, harvest-age comparison or pre-sowing mucilage-rinse trial. Pusa Early Bunching's use here does not demonstrate superiority for microgreen production.[^pmc4325032_pandey]
+
+Visuvanathan et al. (2022), §2, is a review of seed, leaf and stem chemistry. Its trigonelline and saponin ranges refer to seeds; the 28% mucilage passage refers to stems. Neither supports a 28% seed-galactomannan claim or quantifies microgreen flavor changes with age. Trace original analytical studies with plant part, preparation and mass basis before adopting composition values.[^pmc9182856_visuvanathan]
 
 ## Clinical allergy evidence
 
