@@ -71,31 +71,6 @@ steelthumb:
     - source_id: ifas-gs-micro
       relation: supports
       locator: Slow-Growing Microgreens
-  - id: komatsuna-microgreens-unsoaked-uniform-canopy
-    kind: recommendation
-    statement: Broadcast dry komatsuna seed evenly without pre-soaking on pre-wetted sterile media at
-      20 to 25 °C (68 to 77 °F), uncover promptly 1 to 2 days past emergence, switch to bottom watering,
-      and hold airflow steady for a uniform crisp canopy without damping-off.
-    applicability:
-      conditions: Dense indoor trays or hydroponic capillary mats prior to canopy closure.
-    quantity:
-      property: germination_temp_c
-      unit: °C
-      min: 20
-      max: 25
-    evidence:
-    - source_id: takii-komatsuna
-      relation: supports
-      locator: Germination optimum 20 to 25 °C (absolute range 5 to 35 °C)
-    - source_id: umd-microgreens
-      relation: supports
-      locator: Direct unsoaked Brassica sowing onto damp substrate
-    - source_id: lsu-microgreens
-      relation: supports
-      locator: Prompt dome lift 1 to 2 days after germination and bottom watering
-    - source_id: psu-damping-off
-      relation: supports
-      locator: Airflow and dry-collar irrigation to halt damping-off pathogens
   - id: komatsuna-microgreens-stage-pigment-flavor
     kind: descriptive
     statement: Kyriacou et al. defined S1 as first true leaf appearance and S2 as second true leaf appearance,
@@ -112,7 +87,7 @@ Komatsuna microgreens (*Brassica rapa* L. subsp. *nipposinica* var. *perviridis*
 
 <a id="komatsuna-microgreens-germ-speed-conflict"></a>Takii reports germination timing, while UF/IFAS lists komatsuna among slow-growing microgreens; these are different endpoints, not conflicting harvest measurements.[^takii-komatsuna][^ifas-gs-micro] Takii’s 2–3 days at 20–25 °C describes germination. The current UF/IFAS list supplies no numerical range for its slow-growing category. Neither establishes a matched cool-bench versus warm-chamber comparison. For planting see [establishment](../procedures/establish-komatsuna-microgreens.md).
 
-<a id="komatsuna-microgreens-unsoaked-uniform-canopy"></a>Like other brassicas, round komatsuna seeds sow dry without any pre-soaking, anchor quickly under brief cover, and require prompt dome removal 1 to 2 days post-emergence plus immediate transition to bottom watering and airflow to avoid collar damping-off in dense stands.[^umd-microgreens][^lsu-microgreens][^psu-damping-off][^psu-microgreens]
+<a id="komatsuna-microgreens-unsoaked-uniform-canopy"></a>Use the [home-tray establishment task](../procedures/establish-komatsuna-microgreens.md) for sowing, cover removal and early care. General extension guidance is separated there from research-chamber settings.
 
 <a id="komatsuna-microgreens-stage-pigment-flavor"></a>Kyriacou et al. defined S1 as first true leaf appearance and S2 as second true leaf appearance, reached at 7 and 12 days after sowing in their chamber experiment.[^kyriacou-2021] These observations apply to red-pigmented material in controlled peat-tray culture. Use the [harvest task](../procedures/harvest-komatsuna-microgreens.md) for the general readiness cue; this study does not establish a universal harvest date or sensory benefit. <a id="komatsuna-microgreens-hydroponic-feed-shift"></a>The former day-seven feeding prescription is withdrawn. Use the [home-tray nutrient guidance](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift); [source notes](../sources/komatsuna-microgreens-research.md#nutrient-scope) distinguish research methods from tested nutrient recommendations.
 
@@ -120,9 +95,9 @@ Komatsuna microgreens (*Brassica rapa* L. subsp. *nipposinica* var. *perviridis*
 
 | Field | Summary |
 | :--- | :--- |
-| **Material** | Untreated culinary *Brassica rapa* subsp. *nipposinica* var. *perviridis* seed (green types e.g. 'F1 Kuroba Pino Green' and high-anthocyanin purple komatsuna cultivars); dry-sown only. |
+| **Material** | Untreated culinary *Brassica rapa* subsp. *nipposinica* var. *perviridis* seed (green types e.g. 'F1 Kuroba Pino Green' and high-anthocyanin purple komatsuna cultivars); confirm untreated status for microgreen use. |
 | **Site/Soil/pH or Substrate** | Home trays with lightweight soilless mix; nutrient and hydroponic limits are explained in the [establishment task](../procedures/establish-komatsuna-microgreens.md). |
-| **Planting/Spacing/Propagules** | Zero pre-soak; even dry broadcast (`~10–15 g` per 12x20 tray, or up to `70,000 seeds/m2` in high-airflow VF chambers); shallow surface scatter on pre-moistened medium; brief 2 d dark cover. |
+| **Planting/Spacing/Propagules** | See the [tray-specific sowing benchmark](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-unsoaked-broadcast); research density is not a home-tray prescription. |
 | **Care/Pruning/Training or Sanitation** | Follow [home-tray care](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift). No automatic day-seven fertilizer change; a complete komatsuna hydroponic nutrient route remains unresolved. |
 | **Diagnostics/Investigate** | Record sowing date, germination, and true-leaf appearance separately. A slow-growing classification is not a diagnosis of failed germination; investigate failed emergence through the [establishment task](../procedures/establish-komatsuna-microgreens.md). |
 | **Harvest & Postharvest/Preparation** | Use [cotyledon-to-first-leaf readiness](../procedures/harvest-komatsuna-microgreens.md#harvest-komatsuna-cotyledon-vs-first-leaf). The [research stage comparison](#komatsuna-microgreens-stage-pigment-flavor) used different endpoints; its dates are study observations. |

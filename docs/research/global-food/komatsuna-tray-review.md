@@ -1,0 +1,17 @@
+# Komatsuna home-tray route review — 2026-12-31
+
+Previous turn made progress: nutrient correction committed and pushed as c995a87. This pass revises the remaining establishment route, retaining the global objective and all unresolved systems.
+
+Inspected [UMD](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors), Supplies, Sowing steps, Light, Temperature, Moisture and Airflow; [SDSU](https://extension.sdstate.edu/growing-microgreens-home), Seed Selection, Keeping it Safe, Planting and Care; and [UF/IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/), Growing. Sources were opened, not inferred from snippets. No tables or figures used for new quantitative claims.
+
+The establishment procedure now gives a bounded home-mix route: materials and untreated seed, tray-specific sowing, an emergence-based cover cue, light/air guidance, moisture and feeding, monitoring, then harvest handoff. Removed research density and chamber controls as home prescriptions, blanket prohibition on soaking, and fixed blackout duration. Corrected the tray dimensions attached to the general sowing benchmark. Crop card and legacy anchors point to the maintained procedure. Original source metadata remains in the source catalog; procedure sources now match the adopted guidance.
+
+Source differences: SDSU's feeding/harvest route reaches a later leaf stage. The procedure explicitly selects short-cycle guidance and does not claim the combined route was tested as a komatsuna experiment. Dry sowing is labeled an editorial choice. Cultivar, seed-lot density, lamp intensity and disease diagnosis remain open. No source-wide absence, nutrient optimum, safety certification or field validation asserted.
+
+Manual review: compared numeric settings and endpoints with original prose; checked card links and ownership. There is no chamber setting or generic tray dimension disguised as a cultivar result. Monitoring is labeled editorial, and uncertain disease problems refer to maintained handling guidance rather than an invented treatment.
+
+Rubric for establishment entity only (0–4): identity 3, source fitness 4, fidelity 4, conflicts/gaps 4; orientation 3, task completion 3, troubleshooting 2, readability/gaps 4. Research 37.5/40; usefulness 28.75/40. Structural/navigation scores pending checks. Weaknesses: no fixture-specific light intensity or validated diagnostic workflow; harvest dependency's inherited legal and sanitation assertions await review. Whole crop collection remains NR/incomplete; no release pass for it. Hydroponic, aquaponic, aeroponic and global regional/cultural coverage are not established.
+
+Next: review harvest sanitation and commercial-rule claims, then original yield/pigment tables and remaining hydroponic method gaps. Existing skill already calls for scoped alternatives and single ownership; no duplicate instructions added.
+
+Validation: repository and standalone-copy checks PASS — 2723 documents, 8974 claims, 16655 local references. Inventory PASS: 497 candidates, 485 linked profiles, 22 system queues. `git diff --check` passed. Titles/descriptions and membership unchanged; index regeneration unnecessary. Establishment entity structural integrity 4, navigation 4; organization 20/20, scoped total 86.25/100 (usable scoped draft). This score does not approve unreviewed harvest dependencies or the complete collection. Full OKF/PROV conformance and real growing outcomes remain untested.
