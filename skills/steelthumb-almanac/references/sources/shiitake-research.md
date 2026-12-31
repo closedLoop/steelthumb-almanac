@@ -30,6 +30,10 @@ sources:
   title: Allyson Shabel, Bronson Lubresky and Catherine Sabota — Shiitake Mushroom Gardening, Alabama
     Extension (21 May 2026)
   resource: https://www.aces.edu/blog/topics/fruits-vegetables-urban/shiitake-mushroom-gardening/
+- id: kentucky-for82-2010
+  title: Deborah B. Hill — Monitoring Moisture Content of Logs, Kentucky Shiitake Production Workbook
+    FOR-82 (revised July 2010)
+  resource: https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/for82.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -85,3 +89,10 @@ WSU hobbyist HTML and the ANSES April 2021 press-release PDF returned access fai
 Inspected 2026-12-31: Alabama Extension, dated 21 May 2026, Log Moisture section. Five claims retain the monitoring/reset distinction. Source calls its ratio moisture loss, but it is baseline-relative mass loss. No wax, medical, storage or yield claims adopted. Original summaries only.[^aces-shiitake-2026]
 
 [^aces-shiitake-2026]: [Allyson Shabel, Bronson Lubresky and Catherine Sabota — Shiitake Mushroom Gardening, Alabama Extension (21 May 2026)](https://www.aces.edu/blog/topics/fruits-vegetables-urban/shiitake-mushroom-gardening/).
+
+<a id="kentucky-disk"></a>
+## Kentucky disk calculations
+
+Inspected 2026-12-31: FOR-82 original PDF; printed pp. 2–3 rendered and visually checked. Author Deborah B. Hill; revised July 2010; acknowledges Kozak/Krawczyk (1989), not independently inspected. Formula examples truncate intermediate precision. No oven recipe, physiological threshold or source illustration adopted; original summaries only.[^kentucky-for82-2010]
+
+[^kentucky-for82-2010]: [Deborah B. Hill — Monitoring Moisture Content of Logs, Kentucky Shiitake Production Workbook FOR-82 (revised July 2010)](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/for82.pdf).

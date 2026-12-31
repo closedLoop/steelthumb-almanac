@@ -2143,6 +2143,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Selecting Shum material: preference evidence](guides/shum-variety-selection.md): Distinguish local farmer priorities, consumer taste and experimental establishment settings.
 - [Sesame in Sudan: regional establishment](guides/sesame-sudan.md): Irrigated and rainfed branches with explicit limits on transferring field settings.
 - [Sesame postharvest moisture: evidence and limits](guides/sesame-postharvest-evidence.md): Distinguish commercial cutting and storage targets from a complete household protocol.
+- [Shiitake log moisture: distinguish the mass bases](guides/shiitake-log-moisture-basis.md): Interpret disk moisture, estimated dry mass and baseline weight loss without mixing their denominators.
 - [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
 - [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.

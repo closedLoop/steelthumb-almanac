@@ -53,3 +53,13 @@ Narrow task rubric I/S/F/C/Q/T/D/G/O/N **3/3/4/4/3/3/3/4/4/4**, **86.25/100** af
 Initial structural validation found a missing readable crop link for the new procedure’s typed relationship. Added the crop link and reran both checks.
 
 Final validation: repository and standalone-copy checks **PASS: 2721 documents, 8975 claims, 16615 local references**. Index **2720 concepts, 7 types**. Inventory **PASS: 497 candidates, 485 linked profiles, 22 system queues**; shiitake next action updated. `git diff --check` passed. Full OKF/PROV conformance and field outcomes remain untested.
+
+## Moisture denominator follow-up — 2026-12-31
+
+Codex author review of working tree. Previous turn **progress**, reference weighing committed as `5dd7bb0`. Downloaded original Kentucky FOR-82; rendered and visually inspected printed pp. 2–3, including both equations and repeated-weighing endpoint. Three short descriptive claims now support a calculation-interpretation guide. The displayed intermediate percentage is truncated; preserve precision rather than reproducing that arithmetic. No numerical survival threshold or appliance procedure adopted. Source acknowledgment remains distinct from independent inspection.
+
+Reader walk: distinguish baseline loss from current wet-basis moisture; identify paired masses; determine whether a valid endpoint and representative calibration exist; calculate with matching units; reject impossible/mismatched inputs; return to the supported management procedure for action. Later-log algebra is explicitly editorial and conditional on dry mass remaining applicable. Synthetic example is not field evidence. Complete sampling, drying-apparatus validation, calibration longevity and regional irrigation remain open.
+
+Guide-role rubric I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/3/3/4/4/4**, **88.75/100** after validation: research 37.5/40, usefulness 31.25/40, organization 20/20. Deductions: regional method without site validation, input/calibration prerequisites, and record-error checks rather than a complete physiological diagnosis. All three source claims inspected; earlier whole-crop collection not reapproved. No release blocker within interpretation scope. Existing skill denominator/precision guidance is adequate; no amendment needed. Global goal remains active.
+
+Validation: repository and standalone-copy checks **PASS: 2722 documents, 8978 claims, 16622 local references**. Index **2721 concepts, 7 types**. Inventory **PASS: 497 candidates, 485 linked profiles, 22 system queues**, no status change. `git diff --check` passed. Python independently evaluated the synthetic example: fraction 0.4, estimated dry mass 6 kg, later wet-basis moisture 33.333…%, baseline loss 10%. Full OKF/PROV conformance and field outcomes remain untested.
