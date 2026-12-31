@@ -48,8 +48,10 @@ sources:
     of Brassicaceous Microgreens
   resource: https://www.mdpi.com/2304-8158/10/5/1032
 - id: saito-goto-2023
-  title: Komatsuna F1 Kuroba Pino Green nutrient transition timing (Saito & Goto, 2023)
-  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/pdf
+  title: Saito and Goto (2023) — Evaluation of the enhancement of photosynthetic rate in a komatsuna (Brassica
+    rapa L. var. perviridis) canopy with upward lighting using an optical simulation in a plant factory
+    with artificial light
+  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/full
 - id: gupta-2023
   title: 'Brassicaceae microgreens: bioactive phytochemicals and cultivation review (Gupta et al., 2023)'
   resource: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
@@ -64,7 +66,7 @@ This source catalog records sources assembled for [komatsuna microgreens](../cro
 
 - **Japanese cultivation manual**: Takii’s germination passage is distinct from its field-crop development and disease guidance. It does not support the former claim that microgreens completely bypass cold responses.[^takii-komatsuna]
 - **Extension growth category**: UF/IFAS lists komatsuna as slow-growing without a numerical category duration on the inspected page.[^ifas-gs-micro] Other extension and sanitation entries below remain leads for detailed review.
-- **Peer-reviewed trials**: the [crop stage claim](../crops/komatsuna-microgreens.md#komatsuna-microgreens-stage-pigment-flavor) now preserves the original phenological endpoints. Prior yield/pigment summaries were removed pending a separate table-level audit. Saito & Goto (2023) at Chiba University establish hydroponic `'F1 Kuroba Pino Green'` transplanting at `1 DAS` on tap water (`1–6 DAS`) followed by `EC 1.50–1.67 dS/m`, `pH 5.5–6.5` from `7 DAS` onward, while Gupta et al. (2023) situates komatsuna inside *Brassicaceae* functional microgreen reviews[^saito-goto-2023][^gupta-2023].
+- **Peer-reviewed trials**: the [crop stage claim](../crops/komatsuna-microgreens.md#komatsuna-microgreens-stage-pigment-flavor) now preserves the original phenological endpoints. Prior yield/pigment summaries were removed pending a separate table-level audit. Saito and Goto’s study is discussed in the nutrient-scope note below; other retained references remain outside this review.
 
 <a id="komatsuna-microgreens-source-gaps"></a>
 ## Open Research Gaps
@@ -86,9 +88,18 @@ This source catalog records sources assembled for [komatsuna microgreens](../cro
 [^fda-produce-safety]: US FDA, *FSMA Final Rule on Produce Safety*: https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-produce-safety
 [^johnny-prod]: Johnny's Selected Seeds, *Micro Greens Production: Growing From Seed* (8079): https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
 [^kyriacou-2021]: [Kyriacou et al. (2021) — Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes of Brassicaceous Microgreens](https://www.mdpi.com/2304-8158/10/5/1032).
-[^saito-goto-2023]: Saito & Goto (2023), *Frontiers in Plant Science* 14:1111338: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/pdf
+[^saito-goto-2023]: [Saito and Goto (2023) — Evaluation of the enhancement of photosynthetic rate in a komatsuna (Brassica rapa L. var. perviridis) canopy with upward lighting using an optical simulation in a plant factory with artificial light](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/full).
 [^gupta-2023]: Gupta et al. (2023), *Frontiers in Genetics* 14:1053810: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
 
 ## Endpoint review, 2026-12-31
 
 Read Takii’s germination and disease sections, the current UF/IFAS page, and Kyriacou §§2.1–2.2 on the publisher site. The [crop comparison](../crops/komatsuna-microgreens.md#komatsuna-microgreens-germ-speed-conflict) supersedes the former pace-conflict explanation. Takii’s 26–30 °C passage describes Fusarium disease development, not an afternoon-wilting threshold. Removed that misinterpretation. Research figures and result tables were not audited in this pass. Nutrient and other retained assertions still require their own review. No field validation claimed.
+
+<a id="nutrient-scope"></a>
+## Nutrient methods: scope inspected 2026-12-31
+
+Saito and Goto §2.1 describes a lighting/photosynthesis experiment using ‘F1 Kuroba Pino Green’. Seedlings moved from polyurethane nursery mats to cultivation panels on day seven; the subsequent solution was aerated. Measurements involved older plants. This is a cultivation method, not a nutrient-start comparison, and does not demonstrate cotyledon-reserve exhaustion on day seven.[^saito-goto-2023]
+
+Kyriacou §2.1 used peat trays with daily nutrient application. Its displayed EC unit is `400 ± 50 mS cm−1`; the former almanac value of `0.4 dS/m` is not a conversion of that printed unit. No corrected unit is inferred here. The referenced Pannico lettuce paper’s landing page was accessible, but its full method was not inspected. Obtain the original method or an authoritative correction before adopting an EC setting.[^kyriacou-2021]
+
+The [home-tray task](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift) now uses UMD’s short-cycle guidance. It does not promise equivalent yields to fertilized research crops. Nutrient optimization, commercial performance and inert-system replication remain open. No chemical additions from the lighting experiment are adopted as home instructions.

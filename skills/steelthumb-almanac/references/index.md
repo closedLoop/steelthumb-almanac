@@ -1003,7 +1003,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish Kei Apple: Clean-Seed Sowing vs. Clonal Cuttings, Male Pairing, and Hedgerow vs. Orchard Spacing](procedures/establish-kei-apple.md): How to propagate known-sex Dovyalis caffra without pulp-inhibitor seed failure, pair windward males with females, space defensive barriers vs. harvestable orchards, and shield young frost-tender shrubs.
 - [Establish King oyster mushroom (Pleurotus eryngii) substrate and fruiting collars](procedures/establish-king-oyster.md): Sterilized supplemented substrate setup, top-fruiting collar opening, cool temperature initiation, and CO2/air-exchange balancing for fungi fruiting bodies rather than true plants.
 - [Establish Kola Nut](procedures/establish-kola-nut.md)
-- [Establish komatsuna microgreens: unsoaked seeding, rapid uniform emergence, and hydroponic transition](procedures/establish-komatsuna-microgreens.md)
+- [Establish komatsuna microgreens: tray sowing and early care](procedures/establish-komatsuna-microgreens.md)
 - [Establish land seaweed Salsola](procedures/establish-land-seaweed-salsola.md): Seed storage, direct warm sowing, transplant spacing, freshwater vs moderate saline substrate boundaries, and marine aquaponic acclimation for Salsola komarovii.
 - [Establish lemongrass from rooted stock](procedures/establish-lemongrass.md): Divide known culinary clumps or plant nursery stock into a pot or field.
 - [Establish Loquat for Subtropical Winter-Bloom Survival and Low Canopy Control](procedures/establish-loquat.md)
