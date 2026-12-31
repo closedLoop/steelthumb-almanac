@@ -49,8 +49,8 @@ sources:
   title: 'Functional Quality in Novel Food Sources: Genotypic Variation in Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: kyriacou-2021
-  title: 'Developmental Stage and Genotype Shape Bioactive Phytochemicals in Microgreens (Kyriacou et al., 2021)'
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
+  title: 'Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes of Brassicaceous Microgreens (Kyriacou et al., 2021)'
+  resource: https://www.mdpi.com/2304-8158/10/5/1032
 - id: najera-2024
   title: 'Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens (Nájera et al., 2024)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
@@ -78,7 +78,7 @@ This source catalog records sources assembled for [mizuna microgreens](../crops/
 
 - **Taxonomy and extension leads**: retained sources still need claim-by-claim review outside the home-tray scope below. Earlier assertions about compulsory dry sowing, fixed blackout timing and disease prevention are superseded by that review.
 - **Seed-House Metrics**: Johnny's production guide and three mizuna cultivars (`2883MG` organic green, `4546M` standard green, `5343M` spicy red) cover `236,800` to `300,000` seeds/lb, `9.5 g/1020` trial seeding, `3 d` emergence, and `10 oz/tray` yield at `12 d` first true leaf (`7–15 d` range)[^johnny-prod][^johnny-mizuna-2883][^johnny-mizuna-4546][^johnny-mizuna-5343].
-- **Peer-Reviewed Quantitative Trials**: Kyriacou et al. (2019, 2021) quantify `1.72 g/1,000` seed weight, `+80.1%` FW expansion from `7 DAS` (`1.56 kg/m2`) to `12 DAS` (`2.81 kg/m2`) and up to `3.52 kg/m2` at `16 DAS`, peak phenolics (`1,933 ug/g DW`), ascorbate (`119.3 mg/kg FW`), and allyl/3-butenyl ITC VOCs[^kyriacou-2019][^kyriacou-2021]. Di Gioia et al. (2023) record `2.025 g/1,000` seed mass (`95%` germ), `1,211.7 g/m2`, and species-high `4,602 mg/kg FW` nitrate[^digioia-2023]. Nájera et al. (2024) tested specific compost blends; the nitrate interpretation is corrected below. Continuous-light assertions from PMC8781578 remain outside this review, and Gupta et al. (2023) reviews *Brassicaceae* phytonutrient dynamics[^najera-2024][^pmc-8781578][^gupta-2023].
+- **Research studies**: the revised [stage/yield claim](../crops/mizuna-microgreens.md#mizuna-microgreens-fast-vs-true-leaf-harvest) retains the inspected 2021 endpoints and uncertainty. Earlier synthesis of phenolic, ascorbate and volatile results is withdrawn pending separate passage/table review. Di Gioia, the 2019 study, continuous-light work and the review article remain leads for their respective topics. The compost study is scoped in the nitrate note below.
 
 <a id="mizuna-microgreens-source-gaps"></a>
 ## Open Research Gaps
@@ -101,7 +101,7 @@ This source catalog records sources assembled for [mizuna microgreens](../crops/
 [^johnny-mizuna-5343]: Johnny's Selected Seeds, *Mizuna, Red Microgreen Seed (5343M)*: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/mizuna-red-microgreen-seed-5343M.html
 [^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 [^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
-[^kyriacou-2021]: Kyriacou et al. (2021), *Foods* 10(5):1032 (PMC8151805): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
+[^kyriacou-2021]: Kyriacou et al. (2021), *Foods* 10(5):1032 (PMC8151805): https://www.mdpi.com/2304-8158/10/5/1032
 [^najera-2024]: Najera et al. (2024), *Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens*, Heliyon 10(4):e26390, DOI 10.1016/j.heliyon.2024.e26390: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
 [^pmc-8781578]: Continuous 24 h LED illumination on *Brassica rapa* var. *nipposinica* microgreens (2022, PMC8781578): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8781578
 [^gupta-2023]: Gupta et al. (2023), *Frontiers in Genetics* 14:1053810: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
@@ -127,3 +127,12 @@ Removed the compulsory no-soak/clumping explanation, fixed blackout prescription
 SDSU's feeding guidance accompanies a later three-to-four-true-leaf endpoint. The selected route instead uses UMD's short-cycle care; no inference of equivalent yield is made. Harvest-stage, sensory, composition and storage assertions remain outside this establishment review. Cultivar-specific optimum density and complete hydroponic, aquaponic and aeroponic routes remain unresolved.
 
 [^ifas-gs-micro]: UF/IFAS Gardening Solutions, *Microgreens*, Growing: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+
+<a id="harvest-review"></a>
+## Harvest and yield review, 2026-12-31
+
+Inspected Kyriacou (2021) §§2.1–2.2 and visually checked Table 1 on original PDF page 6. Corrected the cotyledon/true-leaf confusion and retained mean uncertainty in the crop's study claim. Removed the unsupported claim that delaying harvest promises sharper flavor or that the earlier stage maximizes phenolics/ascorbate. Chemical assays and sensory preference are separate questions; neither is inferred from biomass.[^kyriacou-2021]
+
+Reopened UF/IFAS harvest definition, SDSU Keeping it Safe and Harvest and Storage, Purdue Preparation/Storage, and FDA Exemptions. The [harvest task](../procedures/harvest-mizuna-microgreens.md) owns the selected home guidance and its sources. Removed the irrigation-withholding and commercial pack-out recipe. FDA coverage depends on more than crop cutting height; no individual compliance or Subpart M determination is made. Purdue's general storage duration is not promoted to a mizuna-specific guarantee.
+
+Remaining questions: inspect cultivar-specific postharvest endpoints and sensory studies before restoring duration or flavor promises. Reproduction of the chamber nutrient method remains subject to the [existing citation-chain note](komatsuna-microgreens-research.md#nutrient-scope). No source figure or table is redistributed and no field outcome is claimed.

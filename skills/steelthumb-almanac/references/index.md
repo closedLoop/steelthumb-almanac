@@ -1207,7 +1207,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and handle buckwheat microgreens: cut above hulls before true-leaf bitterness](procedures/harvest-buckwheat-microgreens.md)
 - [Harvest and handle jaboticaba](procedures/harvest-jaboticaba.md): Rapid ripening cueing, bird/mammal cluster bagging, shallow vented clamshell packing, immediate cold-wash pre-cooling against 1–3 day fermentation, and tannin-safe preparation for Plinia cauliflora.
 - [Harvest and handle komatsuna microgreens: crisp cotyledon cut and food-safety care](procedures/harvest-komatsuna-microgreens.md)
-- [Harvest and handle mizuna microgreens: 7-to-10-day cotyledons versus true-leaf yield](procedures/harvest-mizuna-microgreens.md)
+- [Harvest and handle mizuna microgreens: home harvest and storage](procedures/harvest-mizuna-microgreens.md)
 - [Harvest and Handle Mulberry (Tarp-Shake Method and Toxicity Caution)](procedures/harvest-mulberry.md)
 - [Harvest and Handle Yuzu](procedures/harvest-yuzu.md): Distinguishing immature green aoyuzu zest harvests from mature yellow winter harvests, clipping thorny fruit cleanly, and handling cold-pressed peel oil safely.
 - [Harvest and hang-dry Japanese bucket rice](procedures/harvest-japanese-bucket-rice.md): JA bucket harvest actions with approximate cues and distinct pre/postharvest intervals.
