@@ -1,0 +1,13 @@
+# Beet floating hydroponics review — 2026-12-31
+
+Previous turn: progress, pushed 5559db4. Reviewer: assistant. Working-tree scope: Yellow Lady floating-study source section, crop navigation and next research action. The full global goal remains active.
+
+Read the original publisher HTML of Fabek Uher et al. (2023), Plants 12:2098, DOI 10.3390/plants12112098: plant materials (§4.1), measured environment (§4.2), statistical design (§4.6) and conclusions (§5). The paper compares crops in one arrangement, not alternative systems or density/EC treatments. No table-derived yield or composition numbers adopted. Reported replication is three blocks, three containers per treatment per repetition, with laboratory analyses in triplicate; laboratory repeats are not additional cultivation trials.
+
+The adopted section preserves cultivar, Croatian greenhouse context, experimental sowing rate and distinction between prepared and measured solution conditions. It does not set controller targets from observations. Harvest timing is the methods value; the ambiguous germination phrase is not converted into a transfer schedule. The existing fennel evidence guide is the same source, not independent confirmation. Basin working depth, tray contact/drainage, aeration, replenishment and hygiene need resolution before a complete operational procedure. Aquaponic and aeroponic suitability are not demonstrated by a floating nutrient-solution study.
+
+Additional leads outside the bundle: *Factors Affecting the Growth of Microgreen Table Beet*, DOI 10.1080/19315261003648241, publisher abstract/search record mentions an NFT comparison; full methods are the next target. Hydroponic baby-leaf Swiss chard/sea-beet and later-stage Bull’s Blood nitrogen studies surfaced in search but are not evidence for the same microgreen task. No claims adopted from those uninspected leads.
+
+Rubric I/S/F/C/Q/T/D/G/O/N for this source section: 3/3/4/4/3/3/3/4/4/4 = 86.25/100. Deductions reflect one cultivar/context, incomplete operational reporting and no matched system comparison. This rates the evidence note’s usefulness, not completion of a hydroponic procedure. Whole crop/global collection NR. Existing skill requirements already prevent transferring settings or counting linked copies as independent sources; no skill edit needed.
+
+Validation: repository and standalone-copy structural checks passed — 2724 documents, 8977 claims, 16816 local references. Manual source/card comparison and `git diff --check` passed. Inventory passed (497 candidates, 485 linked profiles, 22 system queues). No concept title/description changes; index unchanged. Full specification conformance, remaining source fidelity and actual field outcomes are untested.

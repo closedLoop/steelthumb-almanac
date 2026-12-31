@@ -51,6 +51,10 @@ sources:
 - id: pmc11842852_nutrition
   title: Balik et al. (2025), Nutritional quality profiles of six microgreens, Scientific Reports 15:6213
   resource: https://www.nature.com/articles/s41598-025-85860-z
+- id: fabek_uher_2023
+  title: Fabek Uher et al. (2023), Alfalfa, Cabbage, Beet and Fennel Microgreens in Floating Hydroponics—Perspective
+    Nutritious Food?
+  resource: https://doi.org/10.3390/plants12112098
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -99,7 +103,19 @@ steelthumb:
     - source_id: murphy_2006_thesis
       relation: supports
       locator: Chapter 9, printed pp. 76–80 and Tables 9.4–9.5
+  - id: yellow-lady-floating-study
+    kind: descriptive
+    statement: Fabek Uher et al. grew Yellow Lady beet microgreens in perlite trays moved to a floating
+      nutrient basin after germination; the study describes cultivation, not a density or nutrient optimum.
+    evidence:
+    - source_id: fabek_uher_2023
+      relation: supports
+      locator: Sections 4.1–4.2 and 4.6; spring 2021 Zagreb experiment
+    applicability:
+      conditions: Yellow Lady yellow beet; heated greenhouse in Zagreb, Croatia; not a validated home,
+        aquaponic or aeroponic route.
 ---
+
 
 
 
@@ -174,3 +190,16 @@ Murphy’s January 2006 commercial experiment used ‘Early Wonder Tall Top’ s
 Printed dimensions conflict: the trough width is both 254 cm and 10 inches; the incubation container width is both 143 cm and 7.5 inches. Resolve these before scaling area, density or container geometry. The reported 18% final yield gain also does not reconcile with the displayed treatment means; Tables 9.4 and 9.5 disagree slightly on the control mean.[^murphy_2006_thesis]
 
 This study is evidence about a commercial treatment, not an executable home recipe. Resolve dimensions, outcome arithmetic, [fertilizer reporting](#fertility-response-tradeoff), and hygiene requirements before replication. Use the separate [home presoak route](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options) for home guidance.
+
+<a id="yellow-lady-floating-study"></a>
+## Yellow Lady in floating hydroponics
+
+Fabek Uher et al. grew ‘Yellow Lady’ beet microgreens in a heated Zagreb greenhouse in spring 2021. Perlite-filled trays received 357 g seed/m², then entered a floating nutrient basin after germination. The methods report harvest at 25 days after sowing. These are study settings, not tested optima.[^fabek_uher_2023]
+
+Prepared solution pH was 5.5–5.8; measured pH averaged 6.43 (range 6.05–6.97). Prepared EC was 2.3 mS/cm; observed EC averaged 2.38 mS/cm. Initial settings and observed values must not be merged into a maintained control target.[^fabek_uher_2023]
+
+Before reproducing this arrangement, obtain tray contact/drainage, basin working depth, aeration, replenishment and hygiene details. The inspected methods do not resolve all those operating decisions. The germination wording (“5 days later”) also needs clarification before assigning a transfer day. Do not substitute this study’s density for the [home sowing route](../procedures/establish-beet-microgreens.md#seeding-rate-density).
+
+No yield advantage over another system, red-beet equivalence, aquaponic suitability or aeroponic protocol is established here. The [fennel evidence guide](../guides/fennel-microgreens-floating-evidence.md) discusses the same experiment for a different crop; it is not independent replication.
+
+[^fabek_uher_2023]: [Fabek Uher et al. (2023), Plants 12, 2098](https://doi.org/10.3390/plants12112098), sections 4.1–4.2 and 4.6. Original summary; no figures or tables reproduced.
