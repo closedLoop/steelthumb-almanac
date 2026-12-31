@@ -41,6 +41,14 @@ sources:
 - id: sdsu_microgreens
   title: Growing Microgreens at Home — SDSU (updated October 17, 2022)
   resource: https://extension.sdstate.edu/growing-microgreens-home
+- id: li-mats-2024
+  title: Hydroponic Fiber Mats Altered Shoot Growth and Mineral Nutrient Composition of Five Herbal Microgreens
+    — Li, Arthur, Bi and White (2024)
+  resource: https://www.mdpi.com/2311-7524/10/12/1298
+- id: fayezizadeh-floating-2023
+  title: Biochemical Compounds, Antioxidant Capacity, Leaf Color Profile and Yield of Basil (Ocimum sp.)
+    Microgreens in Floating System — Fayezizadeh et al. (2023)
+  resource: https://www.mdpi.com/2223-7747/12/14/2652
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -56,9 +64,29 @@ steelthumb:
     applicability:
       conditions: At least three sowings per variety over mid-August to late October 2017; seed spread
         by eye, outliers excluded, first true-leaf harvest. Not a guaranteed home yield or optimum density.
+  - id: fiber-mat-study-scope
+    kind: descriptive
+    statement: Li et al. studied basil labeled “opal” on four fiber mats; their pooled fertigation effect
+      is not a basil-specific dose optimum.
+    applicability:
+      conditions: Mississippi greenhouse, two 2021 experiments; not a validated home recipe or comparison
+        with peat.
+    evidence:
+    - source_id: li-mats-2024
+      relation: supports
+      locator: Sections 2.1–2.4, 3.3 and 4.1; Tables 2–3
+  - id: floating-study-scope
+    kind: descriptive
+    statement: Fayezizadeh et al. compared basil accessions in floating culture; nutrient concentration
+      was a cultivation condition, not an optimized experimental factor.
+    applicability:
+      conditions: Mixed Ocimum cultivars/genotypes; second-leaf-stage context. Do not transfer all accessions
+        to Ocimum basilicum or equate with first-leaf home harvest.
+    evidence:
+    - source_id: fayezizadeh-floating-2023
+      relation: supports
+      locator: Sections 3 (yield discussion) and 4.1, Plant Materials and Cultivation System
 ---
-
-
 This dossier records reviewed passages and remaining evidence gaps for [Basil Microgreens](../crops/basil-microgreens.md) (*Ocimum basilicum* L., microgreen stage).
 
 ## Home-route evidence
@@ -125,3 +153,26 @@ UConn EXT034 (May 2024), Management, advises asking seed suppliers about steam t
 [^umd_microgreens]: [Growing Microgreens and Baby Greens Indoors — UMD (updated May 8, 2026)](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
 
 [^sdsu_microgreens]: [Growing Microgreens at Home — SDSU (updated October 17, 2022)](https://extension.sdstate.edu/growing-microgreens-home).
+
+
+<a id="fiber-mat-study-scope"></a>
+## Fiber-mat evidence
+
+Li et al. tested BioStrate, hemp, jute and MicroMat in drainage-less trays. After uncovering, one treatment received a single 120 mL application containing 100 mg/L nitrogen; controls received water. This is a treatment description, not a repeated feeding schedule.[^li-mats-2024]
+
+The reported overall fresh-weight response was pooled across five herbs and differed between experiments. It does not establish a basil-specific dose optimum. The cover instruction describes shoots reaching 3–4 inches, whereas Table 3 reports much shorter basil harvest heights. Clarify that transition and ongoing irrigation before publishing an executable mat route. Mineral analyses use dry tissue; they do not directly describe a fresh serving.[^li-mats-2024]
+
+<a id="floating-study-scope"></a>
+## Floating-culture evidence
+
+Fayezizadeh et al. used 105-cell trays with equal-volume cocopeat/perlite, 48.5 g seed/m² and quarter-strength modified Hoagland solution at EC 0.5 ± 0.1 dS/m and pH 6 ± 0.2. The study compares accessions, not nutrient doses; these are experimental conditions, not established optima.[^fayezizadeh-floating-2023]
+
+Its discussion places harvest at the second-leaf stage. Do not merge its yield or composition with first-leaf harvest data. The inspected cultivation section does not give a complete replenishment, aeration or sanitation schedule. Confirm those operations and accession identities before turning this into a reusable procedure. Laboratory antioxidant assays do not establish health outcomes.[^fayezizadeh-floating-2023]
+
+## System decisions still open
+
+The [home soilless-mix route](../procedures/establish-basil-microgreens.md) remains available. Mat and floating evidence adds documented cultivation contexts, but not a complete operating route. Neither establishes aquaponic or aeroponic instructions. Next evidence should resolve water management and harvest transitions in the named arrangements, preserving cultivar, medium, nutrient formulation and measurement basis.
+
+[^li-mats-2024]: [Hydroponic Fiber Mats Altered Shoot Growth and Mineral Nutrient Composition of Five Herbal Microgreens — Li, Arthur, Bi and White (2024)](https://www.mdpi.com/2311-7524/10/12/1298).
+
+[^fayezizadeh-floating-2023]: [Biochemical Compounds, Antioxidant Capacity, Leaf Color Profile and Yield of Basil (Ocimum sp.) Microgreens in Floating System — Fayezizadeh et al. (2023)](https://www.mdpi.com/2223-7747/12/14/2652).

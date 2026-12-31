@@ -1,0 +1,18 @@
+# Basil controlled-system evidence review — 2026-12-31
+
+Previous turn: progress, pushed 189623e. Reviewer: assistant. Scope: working-tree additions to the basil source dossier and crop navigation; primary evidence for mat and floating systems. The global objective and unfinished system queues remain active.
+
+Sources inspected:
+
+- Li, Arthur, Bi and White (2024), *Hydroponic Fiber Mats Altered Shoot Growth and Mineral Nutrient Composition of Five Herbal Microgreens*, DOI 10.3390/horticulturae10121298. Read original publisher HTML §§2.1–2.4, §3.3 and discussion §4.1; inspected labeled HTML Tables 2–3 and their footnotes. No PDF screenshot inspection claimed. The new claim preserves treatment scope and the unresolved cover transition. It does not infer a basil-specific fertilizer response from a pooled result. The study's name for the basil material is retained without silently substituting a commercial cultivar name.
+- Fayezizadeh et al. (2023), *Biochemical Compounds, Antioxidant Capacity, Leaf Color Profile and Yield of Basil (Ocimum sp.) Microgreens in Floating System*, DOI 10.3390/plants12142652. PMC returned a browser challenge; the original publisher page was accessible. Read cultivation §4.1, yield-stage discussion and analytical-method context. Added a descriptive cultivation record, not a nutrient optimum or turnkey procedure. Supplementary accession identities and full analytical results remain unreviewed. No yield or nutritional ranking adopted.
+
+Other search hits are discovery leads only: continuous-spectrum lighting (Plants 2024, 13, 1394); light × nutrient concentration (Plants 2026, 15, 545); lemon-basil EC (DOI 10.1080/01904167.2026.2757028); Bulgari et al. hydroponic microgreens (DOI 10.1080/01140671.2016.1259642). Do not infer species identity, endpoint, chronology, methods or recommendations from snippets. These leads remain outside the installed bundle until inspected.
+
+Rubric I/S/F/C/Q/T/D/G/O/N for the added source-record scope = 3/3/4/4/3/3/3/4/4/4, 86.25/100 as a usable scoped source note. Identity deduction: source labels are preserved but accession taxonomy is not independently checked. Source deduction: supplements and full result endpoints remain unaudited. Summary/task/failure deductions: documented gaps identify next evidence but do not supply complete controlled-system operations. No mat, floating, aquaponic or aeroponic procedure pass is asserted; the collection remains partial. Structural pass does not validate a recipe.
+
+Reader decision: choose the previously reviewed soilless-mix home route, or consult the documented experimental contexts while resolving missing operations. Next research: original methods/supplements or author clarification for the mat transition and floating operation details; confirm accession identities before assigning composition or system claims to a species. No contributor observation, author contact or field validation fabricated.
+
+Skill reflection: existing rules correctly distinguish experimental conditions from optimized settings and pooled results from crop-specific responses. No new skill rule needed. Keep method uncertainties alongside their affected actions before expanding a study into a Procedure.
+
+Validation: final repository and standalone-copy structural checks PASS — 2724 documents, 8979 claims, 16774 local references. Inventory PASS — 497 candidates, 485 linked profiles, 22 system queues. No concept title/description changed, so index regeneration was unnecessary. Manual source/claim/body and crop-navigation checks plus `git diff --check` passed. Full OKF/PROV conformance, full study-result verification and field outcomes remain untested.
