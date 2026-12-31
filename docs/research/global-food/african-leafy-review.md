@@ -73,3 +73,18 @@ Reader walk: identify actual species/selection and habit, distinguish starting f
 Discovery artifacts retained for follow-up: [BvAT/EOA jute leaflet](https://eoai-africa.org/wp-content/uploads/2020/03/jute-mallow.pdf), [WorldVeg bilingual saluyot leaflet, PDF page 3](https://worldveg.tind.io/record/73557/files/f0255.pdf), [unretrieved AVRDC 2003 mirror](https://www.doc-developpement-durable.org/file/Culture/Culture-plantes-alimentaires/FICHES_PLANTES/jute-potager/jute.pdf), and [unretrieved BPI production guide](https://library.buplant.da.gov.ph/images/1641949446Saluyot%20Production%20Guide.pdf). The first two were read; the latter two are leads only.
 
 Validation PASS: repository and standalone-copy structural checks (2717 documents, 8930 claims, 16572 local references), regenerated index (2716 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Full specification conformance, regional efficacy, complete propagation and food preparation remain unproven.
+
+## Japanese jute-mallow direct-sown route — 2026-12-31
+
+Previous turn was progress: Kenyan transplant evidence committed/pushed as e60703c; starting worktree clean. Opened original Sakata and Nara Prefecture Japanese pages. Five new claims in the existing task owner supply warm-soil timing, bed geometry, station seed count/depth, true-leaf thinning and moisture response. Quantities came from prose; no image/calendar extraction. Added a bundled source record and crop/registry navigation.
+
+The Japanese supplier branch now fills the missing sowing-depth operation without borrowing an uncalibrated Kenyan soak. Absence of pretreatment is not proof of nondormant seed. Nara moisture guidance is explicitly a separate companion source. Its nursery and calendar instructions are not merged. Source food-use disagreement about stems is recorded rather than silently harmonized; no new food recommendation adopted.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Japanese direct-sown branch | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Operations and thinning endpoint supported; exact seed-lot, temperature, local nutrition and regional performance unresolved |
+| Source record | 4/3/4/4/3/3/3/4/4/4 | 88.75 | Original supplier/prefectural prose inspected; independent translation and food-use reconciliation open |
+
+Reader walk: obtain labeled seed and local inputs, mark source geometry, sow/cover, monitor emergence/moisture, count true leaves and thin, record surviving stand, then select a supported regional care/harvest route. No transplant task or calendar from another region is silently imposed. Five statements, anchors and quantitative bases checked. Broader harvest/food and controlled-system coverage remains incomplete; no field reports invented. Global objective remains active.
+
+Validation PASS: repository and standalone-copy structural checks (2718 documents, 8935 claims, 16577 local references), regenerated index (2717 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Final introduction wording restricts the old seedling prerequisite to its own branch; no metadata/link change. Full specification conformance, independent translation, seed-lot performance and food-use safety remain unproven.

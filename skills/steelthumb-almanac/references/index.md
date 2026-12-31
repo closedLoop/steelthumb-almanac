@@ -1125,7 +1125,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow herb fennel in ground or a stable pot](procedures/grow-herb-fennel.md): Direct sowing and system-specific care for leaf or seed purposes.
 - [Grow horseradish in UK containers](procedures/grow-horseradish-containers-uk.md): Root-piece planting and container care, with product-specific feeding inputs.
 - [Grow Jade Gem lettuce for small heads](procedures/grow-jade-gem-lettuce.md): Supplier seed-to-head sequence with labeled fertilizer input and explicit container limitations.
-- [Grow jute mallow for leaves](procedures/grow-jute-mallow.md): Separate South African and Kenyan ground transplant guidance, with seed-treatment limitations for Corchorus olitorius.
+- [Grow jute mallow for leaves](procedures/grow-jute-mallow.md): South African and Kenyan transplant branches and a Japanese direct-sown branch for jute mallow, with regional limits.
 - [Grow leaf amaranth for leaves](procedures/grow-leaf-amaranth.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained from the supplier label.
 - [Grow leaf lettuce in aerated deep-water culture](procedures/grow-lettuce-aerated-dwc.md): Small home aerated deep-water culture, conventional hydroponic fertilizer, leafy lettuce; Cornell 2020 guidance, with separately identified UMN hygiene/harvest additions.
 - [Grow leaf lettuce in an established aquaponic media bed](procedures/grow-lettuce-aquaponic-media-bed.md): Crop establishment and harvest after documented fish–plant system readiness.
@@ -2419,6 +2419,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jackfruit Research Summary](sources/jackfruit-research.md): Synthesized botanical, tropical extension, Rhizopus artocarpi pathology, latex handling, and maturity-cues literature supporting Artocarpus heterophyllus cultivation and processing guidance.
 - [Japanese apricot cultivar and regional research](sources/apricot-japan-research.md): Original breeder evidence and Nagano advisory context for material selection.
 - [Japanese bucket-rice research sources](sources/japanese-bucket-rice-research.md): JA Group original Japanese guidance and unresolved kit/lifecycle inputs.
+- [Japanese jute-mallow establishment research](sources/jute-mallow-japan-research.md): Supplier direct-sowing instructions and prefectural moisture guidance, with unresolved food-use differences.
 - [Japanese nameko log guidance: inspected evidence](sources/nameko-japanese-research.md): Kinokkusu source scope and unresolved differences from the North American supplier route.
 - [Japanese peach hand-pollination sources](sources/peach-pollination-research.md): Fresh donor transfer from a dated JA bulletin and scoped weather advice from Yamanashi.
 - [Japanese peach research sources](sources/peach-japan-research.md): Original Japanese advisory text and illustrated Nagano manuals with inspection and translation boundaries.
