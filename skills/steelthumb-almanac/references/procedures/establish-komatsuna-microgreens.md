@@ -95,7 +95,7 @@ Use untreated seed, clean hands and new or sanitized trays.[^sdsu-microgreens] C
 
 Editorial monitoring checklist: record seed lot, tray area, sowing date, emergence, leaf stage and visible problems. If growth stalls, check moisture, drainage, temperature and light before assuming a feeding deficiency. Persistent wetness under a cover calls for checking venting and watering against the steps above; inspect again after adjustment. Mold, collapse or unidentified decay requires the [handling guidance](../guides/microgreen-water-and-handling.md), not an assumption that feeding will repair the crop.
 
-Proceed to the [harvest task](harvest-komatsuna-microgreens.md) when its leaf-stage criterion is met. Review crowding and emergence before repeating the same density; no yield guarantee is supplied. Disease diagnosis and cultivar-specific light/density optimization remain unresolved.
+Proceed to the [harvest task](harvest-komatsuna-microgreens.md) when its leaf-stage criterion is met. Review crowding and emergence before repeating the same density; no yield guarantee is supplied. For symptom checks and referral, use the [seedling-failure guide](../guides/microgreen-seedling-failure.md). Confirmed pathogen diagnosis and cultivar-specific light/density optimization remain unresolved.
 
 For longer-grown or inert-system crops, obtain a separate applicable growing plan. The [source comparison](../sources/komatsuna-microgreens-research.md#nutrient-scope) explains why the former merged research recipe was withdrawn.
 

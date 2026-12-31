@@ -2085,6 +2085,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
 - [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
 - [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
+- [Microgreen seedling failure: observations before diagnosis](guides/microgreen-seedling-failure.md): Distinguish failed emergence, damaged stems and uncertain surface growth before choosing a response.
 - [Microgreen water and handling decisions](guides/microgreen-water-and-handling.md): Production water checks and the distinction between packaging and immediate-use washing.
 - [Moringa leaf beds in Senegal](guides/moringa-senegal-leaf-beds.md): Published grower experience with explicit input, season and transfer limits.
 - [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
