@@ -101,6 +101,14 @@ steelthumb:
     - source_id: kyriacou_2020_substrates
       relation: supports
       locator: Section 2.5; Table 3 headings, coriander interaction rows and notes
+  - id: portici-mat-method-scope
+    kind: descriptive
+    statement: Pannico et al. grew Micro Splits coriander on capillary mats in Portici, with daily beaker-applied
+      nutrient solution; application volume and drainage management are not specified in the growing methods.
+    evidence:
+    - source_id: pannico_2020_mat
+      relation: supports
+      locator: Sections 2.1–2.2, printed page 3
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -178,6 +186,10 @@ sources:
   title: 'Kyriacou et al. (2020): Phenolic Constitution, Phytochemical and Macronutrient Content in Three
     Species of Microgreens as Modulated by Natural Fiber and Synthetic Substrates'
   resource: https://doi.org/10.3390/antiox9030252
+- id: pannico_2020_mat
+  title: 'Pannico et al. (2020): Selenium Biofortification Impacts the Nutritive Value, Polyphenolic Content,
+    and Bioactive Constitution of Variable Microgreens Genotypes'
+  resource: https://doi.org/10.3390/antiox9040272
 ---
 
 # Cilantro microgreen evidence scopes
@@ -309,3 +321,15 @@ The study measured nitrate and minerals by ion chromatography. Nitrate was conve
 | Peat moss | 980.6 ± 37.2 | a |
 
 These are the coriander interaction rows, not pooled means. The shared-letter comparison follows Table 3’s Duncan test at p=0.05.[^kyriacou_2020_substrates] Preserve the [chamber and harvest context](#cyprus-substrate-method-scope). Do not treat these as serving recommendations, a universal composition profile or a safety threshold. No fresh-serving mineral conversion or nutrient-withdrawal recipe is inferred from the table. An independently applicable growing or dietary claim needs separate evidence.
+
+
+<a id="portici-mat-method-scope"></a>
+## Portici capillary-mat study
+
+Pannico et al. used Aquamat in 14 × 19 × 6-cm trays, sowing Micro Splits coriander at four seeds/cm². Conditions included 300 ± 10 µmol/m²/s PPFD, a 16/8-hour photoperiod and 24/18°C day/night temperatures. Coriander harvest was at second-true-leaf appearance, 19 days after sowing.[^pannico_2020_mat]
+
+The nutrient formulation was supplied daily by beaker, with EC 0.35 dS/m and pH 6.0. The randomized three-replicate experiment included a control without added selenium alongside biofortification treatments.[^pannico_2020_mat] This is not a household enrichment recommendation.
+
+Per-tray application volume, drainage/recovery, mat preparation and nutrient mixing remain unresolved for replication. Do not borrow those inputs from the [Cyprus substrate comparison](#cyprus-substrate-method-scope), which used different environmental settings. Neither study establishes a complete recirculating route. The reported day count is tied to this trial’s leaf-stage endpoint, not a universal maturity schedule.
+
+[^pannico_2020_mat]: [Pannico et al. (2020), original publisher PDF](https://mdpi-res.com/d_attachment/antioxidants/antioxidants-09-00272/article_deploy/antioxidants-09-00272.pdf), §§2.1–2.2; DOI 10.3390/antiox9040272.
