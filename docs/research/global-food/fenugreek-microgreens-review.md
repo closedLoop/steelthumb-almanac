@@ -1,43 +1,17 @@
-# Research Review: Fenugreek Microgreens (`fenugreek-microgreens`)
+# Fenugreek microgreens: partial evidence repair
 
-Evidence audit of the OKF v0.2 collection for **Fenugreek Microgreens** (*Trigonella foenum-graecum* L., `microgreen-stage`), evaluating [crops/fenugreek-microgreens.md](../../../skills/steelthumb-almanac/references/crops/fenugreek-microgreens.md), [establish-fenugreek-microgreens.md](../../../skills/steelthumb-almanac/references/procedures/establish-fenugreek-microgreens.md), [harvest-fenugreek-microgreens.md](../../../skills/steelthumb-almanac/references/procedures/harvest-fenugreek-microgreens.md), and [fenugreek-microgreens-research.md](../../../skills/steelthumb-almanac/references/sources/fenugreek-microgreens-research.md) under the 10-dimension rubric (`I/S/F/C/Q/T/D/G/O/N`, scale `0-5`).
+Reviewer: Codex, 2026-12-31, working tree. This review supersedes the former full-collection score: HTTP success did not establish citation fidelity.
 
-## 1. Narrative Evidence Walk
+Inspected Demirci et al. 2025 original PDF methods p.105, results pp.106–108 and visually rendered Figure 1 p.106; inspected Seedmart steps 1–5 and FAQs. The original germination groups contradict the prior ≥24-hour failure claim. Oxygen deprivation was inferred, not measured. Removed the 12-hour hard ceiling, prescribed mucilage rinses, invented weight/drain-time settings and blended environmental prescription from establishment. Preserved historical anchors and moved crop-card establishment guidance to its procedure owner.
 
-1. **Identity & Stage Separation (`I`):** *Trigonella foenum-graecum* L. (Fabaceae) is grounded in GRIN-Global and cleanly separated from mature field leaf/spice [fenugreek](../../../skills/steelthumb-almanac/references/crops/fenugreek.md) as well as immersed jar sprouts via PSU extension taxonomy and pathogen-tested seed specs (`2870`).
-2. **Substrate & Environment (`S`):** Lab cultivation parameters (`22-24 C`, `45-50% RH`, `16/8 h` light) from Jambor et al. (2025) align closely with commercial coir/soilless ranges (`18-24 C`, `2-3.8 cm` depth), while subtropical secondary summaries highlight elevated tissue nitrate (`684.55 mg/kg`) when nutrient-rich vermicompost replaces clean coir.
-3. **Soaking & Blackout Establishment (`F`):** Demirci et al. (2025) provides a crisp controlled dose-response boundary (`0-12 h` peak vs `>=24 h` root injury and `48-72 h` germination collapse), explaining practitioner rules (`4-8 h` soak + thorough mucilage rinse). Honest divergence in tray sowing weight (`15 g` vs `25 g` per `1020`, `30 g` damp crowding) and light vs un-weighted `2-3 d` covers is preserved cleanly.
-4. **Culture & Hydration Hygiene (`C`):** Clean rinsing of `~28%` galactomannan seed mucilage before sowing, bottom watering without standing pools, and steady horizontal airflow address the primary legume mold trigger.
-5. **Diagnostics & Symptoms (`Q`):** Practical checks tie anoxic soaking injuries (stunted `<2 cm` brown taproots) and excess mucilage rot directly back to soak hours/rinse failure, alongside root-hair vs mold triage.
-6. **Harvest Timing & Bitterness Control (`T`):** Both controlled Day 6 (`5-6 cm`) harvests and commercial `7-10 d` (`~5-10 cm`) cotyledon targets converge on cutting *before* true leaves dominate and steroidal saponin/trigonelline bitterness escalates. However, standardized `g/tray` fresh-weight benchmarks per `1020` flat are poorly reported outside secondary summaries.
-7. **Postharvest & Allergen Safety (`D`):** Unwashed cold (`2-5 C`, `5-10 d`) holding plus immediate pre-serving rinse aligns with PSU/Purdue safety guidance. Most critically, primary proteomics (Faeste 2010) and oral food challenge data (Takei 2024: `16 mg` protein reaction via `Tri fg 1` cross-reactive to peanut `Ara h 1/3`) provide unusually strong clinical allergen warning.
-8. **Cultivar Variation (`G`):** Standard sprouting/microgreen lines are well documented for seed counts (`34,600 seeds/lb`), but cultivar comparisons among fenugreek landraces/selections (`Methi` types) for microgreen bitterness or speed are largely absent.
-9. **Sourcing & Provenance (`O`):** Full traceability across GRIN, PSU, Purdue, Johnny's, Mumm's, Seedmart, Demirci (2025), and five peer-reviewed PMC articles, all verified HTTP 200.
-10. **Regional & Condition Transferability (`N`):** Warm-temperate indoor guidelines (`18-24 C`, `<55% RH`) cross-validate subtropical cocopeat trials (`Urban Harvest Lab`), leaving cool unheated basement/winter growth below `18 C` under-characterized.
+- [Establishment](../../../skills/steelthumb-almanac/references/procedures/establish-fenugreek-microgreens.md): named supplier route, optional soak, tray/media setup, covered emergence and moisture-based care. Supplier guidance is not a replicated optimum.
+- [Source note](../../../skills/steelthumb-almanac/references/sources/fenugreek-microgreens-research.md#demirci-soak-scope): treatment groups, conflicting prose and missing experimental inputs.
+- [Crop hub](../../../skills/steelthumb-almanac/references/crops/fenugreek-microgreens.md): establishment pointers updated; identity, harvest, composition and allergy assertions remain unreviewed.
 
-## 2. Compact 10-Dimension Rubric Record
+## Rubric status and next work
 
-| Dim | Code | Score | Key Evidence & Primary Constraint |
-| :--- | :--- | :---: | :--- |
-| `a` | `I` | `5.0` | GRIN taxonomy + crisp stage boundary vs field fenugreek and jar sprouts. |
-| `b` | `S` | `4.5` | Controlled `22-24 C` / `16/8 h` data + nitrate comparison on coir vs compost. |
-| `c` | `F` | `4.5` | Controlled `0-72 h` presoak curve (`0-12 h` peak) + clean mucilage rinse mechanics. |
-| `d` | `C` | `4.0` | Mucilage rinse, bottom water, airflow covered; `15 vs 25 g` humidity limits qualitative. |
-| `e` | `Q` | `3.5` | Anoxia stunting vs root hair vs mold checks; lacks quantitative RH fungal thresholds. |
-| `f` | `T` | `3.5` | Crisp Day `6-10` pre-true-leaf cut cue against bitterness; lacks standardized `1020 g/tray`. |
-| `g` | `D` | `5.0` | Unwashed `2-5 C` prep + rigorous clinical `Tri fg 1 / Ara h 1` peanut allergy data. |
-| `h` | `G` | `2.0` | Seed weight (`2870`) given, but named cultivar bitterness/biomass comparisons absent. |
-| `i` | `O` | `5.0` | 100% HTTP 200 GRIN, peer-reviewed PMC/clinical, extension, and seed specs. |
-| `j` | `N` | `3.5` | Verified `18-24 C` indoor/subtropical transfer; cool `<18 C` growth limits untested. |
+All ten collection dimensions remain NR pending complete passage review: source authority, fidelity, applicability, conflicting evidence, card, task completion, troubleshooting, actionable gaps, structural integrity, navigation/provenance. No normalized score or collection pass is claimed. Structural results are recorded separately below.
 
-- **Rubric Rating String (`I/S/F/C/Q/T/D/G/O/N`):** `5.0/4.5/4.5/4.0/3.5/3.5/5.0/2.0/5.0/3.5` (mean `4.05/5.0`).
+Reader tasks: establishment and maintenance have a supplier route; wet versus dry medium is the distinguishing check for wilt. Material identity, harvest/storage, sensory changes, allergen population/stage applicability and density/yield comparisons still need original-source audits. Source inventory paragraphs outside the soaking note remain unaudited. These are release blockers for claiming a complete reviewed collection. Seek original density trials and harvest/clinical methods next; do not prescribe new experiments in place of literature research. Global climate and water-culture transfer remain unassessed.
 
-## 3. Gap Prioritization (Missing Fact -> Affected Decision -> Next Evidence)
-
-1. **Replicated `1020` tray yield vs seeding density (`T`, `C`):** Missing direct fresh-weight grams per `1020` comparing `15 g` vs `25 g` across low (`45%`) and high (`70%`) indoor RH -> prevents evidence-backed yield vs rot trade-offs; collect controlled density x RH harvest weights.
-2. **Cultivar bitterness & early-harvest sensory curve (`G`, `T`):** Named fenugreek accessions (`Pusa Early Bunching`, `Kasuri` vs standard export lots) lack microgreen-stage panel comparison of trigonelline/saponin bitterness at Day 6 vs Day 12 -> run daily sensory + chemical harvest series by cultivar.
-3. **Sub-`18 C` cool-room emergence limit (`N`, `F`):** Winter basement growers lack emergence speed and rot thresholds below `18 C` -> test cool-bench (`14-18 C`) emergence with dry-sow vs `4 h` soaked seed.
-
-## 4. Validation Note
-
-Verified clean `<a id="...">` claim anchors, finite `quantity` ranges, `applies_to` relation and visible link `[Fenugreek Microgreens](../crops/fenugreek-microgreens.md)`, matching `[^source_id]` footnotes, and strict bundle boundary containment.
+Checks passed: bundle structure and standalone copy (2,724 documents, 8,975 claims), inventory (497 candidates, 485 linked profiles, 22 system queues), index and diff whitespace validation. A final card edit only replaced care prose with its existing checked procedure anchor. These checks establish structural integrity, not citation fidelity or global completeness.

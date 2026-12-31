@@ -971,7 +971,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish elderberry plantings](procedures/establish-elderberry.md): Site elderberries away from Verticillium history on raised clay berms if needed, select compatible paired cultivars, plant dormant or container stock, mulch off the crown, and remove first-year blooms.
 - [Establish epazote and care for the leaf crop](procedures/establish-and-care-for-epazote.md): Supplier row sowing with moisture, spread and leaf-damage checks.
 - [Establish Ethiopian kale for leaf production](procedures/raise-ethiopian-kale.md): African nursery and separate Florida supplier direct-sowing guidance; local inputs and transfer details remain explicit.
-- [Establish Fenugreek Microgreens (Brief Soak, Clean Rinse & Weighted Blackout)](procedures/establish-fenugreek-microgreens.md)
+- [Establish Fenugreek Microgreens in Home Trays](procedures/establish-fenugreek-microgreens.md)
 - [Establish food einkorn](procedures/establish-food-einkorn.md): Initial field layout and seed-delivery decisions; local care remains incomplete.
 - [Establish food emmer](procedures/establish-food-emmer.md): Hulled-seed establishment decisions and lodging risk from LTZ guidance.
 - [Establish food spelt](procedures/establish-food-spelt.md): Initial field sowing and crop-risk decisions from NSW organic guidance.

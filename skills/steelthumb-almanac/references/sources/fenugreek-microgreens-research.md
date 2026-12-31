@@ -5,65 +5,86 @@ status: draft
 steelthumb:
   ontology_version: '0.2'
   license: MIT
+  claims:
+  - id: demirci-soak-scope
+    kind: descriptive
+    statement: Demirci et al. report no significant germination difference among 0, 12 and 24 hour
+      soaking treatments; Figure 1 groups 48 hours with both higher and lower groups. The study does
+      not establish a universal 12-hour ceiling or directly measure oxygen deprivation.
+    confidence: medium
+    evidence:
+    - source_id: demirci_2025
+      relation: supports
+      note: Methods p.105 and Results/Figure 1 p.106; figure inspected visually. No oxygen measurement
+        reported.
 sources:
-  - id: ars_grin_fenugreek
-    title: 'Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy'
-    resource: 'https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=40421'
-  - id: psu_abcs
-    title: 'The ABCs of Microgreens - Penn State Extension'
-    resource: 'https://extension.psu.edu/the-abcs-of-microgreens'
-  - id: psu_marketing
-    title: 'Marketing Microgreens - Penn State Extension'
-    resource: 'https://extension.psu.edu/marketing-microgreens'
-  - id: purdue_home
-    title: 'Grow Microgreens at Home - Purdue Extension'
-    resource: 'https://extension.purdue.edu/news/county/allen/2022/02/grow-microgreens-at-home.html'
-  - id: purdue_foodlink
-    title: 'Microgreens FoodLink Safety & Handling - Purdue Extension'
-    resource: 'https://extension.purdue.edu/foodlink/food.php?food=microgreens'
-  - id: johnnys_8079
-    title: 'Microgreens Production Tech Sheet (8079) - Johnny''s Selected Seeds'
-    resource: 'https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf'
-  - id: johnnys_2870
-    title: 'Fenugreek Organic Sprouting Seeds (2870) - Johnny''s Selected Seeds'
-    resource: 'https://www.johnnyseeds.com/vegetables/sprouts/fenugreek-organic-sprouting-seeds-2870.html'
-  - id: mumms_fenugreek
-    title: 'Fenugreek Sprouting & Microgreen Guide - Mumm''s Sprouting Seeds'
-    resource: 'https://sprouting.com/products/fenugreek'
-  - id: seedmart_fenugreek
-    title: 'How to Grow Fenugreek Microgreens - Seedmart Australia'
-    resource: 'https://seedmart.com.au/how-to-grow-fenugreek-microgreens/'
-  - id: urbanharvest_fenugreek
-    title: 'Fenugreek Microgreens Research Summary - Urban Harvest Lab'
-    resource: 'https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/'
-  - id: demirci_2025
-    title: 'Effect of Different Pre-Soaking Durations on Fenugreek Microgreens - Demirci, Dogan & Emsen (2025)'
-    resource: 'https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708'
-  - id: pmc12546169_jambor
-    title: 'Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum microgreens - Jambor et al. (2025)'
-    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/'
-  - id: pmc9182856_visuvanathan
-    title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan et al. (2022)'
-    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/'
-  - id: pmc4325032_pandey
-    title: 'Effect of processing techniques on nutritional composition of fenugreek seed - Pandey & Awasthi (2015)'
-    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/'
-  - id: pmc2894366_faeste
-    title: 'Characterization of potential allergens in fenugreek using patient sera and MS proteomics - Faeste et al. (2010)'
-    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/'
-  - id: pmc11260561_takei
-    title: 'Fenugreek allergy caused by cross-reactivity with peanut: in vitro and OFC analysis - Takei et al. (2024)'
-    resource: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/'
+- id: ars_grin_fenugreek
+  title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
+  resource: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=40421
+- id: psu_abcs
+  title: The ABCs of Microgreens - Penn State Extension
+  resource: https://extension.psu.edu/the-abcs-of-microgreens
+- id: psu_marketing
+  title: Marketing Microgreens - Penn State Extension
+  resource: https://extension.psu.edu/marketing-microgreens
+- id: purdue_home
+  title: Grow Microgreens at Home - Purdue Extension
+  resource: https://extension.purdue.edu/news/county/allen/2022/02/grow-microgreens-at-home.html
+- id: purdue_foodlink
+  title: Microgreens FoodLink Safety & Handling - Purdue Extension
+  resource: https://extension.purdue.edu/foodlink/food.php?food=microgreens
+- id: johnnys_8079
+  title: Microgreens Production Tech Sheet (8079) - Johnny's Selected Seeds
+  resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
+- id: johnnys_2870
+  title: Fenugreek Organic Sprouting Seeds (2870) - Johnny's Selected Seeds
+  resource: https://www.johnnyseeds.com/vegetables/sprouts/fenugreek-organic-sprouting-seeds-2870.html
+- id: mumms_fenugreek
+  title: Fenugreek Sprouting & Microgreen Guide - Mumm's Sprouting Seeds
+  resource: https://sprouting.com/products/fenugreek
+- id: seedmart_fenugreek
+  title: How to Grow Fenugreek Microgreens - Seedmart Australia
+  resource: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
+- id: urbanharvest_fenugreek
+  title: Fenugreek Microgreens Research Summary - Urban Harvest Lab
+  resource: https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/
+- id: demirci_2025
+  title: Effect of Different Pre-Soaking Durations on Fenugreek Microgreens - Demirci, Dogan & Emsen
+    (2025)
+  resource: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
+- id: pmc12546169_jambor
+  title: Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum
+    microgreens - Jambor et al. (2025)
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+- id: pmc9182856_visuvanathan
+  title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan
+    et al. (2022)'
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
+- id: pmc4325032_pandey
+  title: Effect of processing techniques on nutritional composition of fenugreek seed - Pandey &
+    Awasthi (2015)
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
+- id: pmc2894366_faeste
+  title: Characterization of potential allergens in fenugreek using patient sera and MS proteomics
+    - Faeste et al. (2010)
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/
+- id: pmc11260561_takei
+  title: 'Fenugreek allergy caused by cross-reactivity with peanut: in vitro and OFC analysis - Takei
+    et al. (2024)'
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
 ---
+
 
 # Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
-Verified primary taxonomic, clinical allergen, controlled microgreen cultivation, and commercial seed references supporting [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) (contrasted with mature [Fenugreek](../crops/fenugreek.md)).
+Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) (contrasted with mature [Fenugreek](../crops/fenugreek.md)).
 
 ## Primary Taxonomic & Experimental Cultivation Studies
 
 - **USDA ARS GRIN-Global (`ars_grin_fenugreek`)** — Confirms accepted taxonomy *Trigonella foenum-graecum* L. (Fabaceae)[^ars_grin_fenugreek].
-- **Demirci, Dogan & Emsen 2025 (`demirci_2025`)** — Controlled vermiculite germination trial testing `0, 12, 24, 48, 72 h` pre-soak durations: shows `0-12 h` sustains `~6 cm` shoot length and `~5.2 cm` radicle growth, whereas `>=24 h` depresses root length and `48-72 h` severely reduces germination via anoxia[^demirci_2025].
+<a id="demirci-soak-scope"></a>
+- **Demirci, Dogan & Emsen 2025:** Methods (p.105) describe vermiculite, three replicates and 16/8-hour lighting, but omit cultivar, seed count, harvest age and numerical temperature/humidity. Figure 1 (p.106) labels germination groups 0/12/24 hours `a`, 48 hours `ab`, and 72 hours `b` (Duncan test). The prose also calls 72 hours different from all other groups, conflicting with its shared letter with 48 hours. Oxygen deficiency is a proposed explanation, not a measured mechanism. Neither this experiment nor its tested intervals establish a universal safety ceiling or a mucilage-rinsing benefit.[^demirci_2025]
+
 - **Jambor et al. 2025 (`pmc12546169_jambor`)** — Standardized controlled-environment cultivation (`22-24 C`, `45-50% RH`, `16/8 h` light) cutting fenugreek microgreens at **Day 6 (`5-6 cm`, expanded cotyledons)** and quantifying rutin, quercetin, and p-coumaric acid content[^pmc12546169_jambor].
 - **Visuvanathan et al. 2022 (`pmc9182856_visuvanathan`) & Pandey & Awasthi 2015 (`pmc4325032_pandey`)** — Detail `~28%` galactomannan seed mucilage, steroidal saponins (`0.6-1.7%`), and trigonelline (`0.2-0.38%`), plus soaking/germination leaching of bitter astringents and phytic acid[^pmc9182856_visuvanathan][^pmc4325032_pandey].
 
