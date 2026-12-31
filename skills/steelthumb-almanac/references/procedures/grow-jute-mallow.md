@@ -280,6 +280,8 @@ For broad varieties with many side shoots, use a 30 × 50 cm layout.[^wrc-alv-20
 <a id="moisture"></a>
 Transplant into wet soil; maintain frequent watering for leaf production, with irrigation adjusted to stage, soil and weather.[^wrc-alv-2012]
 
+Before using cut material as food, check the [growth-stage and pod/seed boundaries](../guides/jute-mallow-food-stage-boundaries.md). Cutting height alone does not establish food suitability.
+
 <a id="harvest"></a>
 Pick growing tops or cut young growth about 15 cm above ground; renewed side shoots provide the next picking opportunity.[^wrc-alv-2012]
 
@@ -329,7 +331,7 @@ Editorial sequence: mark the bed and sowing stations, sow and lightly cover, mon
 
 The supplier gives no numeric soil-temperature threshold or emergence deadline here. Resolve season, seed-lot treatment and nutrient inputs with the actual supplier or local extension service; investigate soil moisture, crusting and seed condition if emergence is poor. This route supplies sowing operations and a thinning endpoint, not guaranteed establishment. Container dimensions and protected/soilless recipes remain unresearched.
 
-Continue care using the selected regional source. Existing South African cutting instructions are not automatically Japanese harvest instructions. The [Japanese source review](../sources/jute-mallow-japan-research.md) records a stem-food-use disagreement; this establishment branch does not resolve it or provide a cooking method.
+Continue care using the selected regional source. Existing South African cutting instructions are not automatically Japanese harvest instructions. The [Japanese source review](../sources/jute-mallow-japan-research.md) records a stem-food-use disagreement; the linked stage-boundary guide adds public safety context but does not provide a cooking method.
 
 ## Actions and follow-up
 

@@ -2071,6 +2071,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum pruning: Yamanashi cultivar distinctions](guides/japanese-plum-pruning-yamanashi.md): Assess cultivar and vigor before choosing cuts or framework changes.
 - [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
+- [Jute-mallow food-use boundaries by growth stage](guides/jute-mallow-food-stage-boundaries.md): Distinguish established leaf harvest from seedlings, seeds and pods using Japanese public guidance.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
 - [Lemon verbena propagation evidence from Chile](guides/lemon-verbena-chile.md): A Chilean project summary, its rooting limits and seasonal context.

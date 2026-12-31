@@ -47,6 +47,8 @@ The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012
 
 [Japanese direct sowing](../procedures/grow-jute-mallow.md#japan-warm) adds depth, layout and true-leaf thinning instructions for a separately scoped seed route.
 
+[Food-use stage boundaries](../guides/jute-mallow-food-stage-boundaries.md) distinguish ordinary leaf harvest from seedlings, seeds and pods and document Tokyo’s flowering-stop advice.
+
 ## Growing task and research boundaries
 
 [Establish, maintain, harvest and investigate](../procedures/grow-jute-mallow.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).

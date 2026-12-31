@@ -88,3 +88,18 @@ The Japanese supplier branch now fills the missing sowing-depth operation withou
 Reader walk: obtain labeled seed and local inputs, mark source geometry, sow/cover, monitor emergence/moisture, count true leaves and thin, record surviving stand, then select a supported regional care/harvest route. No transplant task or calendar from another region is silently imposed. Five statements, anchors and quantitative bases checked. Broader harvest/food and controlled-system coverage remains incomplete; no field reports invented. Global objective remains active.
 
 Validation PASS: repository and standalone-copy structural checks (2718 documents, 8935 claims, 16577 local references), regenerated index (2717 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Final introduction wording restricts the old seedling prerequisite to its own branch; no metadata/link change. Full specification conformance, independent translation, seed-lot performance and food-use safety remain unproven.
+
+## Jute-mallow food-stage boundary review — 2026-12-31
+
+Previous turn was progress: Japanese direct-sowing branch committed/pushed as 0289135; starting worktree clean. Opened MAFF's 2024-updated answer, the linked FSC Q&A and Tokyo's 2022 household newsletter. Added four claims in a teaching Guide and linked the existing harvest, crop and source pages. No new food profile or cooking procedure is implied. No image/table evidence used.
+
+Source lineage is explicit: MAFF/FSC repeat the same advisory evidence, and the cited 1998/2001 assays remain uninspected. Preserved reported nondetection as stage-specific, not universal absence. Tokyo's stop-at-flowering advice is operational precaution rather than a chemical threshold. Source disagreements about stems are contextualized, not declared fully resolved. No seedling age cutoff, detoxification recipe or safe dose invented.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Food-stage guide | 3/4/4/4/3/3/3/4/4/4 | 88.75 | Public scope and exclusions clear; original assays, exact harvest-stage definition and complete preparation route remain open |
+| Source extension | 4/4/4/4/3/3/3/4/4/4 | 91.25 | Direct advisory inspection and shared lineage recorded; assay-level review and translation validation incomplete |
+
+Reader walk: retain cultivated identity, distinguish established crop from seedlings, follow the household flowering boundary, exclude seed/pod contamination, and obtain a supported preparation method. Pruning guidance does not authorize consumption of every removed part. No new health outcome or safety certification asserted. Global coverage, culinary routes and controlled systems remain incomplete; objective stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2719 documents, 8939 claims, 16584 local references), regenerated index (2718 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), four claim/body passage judgments, and `git diff --check`. These checks do not establish full specification conformance, independent translation, laboratory verification or complete food-preparation safety.
