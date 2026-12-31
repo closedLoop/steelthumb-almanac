@@ -118,3 +118,18 @@ Added three qualitative scope claims in the existing Guide: seed origin, later g
 Reader implication: keep the household precautionary boundary and do not convert one study's setting or sampling dates into universal home harvest instructions. Existing food-stage guide's assay limitations remain. No field validation, safety certification or complete global coverage claimed. Next: retrieve/render the full paper and inspect methods/results, while other regional/system research remains actionable. Goal stays active.
 
 Validation PASS: repository and standalone-copy structural checks (2719 documents, 8942 claims, 16585 local references), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), three claim/body passage judgments and `git diff --check`. No concept added or renamed; index entries remain applicable. Full specification conformance, full-paper analytical verification, independent translation and complete food-preparation safety remain unproven.
+
+## Shared Kenyan nursery-transfer handling — 2026-12-31
+
+Previous turn was progress: Florida Ethiopian-kale branch committed/pushed as 13c9335; starting worktree clean. Reattempted the original Egerton PDF: browser access failed and direct retrieval returned non-PDF HTML. Humboldt landing page also failed. Located and inspected the author's ResearchGate full text, including credits/rights and chapter 4.1/Box 4. Thus new claims derive from inspected original prose, not search extracts. No live retrieval remains.
+
+Added four claims to the existing shared transplant owner and linked Ethiopian kale and African nightshade nursery tasks. Kept regional scope separate from WRC and retained unresolved crop stage, nursery depth, insertion depth and local-input decisions. No numeric table, figure, generic age override or soil-mix ratio imported. Source copyright year and host upload date distinguished; contributor credit retained.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Kenyan transfer branch | 3/4/4/4/3/3/3/4/4/4 | 88.75 | Lifting/aftercare now sourced; local stock placement, nursery completion and measured performance remain open |
+| Source extension | 4/4/4/4/3/3/3/4/4/4 | 91.25 | Original author-uploaded prose inspected; underlying trials and complete local route not verified |
+
+Reader walk: confirm crop/stock/stage, prepare destination and local placement instructions, lift retaining soil, transfer during the source's cooler period, water and assess temporary shade, record stand/new growth. These handling steps do not establish success for unrelated transplant-sensitive species. Two crop queues updated without claiming full closure. Goal remains active; controlled systems and broader global routes remain unfinished.
+
+Validation PASS: repository and standalone-copy structural checks (2719 documents, 8950 claims, 16592 local references), regenerated index (2718 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), four claim/body passage judgments and `git diff --check`. Full specification conformance, independently verified crop performance and complete nursery routes remain unproven.

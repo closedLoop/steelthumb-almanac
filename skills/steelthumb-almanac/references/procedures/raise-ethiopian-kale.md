@@ -150,7 +150,7 @@ Transplant at the 4-leaf stage, around 7–8 cm plant height.[^aiv-mustard]
 <a id="spacing"></a>
 Infonet gives 35–40 cm between plants and 50–60 cm between rows, depending on variety.[^infonet-ethiopian]
 
-Record seed lot, emergence, leaf stage and plant height. Overgrown or weak seedlings need assessment before transplanting. Exact hardening schedule, field insertion depth and watering-in method require local nursery instructions before executing that transfer. The field layout is an explicitly added Infonet recommendation; it is not a universal optimum for every named African selection.
+Record seed lot, emergence, leaf stage and plant height. Overgrown or weak seedlings need assessment before transplanting. The [Kenyan transfer branch](transplant-african-leafy-vegetables.md#kenya-afternoon) now supplies lifting, watering-in and conditional shade guidance. Exact hardening schedule and field insertion depth still require local nursery instructions before transfer. The field layout is an explicitly added Infonet recommendation; it is not a universal optimum for every named African selection.
 
 ## Florida supplier direct-sown branch
 

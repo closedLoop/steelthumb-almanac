@@ -20,6 +20,10 @@ sources:
   title: 'Nancy Rapando, Lukas Pawera, Martin Barare, Carolyne Wangungu and Srinivasan Ramasamy — Agroecological
     vegetable production: A field manual for Kenya, June 2024, WorldVeg Publication 24-1077'
   resource: https://worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf
+- id: hortinlea-handbook
+  title: Judith Henze, Mary Abukutsa-Onyango and Arnold Opiyo — Production and Marketing of African Indigenous
+    Leafy Vegetables; SLE 2020, author upload 2021
+  resource: https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -86,3 +90,11 @@ Read WorldVeg 2024 printed pages 25–27, with adoption confined to four stateme
 Read BvAT/EOA's jute leaflet and WorldVeg's English/Filipino saluyot leaflet as discovery context. They did not close the full seed-treatment/depth gap, and no new claims derive from them. Original AVRDC 2003 and Philippine BPI production-guide retrieval attempts failed; search snippets were not adopted. Do not combine a seed soak from one source with an uninspected depth from another. No cultivar-list, fertilizer, flood-tolerance, pesticide, medicinal, raw-food or storage claim imported.
 
 [^worldveg-kenya2024]: [Rapando, Pawera, Barare, Wangungu and Ramasamy — Agroecological vegetable production: A field manual for Kenya, June 2024](https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf).
+
+## HORTINLEA nursery handling — 2026-12-31
+
+Opened the author-uploaded full text of Henze, Abukutsa-Onyango and Opiyo's handbook on ResearchGate, including title/credits, copyright/license, chapter 4.1 and Box 4 Method 1 on printed pages 30–31. Publisher: Humboldt-Universität zu Berlin, SLE; copyright SLE 2020, CC BY-SA 4.0; editor Carmen Aspinall. The host lists August 2021 upload, which is not substituted for the work's copyright year. The preface credits participating farmers and researchers; these are source acknowledgments, not Almanac field reports.
+
+Four brief original factual summaries extend the [shared transfer owner](../procedures/transplant-african-leafy-vegetables.md#kenya-afternoon). Numerical spacing/germination tables and nursery soil/seed ratios were not adopted. Generic age and hole depth do not override crop stage or establish stem burial. No illustration reproduced. Direct Egerton retrieval returned HTML rather than a usable PDF, and Humboldt landing-page retrieval failed; the author-uploaded full text supplied the inspected passages. DOI: 10.18452/23190. Complete local nursery sowing and placement inputs remain open.[^hortinlea-handbook]
+
+[^hortinlea-handbook]: [Henze, Abukutsa-Onyango and Opiyo — Production and Marketing of African Indigenous Leafy Vegetables](https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables).

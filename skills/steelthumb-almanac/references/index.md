@@ -1914,7 +1914,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Train established white-yam vines and repair mounds](procedures/train-white-yam-vines.md): Limited field-care task adapted from IITA trial management.
 - [Train first-year Masui Dauphine fig arms](procedures/train-first-year-masui-dauphine-fig.md): Select and guide two young framework candidates in the Saitama horizontal-arm system.
 - [Train, Prune, Irrigate, and Diagnose Amla](procedures/care-for-amla.md)
-- [Transplant African leafy vegetables into soil beds](procedures/transplant-african-leafy-vegetables.md): Shared root-handling route for the linked South African leafy-vegetable collections.
+- [Transplant African leafy vegetables into soil beds](procedures/transplant-african-leafy-vegetables.md): Separate South African and Kenyan root-handling guidance for identified leafy-vegetable seedlings.
 - [Transplant and care for arracacha in Brazilian field beds](procedures/transplant-care-arracacha-brazil.md): Initial pre-rooted transplant route with placement, moisture and ridge-care distinctions.
 - [Transplant basil](procedures/transplant-basil.md): Pot and acclimate basil using a scoped RHS container route.
 - [Transplant bulb fennel to a bed](procedures/transplant-bulb-fennel.md): Italian supplier layout with disclosed RHS hardening and planting-depth instructions.

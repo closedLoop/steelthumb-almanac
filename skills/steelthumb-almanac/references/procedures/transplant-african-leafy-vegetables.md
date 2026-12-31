@@ -1,13 +1,17 @@
 ---
 type: Procedure
 title: Transplant African leafy vegetables into soil beds
-description: Shared root-handling route for the linked South African leafy-vegetable collections.
+description: Separate South African and Kenyan root-handling guidance for identified leafy-vegetable seedlings.
 status: draft
 sources:
 - id: wrc-alv-2012
   title: Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse
     and Slabbert; WRC TT 536/12 (2012)
   resource: https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf
+- id: hortinlea-handbook
+  title: Judith Henze, Mary Abukutsa-Onyango and Arnold Opiyo — Production and Marketing of African Indigenous
+    Leafy Vegetables; SLE 2020, author upload 2021
+  resource: https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -66,6 +70,46 @@ steelthumb:
     - source_id: wrc-alv-2012
       relation: supports
       locator: Printed p. 8, Harvesting of Leafy vegetables
+  - id: kenya-afternoon
+    kind: recommendation
+    statement: Transplant in late afternoon when the sun is less hot.
+    applicability:
+      conditions: HORTINLEA Kenyan leafy-vegetable nursery route; chapter 4.1 includes Ethiopian kale
+        and African nightshade. Crop stage and local inputs remain prerequisites.
+    evidence:
+    - source_id: hortinlea-handbook
+      relation: supports
+      locator: Printed page 31, Box 4, Method 1, steps 5–7
+  - id: kenya-root-soil
+    kind: recommendation
+    statement: Keep soil around roots when lifting seedlings to avoid root damage.
+    applicability:
+      conditions: HORTINLEA Kenyan leafy-vegetable nursery route; chapter 4.1 includes Ethiopian kale
+        and African nightshade. Crop stage and local inputs remain prerequisites.
+    evidence:
+    - source_id: hortinlea-handbook
+      relation: supports
+      locator: Printed page 31, Box 4, Method 1, steps 5–7
+  - id: kenya-water
+    kind: recommendation
+    statement: Water seedlings thoroughly after transplanting.
+    applicability:
+      conditions: HORTINLEA Kenyan leafy-vegetable nursery route; chapter 4.1 includes Ethiopian kale
+        and African nightshade. Crop stage and local inputs remain prerequisites.
+    evidence:
+    - source_id: hortinlea-handbook
+      relation: supports
+      locator: Printed page 31, Box 4, Method 1, steps 5–7
+  - id: kenya-shade
+    kind: recommendation
+    statement: Shade may be needed during the first week after transplanting.
+    applicability:
+      conditions: HORTINLEA Kenyan leafy-vegetable nursery route; chapter 4.1 includes Ethiopian kale
+        and African nightshade. Crop stage and local inputs remain prerequisites.
+    evidence:
+    - source_id: hortinlea-handbook
+      relation: supports
+      locator: Printed page 31, Box 4, Method 1, steps 5–7
 ---
 
 # Transplant African leafy vegetables into soil beds
@@ -87,6 +131,26 @@ Continue watering after planting to prevent seedlings drying out; irrigation nee
 <a id="ready"></a>
 Begin leafy harvesting when plants are growing well; work in the cooler morning or late afternoon.[^wrc-alv-2012]
 
+## Kenyan nursery-transfer branch
+
+Use this handling branch with the existing [Ethiopian-kale nursery](raise-ethiopian-kale.md) or [African-nightshade nursery](raise-african-nightshade.md). Start with identified seedlings at the selected crop's readiness stage, a prepared destination and water. Do not substitute this manual's generic nursery age for the crop-specific source stage without local confirmation.
+
+<a id="kenya-afternoon"></a>
+Transplant in late afternoon when the sun is less hot.[^hortinlea-handbook]
+
+<a id="kenya-root-soil"></a>
+Keep soil around roots when lifting seedlings to avoid root damage.[^hortinlea-handbook]
+
+<a id="kenya-water"></a>
+Water seedlings thoroughly after transplanting.[^hortinlea-handbook]
+
+<a id="kenya-shade"></a>
+Shade may be needed during the first week after transplanting.[^hortinlea-handbook]
+
+Editorial sequence: settle the actual seedling's placement depth and crop layout before lifting; prepare the destination, lift with surrounding soil, transfer, water and check whether temporary shade is needed. Record root disturbance, stand losses and new growth. The source's planting-hole measurement does not specify a universal stem-burial depth, so it is not substituted for stock-specific placement instructions. This branch does not add a soil mix, seed depth or irrigation-volume recipe.
+
+The two regional branches are alternatives with separate sources. Advice about root handling does not prove transplant suitability for every vegetable; in particular, it does not settle the spider-plant conflict recorded in the crop collection.
+
 ## Follow-up and limits
 
 Editorial observation plan: record planting date, material identity, root disturbance, soil wetness and subsequent new growth. If seedlings wilt, distinguish dry soil from persistently wet soil and damaged roots before assuming that more water will solve the problem. Continued collapse in moist soil needs local crop diagnosis; take photographs of roots and stem bases and record watering. The source does not supply a diagnostic test establishing a pathogen from wilt alone.
@@ -95,3 +159,5 @@ This is a root-handling procedure, not a fertilizer recipe. Before planting, use
 
 
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
+
+[^hortinlea-handbook]: [Judith Henze, Mary Abukutsa-Onyango and Arnold Opiyo — Production and Marketing of African Indigenous Leafy Vegetables; SLE 2020, author upload 2021](https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables).
