@@ -19,6 +19,9 @@ sources:
 - id: sakata-hakusai-lesson-2025
   title: Sakata 園芸通信 — ハクサイの育て方・栽培方法 (updated 13 May 2025)
   resource: https://sakata-tsushin.com/lesson-vegetable/detail_15/
+- id: ja-kyoto-hakusai-2024
+  title: JA Kyoto — 「ハクサイ」の栽培について, 西原尚子, Vol. 267 (August 2024)
+  resource: https://jakyoto.com/garden/267-hakusai/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -114,3 +117,9 @@ Downloaded and text-extracted the short Tiny Shushu leaflet as a discovery lead;
 Inspected 2026-12-31: Japanese original, updated 2025-05-13, supervised by 菅野紹雄. Nursery prose supports four claims. Calendar images, fertilizer doses and pesticide guidance were not adopted. General method, not a cultivar trial. Original English summaries only.[^sakata-hakusai-lesson-2025]
 
 [^sakata-hakusai-lesson-2025]: [Sakata 園芸通信 — ハクサイの育て方・栽培方法 (updated 13 May 2025)](https://sakata-tsushin.com/lesson-vegetable/detail_15/).
+
+## JA Kyoto nursery alternative
+
+Inspected 2026-12-31: August 2024, Vol. 267, credited to 西原尚子, 野田川支店生産課. Original Japanese nursery and transplant prose supports four claims. Fertilizer doses, pesticides and images not adopted. Original summaries only; source rights retained.[^ja-kyoto-hakusai-2024]
+
+[^ja-kyoto-hakusai-2024]: [JA Kyoto — 「ハクサイ」の栽培について, 西原尚子, Vol. 267 (August 2024)](https://jakyoto.com/garden/267-hakusai/).
