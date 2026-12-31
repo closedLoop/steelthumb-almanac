@@ -103,6 +103,8 @@ steelthumb:
 
 # Aronia (*Aronia melanocarpa* & *A. mitschurinii*)
 
+[Polish allotment pruning](../procedures/establish-aronia.md#poland-timing) adds a separately scoped older-bush renewal method.
+
 <a id="identity-taxon"></a>
 Black chokeberry is a deciduous Rosaceae pome shrub native to eastern North America (*Aronia melanocarpa*), whereas large-fruited commercial cultivars such as `'Viking'` and `'Nero'` derive from Eastern European tetraploid breeding often classified as *Aronia mitschurinii*.[^ncsu-aronia][^uw-aronia][^ndsu-aronia] Plants are self-fruitful (single-cultivar blocks set full crops), hardy to USDA Zone 3, and should not be confused with ornamental red chokeberry (*Aronia arbutifolia*) or variable conservation seedlings when uniform processing fruit is wanted.[^uw-aronia][^usda-arme6]
 

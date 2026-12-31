@@ -22,3 +22,18 @@ Release blockers: none declared in initial scope. No firsthand field reports are
 ## Validation
 
 Verified via `audit_crop.py aronia` and bundle checks after authoring.
+
+## Polish allotment renewal branch — 2026-12-31
+
+Previous turn was progress: research-skill improvements committed/pushed as 1200b03; starting worktree clean. Inspected Maciej Aleksandrowicz's PZD Mazowiecki article dated 25 March 2021 in the original Polish. Read timing, establishment and older-bush sections; adopted three recommendations for older-bush management only. No photo-derived technique, propagation method or cultivar-specific trial result inferred. English paraphrases are editorial translations.
+
+Extended the existing establishment/renewal task owner, added one source record and linked the crop hub. Kept the Polish branch separate from commercial row reduction. The fraction applies to older shoots rather than the entire canopy; no fixed retained-shoot count or cutting height invented. Spring calendar wording is conditional on dormant shoots in the source region. Species/cultivar distinctions in the broader hub are not resolved by this generic aronia article.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Polish renewal branch | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Action selection and denominator clear; local age identification, precise cut demonstration and cultivar response unresolved |
+| Source record | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original attributed advisory prose inspected; independent translation and performance evidence open |
+
+Reader walk: identify ordinary established bushes, assess dormant stage and shoot ages, select older shoots for removal, retain replacements, avoid stacking regional methods, and record later growth/fruiting separately from the proposed result. Seek local demonstration when age classes are unclear. Three statements/anchors checked. These ratings cover the additions, not a new audit of older compound claims. No blocker for the scoped draft; complete Polish cultivation and controlled systems remain open. Global objective stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2714 documents, 8908 claims, 16539 local references), regenerated index (2713 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent translation review and field efficacy remain unproven.

@@ -19,6 +19,9 @@ sources:
 - id: umd-pmc9893470
   title: 'Green et al. 2023 (PMC9893470) — Cultural Management, Yield, °Brix, and Phytochemicals of Aronia mitschurinii'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9893470/
+- id: pzd-pruning
+  title: Maciej Aleksandrowicz — Jak i kiedy przycinać krzewy aronii?, PZD Mazowiecki, 25 March 2021
+  resource: https://mazowiecki.pzd.pl/jak-i-kiedy-przycinac-krzewy-aronii/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -108,6 +111,42 @@ steelthumb:
     - source_id: usda-arme6
       relation: supports
       locator: Management
+  - id: poland-timing
+    kind: recommendation
+    statement: PZD favors early-spring pruning while shoots remain dormant.
+    applicability:
+      conditions: Polish allotment advice for ordinary fruiting aronia bushes; no named cultivar or
+        taxonomic split supplied by this article.
+    evidence:
+    - source_id: pzd-pruning
+      relation: supports
+      locator: Opening paragraph
+  - id: poland-renewal
+    kind: recommendation
+    statement: For older bushes, PZD removes about one-third of older shoots while retaining young and
+      intermediate-age shoots.
+    applicability:
+      conditions: Polish allotment advice for ordinary fruiting aronia bushes; no named cultivar or
+        taxonomic split supplied by this article.
+    evidence:
+    - source_id: pzd-pruning
+      relation: supports
+      locator: Jak ciąć starsze krzewy?
+    quantity:
+      property: older_shoot_fraction_removed
+      value: 0.3333333333333333
+      unit: fraction
+      basis: Approximate fraction of older shoots, not one-third of all shoots or a retained-stem count.
+  - id: poland-suckers
+    kind: recommendation
+    statement: PZD advises removing root suckers.
+    applicability:
+      conditions: Polish allotment advice for ordinary fruiting aronia bushes; no named cultivar or
+        taxonomic split supplied by this article.
+    evidence:
+    - source_id: pzd-pruning
+      relation: supports
+      locator: Jak ciąć starsze krzewy? — final paragraph
   relations:
   - predicate: applies_to
     target: /crops/aronia.md
@@ -143,3 +182,23 @@ Wait until about year 5 after planting, then begin selective dormant thinning of
 [^usda-arme6]: [USDA NRCS Plant Guide — Black Chokeberry (Aronia melanocarpa, ARME6)](https://plants.sc.egov.usda.gov:443/DocumentLibrary/plantguide/pdf/pg_arme6.pdf).
 [^ndsu-aronia]: [NDSU Carrington REC — Aronia (Aronia mitschurinii)](https://www.ag.ndsu.edu/carringtonrec/archive/northern-hardy-fruit-evaluation-project/fruit-index/aronia).
 [^umd-pmc9893470]: [Green et al. 2023 (PMC9893470) — Cultural Management, Yield, °Brix, and Phytochemicals of Aronia mitschurinii](https://pmc.ncbi.nlm.nih.gov/articles/PMC9893470/).
+
+
+## Polish allotment renewal branch
+
+Use this branch for an identified ordinary bush with established older shoots; it is not a planting cut, standard-tree method or the commercial row-cutting operation above. Have suitable sharp pruning tools and record the bush's age and previous pruning. The source's March/April example belongs to its Polish setting; inspect dormancy instead of exporting those dates to every climate.
+
+<a id="poland-timing"></a>
+PZD favors early-spring pruning while shoots remain dormant.[^pzd-pruning]
+
+<a id="poland-renewal"></a>
+For older bushes, PZD removes about one-third of older shoots while retaining young and intermediate-age shoots.[^pzd-pruning]
+
+<a id="poland-suckers"></a>
+PZD advises removing root suckers.[^pzd-pruning]
+
+Editorial work sequence: distinguish older from replacement shoots, mark those selected for removal, then cut the selected shoots out without shortening every shoot indiscriminately. If age classes cannot be distinguished, obtain a local demonstration before a substantial cut. Do not combine the older-shoot fraction with the commercial height-reduction method. The article does not provide a precision cutting-height or retained-stem target for this branch.
+
+Record which shoots were removed and inspect later replacement growth, flowering and fruiting separately. Poor fruiting does not by itself identify excessive shoot age: document plant health and fruit-set stage before choosing another intervention. [Crop](../crops/aronia.md) · [Harvest](harvest-aronia.md) · [Polish source inspection](../sources/aronia-polish-pruning-research.md).
+
+[^pzd-pruning]: [Maciej Aleksandrowicz — Jak i kiedy przycinać krzewy aronii?, PZD Mazowiecki, 25 March 2021](https://mazowiecki.pzd.pl/jak-i-kiedy-przycinac-krzewy-aronii/).
