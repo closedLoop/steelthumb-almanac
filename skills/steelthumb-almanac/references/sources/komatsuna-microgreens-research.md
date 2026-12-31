@@ -107,3 +107,8 @@ The [home-tray task](../procedures/establish-komatsuna-microgreens.md#establish-
 ## Home-tray route review, 2026-12-31
 
 The [establishment task](../procedures/establish-komatsuna-microgreens.md) now separates general home guidance from chamber settings. SDSU's Care and Maintenance recommends feeding and a later three-to-four-true-leaf harvest; it is not the same endpoint as the selected short-cycle route. The procedure uses SDSU for seed and hygiene guidance, UF/IFAS for the emergence-based uncovering cue, and UMD for sowing and early care. This is an explicit editorial combination, not a tested integrated komatsuna protocol. Removed the former blanket no-soak rule and the unsubstantiated mandatory two-day blackout. Cultivar-specific density, disease diagnosis and commercial performance still need evidence.
+
+<a id="harvest-review"></a>
+## Harvest review, 2026-12-31
+
+Reopened UF/IFAS harvest definition, SDSU hygiene/harvest, Purdue preparation/storage, UNH's 2021 FSMA explanation and FDA's current rule overview/exclusions. Penn State's page failed to open in this pass; earlier inspection is not treated as a new verification. The [harvest task](../procedures/harvest-komatsuna-microgreens.md) now uses inspected home guidance. Removed the blanket commercial-coverage statement and unsupported irrigation-withholding/pack-out combination. Shared consumer-rinsing guidance remains in its existing owner. No holding-duration guarantee, sanitizer dose, Subpart M determination or commercial compliance assessment is adopted. Other source-catalog leads remain outside this review.

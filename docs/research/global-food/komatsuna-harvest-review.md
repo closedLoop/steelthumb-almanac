@@ -1,0 +1,17 @@
+# Komatsuna harvest-route review — 2026-12-31
+
+Previous goal turn: progress (07ca344 pushed). This pass repairs the harvest dependency identified in the home-tray review. Global almanac completion remains unproven.
+
+Inspected original pages: [UF/IFAS microgreens](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/), opening definition/Growing; [SDSU](https://extension.sdstate.edu/growing-microgreens-home), Keeping it Safe/Harvest and Storage; [Purdue FoodLink](https://extension.purdue.edu/foodlink/food.php?food=microgreens), Preparation/Storage/Food Safety Tips; [UNH 2021 FSMA explanation](https://extension.unh.edu/blog/2021/10/sprouts-or-microgreens-where-does-your-farm-fall-under-fsma); [FDA rule overview](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-produce-safety), coverage links and Exemptions. Penn State access returned an error; its statements were not revalidated. No external result tables or figures used.
+
+The former blanket assertion inferred commercial regulatory coverage from cutting above the substrate. FDA's exclusions and qualified exemptions require a separate operation-level assessment. Replaced that statement with a narrow, sourced coverage boundary; no threshold amounts, Subpart M adjudication or legal compliance result added. UNH is historical interpretive context, not the sole current authority.
+
+The home route now connects readiness, hand/tool hygiene, above-medium cutting, refrigerated home packaging and existing washing/separation guidance. Removed unsupported final-irrigation withholding and the mixed buyer-specification/GAP pack-out recipe. Preserved claim anchors. The storage advice is an explicit general-microgreen application without a komatsuna duration guarantee. No source PDFs or large extracts redistributed.
+
+Manual review: statement-to-passage comparison, source identity, home/commercial scope and single ownership checked. Linked shared handling guide was inspected locally; Purdue's consumer guidance re-opened, Penn State's shared claims not re-reviewed. No field reports, verification events or outcomes invented.
+
+Harvest-entity rubric (0–4): identity 3, source fitness 4, fidelity 4, gaps/conflicts 4; orientation 3, task completion 3, troubleshooting 3, gaps/readability 4. Research 37.5/40; usefulness 31.25/40. Structural/navigation pending checks. Limits: no quantitative storage-life validation, sanitizer regimen, or commercial process design; shared guide not fully revalidated. Whole crop collection remains incomplete evaluation (NR), especially taxonomy, residual descriptive claims and growing-system breadth.
+
+Next: inspect primary yield/pigment results and remaining crop assertions; retain hydroponic, aquaponic, aeroponic and regional/cultural gaps. The existing skill already requires applicability and current legal sources; no duplicate rule added.
+
+Validation: repository and standalone-copy bundle checks PASS — 2723 documents, 8975 claims, 16661 local references. Inventory PASS: 497 candidates, 485 linked profiles, 22 system queues. `git diff --check` passed. Titles/descriptions and concept membership unchanged; no index regeneration required. Harvest entity structural integrity 4, navigation 4: organization 20/20; scoped total 88.75/100, usable scoped draft. This does not approve the unreviewed collection or demonstrate field safety. Full OKF/PROV conformance remains untested.
