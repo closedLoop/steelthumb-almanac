@@ -84,7 +84,7 @@ This source catalog records sources assembled for [mizuna microgreens](../crops/
 ## Open Research Gaps
 
 - **Nitrate management**: inspect cultivar-specific nutrition trials, measured harvest nitrate and the relevant commercial product requirements before proposing a nutrient-withdrawal method. No literature-wide absence or arbitrary flush duration is asserted.
-- **Cultivar cold-storage shelf life**: Comparative clamshell decay, yellowing, and ITC aroma retention over 7 to 14 days at `4–5 °C` comparing green vs. red mizuna require dedicated postharvest studies.[^psu-food-safety]
+- **Cultivar cold-storage shelf life**: inspect cultivar, harvest stage, packaging, storage temperature, untreated controls and acceptance endpoints before assigning a holding duration. A relevant red-mizuna study has been located at abstract level; its full methods remain uninspected. No claim of literature-wide absence is made.
 
 [^grin-nipposinica]: USDA GRIN-Global Taxonomy, *Brassica rapa* L. subsp. *nipposinica*: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=319651
 [^umd-microgreens]: University of Maryland Extension, *Growing Microgreens and Baby Greens Indoors*: https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors
