@@ -18,6 +18,10 @@ sources:
   title: Mathew M. Abang, Agnes W. Kihurani and R. Srinivasan — Managing Diseases and Pests of Indigenous
     Vegetables for GAP Compliance in Sub-Saharan Africa, ISHS 2012
   resource: https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa
+- id: workingfood-ethiopian
+  title: Working Food — Ethiopian Kale, Brassica carinata; supplier growing notes and Gainesville seed-production
+    context
+  resource: https://workingfoodseeds.org/products/ethiopian-kale?variant=46304244727997
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -46,3 +50,11 @@ The African chapter’s field-sowing depth differs from the Swedish product inst
 Read Abang, Kihurani and Srinivasan’s separate pest-management chapter, author heading on printed p. 191 and Ethiopian mustard prose on pp. 207–211. The [investigation procedure](../procedures/investigate-ethiopian-kale-leaf-damage.md) adopts symptom descriptions and nonchemical prevention only. No figure-based identification, treatment efficacy percentage, pesticide guidance or universal regional pest ranking adopted. This shares the same volume as the agronomy chapter and is not counted as an independent trial.
 
 [^aiv-pest-management]: [Mathew M. Abang, Agnes W. Kihurani and R. Srinivasan — Managing Diseases and Pests of Indigenous Vegetables for GAP Compliance in Sub-Saharan Africa, ISHS 2012](https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa).
+
+## Florida supplier branch — 2026-12-31
+
+Opened Working Food's original Ethiopian Kale product page, botanical identity, description, production credit and How to grow. Added four claims to the [establishment owner](../procedures/raise-ethiopian-kale.md#florida-season). Seed depth is confined to direct sowing; the combined sow/transplant wording is not used as seedling insertion depth. Plant spacing has no separately stated row dimension. The quarter-inch conversion uses 25.4 mm/inch. No image/table measurements adopted.[^workingfood-ethiopian]
+
+This is supplier guidance, not independently checked trial evidence. The linked Working Food kale-trial article failed retrieval. Egerton's African indigenous vegetable manual failed at both original and alternate host URLs; no nursery recommendation derives from its search snippets. Infonet's existing planting prose was reopened but did not resolve seed depth or root placement. No stock availability, prices, nutrition figures, claimed trial superiority, testimonials or industrial oilseed directions adopted. Next: complete local nursery/seedbed inputs and retrieve the actual trial, then regional harvest and protected/soilless systems.
+
+[^workingfood-ethiopian]: [Working Food — Ethiopian Kale](https://workingfoodseeds.org/products/ethiopian-kale?variant=46304244727997).

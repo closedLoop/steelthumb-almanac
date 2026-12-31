@@ -973,6 +973,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish dwarf citrus in containers](procedures/plant-dwarf-citrus.md): Nursery citrus in movable containers, outdoors in suitable weather and sheltered during freezing seasons; fabric bags are a provisional adaptation.
 - [Establish elderberry plantings](procedures/establish-elderberry.md): Site elderberries away from Verticillium history on raised clay berms if needed, select compatible paired cultivars, plant dormant or container stock, mulch off the crown, and remove first-year blooms.
 - [Establish epazote and care for the leaf crop](procedures/establish-and-care-for-epazote.md): Supplier row sowing with moisture, spread and leaf-damage checks.
+- [Establish Ethiopian kale for leaf production](procedures/raise-ethiopian-kale.md): African nursery and separate Florida supplier direct-sowing guidance; local inputs and transfer details remain explicit.
 - [Establish Fenugreek Microgreens (Brief Soak, Clean Rinse & Weighted Blackout)](procedures/establish-fenugreek-microgreens.md)
 - [Establish food einkorn](procedures/establish-food-einkorn.md): Initial field layout and seed-delivery decisions; local care remains incomplete.
 - [Establish food emmer](procedures/establish-food-emmer.md): Hulled-seed establishment decisions and lodging risk from LTZ guidance.
@@ -1775,7 +1776,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise clove seedlings from fresh seed](procedures/raise-clove-seedlings.md): Shaded nursery route, separate from culinary buds and field-stock age.
 - [Raise couve seedlings using Epagri nursery guidance](procedures/raise-couve-seedlings.md): A Brazilian regional adaptation of shared vegetable nursery instructions to seed-grown leaf couve.
 - [Raise endive and escarole transplants](procedures/raise-endive-transplants.md): A supplier flat-sown nursery route with explicit field-establishment gaps.
-- [Raise Ethiopian kale for transplanting](procedures/raise-ethiopian-kale.md): African nursery and field-layout guidance with local sowing and transplant details still required.
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
 - [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
 - [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.

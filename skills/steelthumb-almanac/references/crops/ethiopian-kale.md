@@ -29,6 +29,8 @@ Ethiopian kale is Brassica carinata; Infonet lists Kanzira in Kenya and Figiri i
 
 Choose labeled seed intended for vegetable leaves. This profile is separate from [kale](kale.md) and [collards](collard.md). Oilseed, fodder and cover-crop instructions are not automatically food-leaf recipes. Gomenzer is retained as a supplier product name without inventing a distinct registered cultivar.
 
+[Florida supplier direct-sowing branch](../procedures/raise-ethiopian-kale.md#florida-season) adds a separately scoped leaf-stock option; African nursery gaps remain.
+
 | Decision | Scoped setting |
 | --- | --- |
 | African nursery | [Raised fine seedbed; rows 15–20 cm apart](../procedures/raise-ethiopian-kale.md#nursery) |

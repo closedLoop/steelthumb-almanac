@@ -31,3 +31,18 @@ Reader walk distinguishes V-shaped marginal lesions/dark veins, mottled distorti
 New Procedure ratings I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/3/3/4/4/4**: research **37.5/40**, usefulness **31.25/40**, structure **20/20**, total **88.75/100**. Deductions: regional/current diagnostic coverage, absent action thresholds and unresolved rescue interventions → local crop-health guidance and confirmed pest/pathogen evidence. No release blocker within the preliminary investigation scope. Earlier collection scores remain historical; this extension does not close nursery or system gaps.
 
 Repository and standalone checks passed with **525 documents, 1784 claims, 3950 local references**. Seven statements match bodies; registry check passed with **445 candidates, 91 profiles, 22 system queues**. Full OKF/PROV conformance, independent review and field outcomes remain untested.
+
+## Florida supplier establishment extension — 2026-12-31
+
+Previous turn was progress: jute-mallow original-study context committed/pushed as 2640f70; starting worktree clean. Inspected existing nursery, source and review files. African manual retrieval failed at two Egerton hosts. Reopened Infonet planting prose, then inspected Working Food's original product/growing page. Its linked trial article failed retrieval. No discovery snippets or trial superiority claims adopted.
+
+Extended the existing establishment task and retitled it to include direct sowing; retained its stable file path and African branch. Four supplier claims cover seasonal preference, direct-seed depth, plant interval and moisture response. The supplier's ambiguous combined sow/transplant wording is restricted to seed depth, not root placement. Plant interval is not silently converted into square spacing. No named cultivar registration or industrial oilseed suitability inferred.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Florida supplier branch | 3/3/4/4/3/2/3/4/4/4 | 82.5 | Direct-sowing decisions advance; row geometry, thinning stage, seed-lot conditions and local inputs remain open |
+| Source extension | 4/3/4/4/3/3/3/4/4/4 | 88.75 | Actual supplier prose inspected; linked trial inaccessible and no independent performance evidence |
+
+Reader walk: select leaf-purpose stock, obtain local inputs, distinguish direct seed from transplant, preserve maximum seed depth and unassigned row dimension, monitor stand and resolve thinning before continuing. Earlier African nursery and Swedish dense-greens gaps remain. Four claim/body records and quantity meanings checked; 0.25 inch = 6.35 mm. Scope remains partial and no complete global route is claimed. Goal stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2719 documents, 8946 claims, 16587 local references), regenerated index (2718 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), conversion assertion, claim/body inspection and `git diff --check`. Initial checks rejected a lone quantity `max`; the maximum is now represented as the value of `maximum_sowing_depth`, retaining its meaning without inventing a lower bound, and both checks passed on rerun. Full specification conformance, trial efficacy and complete local establishment remain unproven.
