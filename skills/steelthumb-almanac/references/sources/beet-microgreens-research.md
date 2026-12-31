@@ -58,6 +58,11 @@ sources:
 - id: murphy_llort_pill_2010
   title: Murphy, Llort and Pill (2010), Factors Affecting the Growth of Microgreen Table Beet
   resource: https://doi.org/10.1080/19315261003648241
+- id: mirabadi_2026_storage
+  title: Torabi Mirabadi, Khalili and Ziya Motalebipour (2026), Effects of Preharvest Calcium Chloride
+    and Postharvest UV-B Irradiation and Cyanocobalamin Treatments on Storage Quality and Bioactive Properties
+    of Beet Microgreens
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC13392627/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -126,7 +131,17 @@ steelthumb:
       relation: supports
       locator: Materials and Methods, Seed Ball Pregermination in Vermiculite or Gel and Growth in Peat-Lite
         or Hydroponics, pp. 258–259
+  - id: four-day-storage-study-scope
+    kind: descriptive
+    statement: The 2026 beet storage experiment followed sealed polyethylene packs for four days and defined
+      a sensory marketability score; that observation window is not a validated longer shelf life or a
+      microbial safety limit.
+    evidence:
+    - source_id: mirabadi_2026_storage
+      relation: supports
+      locator: 'Sections 2.2–2.3: storage duration, packaging and sensory evaluation'
 ---
+
 
 
 
@@ -227,3 +242,12 @@ The systems received different nutrient regimes. Two troughs sharing a tank form
 A practical NFT route still needs flow rate, reservoir working volume, monitoring/adjustment records, present-day material specifications and hygiene controls. Do not convert a reported EC into a nutrient formula or assume an older commercial formulation is unchanged. Nor does this experiment resolve the separate [2006 commercial-trial reporting gaps](#commercial-pregermination-scope). Obtain those operating details before a reproducible procedure; the [home tray route](../procedures/establish-beet-microgreens.md) remains separate.
 
 [^murphy_llort_pill_2010]: [Murphy, Llort and Pill (2010), International Journal of Vegetable Science 16:253–266](https://doi.org/10.1080/19315261003648241). Inspected the [author-posted full text](https://www.researchgate.net/publication/271926540_Factors_Affecting_the_Growth_of_Microgreen_Table_Beet), methods pp. 258–259. Original summary; no tables reproduced.
+
+<a id="four-day-storage-study-scope"></a>
+## Four-day storage experiment: endpoint and limits
+
+Torabi Mirabadi et al. (2026) followed treated beet microgreens in sealed polyethylene packs at 4 ± 1 °C for four days. Section 2.3 describes a trained panel using a five-point appearance/off-odor scale, with 3 as the marketability limit.[^mirabadi_2026_storage] This distinguishes a defined sensory criterion from storage duration alone; it does not establish a microbial safety endpoint or longer holding period.
+
+Treatment reproduction remains unresolved. The abstract and methods give different dimensions for UV dose, and the dark-germination, light-treatment and harvest timelines need reconciliation. The inspected plant-material section does not name a cultivar. No UV, vitamin or calcium-treatment recipe is adopted. Obtain corrected methods, cultivar identity and treatment-by-day rejection results before extending the [home storage guidance](../procedures/harvest-beet-microgreens.md#chill-tolerant-cold-storage).
+
+[^mirabadi_2026_storage]: [Torabi Mirabadi, Khalili and Ziya Motalebipour (2026), Food Science & Nutrition 14:e72137](https://pmc.ncbi.nlm.nih.gov/articles/PMC13392627/), DOI 10.1002/fsn3.72137; abstract and §§2.1–2.3. Original summary, no figures reproduced.

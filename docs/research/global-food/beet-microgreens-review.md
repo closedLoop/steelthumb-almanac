@@ -23,7 +23,7 @@ Next research decisions:
 
 1. [Composition review](beet-composition-review.md) now records original red-beet ascorbic-acid and nitrate measurements with fresh-weight basis. Resolve cultivar, replication and nutrient dilution before a matched comparison; other composition and dietary claims remain unreviewed.
 2. [Commercial pregermination review](beet-pregermination-review.md) identifies clock, geometry and outcome-arithmetic limits. Resolve these and Chapter 9 fertilizer amount/basis before an executable commercial route.
-3. Obtain beet-specific storage methods and quality-rejection endpoints; a sampling interval is not an established shelf life.
+3. [Storage-source follow-up](beet-storage-review.md) identifies a newer four-day sensory study with unresolved treatment reporting. Obtain corrected methods and treatment-by-day rejection evidence before any beet-specific holding limit; longer shelf life remains unestablished.
 4. [Floating hydroponics review](beet-floating-review.md) adds the Yellow Lady Zagreb study with unresolved operating inputs. The [NFT methods review](beet-nft-review.md) now adds the original comparison’s nutrient and replication scope. Complete operating inputs, aquaponic/aeroponic suitability and regional applicability remain separate gaps.
 
 Skill feedback: the existing rubric and claim-inspection rules are adequate. Updating the registry-linked review when later repairs invalidate an earlier score prevents conflicting completion signals. No new skill rule added.
