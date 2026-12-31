@@ -17,6 +17,16 @@ steelthumb:
       relation: supports
       note: Methods p.105 and Results/Figure 1 p.106; figure inspected visually. No oxygen measurement
         reported.
+  - id: takei-allergy-scope
+    kind: descriptive
+    statement: Takei et al. describe a six-year-old Japanese boy with peanut allergy who reacted
+      to 16 mg fenugreek protein in a spice food challenge. This is not a microgreen challenge or
+      a population threshold.
+    confidence: medium
+    evidence:
+    - source_id: pmc11260561_takei
+      relation: supports
+      note: '2024 case report: oral-food-challenge results and discussion; full article inspected.'
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -75,6 +85,7 @@ sources:
 ---
 
 
+
 # Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
 Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) (contrasted with mature [Fenugreek](../crops/fenugreek.md)).
@@ -88,15 +99,18 @@ Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) 
 - **Jambor et al. 2025 (`pmc12546169_jambor`)** — Standardized controlled-environment cultivation (`22-24 C`, `45-50% RH`, `16/8 h` light) cutting fenugreek microgreens at **Day 6 (`5-6 cm`, expanded cotyledons)** and quantifying rutin, quercetin, and p-coumaric acid content[^pmc12546169_jambor].
 - **Visuvanathan et al. 2022 (`pmc9182856_visuvanathan`) & Pandey & Awasthi 2015 (`pmc4325032_pandey`)** — Detail `~28%` galactomannan seed mucilage, steroidal saponins (`0.6-1.7%`), and trigonelline (`0.2-0.38%`), plus soaking/germination leaching of bitter astringents and phytic acid[^pmc9182856_visuvanathan][^pmc4325032_pandey].
 
-## Clinical Allergen Cross-Reactivity Evidence
+## Clinical allergy evidence
 
-- **Faeste et al. 2010 (`pmc2894366_faeste`)** — Patient sera immunoblotting + MS peptide sequencing establish conserved IgE cross-reactivity linking fenugreek 7S-vicilin and 11S-legumin proteins to peanut `Ara h 1` and `Ara h 3`[^pmc2894366_faeste].
-- **Takei et al. 2024 (`pmc11260561_takei`)** — Oral food challenge elicited systemic vomiting, urticaria, and throat pain at **`16 mg` fenugreek protein** in a peanut-allergic child via `~50 kDa` **`Tri fg 1`**, citing clinical peanut-allergic cohorts with `66%` fenugreek sensitization and `10%` symptomatic allergy and warning about unlisted "spice" labeling[^pmc11260561_takei].
+<a id="takei-allergy-scope"></a>
+Takei et al. (2024) report emesis, urticaria and throat pain in the case described above. Inhibition assays support peanut–fenugreek cross-reactivity; the authors describe the approximately 50-kDa protein as thought to be Tri fg 1, not newly confirmed molecular identification. Their cited cohort's 10% figure concerns six of 61 sensitized children, not all peanut-allergic children. That cohort and the earlier proteomics study need separate original-source review. This case cannot supply a safe serving or sanitation standard for microgreens.[^pmc11260561_takei]
 
-## University Extension & Commercial Specialist Guides
+## Home harvest and storage scope
 
-- **Penn State & Purdue Extension (`psu_abcs`, `psu_marketing`, `purdue_home`, `purdue_foodlink`)** — Classify fenugreek microgreens in above-media legume production requiring untreated seed, dry-cut `~1/4 in` shears, rising bitterness with late true-leaf holds, unwashed `2-5 C` cold shelf life, immediate pre-serving running-water rinse, and curry garnish use[^psu_abcs][^psu_marketing][^purdue_home][^purdue_foodlink].
-- **Johnny's Selected Seeds (`johnnys_8079`, `johnnys_2870`), Mumm's (`mumms_fenugreek`), Seedmart (`seedmart_fenugreek`) & Urban Harvest Lab (`urbanharvest_fenugreek`)** — Provide pathogen-tested `~34,600 seeds/lb` seed lots (`johnnys_2870`), document `6-12 h` vs `4-6 h` vs direct moist sowing, clarify `2-4 d` light cover/blackout without crushing weights, highlight genuine density divergence (`15 g` vs `25 g / 1020`, `30 g` damp crowding), flag elevated shoot nitrate (`684.55 mg/kg`) on rich vermicompost vs clean coir, and reinforce cutting early (`~7-10 d` / cotyledons) to avoid true-leaf bitterness[^johnnys_8079][^johnnys_2870][^mumms_fenugreek][^seedmart_fenugreek][^urbanharvest_fenugreek].
+Seedmart steps 6–7 support the linked [harvest route](../procedures/harvest-fenugreek-microgreens.md), including optional early true leaves. Its qualitative flavor discussion does not measure a day-specific chemical bitterness curve.[^seedmart_fenugreek]
+
+Purdue FoodLink provides general microgreen home storage guidance. Its bag-and-damp-towel route differs from Seedmart's dry greens in an airtight container; these are source alternatives, not a tested comparison. Neither establishes fenugreek-specific shelf life. The procedure selects Purdue's route and labels its scope.[^purdue_foodlink][^seedmart_fenugreek]
+
+Other retained supplier, extension and composition references are research leads pending passage-level review; their presence is not verification of cultivar performance, density optima or clinical effects.
 
 ## Key Open Evidence Gaps
 

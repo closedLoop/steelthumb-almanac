@@ -13,8 +13,8 @@ steelthumb:
   - Methi microgreens
   - Culinary fenugreek shoots
   variety_type: Fast-growing Fabaceae aromatic culinary microgreen stage
-  summary: Fenugreek grown for culinary microgreen shoots. Home-tray establishment links to a named
-    supplier route; harvest, sensory and allergy evidence remain under review.
+  summary: Fenugreek grown for culinary microgreen shoots. Named home-tray establishment and harvest
+    guidance are linked below; sensory, yield and global applicability remain under review.
   claims:
   - id: fenugreek-mg-identity-stage
     kind: descriptive
@@ -35,52 +35,6 @@ steelthumb:
       relation: supports
       note: Organic sprouting/microgreen lot (~34,600 seeds/lb) tested negative for E. coli O157
         and Salmonella.
-  - id: fenugreek-mg-early-harvest-bitterness
-    kind: recommendation
-    statement: Clip fenugreek microgreens early at 6-10 days from sowing (5-10 cm tall) when thick
-      green cotyledons are fully spread and before jagged true leaves expand, because saponins, trigonelline,
-      and pungent bitter notes sharpen rapidly with stem age.
-    confidence: high
-    quantity:
-      property: days_to_harvest
-      min: 6
-      max: 10
-      unit: days
-    evidence:
-    - source_id: pmc12546169_jambor
-      relation: supports
-      note: Harvested Day 6 at 5-6 cm cotyledon pair stage with peak rutin/quercetin antioxidant
-        extraction.
-    - source_id: mumms_fenugreek
-      relation: supports
-      note: Harvests around Day 9-10 as first two leaves open.
-    - source_id: seedmart_fenugreek
-      relation: qualifies
-      note: Gives 7-14 day practical range (5-10 cm) while explicitly cautioning flavor gets stronger
-        and more bitter past cotyledon/early stage.
-    - source_id: purdue_home
-      relation: supports
-      note: Notes microgreens generally grow more bitter as true-leaf age advances.
-    - source_id: pmc9182856_visuvanathan
-      relation: supports
-      note: Documents steroidal saponins (0.6-1.7%), galactomannan (~28%), and pyridine alkaloid
-        trigonelline (0.2-0.38%) driving characteristic bitter-maple biochemistry.
-  - id: fenugreek-mg-peanut-allergen-caution
-    kind: descriptive
-    statement: Fenugreek (Fabaceae) expresses seed storage proteins—specifically ~50 kDa 7S vicilin-like
-      Tri fg 1 and 11S legumins—that share high IgE-binding homology with peanut Ara h 1 and Ara
-      h 3 and trigger severe cross-reactive anaphylaxis at milligram exposures; individuals with
-      peanut or severe legume allergy should strictly avoid fenugreek microgreens.
-    confidence: high
-    evidence:
-    - source_id: pmc2894366_faeste
-      relation: supports
-      note: Proteomic sequencing demonstrates IgE cross-reactivity between fenugreek 7S-vicilin/11S-legumin
-        and peanut Ara h 1 / Ara h 3.
-    - source_id: pmc11260561_takei
-      relation: supports
-      note: Oral food challenge triggered emesis, urticaria, and throat pain at 16 mg fenugreek protein
-        in a peanut-allergic child via Tri fg 1, noting frequent unlabeled spice inclusion.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -139,9 +93,10 @@ sources:
 ---
 
 
+
 # Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
-> **Scope & allergen boundary:** This hub covers rapid culinary indoor tray shoots of *Trigonella foenum-graecum* cut above clean media at cotyledon stage, strictly separate from mature field methi greens and ripe seed ([Fenugreek](../crops/fenugreek.md)) as well as whole-eaten jar sprouts. **Allergen warning:** Fenugreek carries peanut-cross-reactive 7S/11S legume storage proteins capable of triggering severe IgE anaphylaxis in peanut-allergic individuals[^pmc2894366_faeste][^pmc11260561_takei].
+> This profile covers culinary tray shoots, separate from mature [fenugreek](../crops/fenugreek.md) and whole-eaten sprouts. Read the [clinical allergy scope](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) before interpreting spice evidence as microgreen evidence.
 
 <a id="fenugreek-mg-identity-stage"></a>
 Fenugreek microgreens are thick-stemmed, emerald-leafed shoots of *Trigonella foenum-graecum* L. (Fabaceae) grown from untreated pathogen-tested seed lots (`~34,600 seeds/lb`) and valued for savory herbal-maple aroma without the hard crunch of raw dried seeds[^ars_grin_fenugreek][^psu_abcs][^johnnys_2870].
@@ -154,11 +109,11 @@ Fenugreek microgreens are thick-stemmed, emerald-leafed shoots of *Trigonella fo
 | **Site / Substrate / Temp** | Follow the named home-tray route; experimental settings are not universal limits. | [Establishment](../procedures/establish-fenugreek-microgreens.md) |
 | **Planting & Blackout** | Follow the named home-tray route; experimental settings are not universal limits. | [Establishment](../procedures/establish-fenugreek-microgreens.md) |
 | **Care / Hydration** | Follow the moisture checks in the home-tray route. | [Establishment](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-light-airflow-watering) |
-| **Diagnostics / Symptoms** | **Short brown stunted roots (`<2 cm`)**: soak hypoxia (`>=24 h`) or waterlogged tray. **Sour slimy clumps / cobweb mold vs root hairs**: excess un-rinsed mucilage or overlapping seed—uniform odorless white root fuzz on dry roots is normal; spreading grey mycelium requires tray disposal[^demirci_2025][^purdue_home]. | [Water & handling](../guides/microgreen-water-and-handling.md) |
-| **Harvest Window** | Fast **`6-10 d`** harvest (`5-10 cm`) at fully opened **cotyledon stage** BEFORE jagged true leaves dominate and turn bitter[^pmc12546169_jambor][^mumms_fenugreek][^seedmart_fenugreek]. Cut `~1/4 in` (`6 mm`) above substrate[^purdue_home]. | [Harvest procedure](../procedures/harvest-fenugreek-microgreens.md) |
-| **Postharvest & Culinary** | Refrigerate dry & **unwashed** in ventilated box (`2-5 C` / `36-41 F`, `5-10 d`); rinse cleanly right before finishing warm curries, dal, eggs, or salads[^seedmart_fenugreek][^psu_marketing][^purdue_foodlink]. | [Harvest procedure](../procedures/harvest-fenugreek-microgreens.md) |
-| **Safety / Allergens** | **SEVERE PEANUT CROSS-REACTIVITY:** Contains `Tri fg 1` (Ara h 1 homolog) & 11S legumins; `16 mg` oral exposure elicited anaphylactic reactions in peanut-allergic patient challenge[^pmc2894366_faeste][^pmc11260561_takei]. Also note coumarin/saponin presence; consume moderately. | [Harvest procedure](../procedures/harvest-fenugreek-microgreens.md) |
-| **Sources & Gaps** | Strong germination-soak trial (`0-72 h`), lab cultivation (`PMC12546169`), and clinical allergy evidence (`Faeste`, `Takei`); open gap in quantified `1020` fresh-weight grams at `15 g` vs `25 g` rates across LEDs. | [Research inventory](../sources/fenugreek-microgreens-research.md) |
+| **Diagnostics / Symptoms** | For wilt, check wet versus dry medium before adding water. | [Guidance](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-light-airflow-watering) |
+| **Harvest Window** | Follow development cues in the supplier harvest route. | [Guidance](../procedures/harvest-fenugreek-microgreens.md#harv-fenugreek-cotyledon-timing) |
+| **Postharvest & Culinary** | General home refrigeration guidance; fenugreek shelf life remains unresolved. | [Guidance](../procedures/harvest-fenugreek-microgreens.md#harv-fenugreek-storage-culinary) |
+| **Safety / Allergens** | Clinical spice evidence raises an allergy concern; no microgreen threshold is established. | [Guidance](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) |
+| **Sources & Gaps** | Study scopes and remaining evidence gaps. | [Guidance](../sources/fenugreek-microgreens-research.md) |
 
 ## Botanical, Flavor & Safety Specifics
 
@@ -168,10 +123,10 @@ Fenugreek microgreens are thick-stemmed, emerald-leafed shoots of *Trigonella fo
 Establishment recommendations are maintained in the [home-tray procedure](../procedures/establish-fenugreek-microgreens.md). The [soaking study note](../sources/fenugreek-microgreens-research.md#demirci-soak-scope) separates germination outcomes from inferred mechanisms.
 
 <a id="fenugreek-mg-early-harvest-bitterness"></a>
-**Why early cotyledon cut (`6-10 days`) controls bitterness:** Dried and late-stage fenugreek carries pungent bitter steroidal saponins and alkaloids alongside classic maple curry notes (`sotolon`-associated spice aroma and flavonoids rutin/quercetin)[^pmc9182856_visuvanathan][^johnnys_2870][^pmc12546169_jambor]. Early sprouting digests phytic acid and softens raw harshness[^pmc4325032_pandey], letting researchers harvest succulent, mildly nutty-aromatic shoots at **Day 6 (`5-6 cm`)**[^pmc12546169_jambor] and seed houses recommend harvesting around **Day `7-10`** (`~9-10 d` Mumm's) when wide bright green cotyledons open fully[^mumms_fenugreek]. Delaying past **Day `10-14`** into true-leaf expansion makes microgreens markedly stronger and more bitter[^seedmart_fenugreek][^purdue_home].
+Harvest readiness is maintained in the [harvest procedure](../procedures/harvest-fenugreek-microgreens.md). A chemically quantified stage-by-stage bitterness curve has not been established in this review.
 
 <a id="fenugreek-mg-peanut-allergen-caution"></a>
-**Peanut cross-reactivity allergen warning:** Fenugreek is NOT an inert kitchen herb for allergic diners. MS-based proteomics identified a `~50 kDa` fenugreek 7S vicilin-like protein (**`Tri fg 1`**) and an 11S legumin showing strong sequence homology and serum IgE cross-reactivity with peanut **`Ara h 1`** and **`Ara h 3`**[^pmc2894366_faeste]. Clinical oral food challenge confirmed objective systemic reactions (emesis, urticaria, throat pain) at **`16 mg` fenugreek protein** in a peanut-allergic child, and cited screening found **`66%` sensitization (`61/92`) and `10%` clinical fenugreek allergy** among peanut-allergic children[^pmc11260561_takei]. Clearly label fenugreek microgreens when sharing or selling, and warn peanut-allergic individuals to exclude them completely.
+The [clinical source note](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) distinguishes a spice case report from microgreen exposure and population risk.
 
 ## Related Documents
 

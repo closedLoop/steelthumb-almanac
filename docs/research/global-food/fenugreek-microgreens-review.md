@@ -6,7 +6,7 @@ Inspected Demirci et al. 2025 original PDF methods p.105, results pp.106–108 a
 
 - [Establishment](../../../skills/steelthumb-almanac/references/procedures/establish-fenugreek-microgreens.md): named supplier route, optional soak, tray/media setup, covered emergence and moisture-based care. Supplier guidance is not a replicated optimum.
 - [Source note](../../../skills/steelthumb-almanac/references/sources/fenugreek-microgreens-research.md#demirci-soak-scope): treatment groups, conflicting prose and missing experimental inputs.
-- [Crop hub](../../../skills/steelthumb-almanac/references/crops/fenugreek-microgreens.md): establishment pointers updated; identity, harvest, composition and allergy assertions remain unreviewed.
+- [Crop hub](../../../skills/steelthumb-almanac/references/crops/fenugreek-microgreens.md): establishment pointers updated; identity and composition assertions remain unreviewed; harvest ownership and clinical scope were repaired in the follow-up below.
 
 ## Rubric status and next work
 
@@ -15,3 +15,11 @@ All ten collection dimensions remain NR pending complete passage review: source 
 Reader tasks: establishment and maintenance have a supplier route; wet versus dry medium is the distinguishing check for wilt. Material identity, harvest/storage, sensory changes, allergen population/stage applicability and density/yield comparisons still need original-source audits. Source inventory paragraphs outside the soaking note remain unaudited. These are release blockers for claiming a complete reviewed collection. Seek original density trials and harvest/clinical methods next; do not prescribe new experiments in place of literature research. Global climate and water-culture transfer remain unassessed.
 
 Checks passed: bundle structure and standalone copy (2,724 documents, 8,975 claims), inventory (497 candidates, 485 linked profiles, 22 system queues), index and diff whitespace validation. A final card edit only replaced care prose with its existing checked procedure anchor. These checks establish structural integrity, not citation fidelity or global completeness.
+
+## Harvest and clinical follow-up, 2026-12-31
+
+Inspected Seedmart steps 6–7, storage and mold sections; Purdue FoodLink Preparation, Short-Term Storage and Food Safety Tips; Takei et al. 2024 full original case report via direct PMC HTML (browser tool returned a challenge, direct retrieval returned the article). Removed unsupported fixed cut height, withholding interval, chemical bitterness deadline, five-to-ten-day shelf life and generalized milligram allergy threshold. Historical anchors remain. The crop card links maintained procedure/source owners. Also removed the missed diagnostic claim equating short roots with ≥24-hour soaking hypoxia.
+
+Harvest task now has supplier developmental cues and a clean above-medium cut; storage uses explicitly general Purdue home guidance. Mold/spoilage stops food use, without a patch-salvage promise. Clinical note preserves the individual spice challenge, inferred protein identity and cohort denominator; no microgreen threshold or universal allergy prevalence is claimed. Identity/material, controlled cultivation, yield and sensory evidence still need review. All collection dimensions remain NR; no global completion or field-validation claim.
+
+Follow-up checks passed: bundle and standalone-copy structural validation (2,724 documents, 8,973 claims), inventory, index and diff whitespace. Final prose expansion repeats the checked claim values so rendered guidance is self-contained. Source fidelity was reviewed manually for the changed claims only.

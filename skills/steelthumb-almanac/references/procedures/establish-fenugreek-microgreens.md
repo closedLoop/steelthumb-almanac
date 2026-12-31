@@ -95,7 +95,7 @@ Provide bright light and airflow. Once rooted, add water through the bottom tray
 
 ## Follow-up and gaps
 
-Continue to [harvest guidance](harvest-fenugreek-microgreens.md), whose harvest and storage evidence remains under review. A fixed irrigation dose, lamp intensity, humidity threshold and yield forecast are unresolved; inspect complete matching methods before adding these. This route does not establish aquaponic or aeroponic suitability.
+Continue to [harvest guidance](harvest-fenugreek-microgreens.md), which distinguishes supplier harvest cues from general home storage guidance. A fixed irrigation dose, lamp intensity, humidity threshold and yield forecast are unresolved; inspect complete matching methods before adding these. This route does not establish aquaponic or aeroponic suitability.
 
 ## Footnotes
 

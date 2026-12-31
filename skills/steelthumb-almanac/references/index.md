@@ -1164,7 +1164,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
 - [Harvest & Juice Culinary Wheatgrass (Pre-Jointing Cut & Gluten Safety)](procedures/harvest-wheatgrass-culinary.md)
-- [Harvest & Postharvest Fenugreek Microgreens (Pre-True-Leaf Cut & Allergen Safety)](procedures/harvest-fenugreek-microgreens.md)
 - [Harvest adzuki grain by hand](procedures/harvest-adzuki-bean.md): Mature-pod picking, drying, threshing and sorting for a small crop.
 - [Harvest African nightshade leaves and tender shoots](procedures/harvest-african-nightshade-leaves.md): Physical repeated-picking route for an identified cultivated leaf vegetable.
 - [Harvest African Plum Fruit and Short-Rotation Leafy Shoots](procedures/harvest-african-plum.md): 60-day leafy coppice harvest timing avoiding dry-season yield collapse, non-bruising ground fruit collection, fermented beverage vs jam processing, and Prunus africana lookalike safety screening for Vitex doniana.
@@ -1238,6 +1237,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and shell dry common beans](procedures/harvest-and-shell-dry-common-bean.md): Pod readiness, manual collection and seed separation; storage acceptance remains a separate decision.
 - [Harvest and shell fresh peas](procedures/harvest-shelling-peas.md): Choose fresh-seed readiness and separate harvest cooling from preservation.
 - [Harvest and sort ulluco: INIA Andean route](procedures/harvest-ulluco-andes.md): Regional maturity assessment, careful lifting and pre-storage sorting.
+- [Harvest and Store Home-Grown Fenugreek Microgreens](procedures/harvest-fenugreek-microgreens.md)
 - [Harvest and store Jerusalem artichokes](procedures/harvest-jerusalem-artichoke.md): Lift tubers, handle a grow-bag harvest, retain planting material, and record usable yield.
 - [Harvest and store King oyster mushrooms (Pleurotus eryngii)](procedures/harvest-king-oyster.md): Pre-spore-drop picking stage, single-flush block sanitation, cold storage handling, cooking safety, and respirator protection for fungi fruiting bodies rather than true plants.
 - [Harvest and store potatoes](procedures/harvest-potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
