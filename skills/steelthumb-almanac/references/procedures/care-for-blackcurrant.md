@@ -13,6 +13,9 @@ sources:
 - id: rhs-bud
   title: RHS — Blackcurrant big bud mite
   resource: https://www.rhs.org.uk/biodiversity/blackcurrant-big-bud-mite
+- id: martat-currants
+  title: Martat — Herukoiden kasvatus
+  resource: https://www.martat.fi/puutarha/hyotykasvit/puutarhamarjat/herukoiden-kasvatus/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -75,6 +78,26 @@ steelthumb:
     - source_id: rhs-bud
       relation: supports
       locator: Management
+  - id: finland-water
+    kind: recommendation
+    statement: Martat recommends watering during dry periods and the first years after planting.
+    applicability:
+      conditions: Finnish household currant guidance applied to ordinary ground-grown blackcurrant bushes;
+        not a cultivar trial or container protocol.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Hoito — opening paragraph
+  - id: finland-feed
+    kind: recommendation
+    statement: Martat advises moderate compost or manure-product feeding, avoiding excessive nitrogen.
+    applicability:
+      conditions: Finnish household currant guidance applied to ordinary ground-grown blackcurrant bushes;
+        not a cultivar trial or container protocol.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Hoito — opening paragraph
   relations:
   - predicate: applies_to
     target: /crops/blackcurrant.md
@@ -109,3 +132,19 @@ No pesticide recipe or complete reversion-virus diagnosis is established here. B
 [^rhs-black]: [RHS — How to grow blackcurrants](https://www.rhs.org.uk/fruit/blackcurrants/grow-your-own).
 [^ontario-black]: [OMAFRA 22-033 — Growing Currants and Gooseberries for Home Gardens](https://files.ontario.ca/omafra-growing-currants-and-gooseberries-for-home-gardens-22-033-en-2023-03-23.pdf).
 [^rhs-bud]: [RHS — Blackcurrant big bud mite](https://www.rhs.org.uk/biodiversity/blackcurrant-big-bud-mite).
+
+## Finnish ground branch
+
+Continue from the [Finnish planting branch](plant-blackcurrant.md#finland-depth). Record plant age, soil moisture and all nutrient inputs before adjusting management.
+
+<a id="finland-water"></a>
+Martat recommends watering during dry periods and the first years after planting.[^martat-currants]
+
+<a id="finland-feed"></a>
+Martat advises moderate compost or manure-product feeding, avoiding excessive nitrogen.[^martat-currants]
+
+Implementation boundary: neither sentence supplies an irrigation volume, compost analysis or product dose. Choose inputs through local soil assessment and the actual product instructions; do not transfer the UK pot-feed interval or Ontario water quantity automatically. Avoid adding a second program merely because growth seems poor. Inspect the root zone and bud pattern first, using the diagnostic comparison above while seeking local confirmation of the cause. Record any intervention and later response separately. Finnish pest management and a quantified nutrient plan remain unresolved; this is supported routine-care guidance, not a complete local diagnosis or fertilization prescription.
+
+[Source inspection](../sources/blackcurrant-finnish-home-pruning-research.md).
+
+[^martat-currants]: [Martat — Herukoiden kasvatus](https://www.martat.fi/puutarha/hyotykasvit/puutarhamarjat/herukoiden-kasvatus/).

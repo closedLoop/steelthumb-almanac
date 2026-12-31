@@ -83,3 +83,16 @@ Previous turn verified as progress from the Raritan/Monmouth profiles and pairin
 Task walk: distinguish ocak from tree rows; mark retained/replacement stems; use leaf/soil analysis for nutrient decisions; confirm local cultivar maturity; detach ripe clusters individually and transfer to arranged processing. Inspect resistance to picking and shoot damage before proceeding; do not substitute force or strip shoots. Turkish postharvest and full establishment remain partial. Oregon drying is explicitly a separate reference, not validation of sun drying. No release blocker hidden by scores; required next decisions are stated. Controlled systems remain unresearched.
 
 Validation PASS: repository and standalone-copy checks (2039 documents, 6513 claims, 13408 local references), index (2038 concepts), registry (458 candidates, 326 linked profiles, 22 system queues), and `git diff --check`. All eight statements/anchors and source locators checked. Full specification conformance, independent translation/review, field outcomes and global completeness remain unproven. Goal active.
+
+## Turkish postharvest handling — 2026-12-31
+
+Previous visible goal work classified as progress: the Turkish ocak system, picking procedure and review remain present. Current worktree also contains broader additions; this review covers only the two new postharvest concepts and navigation changes. Read the institute's original Turkish Harman Teknolojisi introduction/traditional-method/evaluation prose and Eylül cultural-operations prose. English summaries are editorial translations. No illustration, pesticide, machinery setting or underlying cited trial adopted.
+
+| Concept | Type | I/S/F/C/Q/T/D/G/O/N | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- | --- |
+| [Handling](../../../skills/steelthumb-almanac/references/guides/hazelnut-harman-handling-turkey.md) | Guide | 3/3/4/4/3/2/3/4/4/4 | 82.5 | Transport, spreading and rain protection supported; equipment operation and calibrated endpoint remain unresolved |
+| [Sources](../../../skills/steelthumb-almanac/references/sources/hazelnut-harman-research.md) | Source | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original-language sections and named calendar authors inspected; moisture method/basis and underlying trials absent |
+
+Task walk: arrange processing before harvest; keep husked clusters identifiable; spread promptly, separate from soil and preserve cover airflow; obtain a material-specific moisture measurement method before batch acceptance. In-shell and kernel values remain separate reported limits, not a validated test. Wet/dry basis, calibration and sampling are explicitly missing. No unsupported time-to-dry or salvage treatment introduced. Five statement/body anchors and both principal quantities checked. Complete storage and Turkish processing remain partial; no release blocker within the stated guide scope. Global coverage and field outcomes remain unproven; goal active.
+
+Validation PASS: repository and standalone-copy structural checks (2703 documents, 8883 claims, 16468 local references), regenerated index (2702 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. These totals include other worktree additions, not just this collection. Full OKF/PROV conformance, independent translation review and field efficacy remain untested.

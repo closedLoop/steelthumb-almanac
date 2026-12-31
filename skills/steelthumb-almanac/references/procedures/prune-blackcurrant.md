@@ -10,6 +10,9 @@ sources:
 - id: ontario-black
   title: OMAFRA 22-033 — Growing Currants and Gooseberries for Home Gardens
   resource: https://files.ontario.ca/omafra-growing-currants-and-gooseberries-for-home-gardens-22-033-en-2023-03-23.pdf
+- id: martat-currants
+  title: Martat — Herukoiden kasvatus
+  resource: https://www.martat.fi/puutarha/hyotykasvit/puutarhamarjat/herukoiden-kasvatus/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -78,6 +81,60 @@ steelthumb:
     - source_id: rhs-black
       relation: supports
       locator: Pruning and Training — In the first three years after planting
+  - id: finland-timing
+    kind: recommendation
+    statement: Martat recommends pruning established bushes before spring budbreak or immediately after
+      autumn harvest.
+    applicability:
+      conditions: Finnish home-garden currant advice applied to ordinary established blackcurrant bushes;
+        not standards, planting cuts or a cultivar trial.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Hoito — pruning paragraphs 2–3
+  - id: finland-renewal
+    kind: recommendation
+    statement: Remove dead, poor and ground-trailing branches; periodically thin oldest shoots at ground
+      level, retaining about 20 shoots.
+    applicability:
+      conditions: Finnish home-garden currant advice applied to ordinary established blackcurrant bushes;
+        not standards, planting cuts or a cultivar trial.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Hoito — pruning paragraphs 2–3
+    quantity:
+      property: retained_shoots
+      value: 20
+      unit: shoot
+      basis: Approximate mature-bush target in Finnish advisory guidance, not Ontario target or annual
+        removal count.
+  - id: finland-neglected
+    kind: recommendation
+    statement: For long-neglected bushes, spread shoot removal across several years.
+    applicability:
+      conditions: Finnish home-garden currant advice applied to ordinary established blackcurrant bushes;
+        not standards, planting cuts or a cultivar trial.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Hoito — pruning paragraphs 2–3
+  - id: finland-initial
+    kind: recommendation
+    statement: At planting, Martat cuts shoots 15–20 cm above ground, just above a healthy bud.
+    applicability:
+      conditions: Finnish advisory establishment cut for ordinary nursery bushes; not mature renewal or
+        standard-trained plants.
+    evidence:
+    - source_id: martat-currants
+      relation: supports
+      locator: Istutus
+    quantity:
+      property: initial_cut_height
+      unit: cm
+      min: 15
+      max: 20
+      basis: Height above finished soil; one establishment cut, not annual renewal height.
   relations:
   - predicate: applies_to
     target: /crops/blackcurrant.md
@@ -103,8 +160,34 @@ During the first three years, lightly remove weak or low shoots if growth is str
 
 Editorial work sequence: inspect the bush before cutting, mark old versus recent shoots, choose the regional method and remove only the selected stems. If shoot ages cannot be distinguished, seek a nursery demonstration rather than guessing a whole-bush cut. Record retained shoots and subsequent new growth and flowering. Refer swollen buds to the [care procedure](care-for-blackcurrant.md#buds) instead of assuming every poorly cropping stem is simply old.
 
-Standards, severe renovation and summer mechanical pruning remain outside the documented task. The Finnish pruning publication located during research has no accessible full text in its repository record and supplies no adopted method. [Crop](../crops/blackcurrant.md) · [Sources](../sources/blackcurrant-research.md).
+## Finnish establishment cut
+
+<a id="finland-initial"></a>
+At planting, Martat cuts shoots 15–20 cm above ground, just above a healthy bud.[^martat-currants]
+
+This belongs to the [Finnish planting branch](plant-blackcurrant.md#finland-depth). Choose it instead of the UK bud-count method; neither initial cut is an annual mature-bush prescription.
+
+## Finnish advisory branch
+
+Use this branch only after checking local suitability and bush stage. It adds home-garden advice to the historical Finnish cultivar descriptions; it is not a Mikael or Marski performance trial.
+
+<a id="finland-timing"></a>
+Martat recommends pruning established bushes before spring budbreak or immediately after autumn harvest.[^martat-currants]
+
+<a id="finland-renewal"></a>
+Remove dead, poor and ground-trailing branches; periodically thin oldest shoots at ground level, retaining about 20 shoots.[^martat-currants]
+
+<a id="finland-neglected"></a>
+For long-neglected bushes, spread shoot removal across several years.[^martat-currants]
+
+The Finnish retained count differs from Ontario's. Do not average the counts or apply both sequentially. Plant age, cultivar vigour and site are inputs to local selection; this source comparison does not establish which target performs better. When age or condition is unclear, obtain a local demonstration before substantial removal. Record the selected branch, stems retained and later growth/fruiting separately from the intended outcome.
+
+[Inspection record](../sources/blackcurrant-finnish-home-pruning-research.md). Finnish planting now has a linked ground branch. Routine [care](care-for-blackcurrant.md#finland-water) and [harvest](harvest-blackcurrant.md#finland-pick) have scoped additions; quantified nutrition and container overwintering remain open.
+
+Standards, severe renovation and summer mechanical pruning remain outside the documented task. The previously located Finnish research publication has no accessible full text in its repository record and supplies no adopted method; the advisory branch above uses a different, inspected source. [Crop](../crops/blackcurrant.md) · [Sources](../sources/blackcurrant-research.md).
 
 
 [^rhs-black]: [RHS — How to grow blackcurrants](https://www.rhs.org.uk/fruit/blackcurrants/grow-your-own).
 [^ontario-black]: [OMAFRA 22-033 — Growing Currants and Gooseberries for Home Gardens](https://files.ontario.ca/omafra-growing-currants-and-gooseberries-for-home-gardens-22-033-en-2023-03-23.pdf).
+
+[^martat-currants]: [Martat — Herukoiden kasvatus](https://www.martat.fi/puutarha/hyotykasvit/puutarhamarjat/herukoiden-kasvatus/).

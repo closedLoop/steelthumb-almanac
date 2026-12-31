@@ -34,6 +34,8 @@ This profile covers fruit from identified blackcurrant bushes. Red/white currant
 
 [Swedish trial evidence](../guides/blackcurrant-swedish-trial-evidence.md) now informs the regional research; a complete Nordic home-growing route remains unresolved.
 
+Finnish selections [Mikael](../cultivars/blackcurrant-mikael.md) and [Marski](../cultivars/blackcurrant-marski.md) have dated researcher descriptions; a [Finnish ground planting branch](../procedures/plant-blackcurrant.md#finland-depth) and [pruning guidance](../procedures/prune-blackcurrant.md#finland-initial) are available. Finnish [routine care](../procedures/care-for-blackcurrant.md#finland-water) and [picking options](../procedures/harvest-blackcurrant.md#finland-pick) are also documented. Current cultivar recommendations, quantified local inputs and a complete Finnish production route remain open.
+
 ## Quick reference
 
 | Decision | Owner |

@@ -572,9 +572,11 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Komatsuna Wakami — わかみ](cultivars/komatsuna-wakami.md): Named Sakata komatsuna selection; supplier claims and growing branches retain their scope.
 - [Kpinman (BenGbo-01) gboma](cultivars/gboma-kpinman.md): Named Benin gboma selection with regional descriptive traits and linked growing decisions.
 - [Marinada almond](cultivars/marinada-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
+- [Marski blackcurrant](cultivars/blackcurrant-marski.md): Marski blackcurrant; Finnish source context and evidence limits.
 - [Mashua Ken Aslet](cultivars/mashua-ken-aslet.md): Earlier-season grower observations with unresolved stock-health evidence.
 - [Masui Dauphine fig](cultivars/masui-dauphine-fig.md): Japanese fig cultivar with maturity and established horizontal-arm shoot guidance.
 - [Meteor sour cherry](cultivars/meteor-sour-cherry.md): Named pie cherry with no required second cultivar.
+- [Mikael blackcurrant](cultivars/blackcurrant-mikael.md): Mikael blackcurrant; Finnish source context and evidence limits.
 - [Miyashige daikon](cultivars/miyashige-daikon.md): Fall-harvest selection with supplier-defined root dimensions and maturity basis.
 - [Mizuna Kyomizore (京みぞれ)](cultivars/mizuna-kyomizore.md): Named Japanese supplier selection with separate baby-leaf and larger-plant targets.
 - [Monmouth hazelnut](cultivars/monmouth-hazelnut.md): Rutgers nut-purpose selection with regional habit, bloom and tolerance evidence.
@@ -2136,6 +2138,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sesame in Sudan: regional establishment](guides/sesame-sudan.md): Irrigated and rainfed branches with explicit limits on transferring field settings.
 - [Sesame postharvest moisture: evidence and limits](guides/sesame-postharvest-evidence.md): Distinguish commercial cutting and storage targets from a complete household protocol.
 - [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
+- [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
 - [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
 - [Stevia recirculating trial: methods and limits](guides/stevia-recirculating-trial.md): Taiwan study conditions and the decisions still needed for a reproducible growing route.
@@ -2150,6 +2153,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
 - [Tiger nut: interpreting the New Jersey hoop-house trial](guides/tiger-nut-hoop-house-evidence.md): Protected pot evidence with unresolved nursery feeding and environmental transfer.
 - [Tiger nut: Valencian production context](guides/tiger-nut-valencia-production.md): Regional soil, ridge and season settings, with commercial operations kept distinct from home practice.
+- [Turkish hazelnut postharvest handling](guides/hazelnut-harman-handling-turkey.md): Handling protections and unresolved measurement requirements between cluster picking and storage.
 - [Turkish sumac field-production evidence](guides/sumac-turkish-field-evidence.md): Regional field guidance and remaining decisions before planting or harvesting a spice crop.
 - [Turmeric regional and postharvest decisions](guides/turmeric-production-boundaries.md): Regional calendars, fresh versus dried purpose and remaining system gaps.
 - [Turnip in Japanese field and container guidance](guides/turnip-japan.md): Takii small-turnip branches with distinct spacing, moisture and harvest decisions.
@@ -2346,6 +2350,8 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fig research sources](sources/fig-research.md): UK container and US type/care evidence with unresolved regional differences.
 - [Fig winter-storage research sources](sources/fig-winter-research.md): New England guidance and research handling alongside Pennsylvania advice.
 - [Finger millet: inspected sources and conflicts](sources/finger-millet-research.md): Ugandan direct-sowing guidance, East African blast management and separate Indian harvest methods.
+- [Finnish blackcurrant selection research](sources/blackcurrant-finnish-selection-research.md): Finnish blackcurrant selection research; Finnish source context and evidence limits.
+- [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
 - [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
@@ -2653,6 +2659,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Stevia research](sources/stevia-research.md): Supplier and extension source inspection with retained harvest, cold and product distinctions.
 - [Stone Pine Research Sources](sources/stone-pine-research.md)
 - [Sudachi Research Summary](sources/sudachi-research.md): Synthesized genomic, UCR germplasm evaluation, green-only harvest timing, and postharvest LDPE cold-storage evidence supporting Citrus × sudachi documents.
+- [Sudanese spate sorghum research](sources/sorghum-sudan-spate-research.md): Sudanese spate sorghum research with evidence boundaries and next decisions.
 - [Sugar Apple Research & Source Verification Ledger](sources/sugar-apple-research.md): Verified HTTP 200 taxonomic, university extension, IPM entomology, germplasm, and acetogenin toxicology sources supporting the Annona squamosa OKF collection.
 - [Sugar Beet Research Notes and Source Appraisal](sources/sugar-beet-research.md): Verified agronomic, soil chemistry, micronutrient, and pathology literature supporting sucrose sugar beet cultivation.
 - [Sugar Maple Research Notes and Source Appraisal](sources/sugar-maple-research.md): Verified botanical, silvicultural DBH, freeze-thaw climatology, lead-prevention, sanitation, and syrup-boiling evidence for Acer saccharum.
@@ -2687,6 +2694,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [True cinnamon: regional evidence and bark-harvest boundaries](sources/cinnamon-research.md): Identity, field establishment and peeling with explicit regional differences.
 - [Truffle Host Systems (Tuber spp.) Research & Orchard-Risk Dossier](sources/truffle-host-systems-research.md)
 - [Turkish apricot site and material research](sources/apricot-turkey-research.md): Malatya orchard context, Ankara planting season and Hacıhaliloğlu source-role distinctions.
+- [Turkish hazelnut postharvest sources](sources/hazelnut-harman-research.md): Original-language handling guidance and the limits of reported moisture endpoints.
 - [Turkish hazelnut system and harvest research](sources/hazelnut-turkey-research.md): Original Turkish extension passages with translation and transfer limits.
 - [Turkish quince research source](sources/quince-turkey-research.md): Yalova farmer-brochure inspection, translation choices and unreviewed production details.
 - [Turkish sumac research](sources/sumac-turkey-research.md): Inspection record for the 2022 ministry production and investment guide.

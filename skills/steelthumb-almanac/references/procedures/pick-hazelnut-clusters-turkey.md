@@ -76,7 +76,7 @@ Collect clusters into baskets and transfer the harvest to the threshing and dryi
 
 Editorial check: if clusters resist easy individual removal or the readiness cues are absent, reassess maturity rather than pulling harder. Inspect shoots for accidental damage and record the picking stage for subsequent harvests. Keep cultivar batches identifiable.
 
-Dehusking equipment, wet-weather handling and a complete Turkish drying endpoint remain unresolved prerequisites to extending this route through storage. Arrange that process before harvest. The [Oregon drying reference](collect-and-dry-hazelnuts.md) is a separate regional small-batch method; it does not validate a Turkish sun-drying or piled-husk process. No food-safety clearance is inferred from appearance.
+The [Turkish postharvest guide](../guides/hazelnut-harman-handling-turkey.md) supplies wet-weather handling principles. Dehusking operation and a measured drying endpoint remain unresolved prerequisites to extending this route through storage. Arrange that process before harvest. The [Oregon drying reference](collect-and-dry-hazelnuts.md) is a separate regional small-batch method; it does not validate a Turkish sun-drying or piled-husk process. No food-safety clearance is inferred from appearance.
 
 [Ocak system](../systems/hazelnut-ocak-planting.md) · [European hazelnut hub](../crops/european-hazelnut.md) · [Source inspection](../sources/hazelnut-turkey-research.md).
 

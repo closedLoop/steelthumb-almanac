@@ -37,3 +37,19 @@ Executed checks below address structure and editorial consistency; complete OKF/
 - `git diff --check`: **PASS**.
 
 The comprehensive global objective remains active. No commit, publication or fabricated field outcome was added.
+
+## Sudanese spate context — 2026-12-31
+
+Previous turn was progress: Finnish blackcurrant care/harvest additions and validation are present. Rechecked the target registry and climate/regional queues; Sudan remains an explicit anchor with incomplete sorghum evidence. Added a regional guide and source record, three descriptive claims, and crop navigation. The existing Nigerian Sudan-savannah distinction remains intact.
+
+Opened the publisher's Practical Note 7, read the introduction, Sudan prose on PDF page 9 and colophon on page 16. Printed date is January 2014; hosting/search recency is not publication date. Preserved coordinator and Sudan-contributor credit. No table, figure-derived measurement, yield, maturity interval, chemical treatment or food-processing claim adopted. The synthesis is not a controlled experiment or newly supplied field report. Other discovered sources remain leads only.
+
+| Concept | Type | I/S/F/C/Q/T/D/G/O/N | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- | --- |
+| [Sudanese spate context](../../../skills/steelthumb-almanac/references/guides/sorghum-sudan-spate-context.md) | Guide | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Historical place-specific account; current establishment inputs, diagnosis and home harvest/storage unresolved |
+| [Source inspection](../../../skills/steelthumb-almanac/references/sources/sorghum-sudan-spate-research.md) | Source | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original prose and colophon inspected; underlying observations and current locality guidance remain next evidence |
+| [Crop hub](../../../skills/steelthumb-almanac/references/crops/sorghum-grain.md) | Crop | 3/4/4/4/3/2/3/4/4/4 | 85 | Country evidence now linked; complete Sudan and other climate/system routes remain open |
+
+Reader walk: identify intended food grain, locality and water context before selecting a planting route; keep historical local-type names separate from verified seed identity; obtain missing measurements locally; distinguish emergence failure from later stress or grain loss; record any response and subsequent outcome. Source-specific harvest sequence is contextual, not a complete home protocol. No blocker for these scoped drafts. All three statements and anchors checked manually. No global axis closed and no field efficacy claimed.
+
+Validation PASS: repository and standalone-copy structural checks (2709 documents, 8899 claims, 16511 local references), regenerated index (2708 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, current local field efficacy and worldwide completeness remain unproven.

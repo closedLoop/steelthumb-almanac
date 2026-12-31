@@ -60,7 +60,7 @@ This hub is for mature grain intended for food processing. [Sweet-stem syrup](sw
 
 [Plant](../procedures/plant-sorghum-grain.md) → [care and investigate](../procedures/care-for-sorghum-grain.md) → [harvest](../procedures/harvest-sorghum-grain.md) · [Sources](../sources/sorghum-grain-research.md).
 
-No global maturity interval or yield estimate is established here. The Sudan-savannah ecological label in Nigerian guidance is not a route for the country Sudan. Sudan-specific evidence, northern short-season grain, home containers, greenhouse, hydroponic, aquaponic and aeroponic production remain open, as do complete food-processing and long-storage methods.
+No global maturity interval or yield estimate is established here. The Sudan-savannah ecological label in Nigerian guidance is not a route for the country Sudan. A [historical Sudanese spate-irrigation guide](../guides/sorghum-sudan-spate-context.md) now supplies local context, but a complete current Sudan growing route remains unresolved. Northern short-season grain, home containers, greenhouse, hydroponic, aquaponic and aeroponic production remain open, as do complete food-processing and long-storage methods.
 
 
 [^nigeria-sorghum]: [Ajeigbe et al. 2020 — Sorghum production in North East Nigeria](https://www.researchgate.net/publication/349733998_Handbook_on_Sorghum_production).

@@ -51,6 +51,8 @@ This hub covers labeled nut-producing European hazelnut. American hazel, beaked 
 
 [Turkish ocak system](../systems/hazelnut-ocak-planting.md) and [hand-picked cluster harvest](../procedures/pick-hazelnut-clusters-turkey.md) add regional methods with establishment and postharvest gaps retained.
 
+[Turkish postharvest handling](../guides/hazelnut-harman-handling-turkey.md) adds rain protection and material-specific moisture questions.
+
 ## Coverage still needed
 
 Named cultivar trials, current eastern filbert blight resistance, local pollen calendars, complete training and nutrient management are unresolved. Obtain regional recommendations for intended stock; this collection does not promise Oregon cultivar performance in Ontario, Turkey, East Asia or the tropics. No global yield or bearing-age forecast is established. The UK establishment and Oregon handling pages are regional references; their combination is not a tested complete production package. [Inspected sources](../sources/european-hazelnut-research.md).
