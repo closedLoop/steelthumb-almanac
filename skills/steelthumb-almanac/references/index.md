@@ -303,7 +303,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mibuna (壬生菜)](crops/mibuna.md): Japanese leafy vegetable with a shared, explicitly supported UK small-leaf growing route.
 - [Mitsuba (Cryptotaenia japonica)](crops/mitsuba.md): Cool-woodland shade Apiaceae herb grown for crisp trifoliate stems, roots, and parsley-celery-cilantro aromatics; rapid heat bolting, fresh-seed establishment, and slug/lookalike cautions.
 - [Mizuna](crops/mizuna.md): Japanese leaf vegetable with a UK small-leaf route and separately scoped Japanese supplier guidance.
-- [Mizuna microgreens: fast-germinating mild peppery Brassica rapa shoots](crops/mizuna-microgreens.md)
+- [Mizuna microgreens: home trays and cultivar evidence](crops/mizuna-microgreens.md)
 - [Monk Fruit](crops/monk-fruit.md): Dioecious perennial subtropical mountain Cucurbitaceae vine (Siraitia grosvenorii) grown on humid misty acidic slopes (pH 5.5), requiring manual pollination at full anthesis and 70-85 DAP harvest plus controlled drying for mogroside V retention.
 - [Morel Cultivation (Morchella spp.)](crops/morel-cultivation.md)
 - [Moringa leaves](crops/moringa-leaves.md): Moringa oleifera leaf-purpose collection with Taiwan and Senegal production contexts.

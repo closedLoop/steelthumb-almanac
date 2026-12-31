@@ -77,7 +77,7 @@ This source catalog records sources assembled for [mizuna microgreens](../crops/
 ## Earlier synthesis: not fully re-inspected
 
 - **Taxonomy and extension leads**: retained sources still need claim-by-claim review outside the home-tray scope below. Earlier assertions about compulsory dry sowing, fixed blackout timing and disease prevention are superseded by that review.
-- **Seed-House Metrics**: Johnny's production guide and three mizuna cultivars (`2883MG` organic green, `4546M` standard green, `5343M` spicy red) cover `236,800` to `300,000` seeds/lb, `9.5 g/1020` trial seeding, `3 d` emergence, and `10 oz/tray` yield at `12 d` first true leaf (`7–15 d` range)[^johnny-prod][^johnny-mizuna-2883][^johnny-mizuna-4546][^johnny-mizuna-5343].
+- **Seed-house sources**: the [supplier-count claim](../crops/mizuna-microgreens.md#supplier-seed-counts) owns the inspected product averages. Yield-trial details and cultivar-wide performance are not established by a product listing alone.
 - **Research studies**: the revised [stage/yield claim](../crops/mizuna-microgreens.md#mizuna-microgreens-fast-vs-true-leaf-harvest) retains the inspected 2021 endpoints and uncertainty. Earlier synthesis of phenolic, ascorbate and volatile results is withdrawn pending separate passage/table review. Di Gioia, the 2019 study, continuous-light work and the review article remain leads for their respective topics. The compost study is scoped in the nitrate note below.
 
 <a id="mizuna-microgreens-source-gaps"></a>
@@ -136,3 +136,9 @@ Inspected Kyriacou (2021) §§2.1–2.2 and visually checked Table 1 on original
 Reopened UF/IFAS harvest definition, SDSU Keeping it Safe and Harvest and Storage, Purdue Preparation/Storage, and FDA Exemptions. The [harvest task](../procedures/harvest-mizuna-microgreens.md) owns the selected home guidance and its sources. Removed the irrigation-withholding and commercial pack-out recipe. FDA coverage depends on more than crop cutting height; no individual compliance or Subpart M determination is made. Purdue's general storage duration is not promoted to a mizuna-specific guarantee.
 
 Remaining questions: inspect cultivar-specific postharvest endpoints and sensory studies before restoring duration or flavor promises. Reproduction of the chamber nutrient method remains subject to the [existing citation-chain note](komatsuna-microgreens-research.md#nutrient-scope). No source figure or table is redistributed and no field outcome is claimed.
+
+## Identity and supplier review, 2026-12-31
+
+Opened GRIN record 319651: inspected its taxon heading and alternative Mizuna Group designation. Opened Johnny's products 2883MG, 4546M and 5343M: inspected product identifiers, Latin-name fields, descriptions and average seed counts. Green listings use *B. rapa* var. *japonica*; the red listing uses *B. rapa*. Preserve those source usages rather than asserting every source uses the same infraspecific name. Product numbers are not cultivar names.
+
+Removed the profile's universal 7–16-day and indoor-only scope, unsourced reliability promise, and uninspected research seed-mass values from the material card. Kept the study's ‘Greens’ identity scoped to that experiment. Supplier flavor descriptions are attributed, not a controlled sensory comparison. The supplier's hydroponic feature badge supplies no complete nutrient or system-management recipe, so it does not close the controlled-system backlog. No new yield-trial result or seed-lot observation is claimed.
