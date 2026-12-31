@@ -119,7 +119,7 @@ Use this route for [cilantro microgreens](../crops/cilantro-microgreens.md) in l
 
 For uneven emergence, record which areas fail and check moisture, drainage, actual seed form and sowing uniformity. Consult the [seedling-failure guide](../guides/microgreen-seedling-failure.md) for distinguishing checks and follow-up; use the [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition) for mold or unexplained contamination. Appearance or lack of odor does not establish food safety. A timed reweighting treatment for retained hulls is unresolved.
 
-Record emergence date, losses and leaf stage. Continue to [harvest](harvest-cilantro-microgreens.md), whose crop-specific storage claims remain under review. This combination is an editorial extension adaptation, not an experimentally validated integrated protocol. Coir-only, mat and recirculating systems need separate nutrient and operation evidence.
+Record emergence date, losses and leaf stage. Continue to [harvest](harvest-cilantro-microgreens.md), for the selected home refrigerator method; cilantro-specific storage endpoints remain unresolved. This combination is an editorial extension adaptation, not an experimentally validated integrated protocol. Coir-only, mat and recirculating systems need separate nutrient and operation evidence.
 
 [^umd_microgreens]: [Growing Microgreens and Baby Greens Indoors — UMD Extension](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
 [^ifas_microgreens]: [Microgreens — UF/IFAS Gardening Solutions](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/).

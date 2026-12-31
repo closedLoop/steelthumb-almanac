@@ -76,7 +76,7 @@ USU’s weighted-tray sequence changes from direct contact to an inverted cover 
 
 ## Unreviewed source inventory
 
-Supplier monogerm claims, the original Fraser methods, taxonomy, yield and harvest/storage passages still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
+Supplier monogerm claims, the original Fraser methods, taxonomy, yield and commercial storage passages still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
 
 ## Footnotes
 
@@ -99,3 +99,9 @@ Supplier monogerm claims, the original Fraser methods, taxonomy, yield and harve
 [^umd_microgreens]: [Growing Microgreens and Baby Greens Indoors — UMD Extension](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
 [^ifas_microgreens]: [Microgreens — UF/IFAS Gardening Solutions](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/).
 [^sdsu_microgreens]: [Growing Microgreens at Home — SDSU Extension](https://extension.sdstate.edu/growing-microgreens-home).
+
+
+<a id="home-storage-scope"></a>
+## Home storage scope
+
+The [harvest task](../procedures/harvest-cilantro-microgreens.md) selects Purdue’s general unwashed refrigerator method.[^purdue_foodlink] UMD instead rinses and dries before immediate use or refrigeration.[^umd_microgreens] These instructions do not isolate a washing effect on cilantro shelf life. Obtain a cultivar- and package-specific study with explicit rejection endpoints before adopting a commercial holding period. An approved sanitizing/drying line is not established by these household sources.

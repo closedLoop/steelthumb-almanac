@@ -1164,7 +1164,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
 - [Harvest & Juice Culinary Wheatgrass (Pre-Jointing Cut & Gluten Safety)](procedures/harvest-wheatgrass-culinary.md)
-- [Harvest & Postharvest Cilantro Microgreens](procedures/harvest-cilantro-microgreens.md)
 - [Harvest & Postharvest Fenugreek Microgreens (Pre-True-Leaf Cut & Allergen Safety)](procedures/harvest-fenugreek-microgreens.md)
 - [Harvest adzuki grain by hand](procedures/harvest-adzuki-bean.md): Mature-pod picking, drying, threshing and sorting for a small crop.
 - [Harvest African nightshade leaves and tender shoots](procedures/harvest-african-nightshade-leaves.md): Physical repeated-picking route for an identified cultivated leaf vegetable.
@@ -1228,6 +1227,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and process spelt](procedures/harvest-and-process-spelt.md): Mechanical-harvest checks and the dehulling boundary for mature spelt grain.
 - [Harvest and refrigerate home-grown beet microgreens](procedures/harvest-beet-microgreens.md): A leaf-stage home harvest route with clean cutting, general refrigerator handling and explicit beet-specific storage gaps.
 - [Harvest and refrigerate home-grown chard microgreens](procedures/harvest-chard-microgreens.md): Leaf-stage cutting, general home refrigerator handling and explicit chard-specific evidence gaps.
+- [Harvest and refrigerate home-grown cilantro microgreens](procedures/harvest-cilantro-microgreens.md): Leaf-stage cutting and general home refrigerator handling, with cilantro-specific storage limits unresolved.
 - [Harvest and renew common chives](procedures/harvest-renew-chives.md): Repeat leaf clipping and division of established crowded clumps.
 - [Harvest and renew container horseradish](procedures/harvest-horseradish-containers.md): UK partial-root harvest with a separate Minnesota quality warning.
 - [Harvest and Safely Prepare Crisp Water Mimosa Shoots](procedures/harvest-water-mimosa.md)

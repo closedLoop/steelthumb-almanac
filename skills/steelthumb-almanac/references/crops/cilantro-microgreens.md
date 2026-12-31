@@ -55,32 +55,6 @@ steelthumb:
       relation: supports
       note: Commercial monogerm split seed lot yields roughly 1 day faster emergence and cleaner hull
         shedding.
-  - id: cilantro-mg-harvest-storage-safety
-    kind: recommendation
-    statement: Hold overhead watering for 8-12 hours before cutting shoots ~6 mm (1/4 inch) above the
-      medium, store dry and unwashed at 2-5 C (36-41 F) for 5-14 days, and rinse in clean running potable
-      water strictly immediately before eating while keeping prep isolated from raw meat.
-    confidence: high
-    quantity:
-      property: cold_storage_days
-      min: 5
-      max: 14
-      unit: days
-    evidence:
-    - source_id: sproutpeople_cilantro
-      relation: supports
-      note: Recommends minimizing water during the final 8-12 h before clipping.
-    - source_id: psu_growing_microgreens
-      relation: supports
-      note: Documents unwashed dark cold storage at 41 F extending shelf life to 10-14 days vs 2-4 days
-        ambient.
-    - source_id: johnnys_8079
-      relation: supports
-      note: Reports 5-10 day commercial cold shelf life for cut microgreens.
-    - source_id: purdue_foodlink
-      relation: supports
-      note: Advises storing unwashed microgreens cool, rinsing just before consumption, and avoiding raw
-        meat cross-contact.
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -143,10 +117,10 @@ Cilantro microgreens are crisp, citrus-herbal seedlings of *Coriandrum sativum* 
 | **Planting / Cover / Weight** | Follow [soak](../procedures/establish-cilantro-microgreens.md#est-cilantro-seed-prep-decision) and [sowing](../procedures/establish-cilantro-microgreens.md#est-cilantro-sow-cap-weight); no combined weight/cap recipe is established. | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Care / Airflow / Sanitation** | Use the [maintained care task](../procedures/establish-cilantro-microgreens.md#home-medium-and-care). | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Diagnostics / Symptoms** | Use [failure checks](../guides/microgreen-seedling-failure.md); retained-hull treatment and species-specific diagnosis remain unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
-| **Harvest & Yield** | **`14-21 d`** (monogerm/warm) up to **`21-28 d`** (whole/cool); reduce water `8-12 h` ahead; clip `~1/4 in` (`6 mm`) above media at cotyledon to tiny true leaf; low aromatic yield (`~47 g / 12x20"` winter unlit PSU trial)[^johnnys_chart][^usu_microgreens][^psu_growing_microgreens][^sproutpeople_cilantro]. | [Harvest procedure](../procedures/harvest-cilantro-microgreens.md) |
-| **Postharvest & Culinary Prep** | Keep shoots dry and **unwashed** in ventilated cold storage at **`36-41 F` (`2-5 C`)** for `5-14 d`; wash in running potable water **just before eating** and isolate from raw meat prep surfaces[^psu_growing_microgreens][^purdue_foodlink][^johnnys_8079]. | [Harvest procedure](../procedures/harvest-cilantro-microgreens.md) |
+| **Harvest & Yield** | Use the [leaf-stage cutting task](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-stage-window). Record actual output; a yield forecast remains unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
+| **Postharvest & Culinary Prep** | Use the [home refrigerator method](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-cold-unwashed-storage) and [preparation step](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-consumer-rinse-hygiene). | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Safety & Lookalikes** | Sow only verified untreated culinary *C. sativum* seed (wild Apiaceae weed lookalikes can carry toxic furocoumarins/alkaloids; trace coumarins also occur natively in Apiaceae leaves); test source water if private well[^psu_abcs][^pmc9864992_alkhayri]. | [Water & handling](../guides/microgreen-water-and-handling.md) |
-| **Sources & Gaps** | Home establishment has a scoped route; source identity, yield, harvest/storage and controlled systems remain under review. | [Sources](../sources/cilantro-microgreens-research.md) |
+| **Sources & Gaps** | Home establishment and harvest now have scoped routes. Identity, supplier claims, original yields and controlled systems remain under review. | [Sources](../sources/cilantro-microgreens-research.md) |
 
 ## Botanical & Method Specifics
 
@@ -161,10 +135,12 @@ Cilantro microgreens are crisp, citrus-herbal seedlings of *Coriandrum sativum* 
 <a id="cilantro-mg-airflow-damping-off"></a>
 ## Establishment and unresolved comparisons
 
-Use the [home establishment task](../procedures/establish-cilantro-microgreens.md) for the selected method. Source differences do not establish a seed-form or humidity-dependent recipe. Yield, crop identity details and harvest/storage evidence remain under audit; see the [source inventory](../sources/cilantro-microgreens-research.md).
+Use the [home establishment task](../procedures/establish-cilantro-microgreens.md) for the selected method. Source differences do not establish a seed-form or humidity-dependent recipe. Yield and crop identity details remain under audit; home harvest/storage has a scoped extension route; see the [source inventory](../sources/cilantro-microgreens-research.md).
 
 <a id="cilantro-mg-harvest-storage-safety"></a>
-**Harvest dry, store unwashed:** Withhold water for the final `8-12 h` so stems cut dry and crisp[^sproutpeople_cilantro], snip **`~1/4 in` (`6 mm`) above the media** with sanitized blades[^purdue_home], chill **unwashed** in covered or perforated containers at **`36-41 F` (`2-5 C`)** (`5-10 d` standard retail, up to `10-14 d` in dark PSU cold trials)[^johnnys_8079][^psu_growing_microgreens], and rinse only under cold running potable water immediately before plating[^purdue_foodlink][^psu_growing_microgreens].
+## Home harvest and storage
+
+Follow the [maintained home harvest task](../procedures/harvest-cilantro-microgreens.md) for leaf-stage cutting, refrigeration and preparation. Its general storage estimate is not a cilantro-specific shelf-life trial. Supplier calendars and commercial package claims require separate review.
 
 ## Related Documents
 

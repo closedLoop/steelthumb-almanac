@@ -1,4 +1,4 @@
-> Current status, 2026-12-31: establishment is superseded by the [home establishment review](cilantro-home-establishment-review.md). The initial score below is not a current full-collection pass; identity, yield, harvest/storage and controlled systems remain under audit.
+> Current status, 2026-12-31: establishment is superseded by the [home establishment review](cilantro-home-establishment-review.md). Harvest is superseded by the [home harvest review](cilantro-harvest-review.md). The initial score below is not a current full-collection pass; identity, yield, commercial storage and controlled systems remain under audit.
 
 # Research Review: Cilantro Microgreens (`cilantro-microgreens`)
 
