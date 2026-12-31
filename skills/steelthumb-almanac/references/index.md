@@ -951,7 +951,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish Cape Gooseberry in Lean Well-Drained Soil](procedures/establish-cape-gooseberry.md)
 - [Establish capers in the field](procedures/establish-capers-in-the-field.md): California nursery-seedling route with drainage and transplant follow-up.
 - [Establish Carob Orchards](procedures/establish-carob.md)
-- [Establish Chard Microgreens (Multigerm Soak, Cover Burial, Weight, and Bottom Watering)](procedures/establish-chard-microgreens.md): Establishment procedure for rainbow and ruby Swiss chard microgreens highlighting decorticated vs unrubbed glomerules, deeper media cover, weighted blackout, and staggered germination timing.
+- [Establish chard microgreens in a home tray](procedures/establish-chard-microgreens.md): A source-scoped Swiss chard presoak, covered sowing and emergence-care route in soilless mix.
 - [Establish Chicory Root](procedures/establish-chicory-root.md)
 - [Establish choy sum](procedures/establish-choy-sum.md): Singapore nursery/container branch and a separately scoped direct-sown field alternative.
 - [Establish Cilantro Microgreens (Trays, Thin Cap & Germination Weights)](procedures/establish-cilantro-microgreens.md)

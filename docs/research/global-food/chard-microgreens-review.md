@@ -1,3 +1,5 @@
+> Current status, 2026-12-31: the initial review below is superseded for establishment by the [home-task repair](chard-home-establishment-review.md). Its prior score is not a current collection pass. Harvest/storage, identity, yield and composition require further audit.
+
 # Chard Microgreens — Global Food Research Review (`chard-microgreens`)
 
 This review assesses Wave 5 evidence quality for **`chard-microgreens`** (*Beta vulgaris* L. subsp. *vulgaris* Cicla / Flavescens cultivars grown to the cotyledon-to-first-true-leaf stage), covering [the Chard Microgreens crop profile](../../../skills/steelthumb-almanac/references/crops/chard-microgreens.md), [Establish Chard Microgreens](../../../skills/steelthumb-almanac/references/procedures/establish-chard-microgreens.md), [Harvest Chard Microgreens](../../../skills/steelthumb-almanac/references/procedures/harvest-chard-microgreens.md), and [Chard Microgreens Research Sources](../../../skills/steelthumb-almanac/references/sources/chard-microgreens-research.md).
