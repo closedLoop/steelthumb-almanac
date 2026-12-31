@@ -54,6 +54,9 @@ sources:
 - id: souza-2025
   title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
+- id: silva-2025
+  title: 'Amaranth Microgreen Cultivation: Seeding Density, Substrate Type, Electrical Conductivity, and Application Interval of Nutrient Solutions (Silva et al., 2025)'
+  resource: https://www.mdpi.com/2311-7524/11/8/870
 - id: senevirathne-2019
   title: 'Seed dormancy and slow emergence in tropical leafy vegetable microgreen lots including Amaranthus (Senevirathne et al., 2019)'
   resource: https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
@@ -66,59 +69,38 @@ steelthumb:
   claims:
   - id: amaranth-microgreens-source-evidence-scope
     kind: descriptive
-    statement: Verified evidence spans USDA GRIN taxonomy for both A. tricolor and A. cruentus, US land-grant extension pathology and food-safety guides, Johnny's Selected Seeds trial records, and five peer-reviewed cultivation or bioactive studies across soil trays, coir-vermiculite, and phenolic foam.
+    statement: The reviewed feeding studies address different questions; fixed nutrition in a light experiment does not establish an EC optimum for other substrates or cultivars.
     applicability:
-      conditions: Evidence synthesis backing the amaranth-microgreens crop profile and linked procedures.
+      conditions: Bucky 2024 Red Aztec light treatments compared with Souza 2025 Asteca foam nutrient treatments; not a universal feeding recommendation.
     evidence:
-    - source_id: grin-tricolor
-      relation: supports
-      locator: Amaranthus tricolor taxonomy
-    - source_id: grin-cruentus
-      relation: supports
-      locator: Amaranthus cruentus taxonomy
-    - source_id: psu-damping-off
-      relation: supports
-      locator: Damping-off pathogen thresholds and warmth/airflow controls
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Multi-species mineral, yield, nitrate, and sub-root watering study
-    - source_id: digioia-2023
-      relation: supports
-      locator: Ten-species morphometric, nitrate, and mineral comparative trial
     - source_id: bucky-2024
       relation: supports
-      locator: Blue LED and EC 1.7 to 1.8 dS/m chamber study in Red Aztec
+      locator: Section 2.1, fixed nutrition across light treatments
     - source_id: souza-2025
-      relation: supports
-      locator: Density and EC optimization in Asteca
-  - id: amaranth-microgreens-source-gaps
+      relation: qualifies
+      locator: Methodology pp. 4–6, greenhouse foam treatments
+  - id: amaranth-capillary-bench-method
     kind: descriptive
-    statement: Published cold shelf-life storage curves specific to cut red amaranth microgreens, biological damping-off suppression trials in home trays, and direct soluble oxalate measurements at the cotyledon stage remain verified knowledge gaps.
+    statement: Silva's Asteca greenhouse experiments used perforated trays on a sloping capillary bench, with 50 L working reservoirs and 15-minute irrigation events every two or four hours during 08:00–18:00, without overnight irrigation.
     applicability:
-      conditions: Gaps identified across reviewed peer-reviewed and extension corpora.
+      conditions: Cruz das Almas, Brazil; coir or phenolic foam; research apparatus, not a validated home-system recipe.
     evidence:
-    - source_id: pmc-10930722
-      relation: qualifies
-      locator: Examines fresh juice bioactivity rather than post-cut cold storage curves
-    - source_id: psu-food-safety
-      relation: qualifies
-      locator: Covers general microgreen storage hygiene without species-specific amaranth cold curves
+    - source_id: silva-2025
+      relation: supports
+      locator: Section 2.1, apparatus and irrigation scheduling
+
 ---
-This source dossier documents primary taxonomic, extension, seed-trial, and peer-reviewed evidence retrieved and verified for [amaranth microgreens](../crops/amaranth-microgreens.md).
+This dossier links evidence for [amaranth microgreens](../crops/amaranth-microgreens.md). Review coverage is passage-specific; listing a source does not verify every claim in the crop collection.
 
 <a id="amaranth-microgreens-source-evidence-scope"></a>
-## Verified Source Synthesis
+## Reviewed evidence
 
-- **Botanical taxonomy**: USDA GRIN-Global anchors both leafy ornamental/vegetable *Amaranthus tricolor* L. ('Garnet Red', 'Red Aztec', 'Bicolor')[^grin-tricolor] and grain/vegetable *Amaranthus cruentus* L. (e.g., cv. 'Asteca' evaluated in Brazil's microgreen foam trials)[^grin-cruentus][^souza-2025].
-- **Extension pathology, sanitation, and food safety**: Penn State Extension's damping-off pathology note explains why saturated media below 68 °F triggers *Pythium* collapse and sets 70 to 75 °F root-zone warming and air movement as core cultural controls[^psu-damping-off]. LSU AgCenter adds the practical diagnostic separating fuzzy white root hairs from fungal mold and emphasizes lifting covers 1 to 2 days post-emergence plus switching to bottom watering[^lsu-microgreens]. UMD, Penn State, and SDSU supply indoor seed safety (untreated seed only), light-mist surface sowing, and postharvest hygiene, while UNH Extension and US FDA anchor Produce Safety Rule vs. Subpart M sprout boundaries[^umd-microgreens][^psu-microgreens][^sdsu-microgreens][^psu-food-safety][^unh-fsma][^fda-produce-safety].
-- **Seed-house trials and horticultural experiments**: Johnny's production guide and Garnet Red (`2247MG`) / Bicolor (`4426M`) records supply real grower metrics (7.5 g/1020 tray, 3.5 d germination, 6.5 oz yield, 17 d understory recovery vs. 16 to 25 d span)[^johnny-prod][^johnny-garnet-2247][^johnny-bicolor-4426]. Di Gioia et al. (2023) and Kyriacou et al. (2019) quantify thousand-seed weights (0.75 to 0.78 g/1,000), yields (0.90 to 1.36 kg/m2), mineral and nitrate measurements (scope corrected below), and sub-root irrigation via wash bottle[^digioia-2023][^kyriacou-2019]. Bucky et al. (2024) and Souza et al. (2025) are distinct experiments, scoped in the feeding review below, while Senevirathne et al. (2019) exposes severe commercial seed-lot dormancy (`G75 > 14 d` despite `>80%` label), and the 2024 juice paper documents 12-day first-true-leaf harvest for microgreen juicing[^bucky-2024][^souza-2025][^senevirathne-2019][^pmc-10930722].
+The [assay review](#assay-scope) distinguishes measured mineral and nitrate values from safety thresholds. The [feeding review](#feeding-scope) separates experimental systems and questions. Remaining identity, seed-lot, establishment and harvest assertions need their own source checks; earlier catalog-wide verification language has been withdrawn.
 
 <a id="amaranth-microgreens-source-gaps"></a>
-## Open Research Gaps
+## Unresolved reader decisions
 
-- **Postharvest cold-chain curve**: Existing studies harvest for immediate analysis or juicing rather than quantifying respiration, condensation bruising, or betalain bleaching over 5 to 12 days of cold clamshell storage.[^pmc-10930722][^psu-food-safety]
-- **Cotyledon oxalate partitioning**: Soluble vs. calcium-bound oxalate concentrations are well reported in mature *Amaranthus* foliage, leaving cotyledon-stage microgreen assays comparatively thin across varieties.
-- **Biocontrol vs. moisture thresholds**: Quantified incidence curves comparing trichoderma/bacillus drenches against airflow-only cultural *Pythium* control in 1020 amaranth flats remain undocumented in peer-reviewed trials.
+This collection has not established a cultivar-specific refrigerated holding period, cotyledon-stage soluble oxalate assessment, or validated biological damping-off treatment. These are review limitations, not claims that no published evidence exists. Use the maintained [seedling-failure guide](../guides/microgreen-seedling-failure.md) for troubleshooting and [handling guide](../guides/microgreen-water-and-handling.md) for handling guidance.
 
 [^grin-tricolor]: USDA GRIN-Global Taxonomy, *Amaranthus tricolor* L.: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=2807
 [^grin-cruentus]: USDA GRIN-Global Taxonomy, *Amaranthus cruentus* L.: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=70070
@@ -136,7 +118,7 @@ This source dossier documents primary taxonomic, extension, seed-trial, and peer
 [^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 [^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 [^bucky-2024]: Bucky et al. (2024), *Frontiers in Nutrition* 11:1386988: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
-[^souza-2025]: Souza et al. (2025), *Revista de la Facultad de Agronomia* / Lapprudes Amaranthus cruentus 'Asteca': https://revista.lapprudes.net/RM/en/article/download/1573/1451
+[^souza-2025]: Souza et al. (2025), *Revista Macambira* 9(1), DOI 10.35642/rm.v9i1.1573: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 [^senevirathne-2019]: Senevirathne et al. (2019), *Ceylon Journal of Science* (seed dormancy and germination): https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
 [^pmc-10930722]: *Broccoli, Amaranth, and Red Beet Microgreen Juices* (2024, PMC10930722): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10930722
 
@@ -149,7 +131,7 @@ Opened Di Gioia (2023), whose actual title specifies seventeen species. Its nitr
 
 Removed the combined 2386–2600 mg/kg range: the former upper endpoint was not supported by its listed evidence and the combination did not represent a measured prediction interval. Removed the compound blue-light/betalain assertion from this mineral claim; lighting responses need separate treatment-specific review. Source titles are corrected throughout this collection. The other growth, fertilizer, yield, identity and seed-lot claims remain outside this audit; a source catalog's earlier verification wording does not establish their fidelity.
 
-Next: inspect the original substrate/EC trials before revising feeding, and assess the complete home establishment/harvest route. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.
+The feeding review below supersedes the former combined EC advice. Assessment of the complete home establishment/harvest route remains pending. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.
 
 <a id="feeding-scope"></a>
 ## Feeding studies: methods inspected 2026-12-31
@@ -160,4 +142,15 @@ Souza et al., Methodology pp. 4–6, studied *A. cruentus* ‘Asteca’ on pheno
 
 The two papers do not validate a continuous 1.0–1.8 dS/m recommendation across media. Removed that merged target and the crop's composite yield range pending result-specific assessment. The [home feeding instruction](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) uses UMD's general short-cycle mix guidance, with no equivalent-yield promise. Other establishment claims still require review.
 
-For a complete controlled-system route, inspect nutrient formulation, source-water composition, irrigation duration/flow, drainage, solution management and harvest criterion together. The related Brazilian substrate/irrigation paper identified in the contributor backlog is a further research target, not an adopted recipe. No new result-table values, fertilizer formulation or field outcome is published in this pass.
+For a complete controlled-system route, inspect nutrient formulation, source-water composition, irrigation duration/flow, drainage, solution management and harvest criterion together. The Brazilian capillary-bench study is scoped below; its settings are not adopted as a home recipe. No new result-table values, fertilizer formulation or field outcome is published in this pass.
+
+<a id="amaranth-capillary-bench-method"></a>
+## Capillary-bench methods and limits
+
+Silva et al. describe the apparatus and timing in the claim above. Reservoir replenishment in §2.2 measures end-of-experiment water consumption; it does not specify routine top-up or pH/EC adjustment practice. The tested seed densities were 25, 50, 75 and 100 g/m²; the concluding 80 g/m² recommendation is not a directly tested level (§§2.1, 2.3).[^silva-2025]
+
+Both Brazilian reports give the same sowing date and overlapping authors. Their morning irrigation start differs: Silva reports 08:00, Souza 06:00. Dataset independence remains unresolved; do not treat them as independent replication. No yield estimate or fertilizer recipe is adopted here.[^silva-2025][^souza-2025]
+
+A reproducible route still needs explicit solution maintenance, drainage/return behavior and sanitation instructions appropriate to the actual apparatus. Keep the [home-mix feeding route](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) separate. Resolve the schedule discrepancy and inspect original result tables before drawing treatment-performance conclusions.
+
+[^silva-2025]: Silva et al. (2025), *Horticulturae* 11(8):870, methods §§2.1–2.3: https://www.mdpi.com/2311-7524/11/8/870
