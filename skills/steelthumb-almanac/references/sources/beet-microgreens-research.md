@@ -55,6 +55,9 @@ sources:
   title: Fabek Uher et al. (2023), Alfalfa, Cabbage, Beet and Fennel Microgreens in Floating Hydroponics—Perspective
     Nutritious Food?
   resource: https://doi.org/10.3390/plants12112098
+- id: murphy_llort_pill_2010
+  title: Murphy, Llort and Pill (2010), Factors Affecting the Growth of Microgreen Table Beet
+  resource: https://doi.org/10.1080/19315261003648241
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -114,7 +117,17 @@ steelthumb:
     applicability:
       conditions: Yellow Lady yellow beet; heated greenhouse in Zagreb, Croatia; not a validated home,
         aquaponic or aeroponic route.
+  - id: nft-comparison-scope
+    kind: descriptive
+    statement: Murphy, Llort and Pill compared fabric-supported NFT with fertilized peat-lite using different
+      nutrient delivery regimes; the comparison does not isolate the effect of hydroponic flow alone.
+    evidence:
+    - source_id: murphy_llort_pill_2010
+      relation: supports
+      locator: Materials and Methods, Seed Ball Pregermination in Vermiculite or Gel and Growth in Peat-Lite
+        or Hydroponics, pp. 258–259
 ---
+
 
 
 
@@ -203,3 +216,14 @@ Before reproducing this arrangement, obtain tray contact/drainage, basin working
 No yield advantage over another system, red-beet equivalence, aquaponic suitability or aeroponic protocol is established here. The [fennel evidence guide](../guides/fennel-microgreens-floating-evidence.md) discusses the same experiment for a different crop; it is not independent replication.
 
 [^fabek_uher_2023]: [Fabek Uher et al. (2023), Plants 12, 2098](https://doi.org/10.3390/plants12112098), sections 4.1–4.2 and 4.6. Original summary; no figures or tables reproduced.
+
+<a id="nft-comparison-scope"></a>
+## NFT comparison: whole arrangements, not flow alone
+
+Murphy, Llort and Pill (2010) compared absorbent-fabric NFT troughs with fertilized peat-lite trays. NFT solution circulated continuously and was replaced every five days. Reported solution EC was 2 dS/m and pH 5.9. These settings describe the experiment, not an optimum.[^murphy_llort_pill_2010]
+
+The systems received different nutrient regimes. Two troughs sharing a tank formed one NFT replication; the split-plot design had four replications. Seed treatments included untreated material and pregermination. Thus, any system contrast concerns the complete arrangements, not flow alone. Pretreatment time also precedes the days-after-planting harvest clock.[^murphy_llort_pill_2010]
+
+A practical NFT route still needs flow rate, reservoir working volume, monitoring/adjustment records, present-day material specifications and hygiene controls. Do not convert a reported EC into a nutrient formula or assume an older commercial formulation is unchanged. Nor does this experiment resolve the separate [2006 commercial-trial reporting gaps](#commercial-pregermination-scope). Obtain those operating details before a reproducible procedure; the [home tray route](../procedures/establish-beet-microgreens.md) remains separate.
+
+[^murphy_llort_pill_2010]: [Murphy, Llort and Pill (2010), International Journal of Vegetable Science 16:253–266](https://doi.org/10.1080/19315261003648241). Inspected the [author-posted full text](https://www.researchgate.net/publication/271926540_Factors_Affecting_the_Growth_of_Microgreen_Table_Beet), methods pp. 258–259. Original summary; no tables reproduced.

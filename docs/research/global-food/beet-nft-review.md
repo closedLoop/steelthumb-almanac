@@ -1,0 +1,13 @@
+# Beet NFT source review — 2026-12-31
+
+Previous turn: progress, pushed 257e99e. Reviewer: assistant. Scope: original NFT methods, source section and crop navigation. Global goal remains active.
+
+Publisher full-text access failed. Read the public author-posted full text of Murphy, Llort and Pill (2010), DOI 10.1080/19315261003648241, on ResearchGate; its title, author list, journal pagination and DOI identify the article. Inspected Materials and Methods, especially the system-comparison subsection on pp. 258–259, plus corresponding discussion. This is original article text, not the abstract or an independent study by ResearchGate. No table-derived outcome numbers adopted; extracted table text is insufficient for a new quantitative yield claim without visual column verification.
+
+The experiment compares arrangements that differ in substrate, nutrient delivery and nutrient formulation. A causal flow-only claim would overreach the design. Replication is at the shared-tank/main-plot level, not every fabric section as an independent system. The published circulation and renewal details resolve some inputs absent from the floating study but not flow rate, reservoir working volume, ongoing adjustment or hygiene. Historical fertilizer products cannot be silently substituted with current products sharing a name. Pregermination adds time before the planting-based harvest clock.
+
+The 2010 journal study and the 2006 thesis share authorship/research context. This pass does not establish which earlier datasets overlap, and therefore does not count them as independent replication or use one to silently repair the other’s reporting. The full journal table verification, experiment lineage and harvest leaf-stage applicability remain future checks before a yield forecast or reproducible NFT procedure. No annualized production or economic outcome was adopted.
+
+Rubric I/S/F/C/Q/T/D/G/O/N for the added source section: 3/3/4/4/3/3/3/4/4/4 = 86.25/100. Deductions reflect incomplete operating inputs and unresolved experimental lineage. This score covers the evidence explanation, not a completed hydroponic route. Full collection NR. Existing skill instructions adequately distinguish source lineage, scope and complete tasks; no skill edit needed.
+
+Validation: repository and standalone-copy structural checks passed — 2724 documents, 8978 claims, 16819 local references. Manual method/claim/card comparison and `git diff --check` passed. Inventory passed (497 candidates, 485 linked profiles, 22 system queues); no title/description changes, so index unchanged. Full specification conformance, unreviewed citations and field outcomes remain untested.
