@@ -78,6 +78,20 @@ steelthumb:
     - source_id: kyriacou_2020_substrates
       relation: supports
       locator: Section 2.2, Plant Material and Climate Chamber Conditions; section 2.4, Harvesting Schedule
+  - id: cyprus-coriander-yield-outcomes
+    kind: descriptive
+    statement: Kyriacou et al.’s coriander-by-substrate rows report the highest fresh yield on peat, 2.27
+      ± 0.10 kg/m² (mean ± standard error, n=3), under that study’s chamber and harvest conditions.
+    quantity:
+      property: fresh_yield_per_area
+      value: 2.27
+      unit: kg/m2
+      basis: Micro Splits coriander on peat; mean, SE 0.10, n=3; second-true-leaf harvest in Cyprus chamber
+        study
+    evidence:
+    - source_id: kyriacou_2020_substrates
+      relation: supports
+      locator: Table 2, M × S coriander rows, Yield column and statistical notes; §2.4 harvest stage
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -251,6 +265,22 @@ Kyriacou et al. used Micro Splits coriander at 46,000 seeds/m² in 14 × 19 × 6
 
 Reported growth conditions were 300 ± 10 µmol/m²/s PPFD, a 12-hour photoperiod and 22/18 ± 1°C day/night. Daily manual fertigation used modified Hoagland solution at EC 0.4 ± 0.1 dS/m and pH 6 ± 0.2. Harvest followed second-true-leaf emergence.[^kyriacou_2020_substrates]
 
-These are study settings, not optimized recommendations. Irrigation volume, drainage/recovery, substrate fill depth and an executable nutrient preparation need clarification before a complete growing task. The nutrient solution EC is distinct from substrate-extract EC. Chamber location does not demonstrate local outdoor performance; neither aquaponic nor aeroponic operation was tested. Composition and yield outcomes need their own labeled-artifact review before transfer.
+These are study settings, not optimized recommendations. Irrigation volume, drainage/recovery, substrate fill depth and an executable nutrient preparation need clarification before a complete growing task. The nutrient solution EC is distinct from substrate-extract EC. Chamber location does not demonstrate local outdoor performance; neither aquaponic nor aeroponic operation was tested. The [coriander yield rows](#cyprus-coriander-yield-outcomes) are inspected separately; composition outcomes still need labeled-artifact review.
 
 [^kyriacou_2020_substrates]: [Kyriacou et al. (2020), original full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139710/), §§2.2–2.4, DOI 10.3390/antiox9030252.
+
+
+<a id="cyprus-coriander-yield-outcomes"></a>
+## Coriander-specific substrate yields
+
+Table 2 distinguishes species averages, substrate averages and their interaction. Use the coriander interaction rows, not the pooled substrate means, for this crop.[^kyriacou_2020_substrates]
+
+| Substrate | Fresh yield, kg/m² (mean ± SE; n=3) | Reported grouping |
+| --- | ---: | --- |
+| Agave fiber | 1.28 ± 0.04 | ef |
+| Capillary mat | 0.80 ± 0.08 | g |
+| Cellulose sponge | 1.16 ± 0.12 | efg |
+| Coconut fiber | 1.02 ± 0.02 | fg |
+| Peat moss | 2.27 ± 0.10 | b |
+
+The source uses Duncan’s comparison at p=0.05; shared letters do not establish a significant pairwise difference. Peat’s result is distinct from the other coriander treatments.[^kyriacou_2020_substrates] Preserve the [study conditions](#cyprus-substrate-method-scope): these are observations, not a household forecast or a universal substrate ranking. Substrates differed in several properties, so the comparison does not isolate salinity as the cause. Mat reuse, commercial throughput and microbial safety were not established by this yield table.
