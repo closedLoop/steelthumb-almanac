@@ -80,3 +80,16 @@ Previous turn was progress: Polish planting branch committed/pushed as 6edc315, 
 Task walk: arrange lab and map management zones; retain distinct depth groups; collect subsamples consistently; mix only compatible groups; label and submit representative portions; preserve method/basis in returned results before choosing a nutrient action. The source's depth boundary is retained explicitly, not normalized without explanation. Changed claim statements, anchors and quantity meanings checked. Existing drip-irrigated rows, containers and fertilizer-dose interpretation are outside this preplant route. No blocker for the scoped draft and no field outcomes invented. Global research remains active.
 
 Validation PASS: repository and standalone-copy structural checks (2716 documents, 8915 claims, 16555 local references), regenerated index (2715 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent translation review and local analytical-method compatibility remain unproven.
+
+## Polish nitrogen denominator interpretation — 2026-12-31
+
+Previous turn was progress: preplant sampling committed/pushed as 02df395; starting worktree clean. Reopened the original manual, read II.1.3 and visually inspected Table 4 with its column headings, age rows and footnotes on printed page 17. Added a Guide rather than an incomplete fertilizer Procedure. Three descriptive claims distinguish units, conditional zero and indicative status. The complete table and application schedule are not imported.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Nitrogen interpretation guide | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Denominator and decision boundaries clear; analytical compatibility and complete local application plan remain open |
+| Source extension | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original table visually inspected; independent translation and performance evidence open |
+
+Reader walk: match ground management and age, retain the actual fertilized area, distinguish N from product mass, obtain local interpretation and select timing/product only with the missing inputs resolved. Synthetic arithmetic was checked independently and is not field evidence. Soil organic matter is not silently treated as carbon. No structural or source-fidelity blocker for this bounded draft; older compound fertility claims were not reapproved. Global objective remains active. Next evidence: locally compatible organic-matter assay and a complete nutrient application route, followed by expansion of remaining regional/system gaps.
+
+Validation PASS: repository and standalone-copy checks (2717 documents, 8918 claims, 16562 local references), regenerated index (2716 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), dimensional arithmetic and `git diff --check`. The initial structural run caught an invalid Guide `applies_to` edge; removed it and retained ordinary navigation links, then reran both checks successfully. Full specification conformance, independent translation and local application suitability remain unproven.

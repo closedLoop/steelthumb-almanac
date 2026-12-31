@@ -103,6 +103,8 @@ steelthumb:
 
 # Aronia (*Aronia melanocarpa* & *A. mitschurinii*)
 
+[Polish nitrogen-rate interpretation](../guides/aronia-poland-nitrogen-basis.md) explains fertilized-area units and conditional table entries.
+
 [Preplant soil sampling](../procedures/sample-preplant-aronia-soil-poland.md) supports local nutrient planning.
 
 [Polish hand-picked planting](../procedures/establish-aronia.md#poland-plant-season) now has a scoped ground branch.
