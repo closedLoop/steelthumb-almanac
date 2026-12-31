@@ -151,7 +151,7 @@ Silva et al. describe the apparatus and timing in the claim above. Reservoir rep
 
 Both Brazilian reports give the same sowing date and overlapping authors. Their morning irrigation start differs: Silva reports 08:00, Souza 06:00. Dataset independence remains unresolved; do not treat them as independent replication. No yield estimate or fertilizer recipe is adopted here.[^silva-2025][^souza-2025]
 
-A reproducible route still needs explicit solution maintenance, drainage/return behavior and sanitation instructions appropriate to the actual apparatus. Keep the [home-mix feeding route](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) separate. Resolve the schedule discrepancy and inspect original result tables before drawing treatment-performance conclusions.
+A reproducible route still needs explicit solution maintenance, drainage/return behavior and sanitation instructions appropriate to the actual apparatus. Keep the [home-mix feeding route](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) separate. Resolve the schedule discrepancy and the result-precision issue below before adopting a fitted optimum.
 
 [^silva-2025]: Silva et al. (2025), *Horticulturae* 11(8):870, methods §§2.1–2.3: https://www.mdpi.com/2311-7524/11/8/870
 
@@ -168,3 +168,8 @@ Identity and seed-lot interpretation received a separate review below. Hydroponi
 Opened GRIN taxon headings/family records and the original Bucky and Silva material descriptions. The [crop identity claim](../crops/amaranth-microgreens.md#amaranth-microgreens-taxonomy-stage) names the tested seed materials without assigning species from color alone.
 
 Read Senevirathne's original PDF methods and visually inspected Table 1, including its treatment and uncertainty footnote. The [seed-test claim](../crops/amaranth-microgreens.md#amaranth-microgreens-seed-germ-variability) now preserves the treated material and separate treatment means. Removed the former range and unsupported dormancy diagnosis. The paper's citation of priming research is not an inspected treatment recommendation here. An untreated, identified seed-lot comparison is needed before extrapolating that result to the home route.
+
+<a id="yield-model-precision"></a>
+## Yield-model precision
+
+A visual spot check of Silva Table 2 found agreement between paired observed mass/yield entries, but differently located peaks from the printed fitted equations. Coefficient rounding is a plausible explanation, not a confirmed correction. Obtain full-precision fits or underlying data before adopting an optimum.[^silva-2025]
