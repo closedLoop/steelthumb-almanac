@@ -12,6 +12,9 @@ sources:
   title: Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680
     (revised June 2026)
   resource: https://pubs.nmsu.edu/_circulars/CR680/index.html
+- id: srac-biofilter-2012
+  title: How to Start a Biofilter — Dennis P. DeLong and Thomas M. Losordo, SRAC 4502 (February 2012)
+  resource: https://aquaculture.mgcafe.uky.edu/sites/aquaculture.ca.uky.edu/files/srac_4502_how_to_start_a_biofilter.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -51,3 +54,9 @@ Rossana Sallenave, NMSU Circular 680, revised June 2026: opened the university H
 Chemical treatment, stocking thresholds, ammonia conversion tables and branded products are not adopted. The ammonia paragraph contains an apparent ratio-direction inconsistency; resolve against primary chemistry evidence before using it for calculations. No table-derived values were added. Original summaries only; source rights remain with NMSU.
 
 [^nmsu-water-quality-2026]: [Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680 (revised June 2026)](https://pubs.nmsu.edu/_circulars/CR680/index.html).
+
+## Biofilter follow-up, inspected 2026-12-31
+
+DeLong and Losordo, SRAC 4502: opened the four-page original PDF hosted by Kentucky. Adopted p. 3 sampling, species-dependent endpoint and load-recovery guidance. The startup recipe excludes animals; compatibility with food crops remains unestablished. No chemical doses, graph values or disinfection recipe adopted. This extends readiness checks, not commissioning. Original summaries; no figures redistributed.[^srac-biofilter-2012]
+
+[^srac-biofilter-2012]: [How to Start a Biofilter — Dennis P. DeLong and Thomas M. Losordo, SRAC 4502 (February 2012)](https://aquaculture.mgcafe.uky.edu/sites/aquaculture.ca.uky.edu/files/srac_4502_how_to_start_a_biofilter.pdf).
