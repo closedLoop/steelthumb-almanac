@@ -48,6 +48,10 @@ sources:
 - id: pmc9864543_review
   title: Microgreens—A Comprehensive Review of Bioactive Molecules and Health Benefits
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/
+- id: bulgari_2017_hydroponic
+  title: 'Bulgari, Baldi, Ferrante and Lenzi (2017): Yield and quality of basil, Swiss chard, and rocket
+    microgreens grown in a hydroponic system'
+  resource: https://doi.org/10.1080/01140671.2016.1259642
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -60,6 +64,29 @@ steelthumb:
     - source_id: ufl_microgreens
       relation: supports
       locator: 'Growing: cover categories'
+  - id: floating-study-scope
+    kind: descriptive
+    statement: Bulgari et al. studied Swiss chard in vermiculite cell trays on floating nutrient tanks,
+      harvesting at first true leaf 17 days after sowing; the methods do not name a cultivar.
+    evidence:
+    - source_id: bulgari_2017_hydroponic
+      relation: supports
+      locator: 'Plant material and growing system; Harvesting and measurements; Results: Consumption of
+        nutrient solution, yield, and growth parameters'
+  - id: floating-study-nitrate
+    kind: descriptive
+    statement: The study reports Swiss chard shoot nitrate at 1061 mg/kg fresh weight; this is a trial
+      observation, not a universal food-composition value.
+    quantity:
+      property: shoot_nitrate_concentration
+      value: 1061
+      unit: mg/kg
+      basis: Fresh weight; study-specific Swiss chard microgreens; cultivar unspecified
+    evidence:
+    - source_id: bulgari_2017_hydroponic
+      relation: supports
+      locator: 'Results: Nitrates, chlorophylls, carotenoids, phenols, and anthocyanins content; Methods:
+        Nitrogen and nitrates content'
 ---
 
 
@@ -72,7 +99,7 @@ This dossier includes reviewed passages and claims still requiring audit for [Ch
 1. **Identity and material:** Use the [crop identity and supplier distinctions](../crops/chard-microgreens.md#multigerm-seed-and-color-stagger). Product counts do not isolate a processing effect; a changing beet-and-chard blend is not a pure-chard comparison.
 2. **Supplier trial:** The original Johnny’s table and methods support the scoped [Bright Lights observation](../crops/chard-microgreens.md#cultivar-trial-yield-contrast). Comparison with other trials requires matched cultivar, area, harvest stage and growing conditions.
 3. **Home establishment:** The [revised task](../procedures/establish-chard-microgreens.md) selects UMD’s chard soak and general indoor care, with IFAS covered sowing and emergence cues. Mechanistic seed-treatment claims and weighted-tray schedules remain unresolved.[^umd_microgreens][^ufl_microgreens]
-4. **Harvest and composition:** The [home harvest task](../procedures/harvest-chard-microgreens.md) uses general extension guidance. Chard-specific pathology, commercial storage and composition claims still require original-source inspection.
+4. **Harvest and composition:** The [home harvest task](../procedures/harvest-chard-microgreens.md) uses general extension guidance. Chard-specific pathology and commercial storage remain unresolved. The [floating study](#floating-study-scope) provides scoped production and nitrate evidence; other composition claims remain under review.
 
 <a id="chard-yield-gap-psu-vs-johnnys"></a>
 <a id="cover-burial-emphasis-on-chard"></a>
@@ -100,3 +127,18 @@ This dossier includes reviewed passages and claims still requiring audit for [Ch
 ## Home storage scope
 
 The [harvest procedure](../procedures/harvest-chard-microgreens.md#postharvest-chill-storage) selects Purdue’s general unwashed refrigerator route.[^purdue_foodlink] UMD instead describes rinsing and drying before immediate use or refrigeration.[^umd_microgreens] These differently described routes do not prove a washing effect on chard shelf life. Obtain a cultivar- and package-specific study with explicit rejection criteria before a commercial holding recommendation.
+
+
+<a id="floating-study-scope"></a>
+## Floating-system study scope
+
+The 2014 trial used three tanks per species: vermiculite cells, 242 g/m² Swiss chard seed, dark germination at 24°C, then roofed outdoor 5-L half-strength Hoagland tanks (initial pH 5.56; EC 1.12 mS/cm). Nutrient solution restored volume below 4-cm depth; first-true-leaf harvest occurred at 17 days.[^bulgari_2017_hydroponic]
+
+These describe a trial, not optimized settings. Cultivar identity, aeration and operating hygiene need further evidence before a complete home procedure. No aquaponic or aeroponic adaptation is established.
+
+<a id="floating-study-nitrate"></a>
+## Composition applicability
+
+Shoot nitrate was 1061 mg/kg fresh weight, measured colorimetrically.[^bulgari_2017_hydroponic] It does not establish oxalate content or a dietary recommendation. Other composition tables and figures still require labeled-artifact inspection before adopting their numbers.
+
+[^bulgari_2017_hydroponic]: [Bulgari et al. (2017), DOI](https://doi.org/10.1080/01140671.2016.1259642). Original methods and results inspected in the [author-posted full text](https://www.researchgate.net/publication/310800278_Yield_and_quality_of_basil_Swiss_chard_and_rocket_microgreens_grown_in_a_hydroponic_system).

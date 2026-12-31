@@ -121,7 +121,7 @@ This observation is neither a randomized density comparison nor a yield forecast
 | **Diagnostics / Investigate** | Use [seedling-failure checks](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific diagnostic assertions remain under review. |
 | **Harvest & Postharvest / Preparation** | Follow the [selected home harvest stage](../procedures/harvest-chard-microgreens.md#staggered-first-true-leaf-harvest) and [refrigerator/preparation route](../procedures/harvest-chard-microgreens.md#postharvest-chill-storage). Chard-specific commercial shelf life remains unresolved. |
 | **Safety / Nutrition / Lookalikes** | Use the [shared handling guide](../guides/microgreen-water-and-handling.md). Composition, oxalate and cultivar-specific nitrate values need original-method review; no dietary prescription or identification by stem color alone is established here. |
-| **Sources / Gaps** | Home establishment and harvest now have scoped extension routes. Seed-processing effects, cross-trial yield attribution, composition and controlled systems remain unresolved; see [sources](../sources/chard-microgreens-research.md). |
+| **Sources / Gaps** | Home establishment and harvest now have scoped extension routes. A [floating study and nitrate observation](../sources/chard-microgreens-research.md#floating-study-scope) now have scoped evidence. Processing effects, other composition and complete controlled-system tasks remain unresolved; see [sources](../sources/chard-microgreens-research.md). |
 
 <a id="cercospora-and-cold-storage"></a>
 ## Workflow Navigation
