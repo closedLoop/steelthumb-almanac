@@ -5,6 +5,17 @@ status: draft
 steelthumb:
   ontology_version: '0.2'
   license: MIT
+  claims:
+  - id: fraser-pretreatment-scope
+    kind: descriptive
+    statement: Fraser et al. prepared coriander using manual fruit splitting and a 48-hour water soak
+      before germination and light experiments; this preparation is not a comparison of seed forms or
+      soaking durations.
+    evidence:
+    - source_id: fraser_2017_original
+      relation: supports
+      locator: 'Materials and Methods: Plant material; Growth conditions; Results: UV-B inhibits shade
+        avoidance responses in coriander'
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -61,6 +72,10 @@ sources:
 - id: sdsu_microgreens
   title: Growing Microgreens at Home — SDSU Extension
   resource: https://extension.sdstate.edu/growing-microgreens-home
+- id: fraser_2017_original
+  title: 'Fraser et al. (2017): UV-B antagonises shade avoidance and increases levels of the flavonoid
+    quercetin in coriander'
+  resource: https://doi.org/10.1038/s41598-017-18073-8
 ---
 
 # Cilantro microgreen evidence scopes
@@ -76,7 +91,7 @@ USU’s weighted-tray sequence changes from direct contact to an inverted cover 
 
 ## Unreviewed source inventory
 
-Supplier monogerm claims, the original Fraser methods, taxonomy, yield and commercial storage passages still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
+The [supplier description](../crops/cilantro-microgreens.md#cilantro-mg-schizocarp-monogerm) and [original Fraser methods](#fraser-pretreatment-scope) now have scoped reviews. Taxonomic authority, original yield tables and commercial storage still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
 
 ## Footnotes
 
@@ -105,3 +120,13 @@ Supplier monogerm claims, the original Fraser methods, taxonomy, yield and comme
 ## Home storage scope
 
 The [harvest task](../procedures/harvest-cilantro-microgreens.md) selects Purdue’s general unwashed refrigerator method.[^purdue_foodlink] UMD instead rinses and dries before immediate use or refrigeration.[^umd_microgreens] These instructions do not isolate a washing effect on cilantro shelf life. Obtain a cultivar- and package-specific study with explicit rejection endpoints before adopting a commercial holding period. An approved sanitizing/drying line is not established by these household sources.
+
+
+<a id="fraser-pretreatment-scope"></a>
+## Research pretreatment is not comparative evidence
+
+Fraser et al. used Slow Bolt and Cruiser. They manually separated fruits into mericarps, soaked for 48 hours, germinated on damp tissue and selected germinated seeds after three days for potting. The treatment comparisons concerned light quality, including red:far-red and UV-B.[^fraser_2017_original]
+
+No whole-versus-split or soak-duration comparison is reported in these methods/results. This does not validate a commercial monogerm advantage, a household soak recommendation, hull-detachment percentage or marketable tray yield. Selection after germination also prevents treating later plant measurements as an unbiased measure of seed-lot establishment. The study’s UV-B work needs a separate methods and applicability review before any growing recommendation.
+
+[^fraser_2017_original]: [Fraser et al. (2017), original article](https://www.nature.com/articles/s41598-017-18073-8), Materials and Methods and Results; DOI 10.1038/s41598-017-18073-8.

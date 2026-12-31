@@ -12,49 +12,26 @@ steelthumb:
   - Cilantro microgreens
   - Coriander microgreens
   - Split-seed cilantro shoots
-  variety_type: Aromatic Apiaceae culinary microgreen stage (whole schizocarp or split monogerm seed)
-  summary: Slow-growing (14-28 day) aromatic culinary shoots of Coriandrum sativum grown in clean shallow
-    soilless trays under a thin moisture-retaining media cap and germination weights to strip tough round
-    mericarp hulls. Strictly separated in seed sourcing, media sanitation, and pre-harvest handling from
-    mature field cilantro and ripe coriander seed cropping.
+  variety_type: Coriandrum sativum grown for microgreen shoots; record actual seed form and lot
+  summary: Culinary Coriandrum sativum shoots, with linked home establishment and harvest tasks. Supplier
+    seed-form claims and research pretreatments retain their separate evidence scopes.
   claims:
   - id: cilantro-mg-identity-stage
     kind: descriptive
-    statement: Cilantro microgreens are young shoots of Coriandrum sativum harvested at expanded cotyledons
-      or first incipient true leaves from shallow indoor trays using untreated seed lots tested or dedicated
-      for microgreen production, distinct from field-grown mature leaf cilantro and dried coriander seed.
-    confidence: high
+    statement: This profile covers Coriandrum sativum grown for microgreen shoots; mature leaf harvest
+      and ripe coriander spice seed have separate profiles.
     evidence:
-    - source_id: ars_grin_coriandrum
-      relation: supports
-      note: Taxonomic authority Coriandrum sativum L. (Apiaceae).
-    - source_id: psu_abcs
-      relation: supports
-      note: Defines microgreens as shoots cut above the growing medium and specifies untreated/dedicated
-        seed.
-    - source_id: psu_growing_microgreens
-      relation: supports
-      note: Classifies cilantro microgreens in short-cycle indoor tray production distinct from field
-        cropping.
-  - id: cilantro-mg-schizocarp-monogerm
-    kind: recommendation
-    statement: Because dry coriander fruits are globular schizocarps housing two indehiscent mericarps
-      inside a hard pericarp, using mechanically split (monogerm) seed accelerates emergence by roughly
-      one day and reduces retained seed hulls ("helmet heads") compared with whole spherical fruits.
-    confidence: high
-    evidence:
-    - source_id: pmc9864992_alkhayri
-      relation: supports
-      note: Describes Coriandrum sativum fruit morphology as a globular dry schizocarp dividing into two
-        mericarps.
-    - source_id: pmc5736551_fraser
-      relation: supports
-      note: Demonstrates mechanical splitting of dry schizocarps into single mericarps synchronizes seedling
-        emergence.
     - source_id: johnnys_3446m
       relation: supports
-      note: Commercial monogerm split seed lot yields roughly 1 day faster emergence and cleaner hull
-        shedding.
+      locator: Product title and Latin Name
+  - id: cilantro-mg-schizocarp-monogerm
+    kind: descriptive
+    statement: Johnny’s reports that its Monogerm 3446M cilantro germinates one day sooner and sheds coats
+      more readily than whole-seed varieties; the product page does not provide comparative trial methods.
+    evidence:
+    - source_id: johnnys_3446m
+      relation: supports
+      locator: 'Product description: Improved microgreen production over standard cilantro'
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -103,10 +80,8 @@ sources:
 
 # Cilantro Microgreens (*Coriandrum sativum*)
 
-> **Scope distinction from mature crops:** This hub documents short-cycle **culinary microgreen shoots** grown in clean indoor trays with untreated, microgreen-labeled seed lots, strictly separated from mature field leaf harvesting ([Cilantro](../crops/cilantro.md)) and ripe spice-seed production ([Coriander Seed](../crops/coriander-seed.md)). Never use fungicide-treated field seed or reused garden soil for indoor microgreen trays.
-
 <a id="cilantro-mg-identity-stage"></a>
-Cilantro microgreens are crisp, citrus-herbal seedlings of *Coriandrum sativum* L. (Apiaceae) harvested at full cotyledon expansion to early first lacy true leaf[^ars_grin_coriandrum][^psu_abcs][^psu_growing_microgreens]. Unlike leafy mature harvests cut repeatedly in garden beds, microgreens are grown densely on fresh soilless media in shallow trays and severed just above the substrate surface as a single clean cut[^psu_abcs][^purdue_home].
+This profile covers *Coriandrum sativum* grown for microgreen shoots, including supplier product 3446M.[^johnnys_3446m] For other crop purposes, use [mature cilantro](cilantro.md) or [coriander spice seed](coriander-seed.md). Follow the [home establishment](../procedures/establish-cilantro-microgreens.md) and [harvest](../procedures/harvest-cilantro-microgreens.md) tasks.
 
 ## Quick Reference
 
@@ -119,13 +94,17 @@ Cilantro microgreens are crisp, citrus-herbal seedlings of *Coriandrum sativum* 
 | **Diagnostics / Symptoms** | Use [failure checks](../guides/microgreen-seedling-failure.md); retained-hull treatment and species-specific diagnosis remain unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Harvest & Yield** | Use the [leaf-stage cutting task](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-stage-window). Record actual output; a yield forecast remains unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Postharvest & Culinary Prep** | Use the [home refrigerator method](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-cold-unwashed-storage) and [preparation step](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-consumer-rinse-hygiene). | [Sources](../sources/cilantro-microgreens-research.md) |
-| **Safety & Lookalikes** | Sow only verified untreated culinary *C. sativum* seed (wild Apiaceae weed lookalikes can carry toxic furocoumarins/alkaloids; trace coumarins also occur natively in Apiaceae leaves); test source water if private well[^psu_abcs][^pmc9864992_alkhayri]. | [Water & handling](../guides/microgreen-water-and-handling.md) |
-| **Sources & Gaps** | Home establishment and harvest now have scoped routes. Identity, supplier claims, original yields and controlled systems remain under review. | [Sources](../sources/cilantro-microgreens-research.md) |
+| **Safety & Lookalikes** | Obtain identified culinary seed through the [material-selection task](../procedures/establish-cilantro-microgreens.md#est-cilantro-tray-sanitation). This profile is not a wild-seedling identification key. | [Handling](../guides/microgreen-water-and-handling.md) |
+| **Sources & Gaps** | Home establishment and harvest now have scoped routes. Supplier and research pretreatment scopes are distinguished; original yields, comparative seed-form evidence and controlled systems remain unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
 
 ## Botanical & Method Specifics
 
 <a id="cilantro-mg-schizocarp-monogerm"></a>
-**Schizocarp anatomy & split (monogerm) advantage:** What growers call a whole "coriander seed" is actually a globular dry **schizocarp** enclosed by a rigid pericarp containing two fused **mericarps** (half-seeds)[^pmc9864992_alkhayri]. In shallow microgreen trays without deep field soil compaction, whole spheres frequently push upward intact, leaving stubborn two-part hulls pinched over cotyledon tips[^pmc5736551_fraser][^johnnys_3446m]. Mechanically cracked **monogerm** half-seeds separate the two embryos prior to packaging, shorten emergence by roughly a day, improve spatial distribution across the media bed, and drop seed coats much more cleanly[^johnnys_3446m][^pmc5736551_fraser].
+## Supplier material claim
+
+Johnny’s describes its Monogerm 3446M as germinating one day sooner and shedding coats more readily than whole-seed varieties.[^johnnys_3446m] This is a supplier claim; its page does not expose comparator identity, sample size or test conditions. It does not establish the result for every split-seed lot or show that splitting doubles viable plants per unit mass.
+
+The [Fraser methods note](../sources/cilantro-microgreens-research.md#fraser-pretreatment-scope) separates experimental preparation from a tested seed-form comparison. Record the actual purchased material rather than inferring its cultivar or treatment from a generic monogerm label.
 
 <a id="cilantro-mg-seeding-rate-range"></a>
 <a id="cilantro-mg-cover-and-weight"></a>
@@ -135,7 +114,7 @@ Cilantro microgreens are crisp, citrus-herbal seedlings of *Coriandrum sativum* 
 <a id="cilantro-mg-airflow-damping-off"></a>
 ## Establishment and unresolved comparisons
 
-Use the [home establishment task](../procedures/establish-cilantro-microgreens.md) for the selected method. Source differences do not establish a seed-form or humidity-dependent recipe. Yield and crop identity details remain under audit; home harvest/storage has a scoped extension route; see the [source inventory](../sources/cilantro-microgreens-research.md).
+Use the [home establishment task](../procedures/establish-cilantro-microgreens.md) for the selected method. Source differences do not establish a seed-form or humidity-dependent recipe. Yield and comparative seed-form evidence remain under audit; home harvest/storage has a scoped extension route; see the [source inventory](../sources/cilantro-microgreens-research.md).
 
 <a id="cilantro-mg-harvest-storage-safety"></a>
 ## Home harvest and storage
