@@ -85,16 +85,17 @@ steelthumb:
           locator: Interspersing males vs hermaphrodite cultivars
     - id: carob-spacing-and-juvenility
       kind: descriptive
-      statement: Dryland carob orchards use wide spacing (100 to 175 trees/ha, approximately 7x8 m to 9x9 m), grafted cultivars begin commercial bearing 6 to 7 years after planting, and trees need minimal pruning beyond deadwood clearing.
+      statement: Dryland carob orchards use wide spacing (100 to 175 trees/ha in the cited historical guidance; its layout conversion is inconsistent), grafted cultivars begin commercial bearing 6 to 7 years after planting, and trees need minimal pruning beyond deadwood clearing.
       quantity:
         property: dryland orchard planting density
         min: 100
         max: 175
         unit: trees/ha
+        basis: Historical poor-soil Mediterranean coastal dryland guidance; not an exact conversion of the source layout distances.
       evidence:
         - source_id: icraf_carob
           relation: supports
-          locator: 100-175 trees/ha (7x8 m to 9x9 m) and minimal pruning
+          locator: Tree Management, page 5; density and layout figures are not exact equivalents
         - source_id: pmc_carob_future
           relation: supports
           locator: 6-7 years to commercial bearing on grafted trees
@@ -160,7 +161,7 @@ Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family F
 | :--- | :--- | :--- |
 | **Material** | Evergreen *C. siliqua* female, hermaphrodite, or male cultivars (`Santa Fe`, `Clifford`, `Sfax`, `Tylliria`) | [Sex types](#carob-sex-types-autumn-bloom), [Establish procedure](../procedures/establish-carob.md) |
 | **Site, soil, and pH** | Full sun; pH 6.2-8.6 calcareous/sandy loam; Zones 9-11; 350 mm min set / 500-550 mm commercial rain; **not N-fixing** | [Climate](#carob-climate-drought-limits), [Soil & N biology](#carob-soil-ph-non-n-fixing) |
-| **Planting, spacing, and propagules** | 100-175 trees/ha (7x8 m to 9x9 m); plant gently from containers; intersperse male/hermaphrodites with females; 6-7 yr to commercial yield | [Spacing](#carob-spacing-and-juvenility), [Establish procedure](../procedures/establish-carob.md) |
+| **Planting, spacing, and propagules** | Historical 100–175 trees/ha; [layout discrepancy](../procedures/establish-carob.md#spacing-source-boundary); plant gently from containers; intersperse male/hermaphrodites with females; 6-7 yr to commercial yield | [Spacing](#carob-spacing-and-juvenility), [Establish procedure](../procedures/establish-carob.md) |
 | **Care, pruning, and training** | Minimal pruning to preserve cauliflorous >=2-yr fruiting spurs; irrigate young stands cleanly without waterlogging | [Spacing & pruning](#carob-spacing-and-juvenility), [Establish procedure](../procedures/establish-carob.md) |
 | **Diagnostics & Investigate** | Separate rat limb-bark stripping and leopard moth trunk boring from carob moth larval pod tunneling, midge stunting, or powdery mildew | [Diagnostics](#carob-diagnostics-pests-rats) |
 | **Harvest & Postharvest** | Pick/knock dry pods late summer before rain rot (spare Sept-Nov flowers); home drying/storage endpoint unresolved; kibble pulp flour (80-90%) vs. seeds -> LBG (E410) | [Harvest & moisture](#carob-dry-pod-harvest-moisture), [Pulp vs. LBG](#carob-pulp-vs-seed-lbg), [Harvest procedure](../procedures/harvest-carob.md) |
@@ -175,7 +176,7 @@ Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family F
 
 <a id="carob-sex-types-autumn-bloom"></a>Carob is functionally dioecious-to-trioecious: individual cultivars bear female, male, or hermaphroditic flowers—uniquely blooming in **autumn (September to November)** on stems 2 years or older—pollinated by bees, flies, wasps, and nocturnal moths attracted to nectar and semen-scented male/hermaphrodite inflorescences [^icraf_carob] [^pmc_carob_review]. Because female bloom spans 3 to 4 months and male trees have shorter flowering windows, female orchards require interspersed male and hermaphroditic pollinators unless self-fertile hermaphrodite clones (`Santa Fe`, `Clifford`) are selected [^icraf_carob] [^morton_carob] [^pmc_carob_future].
 
-<a id="carob-spacing-and-juvenility"></a>Dryland groves typically plant 100 to 175 trees/ha (roughly 7x8 m to 9x9 m), reach commercial fruiting around 6 to 7 years on grafted trees, and require very little structural pruning once scaffolds form [^icraf_carob] [^pmc_carob_future]. See [Establish carob orchards](../procedures/establish-carob.md).
+<a id="carob-spacing-and-juvenility"></a>Dryland groves typically plant 100 to 175 trees/ha (the source’s layout conversion is inconsistent; see the [spacing boundary](../procedures/establish-carob.md#spacing-source-boundary)), reach commercial fruiting around 6 to 7 years on grafted trees, and require very little structural pruning once scaffolds form [^icraf_carob] [^pmc_carob_future]. See [Establish carob orchards](../procedures/establish-carob.md).
 
 ## Pod harvest, pulp-vs-seed separation, diagnostics, and safety
 

@@ -46,3 +46,18 @@ The article's introductory processing moisture was previously promoted to a univ
 These are scoped correction assessments, not reapproval of the entire older crop or harvest collection. A reader can identify why the previous numerical guarantee is invalid but cannot complete a validated storage route from the present evidence. Crop card now exposes that gap. Next evidence must cover pod form, equipment, measured endpoint, packaging and conditions. Global goal remains active.
 
 Validation PASS: repository and standalone-copy structural checks (2713 documents, 8905 claims, 16528 local references), index (2712 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Final frontmatter formatting was minimized and parsed metadata equality asserted. Checked removal of the obsolete safe-storage cutoff in all three affected bundle pages. Full specification conformance, microbiological storage validation and wider collection citation fidelity remain unproven.
+
+## Orchard layout fidelity correction — 2026-12-31
+
+Previous turn was progress: storage correction committed/pushed as 615675a and starting worktree clean. Opened World Agroforestry's original species PDF, Tree Management page 5. The density/layout equivalence problem exists in the source, so it is disclosed rather than silently replaced with a new agronomic optimum. Grid arithmetic checked: 10,000/(9×9) rounds to 123 and 10,000/(7×8) to 179 trees/ha, excluding access/boundary losses.
+
+Separated transplant handling from source layout discussion. Removed the transplant claim's misleading scalar 7–9 m quantity, added explicit historical regional applicability, and corrected the crop claim, card, body and source summary. The density quantity now has a basis warning about the source's inconsistent conversion. No table or image data adopted and no replacement optimum inferred.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Result and next evidence |
+| --- | --- | --- | --- |
+| Transplant/layout subsection | 3/3/4/4/3/2/3/4/4/4 | 82.5 | Source mismatch explicit; local two-dimensional layout remains required before planting |
+| Source correction note | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original prose inspected; underlying spacing trials and local design unresolved |
+
+These scoped ratings do not reapprove the other compound claims in the older collection. Reader task: select locally appropriate row and within-row distances, reserve access/pollinizer space, calculate usable-area count and record both dimensions. Numerical equivalence alone cannot establish horticultural suitability. Full collection fidelity and global research remain unfinished; no field outcome invented.
+
+Validation PASS: repository and standalone-copy structural checks (2713 documents, 8905 claims, 16532 local references), index (2712 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), grid calculations and `git diff --check`. Full specification conformance, locally suitable spacing and field efficacy remain unproven.

@@ -59,19 +59,15 @@ steelthumb:
           locator: Empirical orchard male ratios vs eastern Spanish hermaphrodites
     - id: establish-carob-container-transplant
       kind: recommendation
-      statement: Plant grafted or seedling-rootstock carob trees carefully out of nursery containers without disturbing the fragile, deep taproot, spacing dryland trees 7x8 m to 9x9 m (100 to 175 trees/ha) and keeping drip water off soggy collars.
-      quantity:
-        property: dryland row spacing range
-        min: 7
-        max: 9
-        unit: m
+      statement: Plant nursery carob trees from pots with well-developed roots and provide care during
+        and after transplanting.
       evidence:
-        - source_id: morton_carob
-          relation: supports
-          locator: Taproot transplanting caution from pots
-        - source_id: icraf_carob
-          relation: supports
-          locator: Pot transplanting and 7x8 m to 9x9 m dryland spacing
+      - source_id: icraf_carob
+        relation: supports
+        locator: Tree Management, page 5 — first paragraph
+      applicability:
+        conditions: Orwa et al. 2009 orchard guidance for seedling rootstocks before or after budding;
+          local establishment inputs still required.
     - id: establish-carob-fertility-juvenile-care
       kind: recommendation
       statement: Supply early nitrogen, organic matter, and modest establishment irrigation (since carob is non-nitrogen-fixing), guard young trunks and roots against gophers and bark-stripping rats, and expect 6 to 7 years from planting to commercial pod production on grafted trees.
@@ -107,7 +103,13 @@ Applies to [Carob](../crops/carob.md).
 
 ## Container transplanting, spacing, and early care
 
-<a id="establish-carob-container-transplant"></a>Establish nursery-grafted trees (or field-budded seedlings) directly from deep pots while handling rootballs gently so the sensitive pivoting taproot does not kink or shear [^morton_carob] [^icraf_carob]. Space dryland plantings 7x8 m to 9x9 m apart (100 to 175 trees/ha) for eventual 10–15 m canopies; tighter rows in fertile irrigated land require later thinning [^icraf_carob] [^pmc_carob_review]. Note that urban/arid dry-farming requires at least ~350 mm annual moisture to set fruit and 500–550 mm (or targeted drip irrigation) for full pod crops [^icraf_carob].
+<a id="establish-carob-container-transplant"></a>
+Plant nursery carob trees from pots with well-developed roots and provide care during and after transplanting.[^icraf_carob]
+
+<a id="spacing-source-boundary"></a>
+Orwa et al. give 100–175 trees/ha and layouts of 9 × 9 m to 7 × 8 m for poor-soil Mediterranean coastal dryland orchards.[^icraf_carob] These are not exact equivalents: editorial calculation using 10,000/(row spacing × within-row spacing) gives approximately 123 and 179 trees/ha respectively, before paths, headlands and boundary losses. The source does not explain the mismatch. Do not treat a single 7–9 m range as specifying both dimensions of a rectangular grid.
+
+Before laying out a site, obtain a locally suitable row and within-row distance for the cultivar, available soil water, access and pollinizer arrangement; calculate the actual usable-area count separately. The cited figures are historical context, not a resolved layout for every garden. Record both dimensions and excluded access areas. [Inspection note](../sources/carob-research.md#spacing-evidence-correction).
 
 <a id="establish-carob-fertility-juvenile-care"></a>During years 1 to 6, supplement nitrogen and soil organic matter—because *Ceratonia siliqua* lacks rhizobial nitrogen-fixing nodules—and deliver light establishment irrigation without waterlogging the root collar [^pmc_carob_future] [^icraf_carob]. Install tree guards and monitor soil burrowing closely because gophers sever young roots and rats strip bark completely around shoots and limbs [^icraf_carob]. Expect grafted cultivars to enter commercial bearing around years 6 to 7, requiring minimal canopy pruning beyond clearing storm damage and deadwood so >=2-year cauliflorous spurs remain intact [^pmc_carob_future] [^icraf_carob].
 
