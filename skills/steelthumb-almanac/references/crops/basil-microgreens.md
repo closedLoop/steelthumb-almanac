@@ -55,20 +55,18 @@ steelthumb:
   claims:
   - id: taxonomy-and-culinary-stage
     kind: descriptive
-    statement: Basil microgreens are tender seedlings of Ocimum basilicum L. (Lamiaceae) grown on clean
-      lighted media and clipped cleanly above the root zone at the first true-leaf pair (~12–19 days for
-      green types; ~25.5 days for purple cultivars), separating this delicate raw garnish stage from dark-grown
-      sprouts and from multi-cut mature herb bushes.
+    statement: Basil microgreens are young shoots of Ocimum basilicum L., separate in growing purpose
+      from mature basil herb harvest.
     evidence:
     - source_id: grin_ocimum_basilicum
       relation: supports
       locator: GRIN-Global taxon detail for Ocimum basilicum L.
-    - source_id: johnny_yield_trial
+    - source_id: usu_microgreens
       relation: supports
-      locator: First true leaf harvest timing for 944M green (19 d) vs 924MG/902M purple (25.5 d) basils
-    - source_id: psu_food_safety
-      relation: supports
-      locator: Media-grown microgreen food-safety boundary vs dark sprouts
+      locator: Crop list (basil); Harvest (microgreen stage)
+    applicability:
+      conditions: This profile concerns the microgreen use of sweet basil; harvest readiness is maintained
+        in the linked harvest task.
   - id: mucilage-dry-sow-requirement
     kind: recommendation
     statement: 'Never pre-soak Ocimum basilicum seeds in water before sowing: within minutes of hydration,
@@ -132,12 +130,13 @@ steelthumb:
 ---
 
 
-Basil microgreens are intensely aromatic shoots of *Ocimum basilicum* L. (including `'Genovese'`, `'Italian Large Leaf'`, crimson-purple `'Dark Opal'` and `'Red Rubin'`, `'Cinnamon'`, and `'Lemon'`), clipped cleanly at the first true-leaf pair (`~12–19 d` for green lines; `~25.5 d` for purple cultivars). While genetically identical to mature herb bushes profiled in [Basil](../crops/basil.md) and [Sweet Basil](../crops/sweet-basil.md), microgreen production reverses standard soaked-seed habits and standard cold-chain habits, operating within [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
+
+This profile covers basil grown for young-shoot harvest. Use the linked establishment and harvest tasks alongside [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md). Mature-herb production has separate hubs: [Basil](basil.md) and [Sweet Basil](sweet-basil.md).
 
 <a id="taxonomy-and-culinary-stage"></a>
 ## Botany and Stage Separation
 
-A warm-season Lamiaceae herb natively adapted to tropical/subtropical regimes [^grin_ocimum_basilicum], *Ocimum basilicum* is grown at the microgreen stage on clean illuminated media rather than dark stagnant sprouters (`zero overlap with jar sprouts`). Unlike mature field basil topped repeatedly through summer for flowering stems and pesto bulk, microgreens deliver concentrated volatile oil flavor on delicate stems harvested once at `1–2 in` height when the first true leaves match or surpass the wide round cotyledons [^johnny_yield_trial].
+The species scope is *Ocimum basilicum* L.[^grin_ocimum_basilicum] USU includes basil among microgreen crops; the [harvest task](../procedures/harvest-basil-microgreens.md#harvest-at-first-true-leaf) applies its general visible leaf-stage cue.[^usu_microgreens] Cultivar-specific schedules and older-leaf storage studies must retain their own growing and harvest conditions. They do not establish one harvest date or storage regime for every basil microgreen.
 
 <a id="mucilage-dry-sow-requirement"></a>
 ## Mucilaginous Seed Biology: Why You Must Sow Dry
@@ -158,7 +157,7 @@ Unlike woody *Beta vulgaris* glomerules (`beet`/`chard` microgreens) or clean ba
 | **Planting / Spacing / Propagules** | **Do NOT pre-soak.** Spread **dry** onto pre-moistened surface (`10–12 seeds/sq in` baseline). Note three valid primary rates: Johnny's **`5–6.5 g/1020 flat`** for high-aroma true-leaf cuts (`6.5 g` Genovese/Italian; `5–6 g` purple); Penn State **`10–15 g/flat`** (`164.5 g` 2-wk harvest); USU dense tray **`28 g/flat`** (`12–16 d` finish) [^johnny_yield_trial][^psu_growing_microgreens][^usu_microgreens]. Surface-sow under inverted dome/tray (or at most ultra-thin `~1–2 mm` vermiculite dust per UF/IFAS `"light cover"`) and mist delicately just until gel anchors seeds [^vt_basil_mucilage][^usu_microgreens]. |
 | **Care / Sanitation** | Do **not** over-mist hydrated mucilage (excess water suffocates embryos and sparks *Pythium* damping-off in cool rooms). Shift strictly to bottom/ebb-and-flow watering once rooted; keep canopy dry and dehumidified at night [^cornell_downy_mildew][^psu_growing_microgreens]. Supplement coir with `50–100 ppm N` (`20-10-20`) sub-irrigation only if pale chlorosis appears [^psu_growing_microgreens]. |
 | **Diagnostics / Investigate** | **Healthy translucent halo vs mold:** smooth tight gel rings around single seeds on days `1–3` = normal mucilage [^vt_basil_mucilage]; cottony aerial hyphae bridging across seedlings or stems = mold -> **discard tray** [^psu_food_safety]. **Upper vein-bounded yellowing + gray-purple fuzzy underside:** *Peronospora belbahrii* downy mildew (often mistaken for N deficiency!) [^cornell_downy_mildew]. **Pinched cold-wet stem collapse:** damping-off from `<68–70 °F` soaked media. **Brown stem streaks / sudden wilt:** seed-borne *Fusarium* wilt [^ncsu_fusarium_basil]. For stored discoloration, use the [storage-scope note](../sources/basil-microgreens-research.md#storage-scope); appearance alone does not distinguish chilling from decay. |
-| **Harvest & Postharvest / Preparation** | Cut **one-cut** cleanly above substrate with dry sanitized sharp scissors at the **first true-leaf pair** (`~12–19 d` green Genovese/Italian averaging `7.5 oz` at `6.5 g` seed; `~25.5 d` slower purple `'Dark Opal'`/`'Red Rubin'` yielding `5.5–6 oz`) [^johnny_yield_trial][^usu_microgreens]. Afternoon (`~4 PM`) harvest improves chilling resilience vs morning cuts [^egro_chilling_e306]. See the [storage decision](../procedures/harvest-basil-microgreens.md#chilling-safe-storage-54-55f); mature-herb temperature guidance is not a validated microgreen regime. |
+| **Harvest & Postharvest / Preparation** | Use the [visible leaf-stage cue, clean cutting and immediate-use handling](../procedures/harvest-basil-microgreens.md). Extended storage and cultivar-specific timing/yield comparisons remain unresolved. |
 | **Safety / Nutrition / Lookalikes** | Low-oxalate herb rich in aromatic volatile oils and vitamin K / phylloquinone (`Dark Opal` surveyed in Xiao et al. 2015 / `PMC9864543`) [^pmc9864543_review]. Rinse home/consumer raw basil lightly under cool water **right before eating** (never pre-wet stored leaves, which triggers blackening and *Botrytis*). Note mature-crop phenylpropanoid chemotype caution (`estragole`/`methyleugenol` variation by cultivar; see [Sweet Basil](../crops/sweet-basil.md)) applies mainly to concentrated chronic essential oil extracts rather than small fresh microgreen garnishes. |
 | **Sources / Gaps** | See [Basil Microgreens Research Sources](../sources/basil-microgreens-research.md). Storage scope reviewed separately; remaining claims require passage-level audit; standardized comparative microgreen trials comparing steam-treated vs untreated commercial microgreen lots and exact purple vs green co-sowing offsets remain key gaps. |
 

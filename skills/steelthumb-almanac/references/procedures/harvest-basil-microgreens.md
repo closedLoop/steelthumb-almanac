@@ -1,44 +1,19 @@
 ---
 type: Procedure
-title: Diagnose, Harvest at First True Leaf, and Avoid Chilling Injury in Basil Microgreens
-description: Harvest and handling tasks for basil microgreens, with unresolved crop-stage-specific storage
-  requirements.
+title: Harvest basil microgreens for immediate use
+description: Leaf-stage readiness, clean cutting and consumer handling; extended storage remains unresolved.
 status: draft
 sources:
-- id: vt_basil_mucilage
-  title: The Production and Function of Mucilage by Sweet Basil (Ocimum basilicum L.) Seed — VTechWorks
-  resource: https://vtechworks.lib.vt.edu/items/ec766826-ac8a-4d95-8051-111228b80361
-- id: cornell_downy_mildew
-  title: Managing Basil Downy Mildew in the Greenhouse — Cornell Vegetables
-  resource: https://www.vegetables.cornell.edu/pest-management/disease-factsheets/basil-downy-mildew/managing-basil-downy-mildew-in-the-greenhouse/
-- id: uconn_downy_mildew
-  title: Downy Mildew on Basil in the Greenhouse (EXT034) — UConn Extension
-  resource: https://extension.uconn.edu/publication/downy-mildew-on-basil-in-the-greenhouse/
-- id: ncsu_fusarium_basil
-  title: Fusarium Wilt of Basil — NC State Extension Growing Small Farms
-  resource: https://growingsmallfarms.ces.ncsu.edu/growingsmallfarms-fusariumbasil/
-- id: psu_food_safety
-  title: Ensuring Food Safety in Microgreens Production — Penn State Extension
-  resource: https://extension.psu.edu/ensuring-food-safety-in-microgreens-production
-- id: psu_growing_microgreens
-  title: Growing Microgreens — Penn State Extension
-  resource: https://extension.psu.edu/growing-microgreens
-- id: johnny_yield_trial
-  title: 'Johnny''s Micro Greens Yield Trial: Comparison Chart for 29 Popular Varieties'
-  resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf
 - id: usu_microgreens
   title: Grow Your Own Microgreens — Utah State University Extension
   resource: https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf
-- id: egro_chilling_e306
-  title: Preventing Chilling Injury on Sweet Basil — e-GRO Edible Alert Vol. 3 No. 6
-  resource: https://e-gro.org/pdf/E306.pdf
 - id: rutgers_fs1283
   title: 'Ultra-Niche Crops Series: Basil Postharvest Handling and Food Safety — Rutgers Cooperative Extension
     (FS1283)'
   resource: https://extension.rutgers.edu/fs1283
-- id: purdue_foodlink
-  title: Microgreens — FoodLink, Purdue Extension
-  resource: https://extension.purdue.edu/foodlink/food.php?food=microgreens
+- id: sdsu_microgreens
+  title: Growing Microgreens at Home (SDSU)
+  resource: https://extension.sdstate.edu/growing-microgreens-home
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -46,55 +21,27 @@ steelthumb:
   - predicate: applies_to
     target: /crops/basil-microgreens.md
   claims:
-  - id: mucilage-vs-pathogen-diagnostics
-    kind: recommendation
-    statement: Distinguish healthy day 1–3 translucent mucilage halos around hydrated basil seeds and
-      collar root hairs from cold-wet Pythium/Rhizoctonia damping-off, seed-borne Fusarium wilt stem streaks,
-      Peronospora belbahrii downy mildew (vein-bounded yellowing above with gray-purple underside spores),
-      and whole-tray cobwebby mold requiring disposal.
-    evidence:
-    - source_id: vt_basil_mucilage
-      relation: supports
-      locator: Normal translucent/cloudy polysaccharide mucilage capsule around newly hydrated basil seed
-    - source_id: cornell_downy_mildew
-      relation: supports
-      locator: Downy mildew vein-bounded chlorosis mistaken for N deficiency and underside gray-purple
-        sporulation
-    - source_id: uconn_downy_mildew
-      relation: supports
-      locator: Downy mildew symptom onset (5–10 d post-infection) and wet canopy threshold
-    - source_id: ncsu_fusarium_basil
-      relation: supports
-      locator: Seed-borne Fusarium stem streaking and sudden seedling wilt
-    - source_id: psu_food_safety
-      relation: supports
-      locator: Whole-tray disposal for fuzzy canopy mold
   - id: harvest-at-first-true-leaf
     kind: recommendation
-    statement: Harvest basil microgreens dry and cleanly above the media with sanitized sharp scissors
-      when the first true-leaf pair expands (~12–19 days for green types, averaging 19 d and 7.5 oz/tray
-      at 6.5 g seed in Johnny's Genovese/Italian trials; ~25.5 d and 5.5–6 oz for purple Red Rubin/Dark
-      Opal), optionally scheduling afternoon (~4 PM) cuts to elevate leaf carbohydrate reserves.
-    quantity:
-      property: days_to_harvest
-      unit: d
-      min: 12
-      max: 25.5
-      basis: first true-leaf harvest window (12–19 d green cultivars; up to ~25.5 d purple cultivars)
+    statement: Use appearance of the first true leaves as a harvest cue.
+    applicability:
+      conditions: General USU microgreen guidance applied to basil; the source also permits earlier harvest.
+        This route selects the visible first-leaf cue, not a fixed cultivar harvest day.
     evidence:
-    - source_id: johnny_yield_trial
-      relation: supports
-      locator: 944M (19 d, 7.5 oz) vs 924MG/902M (25.5 d, 5.5–6 oz) harvested at first true leaf
     - source_id: usu_microgreens
       relation: supports
-      locator: 12–16 d estimated harvest at first true leaf (dense 28 g flat)
-    - source_id: egro_chilling_e306
+      locator: Harvest, PDF p. 2
+  - id: clean-cut
+    kind: recommendation
+    statement: Wash hands before harvesting and cut above the growing medium with clean scissors or a
+      knife.
+    applicability:
+      conditions: General SDSU home-microgreen handling applied to basil; not a commercial sanitation
+        protocol.
+    evidence:
+    - source_id: sdsu_microgreens
       relation: supports
-      locator: Afternoon (4 PM) harvest improves soluble starch reserves and reduces chilling injury vs
-        8 AM cuts
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: Sharp scissor clean cut and dry media avoidance
+      locator: Keeping it Safe; Harvest and Storage
   - id: chilling-safe-storage-54-55f
     kind: descriptive
     statement: Rutgers FS1283 gives 55 °F storage guidance for fresh-market basil; it does not establish
@@ -108,42 +55,32 @@ steelthumb:
         herb guidance, not an identified microgreen cultivar storage trial.'
 ---
 
+# Harvest basil microgreens for immediate use
 
-Inspect, cut, and store [Basil Microgreens](../crops/basil-microgreens.md) using sanitation controls in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md), noting two non-negotiable basil exceptions: mucilage halo diagnosis at emergence and **chilling-safe (`54–55 °F`) postharvest handling**.
+Use this task for [basil microgreens](../crops/basil-microgreens.md). Prepare clean cutting tools and a food container. Consult the [water and handling guide](../guides/microgreen-water-and-handling.md) before harvest.
 
 <a id="mucilage-vs-pathogen-diagnostics"></a>
-## 1. Pre-Harvest Diagnostic Triage
+## Check the crop first
 
-| Observed Sign | Likely Diagnosis | Action |
-| :--- | :--- | :--- |
-| Cloudy/translucent **gelatinous beads** hugging single seeds on days 1–3 | Normal pericarp **polysaccharide mucilage** | Keep calm — **do not treat as mold**. Hold warm (`74 °F`) and refrain from over-misting [^vt_basil_mucilage][^usu_microgreens]. |
-| Cottony white/gray spiderweb mycelium bridging seedlings & wet stems | Canopy mold or cold-wet damping-off (*Pythium*/*Rhizoctonia*) | Discard entire affected tray (`PSU`), sanitize flats, raise media temperature to `70–75 °F+`, lower seed rate, and add fan movement [^psu_food_safety][^psu_growing_microgreens]. |
-| Vein-bounded upper leaf yellowing **+ dirty gray-purple fuzz underneath** | **Basil downy mildew** (*Peronospora belbahrii*) | Easily confused with nitrogen deficiency — flip leaves to check undersides! Bag gently (`fans off`) and remove whole flat; cut canopy RH `<85%` and verify steam-treated seed [^cornell_downy_mildew][^uconn_downy_mildew]. |
-| Brown stem streaks, asymmetric stunted cotyledons, sudden wilt | Seed-borne ***Fusarium* wilt** (*F. oxysporum* f. sp. *basilici*) | Remove and discard lot; disinfect benches; switch seed lot (purple lines show partial resistance) [^ncsu_fusarium_basil]. |
-| Dark brown/black sunken interveinal leaf patches **after refrigeration** | **Chilling injury (`<50–54 °F`)** | Not a sprayable disease — immediately raise storage/holding temperature to `54–55 °F` (`12–13 °C`) [^egro_chilling_e306][^rutgers_fs1283]. |
+Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) for abnormal growth and the [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition) for suspected contamination. This task does not diagnose a pathogen from color or appearance. Stored blackening cannot by itself distinguish chilling injury from decay or justify warming suspect material for use.
 
 <a id="harvest-at-first-true-leaf"></a>
-## 2. True-Leaf Harvest Timing & Clean Cut
+1. **Check the leaf stage**: USU permits harvest when first true leaves appear or sooner; this route uses the visible first-true-leaf cue.[^usu_microgreens] Record sowing and harvest dates separately. A combined range from different cultivars and growing setups is not a readiness test.
 
-- **Wait for first true-leaf expansion:** Unlike rapid mustard or radish cotyledon cuts, basil microgreens develop quintessential clove-sweet essential oil aroma as the **first pair of true leaves** expands cleanly above smooth oval cotyledons (`~12–16 d` in dense USU shelves; `avg. 19 d` and `7.5 oz` at `6.5 g/tray` in Johnny's `'Italian Large Leaf'` trials; `avg. 25.5 d` and `5.5–6 oz` in purple `'Red Rubin'` / `'Dark Opal'`) [^usu_microgreens][^johnny_yield_trial].
-- **Prefer late-afternoon harvest when cutting for storage:** Research reported by e-GRO shows basil harvested late afternoon (`~4 PM`) maintains higher tissue starch/sugar reserves and resists chilling injury significantly better than early-morning (`8 AM`) harvests [^egro_chilling_e306].
-- **One-cut clean scissor technique:** Cut dry canopies strictly above media height with sanitized sharp scissors or razor-sharp blades (keeping perlite and media particles out and avoiding bruising delicate stems) [^psu_growing_microgreens].
+<a id="clean-cut"></a>
+2. **Cut above the medium**: Wash hands and use clean scissors or a knife.[^sdsu_microgreens] Keep the harvested portion separate from the growing medium and suspect material using the handling guide above.
+
+3. **Prepare for use**: Follow the maintained [consumer-rinsing instruction](../guides/microgreen-water-and-handling.md#consumer-washing) and [raw-meat separation guidance](../guides/microgreen-water-and-handling.md#raw-meat-separation).
+
+## Follow-up
+
+Editorial record: seed identity/lot, leaf stage, harvest date, visible losses and handling history. Recheck the growing route if readiness is uneven; use the failure guide for persistent abnormalities. This task covers harvest for immediate use, not a validated holding period or commercial shipping plan.
 
 <a id="chilling-safe-storage-54-55f"></a>
-## 3. Storage requires crop-stage evidence
+## Extended storage remains unresolved
 
-Rutgers FS1283 describes fresh-market basil leaves, stems and whole plants and gives 55 °F storage guidance.[^rutgers_fs1283] It does not establish a microgreen-specific optimum or safe holding duration. Do not treat that herb recommendation as a validated warm-storage regime for cut microgreens. Blackening alone also cannot rule out decay.
+Rutgers FS1283 gives 55 °F storage guidance for fresh-market basil leaves, stems and whole plants.[^rutgers_fs1283] It does not establish a microgreen-specific optimum or safe duration. The [primary-study scope](../sources/basil-microgreens-research.md#light-study-stage) also distinguishes detached older leaves from microgreen shoots. Obtain stage-, cultivar- and package-matched evidence with explicit quality and safety endpoints before adopting an extended storage regime.
 
-For consumer handling, follow the maintained [rinsing instruction](../guides/microgreen-water-and-handling.md#consumer-washing) and [raw-meat separation](../guides/microgreen-water-and-handling.md#raw-meat-separation). A basil-microgreen-specific storage plan remains unresolved; obtain evidence matching cultivar, harvest stage, packaging and acceptance criteria before planning extended holding or commercial transport. The [source-scope review](../sources/basil-microgreens-research.md#storage-scope) identifies the next evidence needed.
-
-[^vt_basil_mucilage]: [Virginia Tech VTechWorks: Production and Function of Mucilage by Sweet Basil Seed](https://vtechworks.lib.vt.edu/items/ec766826-ac8a-4d95-8051-111228b80361)
-[^cornell_downy_mildew]: [Cornell Vegetables: Managing Basil Downy Mildew in the Greenhouse](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/basil-downy-mildew/managing-basil-downy-mildew-in-the-greenhouse/)
-[^uconn_downy_mildew]: [UConn Extension: Downy Mildew on Basil in the Greenhouse (EXT034)](https://extension.uconn.edu/publication/downy-mildew-on-basil-in-the-greenhouse/)
-[^ncsu_fusarium_basil]: [NC State Extension: Fusarium Wilt of Basil](https://growingsmallfarms.ces.ncsu.edu/growingsmallfarms-fusariumbasil/)
-[^psu_food_safety]: [Penn State Extension: Ensuring Food Safety in Microgreens Production](https://extension.psu.edu/ensuring-food-safety-in-microgreens-production)
-[^psu_growing_microgreens]: [Penn State Extension: Growing Microgreens](https://extension.psu.edu/growing-microgreens)
-[^johnny_yield_trial]: [Johnny's Selected Seeds: Micro Greens Yield Trial Comparison Chart](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf)
-[^usu_microgreens]: [USU Extension: Grow Your Own Microgreens](https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf)
-[^egro_chilling_e306]: [e-GRO Edible Alert E306: Preventing Chilling Injury on Sweet Basil](https://e-gro.org/pdf/E306.pdf)
-[^rutgers_fs1283]: [Rutgers Cooperative Extension FS1283: Basil Postharvest Handling and Food Safety](https://extension.rutgers.edu/fs1283)
-[^purdue_foodlink]: [Purdue Extension FoodLink: Microgreens](https://extension.purdue.edu/foodlink/food.php?food=microgreens)
+[^usu_microgreens]: [USU, Grow Your Own Microgreens, Harvest, PDF p. 2](https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf).
+[^sdsu_microgreens]: [SDSU, Growing Microgreens at Home, Keeping it Safe and Harvest and Storage](https://extension.sdstate.edu/growing-microgreens-home).
+[^rutgers_fs1283]: [Rutgers FS1283, Basil Postharvest Handling and Food Safety](https://extension.rutgers.edu/fs1283).

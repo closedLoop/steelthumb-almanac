@@ -66,6 +66,14 @@ sources:
 - id: pmc9864543_review
   title: Microgreens—A Comprehensive Review of Bioactive Molecules and Health Benefits
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/
+- id: larsen-blue-2022
+  title: Lack of Blue Light Regulation of Antioxidants and Chilling Tolerance in Basil (Larsen et al.,
+    2022)
+  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.852654/full
+- id: larsen-far-red-2023
+  title: Far-red light during cultivation improves postharvest chilling tolerance in basil (Larsen et
+    al., 2023)
+  resource: https://www.sciencedirect.com/science/article/pii/S0925521422004008?via%3Dihub=
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -87,6 +95,7 @@ steelthumb:
       relation: qualifies
       locator: USU Table 1 dense 28 g/tray, 12–16 d protocol
 ---
+
 
 
 This synthesis records primary evidence reviewed for [Basil Microgreens](../crops/basil-microgreens.md) (*Ocimum basilicum* L., microgreen stage).
@@ -133,3 +142,15 @@ This synthesis records primary evidence reviewed for [Basil Microgreens](../crop
 Opened Rutgers FS1283's harvest and storage sections. Its material includes fresh-market leaves, stems and whole plants; it supplies no identified basil-microgreen storage trial. The [harvest task](../procedures/harvest-basil-microgreens.md#chilling-safe-storage-54-55f) therefore does not adopt its herb temperature as a microgreen optimum. Earlier catalog-wide confidence language does not establish that transfer.
 
 The e-GRO PDF was inaccessible in this pass. Its earlier chilling and afternoon-harvest assertions have not been freshly verified. Next evidence must identify crop stage, cultivar, package, time/temperature history and a quality endpoint separately from food safety. Other claims in this collection remain outside this review.
+
+<a id="light-study-stage"></a>
+## Plant stage in the primary chilling studies
+
+Larsen et al. (2022) harvested Dolly/Rosie plants 35 or 40 days after sowing and sampled three leaf pairs, excluding oldest and youngest underdeveloped leaves. These are detached leaves from transplanted plants, not whole microgreen shoots.[^larsen-blue-2022]
+
+The far-red study used Emily, transplanted and grown for a further three or five weeks depending on the treatment. It likewise sampled three leaf pairs rather than microgreen shoots. These experiments do not directly establish a microgreen light recipe or holding duration.[^larsen-far-red-2023]
+
+The [harvest task](../procedures/harvest-basil-microgreens.md) now uses a visible-stage cue and general home handling. Cultivar yield/timing comparisons and the remaining establishment claims require separate review.
+
+[^larsen-blue-2022]: Larsen et al. (2022), Methods, Experimental Set-Up and Postharvest Storage and Sampling, DOI 10.3389/fpls.2022.852654: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.852654/full
+[^larsen-far-red-2023]: Larsen et al. (2023), §§2.1–2.3, DOI 10.1016/j.postharvbio.2022.112232: https://www.sciencedirect.com/science/article/pii/S0925521422004008?via%3Dihub=
