@@ -68,6 +68,17 @@ steelthumb:
     - source_id: pmc4325032_pandey
       relation: supports
       note: Materials and methods, Germination and Analysis sections; full original HTML inspected.
+  - id: shetty-sensory-scope
+    kind: descriptive
+    statement: Shetty et al. compare sensory attributes among red amaranthus, fenugreek and spinach
+      grown in cocopeat plus vermicompost; the design does not establish how fenugreek bitterness
+      changes across harvest ages.
+    confidence: medium
+    evidence:
+    - source_id: shetty_2024_sensory
+      relation: supports
+      note: Original published PDF §§2.4–2.5 and §§3.1, 3.4; growth measurements across dates are
+        not repeated sensory harvest comparisons.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -127,6 +138,10 @@ sources:
   title: 'Harnessing desert resources: a comparative study of microgreens growth, nutrient dynamics,
     and performance in desert sand and rockwool — Nishanth et al. (2025)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1677009/full
+- id: shetty_2024_sensory
+  title: Optimizing Soilless Media for Superior Microgreen Production and Sensory Acceptance — Shetty
+    et al. (2024)
+  resource: https://journaljsrr.com/index.php/JSRR/article/download/2708/5831/4325
 ---
 # Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
@@ -171,6 +186,13 @@ Purdue FoodLink provides general microgreen home storage guidance. Its bag-and-d
 
 Other retained supplier, extension and composition references are research leads pending passage-level review; their presence is not verification of cultivar performance, density optima or clinical effects.
 
+## Sensory evidence
+
+<a id="shetty-sensory-scope"></a>
+Shetty et al. (2024) studied nursery-grown plants at UAS Bengaluru in 2023–24. Methods describe harvest on the fifteenth day after seedlings, without resolving the sowing/emergence reference. After comparing growth media, they selected cocopeat–vermicompost for further work. The sensory results concern that mixture, not a sensory comparison between substrates.[^shetty_2024_sensory]
+
+The reported panel comprised 99 participants and used nine-category intensity ratings separately from hedonic liking. Cultivar, panel recruitment/training, presentation order, sample coding and detailed environmental controls are not provided in the inspected methods. Species-level flavor differences do not establish a harvest deadline or a chemical cause of bitterness. Numerical scores and yield conversion are withheld pending table inspection and resolution of reporting ambiguities.[^shetty_2024_sensory]
+
 ## Key Open Evidence Gaps
 
 1. Yield planning: locate complete density-comparison methods and clarify edible fresh-weight sampling before converting study observations to a tray forecast.
@@ -197,3 +219,5 @@ Other retained supplier, extension and composition references are research leads
 [^pmc11260561_takei]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
 
 [^nishanth_2025]: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1677009/full
+
+[^shetty_2024_sensory]: https://journaljsrr.com/index.php/JSRR/article/download/2708/5831/4325

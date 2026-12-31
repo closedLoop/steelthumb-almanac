@@ -97,7 +97,7 @@ Fenugreek allergy and peanut cross-reactivity deserve attention in allergy manag
 
 ## Unresolved decisions
 
-Matched cultivar/stage sensory comparisons, fenugreek-specific refrigerated shelf life and microgreen allergen measurements remain unresolved. Seek original methods before adding chemical bitterness thresholds, exact watering-withholding times or serving limits. For another crop, return to [establishment](establish-fenugreek-microgreens.md).
+The [available species sensory comparison](../sources/fenugreek-microgreens-research.md#shetty-sensory-scope) does not compare fenugreek harvest ages. Matched cultivar/stage sensory comparisons, fenugreek-specific refrigerated shelf life and microgreen allergen measurements remain unresolved. Seek original methods before adding chemical bitterness thresholds, exact watering-withholding times or serving limits. For another crop, return to [establishment](establish-fenugreek-microgreens.md).
 
 ## Footnotes
 

@@ -43,3 +43,13 @@ Removed taxonomy-to-growing-stage overreach, a universal seed-count implication,
 Remaining work: complete original sensory/density comparisons and cohort/proteomics audits; characterize climate and system transfer. Collection evaluation remains incomplete (NR); this repair does not certify global coverage.
 
 Material follow-up checks passed: bundle and standalone copy (2,724 documents, 8,977 claims, 16,899 local references), inventory and diff whitespace. Manual source checks covered changed assertions; source title was expanded to the original title and online/issue dates after structural checks. Indexed titles/descriptions did not change.
+
+## Sensory discovery and scope review, 2026-12-31
+
+Read the original published Shetty et al. PDF through the publisher's full-article link, §§2.1–2.7 and §§3.1–3.4 (pp.641–645). Added the species-versus-harvest-age boundary and missing panel/cultivation details. The methods' seed amount and Table 2 heading differ in extracted text; direct PDF retrieval returned 403, so numerical yield and sensory table claims are withheld pending visual inspection. Earlier review-history manuscripts were discovery leads, not substituted for the published version. No new flavor score or growing recommendation was adopted.
+
+Ruled out Dhaka et al., Agriculture 2023, 13:676, as direct fenugreek evidence after reading original PDF abstract, methods and Table 1: its six species exclude fenugreek. Original: https://doi.org/10.3390/agriculture13030676 . This is a documented exclusion, not a failed search silently repeated later.
+
+Next density evidence: Mushtaq et al., Indian Journal of Agricultural Sciences 96(6):828–831 (2026), DOI https://doi.org/10.56093/ijas.v96i6.171592 . Browser-accessible cached original methods identify a factorial density/media comparison, while direct download currently serves a maintenance notice for 30 December–1 January. Extracted tray dimensions conflict (10 × 20 inches versus 12 × 90 cm). Re-open and visually inspect the original methods and treatment tables before adopting density/yield/nitrate numbers. Preserve the original experimental-only seed-treatment caveat; do not turn this into a home sanitation recipe. This accessible research lead advances the next audit; it does not block other crop work.
+
+Collection rubric remains incomplete (NR); the new source-scope note does not establish sensory timing or global transfer. Sensory follow-up checks passed: bundle and standalone copy (2,724 documents, 8,978 claims, 16,900 local references), inventory and diff whitespace. Manual citation inspection covered the added scope claim; table outcomes remain unvalidated. No indexed title or description changed.
