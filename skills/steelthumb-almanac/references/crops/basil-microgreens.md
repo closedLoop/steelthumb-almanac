@@ -76,7 +76,7 @@ Hydrated sweet basil seeds develop mucilage; the Virginia Tech repository abstra
 | Harvest | [Leaf-stage cue, clean cutting and immediate use](../procedures/harvest-basil-microgreens.md). |
 | Yield | [Named-cultivar trial observations](../sources/basil-microgreens-research.md#basil-seeding-density-divergence); no universal purple-versus-green offset. |
 | Food handling | [Consumer washing](../guides/microgreen-water-and-handling.md#consumer-washing). Microgreen-specific nutrient and compound concentrations remain unresolved; mature-herb or essential-oil data do not settle them. |
-| Systems beyond mix | [Fiber-mat study](../sources/basil-microgreens-research.md#fiber-mat-study-scope) and [floating-culture study](../sources/basil-microgreens-research.md#floating-study-scope): documented experiments with unresolved operating steps. Aquaponic/aeroponic routes remain unassessed. |
+| Systems beyond mix | [Fiber-mat study](../sources/basil-microgreens-research.md#fiber-mat-study-scope), [floating-culture study](../sources/basil-microgreens-research.md#floating-study-scope) and [rockwool ebb-and-flow study](../sources/basil-microgreens-research.md#fulvio-ebb-flow-scope): documented experiments with unresolved operating steps. Aquaponic/aeroponic routes remain unassessed. |
 | Limits | Extended storage remains unresolved; see [source scope and gaps](../sources/basil-microgreens-research.md). |
 
 <a id="chilling-injury-threshold"></a>

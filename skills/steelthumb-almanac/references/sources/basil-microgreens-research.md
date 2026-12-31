@@ -49,6 +49,10 @@ sources:
   title: Biochemical Compounds, Antioxidant Capacity, Leaf Color Profile and Yield of Basil (Ocimum sp.)
     Microgreens in Floating System — Fayezizadeh et al. (2023)
   resource: https://www.mdpi.com/2223-7747/12/14/2652
+- id: simonaviciute-2026
+  title: Modulation of Phytochemical Composition and Antioxidant Capacity in Basil Microgreens by Light
+    Intensity and Nutrient Solution — Simonavičiūtė et al. (2026)
+  resource: https://www.mdpi.com/2223-7747/15/4/545
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -86,6 +90,17 @@ steelthumb:
     - source_id: fayezizadeh-floating-2023
       relation: supports
       locator: Sections 3 (yield discussion) and 4.1, Plant Materials and Cultivation System
+  - id: fulvio-ebb-flow-scope
+    kind: descriptive
+    statement: The Fulvio rockwool experiment compares light–nutrient treatments; it does not establish
+      an optimized cultivation regime.
+    applicability:
+      conditions: Single cultivar, fixed photoperiod with varying PPFD and DLI; reported harvest age is
+        not a universal readiness cue.
+    evidence:
+    - source_id: simonaviciute-2026
+      relation: supports
+      locator: Sections 4.1–4.2 and 5; Table 5
 ---
 This dossier records reviewed passages and remaining evidence gaps for [Basil Microgreens](../crops/basil-microgreens.md) (*Ocimum basilicum* L., microgreen stage).
 
@@ -176,3 +191,13 @@ The [home soilless-mix route](../procedures/establish-basil-microgreens.md) rema
 [^li-mats-2024]: [Hydroponic Fiber Mats Altered Shoot Growth and Mineral Nutrient Composition of Five Herbal Microgreens — Li, Arthur, Bi and White (2024)](https://www.mdpi.com/2311-7524/10/12/1298).
 
 [^fayezizadeh-floating-2023]: [Biochemical Compounds, Antioxidant Capacity, Leaf Color Profile and Yield of Basil (Ocimum sp.) Microgreens in Floating System — Fayezizadeh et al. (2023)](https://www.mdpi.com/2223-7747/12/14/2652).
+
+
+<a id="fulvio-ebb-flow-scope"></a>
+## Rockwool ebb-and-flow evidence
+
+Simonavičiūtė et al. grew ‘Fulvio’ in rockwool pots, started nutrient irrigation after five dark days, flooded/drained daily and harvested 21 days after sowing. Solutions were replenished without complete replacement. These operations describe the experiment, not a universal schedule.[^simonaviciute-2026]
+
+The fixed 12-hour photoperiod means PPFD treatments also changed DLI. Six pots were pooled per biological replicate; analytical repeats are not extra growing replicates. The conclusion explicitly withholds a cultivation optimum. Before adopting a procedure, resolve flood depth/duration, replenishment composition and treatment-specific EC targets; Table 5 displays an EC range without separate treatment-specific values in the inspected rendering. Do not substitute a chronological harvest date for observed leaf stage.[^simonaviciute-2026]
+
+[^simonaviciute-2026]: [Simonavičiūtė et al. (2026), Methods §§4.1–4.2, Table 5 and Conclusions](https://www.mdpi.com/2223-7747/15/4/545).
