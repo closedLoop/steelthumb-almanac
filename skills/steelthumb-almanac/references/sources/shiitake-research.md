@@ -26,6 +26,10 @@ sources:
   title: 'Boels and Bloch — Poisoning from shiitake mushrooms: what’s new since 2017? Vigil’Anses 13 (2021),
     pp. 7–10'
   resource: https://vigilanses.anses.fr/sites/default/files/VigilAnsesN13_March2021.pdf
+- id: aces-shiitake-2026
+  title: Allyson Shabel, Bronson Lubresky and Catherine Sabota — Shiitake Mushroom Gardening, Alabama
+    Extension (21 May 2026)
+  resource: https://www.aces.edu/blog/topics/fruits-vegetables-urban/shiitake-mushroom-gardening/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,3 +78,10 @@ WSU hobbyist HTML and the ANSES April 2021 press-release PDF returned access fai
 [^cornell-harvest]: [Cornell/UVM shiitake BMP (2013), Harvesting Shiitake](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/6-harvesting-shiitake/).
 [^pnw-inoculate]: [Pacific Northwest Forest-Cultivated Mushroom Growers Network — Inoculation](https://www.pnwforestmushroomgrowers.net/inoculation).
 [^anses-shiitake]: [Boels and Bloch — Poisoning from shiitake mushrooms: what’s new since 2017? Vigil’Anses 13 (2021), pp. 7–10](https://vigilanses.anses.fr/sites/default/files/VigilAnsesN13_March2021.pdf).
+
+<a id="reference-weight"></a>
+## Reference-weight follow-up
+
+Inspected 2026-12-31: Alabama Extension, dated 21 May 2026, Log Moisture section. Five claims retain the monitoring/reset distinction. Source calls its ratio moisture loss, but it is baseline-relative mass loss. No wax, medical, storage or yield claims adopted. Original summaries only.[^aces-shiitake-2026]
+
+[^aces-shiitake-2026]: [Allyson Shabel, Bronson Lubresky and Catherine Sabota — Shiitake Mushroom Gardening, Alabama Extension (21 May 2026)](https://www.aces.edu/blog/topics/fruits-vegetables-urban/shiitake-mushroom-gardening/).

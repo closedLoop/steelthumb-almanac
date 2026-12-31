@@ -1908,6 +1908,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Thin, Protect, and Harvest Olive Crops](procedures/harvest-olive.md)
 - [Three-Stage Tamarind Pod Harvesting, Bruchid Storage Control, and Canine Tartaric Acid Safety](procedures/harvest-tamarind.md): Harvest, curing, storage-pest management, and dog toxicology procedure for Tamarindus indica: picking green sour vs half-ripe malasebo vs ~245-day brittle cinnamon-brown rattling pods, preventing Caryedon serratus bruchid infestations, and mitigating acute canine tartaric acid renal toxicity.
 - [Thresh and hull a small bucket-rice harvest](procedures/thresh-and-hull-bucket-rice.md): JA manual threshing and pestle-based hull removal with processing limits.
+- [Track shiitake reference-log weight](procedures/track-shiitake-log-weight.md): Alabama weight-loss monitoring with baseline renewal and explicit limits on moisture interpretation.
 - [Train a tomato as a cordon](procedures/train-cordon-tomato.md): Support and side-shoot removal with an explicit determinate-plant boundary.
 - [Train a young apple bush framework](procedures/train-apple-bush-framework.md): Staged UK framework selection for branched nursery apples and previously headed maidens.
 - [Train a young peach to an open centre in Georgia](procedures/train-peach-open-centre-georgia.md): Initial heading, scaffold selection and second-season crop removal in the UGA standard-spacing route.

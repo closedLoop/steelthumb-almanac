@@ -98,6 +98,8 @@ Judge maintenance watering from weather, wood species, log age and yard exposure
 <a id="maintenance"></a>
 For maintenance soaking, the guide reports expert advice to limit immersion to two hours; watch afterward because soaking can trigger fruiting.[^cornell-incubate]
 
+For a measured trend, use [reference-log weighing](track-shiitake-log-weight.md), an Alabama alternative with a separate baseline-reset soak. It does not replace wet-basis moisture measurement or the attributed short-soak branch above.
+
 Editorial monitoring loop: check exposure and recent dry weather, inspect bark/seals and fruiting bodies, record any watering, then compare the same logs on the next check. Maintain shade through winter leaf loss. A repeated whole-yard soaking calendar has not been established; short maintenance immersion and deliberate forcing are different tasks.
 
 White growth alone is not a species identification. Unexpected growth needs qualified identification before a treatment decision; no peroxide or pesticide recipe is supplied. Keep observations of color/growth separate from a diagnosis. The source includes conflicting moisture-management practices, discussed in [source notes](../sources/shiitake-research.md).

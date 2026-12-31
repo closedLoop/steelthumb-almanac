@@ -39,3 +39,17 @@ Repository and standalone-copy structural checks, claim/body agreement, contribu
 - `git diff --check`: **PASS**. Initial relative relation targets were repaired to bundle-root paths before the final structural passes.
 
 The full global objective remains active; no field reports or garden outcomes were created.
+
+## Reference-log weight monitoring — 2026-12-31
+
+Codex author review of working tree. Previous goal turn **progress**, wine-cap straw setup committed as `3ea1cdf`. Inspected existing incubation/source scope and opened Alabama Extension's original *Shiitake Mushroom Gardening*, 21 May 2026, by Allyson Shabel, Bronson Lubresky and Catherine Sabota. Read Log Moisture / Monitoring moisture against all five new claims, including baseline definition, relative-loss trigger and six-month reset. No unrelated wax, nutritional, storage or yield advice adopted. Source prose formula is baseline-relative mass loss, not measured absolute log moisture. The synthetic 10-to-8.9 kg example was checked arithmetically and is explicitly not field evidence.
+
+Also opened Deborah B. Hill's Kentucky FOR-82, revised July 2010, five-page original PDF. It acknowledges adaptation from Kozak/Krawczyk (1989). Its destructive disk method and numerical examples require separate review; none adopted here. Requested p. 3 screenshot, but no rendered image was visually inspected in this review. Do not treat extracted equations or examples as validated numerical guidance. This is a lead for wet-basis calibration, not a second supporting source for the authored method.
+
+Task walk: identify and weigh tagged log at inoculation; compare later readings; distinguish scale/specimen changes from apparent drying; apply the source's watering response and check subsequent trend. The periodic soaking reset is not routine low-reading treatment and can interact with fruiting, so schedule against strain/stage guidance. Old baselines and wood consumption limit interpretation. No water dose, universal recovery deadline or viability diagnosis invented. Destructive moisture calibration, regional irrigation validation and named strains remain open.
+
+Narrow task rubric I/S/F/C/Q/T/D/G/O/N **3/3/4/4/3/3/3/4/4/4**, **86.25/100** after validation; research 35/40, usefulness 31.25/40, organization 20/20. Deductions: regional/general strain scope, one extension method without independent validation, reset scheduling/water-dose prerequisites, initial failure checks rather than full diagnosis. No release blocker in this weight-monitoring task. Full earlier shiitake collection not reapproved. Existing skills already require denominator and stage fidelity; no amendment needed. Global objective remains active.
+
+Initial structural validation found a missing readable crop link for the new procedure’s typed relationship. Added the crop link and reran both checks.
+
+Final validation: repository and standalone-copy checks **PASS: 2721 documents, 8975 claims, 16615 local references**. Index **2720 concepts, 7 types**. Inventory **PASS: 497 candidates, 485 linked profiles, 22 system queues**; shiitake next action updated. `git diff --check` passed. Full OKF/PROV conformance and field outcomes remain untested.

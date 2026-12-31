@@ -47,3 +47,5 @@ The initial route starts with purchased, labeled sawdust spawn and fresh oak log
 
 
 [^anses-shiitake]: [Boels and Bloch — Poisoning from shiitake mushrooms: what’s new since 2017? Vigil’Anses 13 (2021), pp. 7–10](https://vigilanses.anses.fr/sites/default/files/VigilAnsesN13_March2021.pdf).
+
+Measured monitoring option: [reference-log weight tracking](../procedures/track-shiitake-log-weight.md), with baseline-loss interpretation and reset/fruiting boundaries.
