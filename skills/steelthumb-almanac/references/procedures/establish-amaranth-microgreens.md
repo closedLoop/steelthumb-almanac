@@ -22,10 +22,10 @@ sources:
   title: 'Amaranth, Garnet Red Organic Microgreen Seed (Johnny''s Selected Seeds 2247MG)'
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-garnet-red-organic-microgreen-seed-2247MG.html
 - id: digioia-2023
-  title: 'Comparative morphometric, mineral, and nitrate evaluation of ten microgreen species (Di Gioia et al., 2023)'
+  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 - id: kyriacou-2019
-  title: 'Functional Quality in Novel Food Sources: Genotypic Variation in Microgreens (Kyriacou et al., 2019)'
+  title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
   title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
@@ -145,7 +145,7 @@ This procedure establishes [amaranth microgreens](../crops/amaranth-microgreens.
 3. **Uncover promptly, switch to gentle bottom watering, and maximize airflow**: Once tiny magenta hooks and radicles anchor (usually day 2 in warm chambers or within 1 to 2 days after visible germination in room-temp flats), remove humidity domes or lids immediately rather than pushing prolonged tall blackout.[^bucky-2024][^lsu-microgreens] Transition at once to shallow bottom-watering pulses (draining unabsorbed reservoir water promptly) or careful sub-root wash-bottle irrigation below the canopy, and aim gentle continuous horizontal fan airflow across tray edges so hypocotyl collars stay dry.[^lsu-microgreens][^kyriacou-2019][^johnny-prod]
 
 <a id="establish-amaranth-light-and-ec"></a>
-4. **Supply strong light and match EC to substrate**: Position grow LEDs closely enough to sustain upright crimson hypocotyls without overheating stems (increasing blue spectrum fraction deepens betalain reds in *A. tricolor* 'Red Aztec').[^bucky-2024] On inert foam or low-nutrient coir:vermiculite, deliver dilute balanced nutrient solution around 1.0 to 1.8 dS/m via bottom pulses; on organically enriched peat/compost trays, clean potable water alone avoids excess tissue nitrate buildup and salt burn.[^bucky-2024][^souza-2025][^johnny-prod]
+4. **Supply strong light and match EC to substrate**: Position grow LEDs closely enough to sustain upright crimson hypocotyls without overheating stems (increasing blue spectrum fraction deepens betalain reds in *A. tricolor* 'Red Aztec').[^bucky-2024] On inert foam or low-nutrient coir:vermiculite, deliver dilute balanced nutrient solution around 1.0 to 1.8 dS/m via bottom pulses; the nitrate content of a harvested crop cannot be inferred from using water alone on an enriched mix; see the [assay scope note](../sources/amaranth-microgreens-research.md#assay-scope).[^bucky-2024][^souza-2025][^johnny-prod]
 
 [^sdsu-microgreens]: South Dakota State University Extension, *Growing Microgreens at Home*: https://extension.sdstate.edu/growing-microgreens-home
 [^psu-damping-off]: Penn State Extension Plant Pathology, *Damping-Off*: https://extension.psu.edu/damping-off

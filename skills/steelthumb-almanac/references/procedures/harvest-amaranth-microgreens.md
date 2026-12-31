@@ -25,7 +25,7 @@ sources:
   title: 'Seeding density and electrical conductivity for Amaranthus cruentus cv. Asteca microgreens (Souza et al., 2025)'
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 - id: digioia-2023
-  title: 'Comparative morphometric, mineral, and nitrate evaluation of ten microgreen species (Di Gioia et al., 2023)'
+  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 steelthumb:
   ontology_version: '0.2'

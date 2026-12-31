@@ -43,10 +43,10 @@ sources:
   title: 'Amaranth, Bicolor Microgreen Seed (Johnny''s Selected Seeds 4426M)'
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-bicolor-microgreen-seed-4426M.html
 - id: digioia-2023
-  title: 'Comparative morphometric, mineral, and nitrate evaluation of ten microgreen species (Di Gioia et al., 2023)'
+  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 - id: kyriacou-2019
-  title: 'Functional Quality in Novel Food Sources: Genotypic Variation in Microgreens (Kyriacou et al., 2019)'
+  title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
   title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
@@ -111,7 +111,7 @@ This source dossier documents primary taxonomic, extension, seed-trial, and peer
 
 - **Botanical taxonomy**: USDA GRIN-Global anchors both leafy ornamental/vegetable *Amaranthus tricolor* L. ('Garnet Red', 'Red Aztec', 'Bicolor')[^grin-tricolor] and grain/vegetable *Amaranthus cruentus* L. (e.g., cv. 'Asteca' evaluated in Brazil's microgreen foam trials)[^grin-cruentus][^souza-2025].
 - **Extension pathology, sanitation, and food safety**: Penn State Extension's damping-off pathology note explains why saturated media below 68 °F triggers *Pythium* collapse and sets 70 to 75 °F root-zone warming and air movement as core cultural controls[^psu-damping-off]. LSU AgCenter adds the practical diagnostic separating fuzzy white root hairs from fungal mold and emphasizes lifting covers 1 to 2 days post-emergence plus switching to bottom watering[^lsu-microgreens]. UMD, Penn State, and SDSU supply indoor seed safety (untreated seed only), light-mist surface sowing, and postharvest hygiene, while UNH Extension and US FDA anchor Produce Safety Rule vs. Subpart M sprout boundaries[^umd-microgreens][^psu-microgreens][^sdsu-microgreens][^psu-food-safety][^unh-fsma][^fda-produce-safety].
-- **Seed-house trials and horticultural experiments**: Johnny's production guide and Garnet Red (`2247MG`) / Bicolor (`4426M`) records supply real grower metrics (7.5 g/1020 tray, 3.5 d germination, 6.5 oz yield, 17 d understory recovery vs. 16 to 25 d span)[^johnny-prod][^johnny-garnet-2247][^johnny-bicolor-4426]. Di Gioia et al. (2023) and Kyriacou et al. (2019) quantify thousand-seed weights (0.75 to 0.78 g/1,000), yields (0.90 to 1.36 kg/m2), magnesium (20.17 g/kg DW), nitrate (2,386 to >2,500 mg/kg FW), and sub-root irrigation via wash bottle[^digioia-2023][^kyriacou-2019]. Bucky et al. (2024) and Souza et al. (2025) define coir-vermiculite and foam hydroponic EC regimes (1.0 to 2.0 dS/m) alongside early 9 to 10 DAS harvests, while Senevirathne et al. (2019) exposes severe commercial seed-lot dormancy (`G75 > 14 d` despite `>80%` label), and the 2024 juice paper documents 12-day first-true-leaf harvest for microgreen juicing[^bucky-2024][^souza-2025][^senevirathne-2019][^pmc-10930722].
+- **Seed-house trials and horticultural experiments**: Johnny's production guide and Garnet Red (`2247MG`) / Bicolor (`4426M`) records supply real grower metrics (7.5 g/1020 tray, 3.5 d germination, 6.5 oz yield, 17 d understory recovery vs. 16 to 25 d span)[^johnny-prod][^johnny-garnet-2247][^johnny-bicolor-4426]. Di Gioia et al. (2023) and Kyriacou et al. (2019) quantify thousand-seed weights (0.75 to 0.78 g/1,000), yields (0.90 to 1.36 kg/m2), mineral and nitrate measurements (scope corrected below), and sub-root irrigation via wash bottle[^digioia-2023][^kyriacou-2019]. Bucky et al. (2024) and Souza et al. (2025) define coir-vermiculite and foam hydroponic EC regimes (1.0 to 2.0 dS/m) alongside early 9 to 10 DAS harvests, while Senevirathne et al. (2019) exposes severe commercial seed-lot dormancy (`G75 > 14 d` despite `>80%` label), and the 2024 juice paper documents 12-day first-true-leaf harvest for microgreen juicing[^bucky-2024][^souza-2025][^senevirathne-2019][^pmc-10930722].
 
 <a id="amaranth-microgreens-source-gaps"></a>
 ## Open Research Gaps
@@ -139,3 +139,14 @@ This source dossier documents primary taxonomic, extension, seed-trial, and peer
 [^souza-2025]: Souza et al. (2025), *Revista de la Facultad de Agronomia* / Lapprudes Amaranthus cruentus 'Asteca': https://revista.lapprudes.net/RM/en/article/download/1573/1451
 [^senevirathne-2019]: Senevirathne et al. (2019), *Ceylon Journal of Science* (seed dormancy and germination): https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
 [^pmc-10930722]: *Broccoli, Amaranth, and Red Beet Microgreen Juices* (2024, PMC10930722): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10930722
+
+<a id="assay-scope"></a>
+## Mineral and nitrate assay review, 2026-12-31
+
+Opened the original Kyriacou (2019) paper: title, growth-chamber methods, sampling and nitrate discussion; visually inspected Table 1 on PDF page 8. The [crop assay claim](../crops/amaranth-microgreens.md#amaranth-microgreens-minerals-nitrates) preserves the measured plant material, endpoint, fresh/dry-weight bases and uncertainty. These are species means across spectral treatments. This experiment does not test the former assertion that water alone on enriched mix prevents excess nitrate or salt injury.[^kyriacou-2019]
+
+Opened Di Gioia (2023), whose actual title specifies seventeen species. Its nitrate discussion uses a cited accumulation classification with a boundary at 2,500 mg/kg fresh weight. That category is not, by itself, an amaranth regulatory or safe-consumption threshold. No fresh figure value from that paper is adopted here.[^digioia-2023]
+
+Removed the combined 2386–2600 mg/kg range: the former upper endpoint was not supported by its listed evidence and the combination did not represent a measured prediction interval. Removed the compound blue-light/betalain assertion from this mineral claim; lighting responses need separate treatment-specific review. Source titles are corrected throughout this collection. The other growth, fertilizer, yield, identity and seed-lot claims remain outside this audit; a source catalog's earlier verification wording does not establish their fidelity.
+
+Next: inspect the original substrate/EC trials before revising feeding, and assess the complete home establishment/harvest route. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.

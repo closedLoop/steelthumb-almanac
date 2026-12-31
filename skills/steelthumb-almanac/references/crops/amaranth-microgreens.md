@@ -31,10 +31,10 @@ sources:
   title: 'Amaranth, Bicolor Microgreen Seed (Johnny''s Selected Seeds 4426M)'
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-bicolor-microgreen-seed-4426M.html
 - id: digioia-2023
-  title: 'Comparative morphometric, mineral, and nitrate evaluation of ten microgreen species (Di Gioia et al., 2023)'
+  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 - id: kyriacou-2019
-  title: 'Functional Quality in Novel Food Sources: Genotypic Variation in Microgreens (Kyriacou et al., 2019)'
+  title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
   title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
@@ -176,24 +176,13 @@ steelthumb:
       locator: Plain water 0.3 dS/m 62% FW loss vs EC 1.0 dS/m (702.5 g/m2) and EC 2.0 dS/m (784.85 g/m2)
   - id: amaranth-microgreens-minerals-nitrates
     kind: descriptive
-    statement: Red amaranth microgreens accumulate notable magnesium (about 20.17 g/kg dry weight) and betalain antioxidants enhanced by blue LED spectra, alongside high fresh-weight nitrate concentrations measured around 2,386 mg/kg FW and exceeding 2,500 mg/kg FW under fertilized tray regimes.
+    statement: Kyriacou et al. reported amaranth species means of 2386 ± 139 mg nitrate/kg fresh weight and 20.17 ± 0.94 g magnesium/kg dry weight in Table 1 (mean ± standard error).
     applicability:
-      conditions: Fertilized indoor microgreen shoots harvested prior to mature vegetative dilution.
-    quantity:
-      property: nitrate_concentration
-      unit: mg/kg
-      min: 2386
-      max: 2600
+      conditions: Amaranthus tricolor 'Red garnet' from Condor Seed Production, peat trays in Nicosia growth chambers, harvested just after second true-leaf appearance at 19 days after sowing; species means across three spectral treatments, not a prediction range or safety threshold.
     evidence:
     - source_id: kyriacou-2019
       relation: supports
-      locator: Mineral and nitrate table, Red garnet Mg 20.17 g/kg DW and NO3- 2,386 mg/kg FW
-    - source_id: digioia-2023
-      relation: supports
-      locator: Garnet red nitrate exceeding 2,500 mg/kg FW and highest Mg among tested species
-    - source_id: bucky-2024
-      relation: supports
-      locator: Elevated blue LED proportion increases betalains and total phenolics in Red Aztec
+      locator: Plant Material and Growth-Chamber Conditions; Sampling and Fresh Yield Assessment; Table 1 species row and uncertainty footnote
   - id: amaranth-microgreens-seed-germ-variability
     kind: descriptive
     statement: Unverified commercial amaranth seed lots can carry deep dormancy or low vigor, in one trial producing only 7 to 10% paper-towel germination by day 7 at 25 °C (over 14 days to 75% germination) despite greater than 80% package labeling, mimicking disease failure when cool or dry spots compound emergence lag.
@@ -217,7 +206,7 @@ Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown
 
 <a id="amaranth-microgreens-harvest-window-split"></a>Commercial and trial sources report two distinct harvest windows depending on system intensity: warm controlled-environment hydroponics or coir chambers frequently harvest *A. tricolor* 'Red Aztec' or *A. cruentus* 'Asteca' at 9 to 12 days after sowing (cotyledon to early first true leaf), whereas dense peat-based 1020 trays of 'Garnet Red' or 'Bicolor' commonly run 16 to 25 days (averaging 17 days in Johnny's trials) so shorter understory stems grow past the initial emergence lag before cutting in [harvesting amaranth microgreens](../procedures/harvest-amaranth-microgreens.md).[^bucky-2024][^souza-2025][^pmc-10930722][^johnny-garnet-2247]
 
-<a id="amaranth-microgreens-fertility-yield"></a>Yields range near 0.70 to 1.36 kg/m2 across tested cultivars (averaging 6.5 oz per 1020 tray from 7.5 g seed in Johnny's 'Garnet Red' trial, and 897.2 g/m2 at 18 DAS in Di Gioia et al. 2023), and nutrient fertility is decisive on inert media: supplying plain water (0.3 dS/m) instead of 1.0 to 2.0 dS/m nutrient solution cut fresh biomass by roughly 62% in *A. cruentus* 'Asteca'.[^kyriacou-2019][^digioia-2023][^johnny-garnet-2247][^souza-2025] <a id="amaranth-microgreens-minerals-nitrates"></a>While amaranth microgreens deliver standout magnesium (20.17 g/kg DW) and blue-LED-responsive betalains, fertilized regimes also elevate shoot nitrate to roughly 2,386 mg/kg FW and over 2,500 mg/kg FW—calling for balanced EC management rather than excess nitrogen.[^kyriacou-2019][^digioia-2023][^bucky-2024] <a id="amaranth-microgreens-seed-germ-variability"></a>Finally, growers diagnosing weak early stands should test seed vigor before blaming pathogens alone: one germination trial found a red amaranth lot labeled over 80% germination yielded only 7 to 10% sprouting by day 7 at 25 °C and required more than 14 days to reach 75% emergence.[^senevirathne-2019]
+<a id="amaranth-microgreens-fertility-yield"></a>Yields range near 0.70 to 1.36 kg/m2 across tested cultivars (averaging 6.5 oz per 1020 tray from 7.5 g seed in Johnny's 'Garnet Red' trial, and 897.2 g/m2 at 18 DAS in Di Gioia et al. 2023), and nutrient fertility is decisive on inert media: supplying plain water (0.3 dS/m) instead of 1.0 to 2.0 dS/m nutrient solution cut fresh biomass by roughly 62% in *A. cruentus* 'Asteca'.[^kyriacou-2019][^digioia-2023][^johnny-garnet-2247][^souza-2025] <a id="amaranth-microgreens-minerals-nitrates"></a>In Kyriacou et al.'s chamber experiment, *A. tricolor* ‘Red garnet’ was harvested just after the second true leaf appeared, at 19 days after sowing. The amaranth species means were **2386 ± 139 mg nitrate/kg fresh weight** and **20.17 ± 0.94 g magnesium/kg dry weight** (mean ± standard error).[^kyriacou-2019] These differently based measurements are not a food-safety limit, a serving-value estimate or a home nitrate forecast. See the [assay scope note](../sources/amaranth-microgreens-research.md#assay-scope) before interpreting them. <a id="amaranth-microgreens-seed-germ-variability"></a>Finally, growers diagnosing weak early stands should test seed vigor before blaming pathogens alone: one germination trial found a red amaranth lot labeled over 80% germination yielded only 7 to 10% sprouting by day 7 at 25 °C and required more than 14 days to reach 75% emergence.[^senevirathne-2019]
 
 ## Quick Reference
 
@@ -229,7 +218,7 @@ Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown
 | **Care/Pruning/Training or Sanitation** | Remove dome 1–2 d post-emergence; switch immediately to gentle bottom-watering or sub-root irrigation; maintain strong canopy airflow; keep EC 1.0–1.8 dS/m on inert media or water cleanly in rich mix. |
 | **Diagnostics/Investigate** | Separate bright white taproot **root hairs** (disappear when misted, no odor) from *Pythium*/damp-off webbing and pinched/water-soaked magenta stems at media line; inspect unsprouted seed coats for dormant slow lots (`>14 d` G75) vs. mushy rot before over-misting; wait for 2nd true leaf (~17 d) when dense stands show understory lag. |
 | **Harvest & Postharvest/Preparation** | Cut ~5 mm above substrate with sanitized sharp scissors at 9–12 DAS (uniform hydroponic/VF cotyledons) or 16–25 d (soil trays waiting for 2nd true leaf); delicate magenta stems crush if washed roughly. |
-| **Safety/Toxins/Lookalikes** | Use untreated non-pelleted seed under GAP clean-tray sanitation (raw ready-to-eat crop, distinct from mature [leaf amaranth](../crops/leaf-amaranth.md) / [grain amaranth](../crops/grain-amaranth.md)); moderate soluble fertilizer to limit high nitrate (`>2,500 mg/kg FW`). |
+| **Safety/Toxins/Lookalikes** | Use untreated non-pelleted seed under GAP clean-tray sanitation (raw ready-to-eat crop, distinct from mature [leaf amaranth](../crops/leaf-amaranth.md) / [grain amaranth](../crops/grain-amaranth.md)); the [inspected nitrate assays](../sources/amaranth-microgreens-research.md#assay-scope) do not establish a universal safe concentration or fertilizer rule. |
 | **Sources/Gaps** | Grounded in USDA GRIN, Penn State, UMD, LSU, Johnny's trials, Kyriacou 2019, Di Gioia 2023, Bucky 2024, Souza 2025, Senevirathne 2019; cold shelf-life curves and amaranth-specific cotyledon oxalate assays remain open gaps. |
 
 [^grin-tricolor]: USDA GRIN-Global Taxonomy, *Amaranthus tricolor* L.: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=2807
