@@ -32,3 +32,7 @@ No linked underlying research was inspected. These sources discuss North America
 [^umd-microgreens]: [Growing Microgreens and Baby Greens Indoors — Maryland Extension](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
 [^isu-microgreens]: [How to Grown Your Own Microgreens — Iowa State Extension](https://yardandgarden.extension.iastate.edu/how-to/how-grown-your-own-microgreens).
 [^sdsu-microgreens]: [Growing Microgreens at Home — SDSU Extension](https://extension.sdstate.edu/growing-microgreens-home).
+
+## System overview recheck, 2026-12-31
+
+Reopened Maryland's Containers and Growing media passages. Both retained system claims remain supported; added the source's saturation constraint beside the nested-tray arrangement. The route table is navigation to existing concepts, not a new review of every linked crop. Editorial monitoring prompts provide no irrigation dose or automated control rule. Earlier Iowa State and SDSU source inspections are retained as historical records, not newly verified here.
