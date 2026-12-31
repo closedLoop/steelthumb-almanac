@@ -1125,7 +1125,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow herb fennel in ground or a stable pot](procedures/grow-herb-fennel.md): Direct sowing and system-specific care for leaf or seed purposes.
 - [Grow horseradish in UK containers](procedures/grow-horseradish-containers-uk.md): Root-piece planting and container care, with product-specific feeding inputs.
 - [Grow Jade Gem lettuce for small heads](procedures/grow-jade-gem-lettuce.md): Supplier seed-to-head sequence with labeled fertilizer input and explicit container limitations.
-- [Grow jute mallow for leaves](procedures/grow-jute-mallow.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified transplants.
+- [Grow jute mallow for leaves](procedures/grow-jute-mallow.md): Separate South African and Kenyan ground transplant guidance, with seed-treatment limitations for Corchorus olitorius.
 - [Grow leaf amaranth for leaves](procedures/grow-leaf-amaranth.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained from the supplier label.
 - [Grow leaf lettuce in aerated deep-water culture](procedures/grow-lettuce-aerated-dwc.md): Small home aerated deep-water culture, conventional hydroponic fertilizer, leafy lettuce; Cornell 2020 guidance, with separately identified UMN hygiene/harvest additions.
 - [Grow leaf lettuce in an established aquaponic media bed](procedures/grow-lettuce-aquaponic-media-bed.md): Crop establishment and harvest after documented fish–plant system readiness.

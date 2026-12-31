@@ -37,11 +37,13 @@ The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012
 | --- | --- |
 | Identity / material | Corchorus olitorius seedlings; retain tall versus broad-branching variety information. |
 | Site | [Warm-season, well-drained soil-bed route](../procedures/grow-jute-mallow.md#site). |
-| Transplant stage | [7–10 cm tall](../procedures/grow-jute-mallow.md#stage). |
-| Tall layout | [10 cm plants, 30–50 cm rows](../procedures/grow-jute-mallow.md#tall-spacing). |
-| Branching layout | [30 × 50 cm](../procedures/grow-jute-mallow.md#branching-spacing). |
+| South African transplant stage | [7–10 cm tall](../procedures/grow-jute-mallow.md#stage). |
+| South African tall layout | [10 cm plants, 30–50 cm rows](../procedures/grow-jute-mallow.md#tall-spacing). |
+| South African branching layout | [30 × 50 cm](../procedures/grow-jute-mallow.md#branching-spacing). |
 | Care / harvest | [Water through growth](../procedures/grow-jute-mallow.md#moisture); [pick tops or cut at about 15 cm](../procedures/grow-jute-mallow.md#harvest). |
 | Timing and systems | Emergence and maturity intervals are not established for the chosen material; observe establishment and regrowth. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
+
+[Kenyan transplant branch](../procedures/grow-jute-mallow.md#kenya-stage) retains a separate age and habit-dependent layout. Its [seed-soak description](../procedures/grow-jute-mallow.md#kenya-soak) lacks a calibrated temperature and is not a complete propagation protocol.
 
 ## Growing task and research boundaries
 

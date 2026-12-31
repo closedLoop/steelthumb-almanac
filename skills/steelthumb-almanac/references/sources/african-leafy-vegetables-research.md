@@ -16,6 +16,10 @@ sources:
   title: Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide;
     publication date unspecified
   resource: https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf
+- id: worldveg-kenya2024
+  title: 'Nancy Rapando, Lukas Pawera, Martin Barare, Carolyne Wangungu and Srinivasan Ramasamy — Agroecological
+    vegetable production: A field manual for Kenya, June 2024, WorldVeg Publication 24-1077'
+  resource: https://worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,3 +78,11 @@ Inspected both pages of the BvAT/EOA *Spider Plant Growing Guide*, especially se
 Also read [WorldVeg's June 2024 Kenyan manual](https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf), printed page 18: it allows direct sowing and describes transplanting as uncommon. This does not settle the older transplant-success conflict. The SLU-hosted urban vegetable manual yielded cover/credits but later passage retrieval failed, and direct retrieval ended with a DNS error. Its planting search snippets supply no claims here. Next work: named seed-lot germination/dormancy, local water/nutrient inputs and regional harvest/food preparation.
 
 [^bvat-spider-guide]: [Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide](https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf).
+
+## Kenyan jute-mallow extension — 2026-12-31
+
+Read WorldVeg 2024 printed pages 25–27, with adoption confined to four statements from page 26's seed-treatment/transplant prose. Credit Nancy Rapando, Lukas Pawera, Martin Barare, Carolyne Wangungu and Srinivasan Ramasamy. The source is CC BY-SA 3.0; only brief original factual summaries are added, with no figures or passages reproduced. The [task owner](../procedures/grow-jute-mallow.md#kenya-stage) preserves the regional spacing difference and leaves uncalibrated treatment inputs unresolved.[^worldveg-kenya2024]
+
+Read BvAT/EOA's jute leaflet and WorldVeg's English/Filipino saluyot leaflet as discovery context. They did not close the full seed-treatment/depth gap, and no new claims derive from them. Original AVRDC 2003 and Philippine BPI production-guide retrieval attempts failed; search snippets were not adopted. Do not combine a seed soak from one source with an uninspected depth from another. No cultivar-list, fertilizer, flood-tolerance, pesticide, medicinal, raw-food or storage claim imported.
+
+[^worldveg-kenya2024]: [Rapando, Pawera, Barare, Wangungu and Ramasamy — Agroecological vegetable production: A field manual for Kenya, June 2024](https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf).

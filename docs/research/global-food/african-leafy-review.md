@@ -56,3 +56,20 @@ Added direct sowing to the existing procedure, updated the crop card, source cat
 Reader walk: identify cultivated seed, obtain local inputs, prepare bed, mark rows, sow/cover, track emergence separately from sowing, thin, and continue care while checking source scope for harvest. Poor emergence prompts investigation, not a guaranteed deadline. This resolves the lack of a documented seed alternative but does not resolve transplant efficacy. Ratings cover the additions; broader collection and global/system coverage remain incomplete. No field report invented. Goal remains active.
 
 Validation PASS: repository and standalone-copy structural checks (2717 documents, 8926 claims, 16569 local references), regenerated index (2716 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Final wording clarifies transplant-only card rows and actions without changing metadata, quantities or links. Full specification conformance, seed-lot efficacy, food preparation and global completeness remain unproven.
+
+## Kenyan jute-mallow propagation review — 2026-12-31
+
+Previous turn was progress: spider-plant seed route committed/pushed as 27b893a; starting worktree clean. Inspected WorldVeg's original 2024 jute section, BvAT/EOA's jute leaflet and WorldVeg's bilingual saluyot leaflet. Original AVRDC 2003 and BPI production guide remained inaccessible; no snippets used as evidence. The search did not establish a complete seed route. Added the supported Kenyan transplant branch and explicitly limited the source's uncalibrated soak description rather than claiming seed propagation complete.
+
+Four prose claims preserve treatment duration, seedling age and tall/broad layout. No table/image data used. The Kenya tall spacing differs from South Africa; no averaged spacing or combined age/height rule introduced. Existing task owner, crop card, source catalog and target queue updated. No new concept needed.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Kenyan branch | 3/3/4/4/3/2/3/4/4/4 | 82.5 | Stage/layout supported; seed treatment calibration, sowing depth, root placement and local inputs unresolved |
+| Source extension | 4/3/4/4/3/3/3/4/4/4 | 88.75 | Original institutional prose inspected; no independent seed-lot or regional performance evidence |
+
+Reader walk: identify actual species/selection and habit, distinguish starting from seed versus purchased seedlings, retain source-specific age/layout, resolve missing treatment or root-placement inputs before the dependent task, then record establishment and growth. This is a partial regional route; treatment description is not an executable thermal protocol. Full seed propagation, local harvest/cooking and controlled systems remain required work. No garden outcomes or complete global coverage claimed. Goal remains active.
+
+Discovery artifacts retained for follow-up: [BvAT/EOA jute leaflet](https://eoai-africa.org/wp-content/uploads/2020/03/jute-mallow.pdf), [WorldVeg bilingual saluyot leaflet, PDF page 3](https://worldveg.tind.io/record/73557/files/f0255.pdf), [unretrieved AVRDC 2003 mirror](https://www.doc-developpement-durable.org/file/Culture/Culture-plantes-alimentaires/FICHES_PLANTES/jute-potager/jute.pdf), and [unretrieved BPI production guide](https://library.buplant.da.gov.ph/images/1641949446Saluyot%20Production%20Guide.pdf). The first two were read; the latter two are leads only.
+
+Validation PASS: repository and standalone-copy structural checks (2717 documents, 8930 claims, 16572 local references), regenerated index (2716 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Full specification conformance, regional efficacy, complete propagation and food preparation remain unproven.
