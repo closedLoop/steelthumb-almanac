@@ -1,0 +1,15 @@
+# Buckwheat storage evidence review — 2026-12-31
+
+Scope: interpret two original storage studies for the existing common-buckwheat microgreen collection. This is a narrow correction, not completion of the crop collection or global coverage.
+
+Inspected Yan et al. (2022), Foods 11:3630, publisher HTML, introduction and methods §§2.1–2.7; traced its reference 9 to Kou et al. (2013), LWT 51:73–78, DOI 10.1016/j.lwt.2012.11.017, author-posted full text, especially §§2.1–2.7. Publisher and author-copy links are in the [new guide](../../../skills/steelthumb-almanac/references/guides/buckwheat-microgreen-storage-evidence.md). PMC browser access failed. No figure values extracted; figures were not visually inspected. No source PDFs redistributed. The source catalog's other summaries remain unreviewed.
+
+Correction: the earlier dossier merged species, treatment branches and sampling horizons into a chilled shelf-life statement. Removed that assertion. The new guide owns the study distinction; crop and harvest navigation now reach it. Preserved historical claim anchors. Source metadata now names the Tartary study accurately. The common-buckwheat study is no longer an unidentified evidence gap. Household transfer and acceptance endpoints remain unresolved; no wash recipe or guaranteed holding interval adopted.
+
+Manual checks: compared guide species/cultivars, portions, bag dimensions, study durations and storage conditions directly with each Methods passage. Distinguished source citation from independent replication. No raw chart data or statistical effects used. No new field observations or verification events created.
+
+Rubric, new interpretation guide only (0–4): identity 3, source fitness 4, fidelity 4, missing/conflicting evidence 4; orientation 3, reader task 3, misapplication handling 3, actionable gaps 4; structural integrity and navigation pending automated checks. Research 37.5/40; usefulness 31.25/40. Limits: practical household duration remains blocked; full results/figures not evaluated. Whole crop collection: NR for unreviewed dimensions, incomplete evaluation, not a release pass. Existing crop material/establishment/maintenance and ground/pot/bag routes were not re-evaluated.
+
+Next: seek household packaging and cold-chain studies with explicit acceptance endpoints; separately inspect current dietary toxicology. No inventory completion state changed. The existing skill's source-scope and endpoint instructions already cover this error; no duplicate skill rule added.
+
+Validation completed: repository and standalone-copy bundle checks PASS (2723 documents, 8976 claims, 16638 local references). Index regenerated: 2722 concepts across seven types. Inventory PASS: 497 candidates, 485 linked profiles, 22 system queues. `git diff --check` passed. Guide structural integrity 4 and navigation 4: OKF organization 20/20; scoped guide total 88.75/100, usable scoped draft. Full OKF/PROV conformance and collection-wide fidelity remain untested. This score applies only to the interpretation guide, not a validated storage procedure.

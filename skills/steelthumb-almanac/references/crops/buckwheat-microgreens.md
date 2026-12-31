@@ -37,9 +37,9 @@ sources:
   title: Antioxidants, carotene, and lutein in common vs Tartary buckwheat shoots (Janovska et al., 2010)
   resource: https://journals.uni-lj.si/aas/article/download/14779/12931
 - id: pmc-9689458
-  title: Postharvest storage temperatures and sanitization shelf life in buckwheat microgreens (PMC9689458,
-    2022)
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9689458
+  title: Yan et al. (2022) — Effects of Storage Temperature, Packaging Material and Wash Treatment on
+    Quality and Shelf Life of Tartary Buckwheat Microgreens
+  resource: https://www.mdpi.com/2304-8158/11/22/3630
 - id: kreft-2013
   title: Kreft, Janeš and Kreft (2013) — The content of fagopyrin and polyphenols in common and tartary
     buckwheat sprouts
@@ -177,7 +177,7 @@ Buckwheat microgreens (*Fagopyrum esculentum* Moench) deliver juicy pink-to-redd
 
 <a id="buckwheat-microgreens-weight-and-hull-shed"></a>Because triangular seed coats grip tightly, weighting newly sown trays with a nested top tray for 2 to 3 days (until sturdy shoots lift the weight about 1 inch) drives roots firmly downward while friction clears most hulls; leftover hulls are loosened via gentle water misting and light hand-brushing or scraped off through a double steel mesh `2 cm` above the bed, with shears cutting cleanly ABOVE any clinging hulls.[^johnny-shoots-8222][^park-2022] <a id="buckwheat-microgreens-cotyledon-before-bitterness"></a>Cut at full cotyledon expansion (`3–6 inches` tall, `7–12 d`) before true leaves dominate—as documented in [harvesting buckwheat microgreens](../procedures/harvest-buckwheat-microgreens.md)—because older buckwheat shoots shift sharply toward unpleasant astringency despite retaining strong lutein, DPPH antioxidants, and `>100x` seed carotene.[^kalinova-2023][^johnny-buckwheat-2151][^johnny-shoots-8222][^janovska-2010]
 
-<a id="buckwheat-microgreens-fagopyrin-photosensitivity"></a>Kreft and colleagues estimated intake by analogy with hypericin toxicity; their study did not establish a clinically validated safe daily portion of buckwheat microgreens or juice.[^kreft-2013] Do not use the former numerical intake cap as a guarantee against photosensitivity. A validated serving limit and preparation-specific risk assessment remain unresolved. <a id="buckwheat-microgreens-cold-shelf-life"></a>The previously listed species-specific storage duration is withdrawn pending review: the source catalog identifies a Tartary-buckwheat experiment, while this page concerns common buckwheat. Follow the [general handling guidance](../guides/microgreen-water-and-handling.md); no shelf-life guarantee is established here.
+<a id="buckwheat-microgreens-fagopyrin-photosensitivity"></a>Kreft and colleagues estimated intake by analogy with hypericin toxicity; their study did not establish a clinically validated safe daily portion of buckwheat microgreens or juice.[^kreft-2013] Do not use the former numerical intake cap as a guarantee against photosensitivity. A validated serving limit and preparation-specific risk assessment remain unresolved. <a id="buckwheat-microgreens-cold-shelf-life"></a>The previously listed storage duration is withdrawn. The [storage evidence guide](../guides/buckwheat-microgreen-storage-evidence.md) distinguishes inspected common- and Tartary-buckwheat experiments and their packaging limits. Follow the [general handling guidance](../guides/microgreen-water-and-handling.md); no shelf-life guarantee is established here.
 
 ## Quick Reference
 
@@ -202,7 +202,7 @@ Buckwheat microgreens (*Fagopyrum esculentum* Moench) deliver juicy pink-to-redd
 [^park-2022]: Park et al. (2022), *Fagopyrum* (double-layer steel net & groat sprouts): https://ojs.sazu.si/fagopyrum/article/download/8014/7499
 [^kalinova-2023]: Pexová Kalinová & Mayowa Nojeem (2023), *Fagopyrum* ('Jana' buckwheat microgreens & bitterness): https://ojs.sazu.si/fagopyrum/article/download/8045/7523
 [^janovska-2010]: Janovská et al. (2010), *Acta Agriculturae Slovenica* (common vs Tartary buckwheat shoots): https://journals.uni-lj.si/aas/article/download/14779/12931
-[^pmc-9689458]: Postharvest storage temperatures and sanitization shelf life in buckwheat microgreens (2022, PMC9689458): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9689458
+[^pmc-9689458]: [Yan et al. (2022) — Effects of Storage Temperature, Packaging Material and Wash Treatment on Quality and Shelf Life of Tartary Buckwheat Microgreens](https://www.mdpi.com/2304-8158/11/22/3630).
 [^kreft-2013]: [Kreft, Janeš and Kreft (2013), analytical sprout study and intake extrapolation](https://hrcak.srce.hr/en/file/162748).
 [^eguchi-2009]: Eguchi et al. (2009), *Plant Production Science* 12(4):475 (protofagopyrin light conversion): https://www.jstage.jst.go.jp/article/pps/12/4/12_4_475/_pdf
 [^pmc-13606827]: Fagopyrin F quantification and fagopyrism evidence review (2026, PMC13606827): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13606827

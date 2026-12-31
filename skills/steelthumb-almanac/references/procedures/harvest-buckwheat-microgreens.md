@@ -27,9 +27,9 @@ sources:
     (Pexova Kalinova & Mayowa Nojeem, 2023)
   resource: https://ojs.sazu.si/fagopyrum/article/download/8045/7523
 - id: pmc-9689458
-  title: Postharvest storage temperatures and sanitization shelf life in buckwheat microgreens (PMC9689458,
-    2022)
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9689458
+  title: Yan et al. (2022) — Effects of Storage Temperature, Packaging Material and Wash Treatment on
+    Quality and Shelf Life of Tartary Buckwheat Microgreens
+  resource: https://www.mdpi.com/2304-8158/11/22/3630
 - id: kreft-2013
   title: Kreft, Janeš and Kreft (2013) — The content of fagopyrin and polyphenols in common and tartary
     buckwheat sprouts
@@ -99,7 +99,7 @@ steelthumb:
       relation: supports
       locator: US FDA Produce Safety Rule raw produce standard
 ---
-Harvesting [buckwheat microgreens](../crops/buckwheat-microgreens.md) balances sweet-tart tenderness against seed-hull exclusion, ultra-rapid ambient wilt, and unresolved dietary phototoxicity limits per the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md).[^johnny-shoots-8222][^pmc-9689458][^kreft-2013]
+Harvesting [buckwheat microgreens](../crops/buckwheat-microgreens.md) balances sweet-tart tenderness against seed-hull exclusion, postharvest handling, and unresolved dietary phototoxicity limits per the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md).[^johnny-shoots-8222][^pmc-9689458][^kreft-2013]
 
 <a id="harvest-buckwheat-cotyledon-before-bitterness"></a>
 1. **Cut at bright cotyledon expansion before true-leaf bitterness**: Time harvest between 7 and 12 days after sowing when shoots reach 3 to 4 inches (or up to 6 inches for extra tray mass) with expanded flat tart cotyledons just prior to true-leaf unfolding.[^johnny-buckwheat-2151][^johnny-shoots-8222] Allowing true leaves to overtake the canopy sharpens bitter astringency and toughens stems (`kalinova-2023` reports unpleasant bitterness climbing sharply in late microgreen harvests compared with tender younger shoots).[^kalinova-2023]
@@ -117,7 +117,9 @@ Harvesting [buckwheat microgreens](../crops/buckwheat-microgreens.md) balances s
 [^johnny-buckwheat-2151]: Johnny's Selected Seeds, *Buckwheat Organic Shoot Seed (2151SG)*: https://www.johnnyseeds.com/vegetables/shoots/buckwheat-organic-shoot-seed-2151SG.html
 [^johnny-shoots-8222]: Johnny's Selected Seeds, *Shoots Growing Instructions (8222)*: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd50f0f7f/assets/information/8222-shoots-growing-instructions.pdf
 [^kalinova-2023]: Pexová Kalinová & Mayowa Nojeem (2023), *Fagopyrum* ('Jana' buckwheat microgreens & bitterness): https://ojs.sazu.si/fagopyrum/article/download/8045/7523
-[^pmc-9689458]: Postharvest storage temperatures and sanitization shelf life in buckwheat microgreens (2022, PMC9689458): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9689458
+[^pmc-9689458]: [Yan et al. (2022) — Effects of Storage Temperature, Packaging Material and Wash Treatment on Quality and Shelf Life of Tartary Buckwheat Microgreens](https://www.mdpi.com/2304-8158/11/22/3630).
 [^kreft-2013]: [Kreft, Janeš and Kreft (2013), analytical sprout study and intake extrapolation](https://hrcak.srce.hr/en/file/162748).
 [^pmc-4869006]: Sytar et al. (2016), *Molecules* (PMC4869006, buckwheat sprout nutrition & safety): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4869006
 [^pmc-13606827]: Fagopyrin F quantification and fagopyrism evidence review (2026, PMC13606827): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13606827
+
+For the scope of the cited storage research, see the [common-versus-Tartary study comparison](../guides/buckwheat-microgreen-storage-evidence.md).
