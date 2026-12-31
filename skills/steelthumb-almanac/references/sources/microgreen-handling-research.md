@@ -39,3 +39,10 @@ The [guide](../guides/microgreen-water-and-handling.md) separates the two workfl
 LSU’s inspected troubleshooting passage supports crop disposition. Retrieval details are in the [corn-shoot source note](corn-shoots-research.md). No claim that a photograph or visual inspection detects every contaminant.[^lsu-home-microgreens]
 
 [^lsu-home-microgreens]: [LSU AgCenter — Home microgreens guide](https://www.lsuagcenter.com/articles/page1625257098667).
+
+<a id="december-review"></a>
+## Shared-guide review, 2026-12-31
+
+Reopened Penn State through direct publisher HTML (HTTP 200) after browser-reader access failed. Inspected Water Quality, Packaging and Handling, and Compliance with FSMA and Best Practices; author names and update date match the catalog. All four retained guide claims match those passages. Search results included this almanac's own published pages; they were not used as independent evidence.
+
+Reopened Purdue's Preparation and Food Safety Tips and LSU's Troubleshooting Microgreens. The three remaining claim records match those passages. The guide's water decision aid is editorial and supplies no analytical standard or treatment design. General applicability now reflects use by several crop routes, while preserving the absence of crop-specific efficacy evidence. Legal summaries, broad risk comparisons, sanitizer recipes and generic storage durations remain outside the adopted claims. No new field outcome or water-test result is recorded.

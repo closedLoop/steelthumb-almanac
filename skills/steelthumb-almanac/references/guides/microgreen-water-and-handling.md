@@ -22,8 +22,8 @@ steelthumb:
     kind: descriptive
     statement: Penn State specifies E. coli-free water for soaking, rinsing, irrigation and harvest washing.
     applicability:
-      conditions: General microgreen production guidance; application to blanched corn shoots is an editorial
-        transfer, not crop-specific validation or a legal compliance determination.
+      conditions: General microgreen production guidance from Penn State; crop-specific application is
+        an editorial transfer, not a tested intervention result or legal compliance determination.
     evidence:
     - source_id: psu-microgreen-safety
       relation: supports
@@ -33,8 +33,8 @@ steelthumb:
     statement: Stop using private-source water with detectable E. coli until consistently effective treatment
       is established.
     applicability:
-      conditions: General microgreen production guidance; application to blanched corn shoots is an editorial
-        transfer, not crop-specific validation or a legal compliance determination.
+      conditions: General microgreen production guidance from Penn State; crop-specific application is
+        an editorial transfer, not a tested intervention result or legal compliance determination.
     evidence:
     - source_id: psu-microgreen-safety
       relation: supports
@@ -43,8 +43,8 @@ steelthumb:
     kind: recommendation
     statement: Keep irrigation hoses and nozzles off the ground.
     applicability:
-      conditions: General microgreen production guidance; application to blanched corn shoots is an editorial
-        transfer, not crop-specific validation or a legal compliance determination.
+      conditions: General microgreen production guidance from Penn State; crop-specific application is
+        an editorial transfer, not a tested intervention result or legal compliance determination.
     evidence:
     - source_id: psu-microgreen-safety
       relation: supports
@@ -54,8 +54,8 @@ steelthumb:
     statement: Penn State discourages post-harvest production washing unless necessary because it can
       spread contamination.
     applicability:
-      conditions: General microgreen production guidance; application to blanched corn shoots is an editorial
-        transfer, not crop-specific validation or a legal compliance determination.
+      conditions: General microgreen production guidance from Penn State; crop-specific application is
+        an editorial transfer, not a tested intervention result or legal compliance determination.
     evidence:
     - source_id: psu-microgreen-safety
       relation: supports
@@ -109,6 +109,17 @@ Keep irrigation hoses and nozzles off the ground.[^psu-microgreen-safety]
 
 Record the water source and available test evidence before production. For a private source, arrange applicable testing and treatment advice rather than inventing a sanitizer dose. This guide supplies no sampling frequency, analytical detection limit or treatment design. Actual water status remains a grower input. Local requirements and advisories need their own current assessment.
 
+Editorial decision aid:
+
+| What is known | Next decision |
+| --- | --- |
+| Water source or test status is unknown | Identify the source and obtain applicable testing advice; record uncertainty rather than assigning a passing result. |
+| A private-source result detects E. coli | Follow the [stop-use instruction](#private-water); obtain a consistently effective treatment plan before resuming. |
+| Treatment is proposed | Confirm the actual equipment, operating conditions and verification plan with qualified local support. A technology name is not a validated installation. |
+| A report records no detection | Preserve the report's sample date, location, method and reporting limit. Do not turn that sample into a guarantee for every future use. |
+
+These are recordkeeping and decision prompts, not a new sampling standard. This guide does not prescribe analytical limits, a testing interval or a treatment dose.
+
 ## Keep the washing stage explicit
 
 <a id="production-washing"></a>
@@ -122,7 +133,7 @@ Keep microgreens away from raw meat and its juices.[^purdue-microgreen-foodlink]
 
 These instructions address different stages: production before packaging, and preparation immediately before eating. A consumer rinse is not evidence that contaminated shoots have been made safe. Do not use this guide to justify harvesting a suspect tray or to infer a refrigerated shelf life.
 
-The [corn-shoot procedure](../procedures/grow-corn-shoots.md) applies these general controls as a disclosed transfer. They do not establish the risk characteristics of dark-grown shoots, replace seed-lot information, or resolve crop temperature and nutrient settings. For the general cultivation arrangement see [indoor microgreen trays](../systems/indoor-microgreen-trays.md).
+The [corn-shoot procedure](../procedures/grow-corn-shoots.md) and [komatsuna harvest task](../procedures/harvest-komatsuna-microgreens.md) apply selected general controls as disclosed transfers. They do not establish the risk characteristics of dark-grown shoots, replace seed-lot information, or resolve crop temperature and nutrient settings. For the general cultivation arrangement see [indoor microgreen trays](../systems/indoor-microgreen-trays.md).
 
 [Source inspection and limits](../sources/microgreen-handling-research.md).
 
@@ -139,3 +150,5 @@ Keep this response separate from adjusting conditions for the next sowing. Follo
 LSU discards mold-affected crops, sanitizes the trays and restarts when growth is uncertain.[^lsu-home-microgreens]
 
 [^lsu-home-microgreens]: [LSU AgCenter — Home microgreens guide](https://www.lsuagcenter.com/articles/page1625257098667).
+
+For observations before diagnosing a failed tray, use the [seedling-failure guide](microgreen-seedling-failure.md). Source fidelity was rechecked on 2026-12-31; see the [inspection record](../sources/microgreen-handling-research.md#december-review).
