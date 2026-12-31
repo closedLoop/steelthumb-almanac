@@ -1,0 +1,17 @@
+# Amaranth storage evidence review — 2026-12-31
+
+Previous goal turn: progress, yield-model precision note pushed in 7621cc5. Reviewer: assistant. This working-tree review concerns storage evidence and its handoff to the home procedure; it does not validate a commercial cold chain.
+
+Read the original Gudžinskaitė 2025 PDF retrieved from the publisher asset server, including all methods, results, discussion and conclusion. The outcome measured is biochemical; the broader shelf-life language does not add a measured rejection endpoint. No figure-derived value or lighting prescription adopted. Corrected the dossier's scope by adding the inspected source and a claim with exact locators.
+
+Opened Arya 2023's original publisher HTML through its referral URL after the base URL failed. Read §§2.1–2.2, 2.4–2.8, 3.4 and relevant discussion. This supplies a visual-quality storage observation, now described in the dossier with its applicability limits. Methods and results disagree on ambient temperature. Species/cultivar, detailed package specification and numerical rejection cutoff remain unresolved. The observed refrigeration result is not converted to a home safety deadline. No numerical table or figure value was extracted; the reported result is in §3.4 prose.
+
+Access record: ScienceDirect base-page fetch failed; referral URL opened full HTML. PDF download page returned an error, and Elsevier API returned metadata only for Arya. A second API request was rate-limited. No implication that an unavailable original PDF was read, and no assets are committed.
+
+A further lead is [Sustainable cultivation and value-addition of green amaranth microgreens through nutritional profiling, packaging, and ready-to-serve beverage formulation](https://www.sciencedirect.com/science/article/pii/S2772753X25003090), DOI 10.1016/j.focha.2025.101200. Search/catalog records identify packaging and sensory research; publisher full text remains inaccessible in this pass. Do not adopt its advertised storage period until methods, cultivar, sampling, packaging and acceptance criterion are inspected. Author/date metadata also need confirmation from the original; catalog publication dates differ. This lead stays outside the bundle.
+
+Changes: two source entries and two individually linked descriptive claims, reader-facing endpoint comparison, harvest-task link and updated next action. Research observations remain separate from the practical home-storage owner. No inferred microbiological safety, additive treatment, field outcome or home holding-period guarantee.
+
+Rubric I/S/F/C/Q/T/D/G/O/N = NR/NR/4/4/NR/NR/NR/4/4/4 for this storage addition; no normalized collection score. Fidelity covers only the newly inspected source-scope assertions. Task completeness remains limited by identified-material and endpoint details. Skill reflection: existing requirements already separate observed outcomes, interpretations and recommendations; applied them without adding redundant instructions.
+
+Validation: repository and standalone-copy structural checks PASS — 2724 documents, 8980 claims, 16741 local references. Inventory PASS — 497 candidates, 485 linked profiles, 22 system queues. `git diff --check` passed. Index membership/titles unchanged. Reviewed new claim/body agreement and harvest link. Full OKF/PROV conformance and field outcomes remain untested. Next: inspect the accessible primary visual-score definition cited by Arya and seek full methods for the packaging lead; broader global coverage remains unassessed.

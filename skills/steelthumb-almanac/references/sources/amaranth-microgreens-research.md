@@ -63,6 +63,12 @@ sources:
 - id: pmc-10930722
   title: 'Bioactive properties and phenolic profile of microgreen juices including amaranth (Frontiers / PMC10930722, 2024)'
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10930722
+- id: gudzinskaite-2025
+  title: Light Modulation of Photosynthate Accumulation in Microgreens Grown in a Controlled Environment During Storage
+  resource: https://www.mdpi.com/2311-7524/11/2/176
+- id: arya-2023
+  title: Microgreens of tropical edible-seed species, an economical source of phytonutrients- insights into nutrient content, growth environment and shelf life
+  resource: https://www.sciencedirect.com/science/article/pii/S2666833523000485?via%3Dihub=
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -88,6 +94,24 @@ steelthumb:
     - source_id: silva-2025
       relation: supports
       locator: Section 2.1, apparatus and irrigation scheduling
+  - id: amaranth-storage-visual-result
+    kind: descriptive
+    statement: Arya et al. report six days of shelf life for amaranth microgreens in PPE zip-lock bags at 4 °C, using visual-quality assessment.
+    applicability:
+      conditions: Thrissur, India study; amaranth species/cultivar and a numerical rejection cutoff are not specified in the inspected storage methods. Reported quality observation, not a home food-safety limit.
+    evidence:
+    - source_id: arya-2023
+      relation: supports
+      locator: Sections 2.1–2.2, 2.6 and 3.4
+  - id: amaranth-storage-sugar-endpoint
+    kind: descriptive
+    statement: Gudžinskaitė et al. measured sugar content during refrigerated storage; the reported analytical endpoint does not establish a microbial or sensory rejection date.
+    applicability:
+      conditions: Lithuanian greenhouse Amaranthus tricolor from CN Seeds, cultivar unspecified; dry-weight sugar analysis and within-day treatment comparisons.
+    evidence:
+    - source_id: gudzinskaite-2025
+      relation: supports
+      locator: Sections 2.1–2.3 and Results, Sugar Accumulation in Microgreens
 
 ---
 This dossier links evidence for [amaranth microgreens](../crops/amaranth-microgreens.md). Review coverage is passage-specific; listing a source does not verify every claim in the crop collection.
@@ -173,3 +197,17 @@ Read Senevirathne's original PDF methods and visually inspected Table 1, includi
 ## Yield-model precision
 
 A visual spot check of Silva Table 2 found agreement between paired observed mass/yield entries, but differently located peaks from the printed fitted equations. Coefficient rounding is a plausible explanation, not a confirmed correction. Obtain full-precision fits or underlying data before adopting an optimum.[^silva-2025]
+
+<a id="storage-evidence"></a>
+## Storage endpoints
+
+<a id="amaranth-storage-visual-result"></a>
+Arya et al.'s visual-quality study reports **six days at 4 °C in PPE zip-lock bags** for amaranth. The inspected methods leave species/cultivar, rejection cutoff and packaging specifications insufficiently resolved for a reproducible cultivar-specific protocol. Their ambient-temperature descriptions also differ between methods and results. Do not turn this observation into a safety guarantee.[^arya-2023]
+
+<a id="amaranth-storage-sugar-endpoint"></a>
+Gudžinskaitė et al.'s refrigerated storage experiment measures dry-weight sugars and compares treatments within sampling days. Its shelf-life discussion does not supply a measured microbial or sensory rejection endpoint.[^gudzinskaite-2025]
+
+Use the [home storage task](../procedures/harvest-amaranth-microgreens.md#home-refrigeration) for current practical guidance. A validated holding period requires identified material, defined packaging/handling, an explicit acceptance criterion and relevant safety evidence. These papers answer different questions and are not combined into a storage-duration range.
+
+[^arya-2023]: Arya, K.S., M. Sangeeta Kutty and T. Pradeepkumar (2023), *Future Foods* 8:100262, DOI 10.1016/j.fufo.2023.100262: https://www.sciencedirect.com/science/article/pii/S2666833523000485?via%3Dihub=
+[^gudzinskaite-2025]: Gudžinskaitė, I., K. Laužikė, A. Pukalskas and G. Samuoliene (2025), *Horticulturae* 11(2):176, DOI 10.3390/horticulturae11020176: https://www.mdpi.com/2311-7524/11/2/176

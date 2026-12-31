@@ -79,7 +79,7 @@ For [amaranth microgreens](../crops/amaranth-microgreens.md), follow this task a
 
 ## Follow-up and limits
 
-Editorial record: harvest date, stage, packaging and refrigeration history. No amaranth-specific holding duration is established here. Appearance and rinsing cannot certify suspect greens as safe. Commercial pack-out, wash-water treatment and cold-chain validation require their own applicable evidence; this home route does not supply them.
+Editorial record: harvest date, stage, packaging and refrigeration history. The [storage-evidence comparison](../sources/amaranth-microgreens-research.md#storage-evidence) includes a visual-quality observation, but no validated cultivar-specific home holding duration is established here. Appearance and rinsing cannot certify suspect greens as safe. Commercial pack-out, wash-water treatment and cold-chain validation require their own applicable evidence; this home route does not supply them.
 
 <a id="harvest-amaranth-wash-and-fsma"></a>
 US commercial coverage is a separate question. FDA lists exclusions, including personal/on-farm consumption, and qualified exemptions.[^fda-produce-safety] Consult its current coverage resources for the operation; cutting above medium alone does not determine obligations or Subpart M classification.
