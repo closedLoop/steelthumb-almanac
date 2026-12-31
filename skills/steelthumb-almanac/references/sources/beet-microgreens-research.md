@@ -49,8 +49,8 @@ sources:
   title: Microgreens—A Comprehensive Review of Bioactive Molecules and Health Benefits
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/
 - id: pmc11842852_nutrition
-  title: Nutritional Quality Profiles of Six Microgreens
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC11842852/
+  title: Balik et al. (2025), Nutritional quality profiles of six microgreens, Scientific Reports 15:6213
+  resource: https://www.nature.com/articles/s41598-025-85860-z
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -77,7 +77,21 @@ steelthumb:
     applicability:
       conditions: Early Wonder Tall Top, January 2006 greenhouse trial; not a universal fertilizer recipe
         or toxicity ceiling.
+  - id: red-beet-composition-study
+    kind: descriptive
+    statement: Balik et al. report red beet ascorbic acid of 32.72 mg/100 g fresh weight and nitrate of
+      636.41 mg/kg fresh weight; these are study means, not universal crop values or a fertilizer-response
+      result.
+    evidence:
+    - source_id: pmc11842852_nutrition
+      relation: supports
+      locator: 'Tables 1 and 5, Red beet rows; Materials and methods: plant materials, ascorbic acid,
+        nitrate concentration'
+    applicability:
+      conditions: Peat-based growth-chamber crop; cultivar and beet-specific harvest day not identified
+        in the inspected methods.
 ---
+
 
 
 
@@ -88,7 +102,7 @@ This dossier contains reviewed passages and claims still requiring audit for [Be
 1. **Botanical scope:** GRIN includes several cultivated groups within *Beta vulgaris* subsp. *vulgaris*, including Garden Beet and Leaf Beet. Its displayed family is Chenopodiaceae; it does not support attributing an Amaranthaceae placement to that page. The crop hub uses the explicit cultivated-group scope.[^grin_beta_vulgaris]
 2. **Experimental growing evidence:** Murphy (2006) covers seed, medium and fertilizer experiments. The [commercial-trial limits](#fertility-response-tradeoff) below have been inspected; other chapter-specific claims remain outside this pass.
 3. **Home establishment and supplier trial:** UMD and IFAS support the scoped [home procedure](../procedures/establish-beet-microgreens.md). Johnny’s 2017 original chart and methods support the [Bull’s Blood observation and its limits](../crops/beet-microgreens.md#bulls-blood-yield-benchmark). Product and other commercial production claims need separate inspection.
-4. **Composition and pathology:** Original methods, cultivar/stage applicability and quantitative interpretation still need review. No beet-specific nutrient or dietary claim is established by this dossier.
+4. **Composition:** The [red-beet study observation](#red-beet-composition-study) is scoped below. Other composition and pathology claims still require original-method review.
 
 <a id="soak-versus-vermiculite-divergence"></a>
 
@@ -112,7 +126,7 @@ This dossier contains reviewed passages and claims still requiring audit for [Be
 [^usu_microgreens]: [USU Extension: Grow Your Own Microgreens](https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf)
 [^purdue_foodlink]: [Purdue Extension FoodLink: Microgreens](https://extension.purdue.edu/foodlink/food.php?food=microgreens)
 [^pmc9864543_review]: [Bhaswant et al. (2023): Microgreens Bioactive Molecules Review (PMC9864543)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/)
-[^pmc11842852_nutrition]: [Balik et al. (2025): Nutritional Quality Profiles of Six Microgreens (PMC11842852)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11842852/)
+[^pmc11842852_nutrition]: [Balik et al. (2025): Nutritional quality profiles of six microgreens](https://www.nature.com/articles/s41598-025-85860-z)
 
 <a id="fertility-response-tradeoff"></a>
 ## Commercial fertilizer trial: scope and unresolved dose
@@ -125,3 +139,19 @@ A reproduction gap remains: printed p. 77 reports incorporating 40 g calcium nit
 ## Home storage scope
 
 The [harvest task](../procedures/harvest-beet-microgreens.md#chill-tolerant-cold-storage) selects Purdue’s general home refrigerator method.[^purdue_foodlink] UMD instead describes rinsing and drying before immediate use or refrigeration.[^umd_microgreens] These are differently described handling routes, not a controlled comparison proving washing improves or reduces beet shelf life. Neither establishes a beet-specific commercial holding guarantee. Resolve cultivar, harvest stage, package, temperature and quality-rejection endpoints in an original beet storage trial before adding one.
+
+<a id="red-beet-composition-study"></a>
+## Red-beet composition: one growth-chamber study
+
+Balik et al. (2025) report the following red-beet means on a fresh-weight basis.[^pmc11842852_nutrition]
+
+| Analyte | Reported result | Location |
+| --- | --- | --- |
+| Ascorbic acid | 32.72 ± 0.08 mg/100 g FW | Table 1 |
+| Nitrate | 636.41 ± 52.78 mg/kg FW | Table 5 |
+
+The inspected methods and table footnotes do not identify the ± statistic or replication count; it is not labeled SD or SE here. Ascorbic acid was measured by HPLC and nitrate colorimetrically. These are measurements of composition, not dietary outcomes.[^pmc11842852_nutrition]
+
+The crop grew in peat-based medium in a growth chamber. Methods give a general first-true-leaf harvest window of 7–21 days after germination, without a beet-specific day or named cultivar. Nutrient reporting combines “¼ strength” with listed concentrations; the dilution basis needs clarification before interpreting this as an applied dose. The study does not compare fertilizer rates or establish an optimum.[^pmc11842852_nutrition]
+
+Do not transfer these means to all cultivars or the home tray route. Obtain cultivar, replication, exact harvest stage/date and nutrient dilution details before designing a matched comparison. Soluble/total oxalate, betalain quantities and dietary interpretation remain separate unresolved questions.

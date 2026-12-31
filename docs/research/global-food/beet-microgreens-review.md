@@ -21,7 +21,7 @@ Crop hub I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/3/3/4/4/4, weighted 86.25/100 within th
 
 Next research decisions:
 
-1. Inspect original composition methods, cultivar, stage and fresh/dry basis before publishing nutrient quantities. Reviews alone do not establish medical advice.
+1. [Composition review](beet-composition-review.md) now records original red-beet ascorbic-acid and nitrate measurements with fresh-weight basis. Resolve cultivar, replication and nutrient dilution before a matched comparison; other composition and dietary claims remain unreviewed.
 2. Audit commercial pregermination methods and resolve Chapter 9 fertilizer amount/basis before any executable commercial route.
 3. Obtain beet-specific storage methods and quality-rejection endpoints; a sampling interval is not an established shelf life.
 4. Review hydroponic, aquaponic and aeroponic suitability independently, with regional/climate applicability. Current extension route cannot certify these systems.
