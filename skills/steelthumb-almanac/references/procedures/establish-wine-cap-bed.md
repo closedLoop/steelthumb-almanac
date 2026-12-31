@@ -1,7 +1,7 @@
 ---
 type: Procedure
 title: Establish a wine cap bed
-description: Inoculate an outdoor hardwood-chip bed using a labeled North Spore spawn bag.
+description: Separate supplier methods for a hardwood-chip bed and a fall-planted straw bed.
 status: draft
 sources:
 - id: ns-wine-spawn
@@ -10,6 +10,10 @@ sources:
 - id: ns-wine-guide
   title: How to Grow Wine Cap Mushrooms — Mary Berecka, North Spore, 2025-10-11
   resource: https://northspore.com/blogs/the-black-trumpet/species-spotlight-wine-cap
+- id: ff-wine-fall-2025
+  title: Field & Forest Products — How to Plant a Wine Cap Mushroom Bed In Fall for a Spring Harvest (26
+    August 2025)
+  resource: https://fieldforest.net/blog/how-to-plant-a-wine-cap-mushroom-bed-in-fall-for-a-spring-harvest/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -95,6 +99,58 @@ steelthumb:
       unit: week
       value: 4
       basis: From inoculation to frost; not time to fruiting.
+  - id: ff-material
+    kind: recommendation
+    statement: Use clean, dry oat, wheat or rye straw, not hay.
+    applicability:
+      conditions: Field & Forest fall-planted straw-primary outdoor wine-cap bed; supplier method, not
+        a universal climate or yield claim.
+    evidence:
+    - source_id: ff-wine-fall-2025
+      relation: supports
+      locator: Steps 2–3
+  - id: ff-rate
+    kind: recommendation
+    statement: Use 5 lb sawdust spawn for about 32 lb straw across 25 ft².
+    applicability:
+      conditions: Field & Forest fall-planted straw-primary outdoor wine-cap bed; supplier method, not
+        a universal climate or yield claim.
+    evidence:
+    - source_id: ff-wine-fall-2025
+      relation: supports
+      locator: Step 3
+    quantity:
+      property: spawn_mass
+      value: 5
+      unit: lb
+      basis: Supplier bag for approximately 32 lb straw and 25 ft²; straw moisture basis not specified.
+  - id: ff-soak
+    kind: recommendation
+    statement: Soak straw for 3–5 days, then drain.
+    applicability:
+      conditions: Field & Forest fall-planted straw-primary outdoor wine-cap bed; supplier method, not
+        a universal climate or yield claim.
+    evidence:
+    - source_id: ff-wine-fall-2025
+      relation: supports
+      locator: Steps 4–5
+    quantity:
+      property: straw_soaking_duration
+      min: 3
+      max: 5
+      unit: day
+      basis: Supplier preferred hydration method before construction, not a validated pasteurization treatment.
+  - id: ff-layers
+    kind: recommendation
+    statement: Layer 3 inches straw, half the spawn, another 3 inches straw, remaining spawn, then 2 inches
+      wood chips.
+    applicability:
+      conditions: Field & Forest fall-planted straw-primary outdoor wine-cap bed; supplier method, not
+        a universal climate or yield claim.
+    evidence:
+    - source_id: ff-wine-fall-2025
+      relation: supports
+      locator: Step 5
   relations:
   - predicate: applies_to
     target: /crops/wine-cap.md
@@ -103,6 +159,10 @@ steelthumb:
 ---
 
 # Establish a wine cap bed
+
+Choose a supplier branch before gathering materials. The first branch below uses the existing North Spore hardwood-chip product; the later branch uses Field & Forest straw-bed instructions. Do not mix their bag rates or layers.
+
+## North Spore hardwood-chip branch
 
 Have the specified spawn product, known untreated hardwood material, water, a ruler and a measured site. Confirm the supplied bag and current instructions match this route before using its area rate; obtain the supplier rate for other bag sizes. No spawn-mass conversion is possible from the inspected page.
 
@@ -128,12 +188,34 @@ North Spore advises inoculation after average daytime temperatures exceed freezi
 
 Record actual bed area, layer depths, wood origin and date, then follow [bed care](care-for-wine-cap-bed.md). Compare the setup with this route if establishment fails; do not assume inoculation guarantees colonization.
 
+## Field & Forest fall straw-bed branch
+
+Start with identified wine-cap sawdust spawn matching this supplier’s instructions, known straw material, a measured outdoor site and equipment for soaking and draining. Confirm local autumn timing with the supplier; the article’s seasonal example is not a global calendar. Resolve shade, drainage and water access for the actual site before construction.
+
+<a id="ff-material"></a>
+Use clean, dry oat, wheat or rye straw, not hay.[^ff-wine-fall-2025]
+
+<a id="ff-rate"></a>
+Use 5 lb sawdust spawn for about 32 lb straw across 25 ft².[^ff-wine-fall-2025]
+
+<a id="ff-soak"></a>
+Soak straw for 3–5 days, then drain.[^ff-wine-fall-2025]
+
+<a id="ff-layers"></a>
+Layer 3 inches straw, half the spawn, another 3 inches straw, remaining spawn, then 2 inches wood chips.[^ff-wine-fall-2025]
+
+The two straw layers total 6 inches before the separate chip cap; these are construction depths, not replenishment quantities. The source does not label the straw weight as dry matter or define compaction, so do not derive a dry-weight spawn percentage or packed substrate volume. Hydration is not evidence of sterilization or pasteurization. The wood-chip cap serves a different role from the primary food material in the hardwood-only branch. Keep the material identity and supplier instructions with the record.
+
+After building, record area, spawn lot, substrate weights as received, soak dates and actual layer depths. Observe moisture and establishment through the [care task](care-for-wine-cap-bed.md); that connection is an editorial cross-source extension, not a single tested protocol. For fruiting bodies, retain the [identity and harvest checks](harvest-wine-cap.md). Local watering quantity, contamination diagnosis and measured regional performance remain unresolved. No promised spring harvest or higher yield is adopted.
+
 ## Route boundary
 
-This selects the product-page shallow bed. The same supplier's article describes a deeper alternating-layer bed; it is an alternative, not additional layers to append here. The hardwood-only selection avoids their differing mixed-wood proportions. See [source notes](../sources/wine-cap-research.md) before adapting. No pasteurization, fertilizer or universal watering volume is prescribed by this procedure.
+The North Spore branch selects the product-page shallow bed. The same supplier's article describes a deeper alternating-layer bed; it is an alternative, not additional layers to append here. The hardwood-only selection avoids their differing mixed-wood proportions. See [source notes](../sources/wine-cap-research.md) before adapting. No pasteurization, fertilizer or universal watering volume is prescribed by this procedure.
 
 [Crop](../crops/wine-cap.md) · [Outdoor bed system](../systems/outdoor-mushroom-beds.md).
 
 
 [^ns-wine-spawn]: [Organic Wine Cap Mushroom Sawdust Spawn — North Spore](https://northspore.com/products/wine-cap-sawdust-spawn).
 [^ns-wine-guide]: [How to Grow Wine Cap Mushrooms — Mary Berecka, North Spore, 2025-10-11](https://northspore.com/blogs/the-black-trumpet/species-spotlight-wine-cap).
+
+[^ff-wine-fall-2025]: [Field & Forest Products — How to Plant a Wine Cap Mushroom Bed In Fall for a Spring Harvest (26 August 2025)](https://fieldforest.net/blog/how-to-plant-a-wine-cap-mushroom-bed-in-fall-for-a-spring-harvest/).

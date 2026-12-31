@@ -19,6 +19,10 @@ sources:
 - id: ns-outdoor-troubleshooting
   title: North Spore — Troubleshooting Your Outdoor Grow (undated)
   resource: https://north-spore.reamaze.io/kb/outdoor-grows/troubleshooting-your-outdoor-grow
+- id: ff-wine-fall-2025
+  title: Field & Forest Products — How to Plant a Wine Cap Mushroom Bed In Fall for a Spring Harvest (26
+    August 2025)
+  resource: https://fieldforest.net/blog/how-to-plant-a-wine-cap-mushroom-bed-in-fall-for-a-spring-harvest/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -48,3 +52,9 @@ Research local substrate and irrigation practice, tropical/arid/cold-season limi
 Opened North Spore’s original support article, undated. The New England perennial-bed question supports two spring-check/renewal claims. No layer thickness or addition rate is supplied. Same supplier lineage as the existing product and blog, not independent corroboration. Broader frost, contamination, log and other-species assertions were not adopted. Original summaries only; source rights retained.[^ns-outdoor-troubleshooting]
 
 [^ns-outdoor-troubleshooting]: [North Spore — Troubleshooting Your Outdoor Grow (undated)](https://north-spore.reamaze.io/kb/outdoor-grows/troubleshooting-your-outdoor-grow).
+
+## Field & Forest straw branch, inspected 2026-12-31
+
+Opened original article, 26 August 2025. Steps 2–5 support four establishment claims. Renewal says only “several inches”; exact addition remains unresolved. No yield, biological-soak benefit or guaranteed spring harvest adopted. Original summaries only; no images redistributed.[^ff-wine-fall-2025]
+
+[^ff-wine-fall-2025]: [Field & Forest Products — How to Plant a Wine Cap Mushroom Bed In Fall for a Spring Harvest (26 August 2025)](https://fieldforest.net/blog/how-to-plant-a-wine-cap-mushroom-bed-in-fall-for-a-spring-harvest/).

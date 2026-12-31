@@ -37,6 +37,7 @@ The initial route starts with purchased, labeled sawdust spawn. Preserve supplie
 | System | [Outdoor substrate bed](../systems/outdoor-mushroom-beds.md) |
 | Material / site | [Untreated hardwood chips; partial shade](../procedures/establish-wine-cap-bed.md#substrate) |
 | Bed area | [About 16 ft² per cited product bag](../procedures/establish-wine-cap-bed.md#area); bag mass unknown, not a generic spawn rate |
+| Straw alternative | [Field & Forest fall straw-bed branch](../procedures/establish-wine-cap-bed.md#ff-material); separate spawn rate and layers |
 | Layers | [About 1 in below spawn, 2–3 in above](../procedures/establish-wine-cap-bed.md#base) |
 | Season | [Supplier frost-window guidance](../procedures/establish-wine-cap-bed.md#season); local adaptation required |
 | Moisture | [Establishment and established-bed checks](../procedures/care-for-wine-cap-bed.md) |
