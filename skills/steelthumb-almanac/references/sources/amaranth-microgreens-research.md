@@ -58,7 +58,7 @@ sources:
   title: 'Amaranth Microgreen Cultivation: Seeding Density, Substrate Type, Electrical Conductivity, and Application Interval of Nutrient Solutions (Silva et al., 2025)'
   resource: https://www.mdpi.com/2311-7524/11/8/870
 - id: senevirathne-2019
-  title: 'Seed dormancy and slow emergence in tropical leafy vegetable microgreen lots including Amaranthus (Senevirathne et al., 2019)'
+  title: 'Germination, harvesting stage, antioxidant activity and consumer acceptance of ten microgreens (Senevirathne et al., 2019)'
   resource: https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
 - id: pmc-10930722
   title: 'Bioactive properties and phenolic profile of microgreen juices including amaranth (Frontiers / PMC10930722, 2024)'
@@ -95,7 +95,7 @@ This dossier links evidence for [amaranth microgreens](../crops/amaranth-microgr
 <a id="amaranth-microgreens-source-evidence-scope"></a>
 ## Reviewed evidence
 
-The [assay review](#assay-scope) distinguishes measured mineral and nitrate values from safety thresholds. The [feeding review](#feeding-scope) separates experimental systems and questions. Identity and seed-lot assertions still need their own source checks; earlier catalog-wide verification language has been withdrawn.
+The [assay review](#assay-scope) distinguishes measured mineral and nitrate values from safety thresholds. The [feeding review](#feeding-scope) separates experimental systems and questions. Identity and seed-lot interpretation are reviewed below; earlier catalog-wide verification language has been withdrawn.
 
 <a id="amaranth-microgreens-source-gaps"></a>
 ## Unresolved reader decisions
@@ -160,4 +160,11 @@ A reproducible route still needs explicit solution maintenance, drainage/return 
 
 The [establishment](../procedures/establish-amaranth-microgreens.md) and [harvest](../procedures/harvest-amaranth-microgreens.md) tasks apply inspected extension guidance to home trays. They separate a general starting density from an amaranth optimum and select an early harvest endpoint. Their source metadata identifies the supporting passages. This editorial route is not an experimental outcome or a commercial-system validation.
 
-Identity and seed-lot claims remain outside that review. Hydroponic reproduction, cultivar-specific density trials and refrigerated shelf-life validation require further evidence. Follow the task-specific limits rather than combining settings from the research papers into a new recipe.
+Identity and seed-lot interpretation received a separate review below. Hydroponic reproduction, cultivar-specific density trials and refrigerated shelf-life validation require further evidence. Follow the task-specific limits rather than combining settings from the research papers into a new recipe.
+
+<a id="identity-seed-review"></a>
+## Identity and seed-test review
+
+Opened GRIN taxon headings/family records and the original Bucky and Silva material descriptions. The [crop identity claim](../crops/amaranth-microgreens.md#amaranth-microgreens-taxonomy-stage) names the tested seed materials without assigning species from color alone.
+
+Read Senevirathne's original PDF methods and visually inspected Table 1, including its treatment and uncertainty footnote. The [seed-test claim](../crops/amaranth-microgreens.md#amaranth-microgreens-seed-germ-variability) now preserves the treated material and separate treatment means. Removed the former range and unsupported dormancy diagnosis. The paper's citation of priming research is not an inspected treatment recommendation here. An untreated, identified seed-lot comparison is needed before extrapolating that result to the home route.

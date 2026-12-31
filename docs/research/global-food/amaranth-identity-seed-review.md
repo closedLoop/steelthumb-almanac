@@ -1,0 +1,17 @@
+# Amaranth identity and seed-test review — 2026-12-31
+
+Previous goal turn: progress, home routes pushed in 09b8f35. This review covers working-tree crop identity, seed-test interpretation and source-dossier inspection scope. Reviewer: assistant. The global goal remains active.
+
+Opened original GRIN records 2807 and 70070, taxon headings and families. Reopened Bucky 2024 §2.1 and Silva 2025 Introduction/§2.1 for experimentally identified seed material. Removed the crop's broad mapping of color/product names to species and its exclusive indoor framing. Named materials are examples, not a key for identifying other seed products. Retained navigation to mature leaf and grain uses.
+
+The browser could not open the Senevirathne 2019 PDF. Direct retrieval from the existing publisher storage URL returned HTTP 200; read original title, methods pp. 91–93 and discussion, and visually inspected Table 1 on printed p. 93. Corrected the title in crop and source metadata to *Germination, harvesting stage, antioxidant activity and consumer acceptance of ten microgreens*, DOI 10.4038/cjs.v48i1.7593. No source PDF or rendered image is committed.
+
+The table footnote identifies fungicide-treated seed; species is not resolved. Replaced an apparent prediction interval with separate treatment means and their reported uncertainty. Retained laboratory and replicate context. Removed inferred deep dormancy, disease mimicry and the implication that the threshold was eventually observed. The censored endpoint does not supply an eventual emergence date. The research material is not silently substituted for untreated culinary seed.
+
+No priming or growth-regulator protocol was adopted from the secondary citation. Next evidence for that question would be an inspected primary study using identified untreated edible-use material and an appropriate endpoint, with treatment and food-use applicability assessed separately. Weak emergence in the home route still goes through the maintained symptom/check/referral guide.
+
+Crop-hub rubric I/S/F/C/Q/T/D/G/O/N = 3/4/4/4/3/3/3/4/4/4 = 88.75/100, usable scoped draft. Current review covers identity and seed-test claims; the remaining assay claim relies on the documented original-table inspection in [the nitrate review](amaranth-nitrate-review.md), not a fresh assay audit. Home task evidence is recorded in [the home-route review](amaranth-home-route-review.md). Deductions: no universal cultivar mapping; card and linked home tasks do not yet supply a complete controlled-system route; troubleshooting has no confirmed amaranth pathogen diagnosis. Structural scores depend on the checks below. Source-dossier catalog-wide fidelity remains NR; no full collection or global-coverage pass is inferred.
+
+Skill reflection: existing requirements to preserve material, treatment, units and uncertainty cover this correction. No duplicate skill rule added. Explicitly distinguish an unobserved threshold from an observed eventual event when reading trial tables.
+
+Validation: repository and standalone-copy structural checks PASS — 2724 documents, 8978 claims, 16739 local references. Inventory PASS — 497 candidates, 485 linked profiles, 22 system queues. `git diff --check` passed. Titles and index membership unchanged. Compared revised claim metadata with body and card; full OKF/PROV conformance and field outcomes remain untested. Remaining priorities: controlled-system result-table inspection and schedule/data-provenance reconciliation; cultivar-specific storage evidence; culture/climate/system expansion.
