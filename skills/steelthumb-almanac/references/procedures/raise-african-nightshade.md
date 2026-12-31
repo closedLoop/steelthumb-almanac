@@ -16,6 +16,9 @@ sources:
   title: 'Nancy Rapando, Lukas Pawera, Martin Barare, Carolyne Wangungu and Srinivasan Ramasamy — Agroecological
     vegetable production: A field manual for Kenya, June 2024, WorldVeg Publication 24-1077'
   resource: https://worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf
+- id: shep-nightshade2019
+  title: MOALF, AFA/HCD and JICA, SHEP PLUS — Black Nightshade Production, revised 2019, Version 6
+  resource: https://www.jica.go.jp/project/english/kenya/015/materials/c8h0vm0000f7o8cj-att/materials_19.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -144,6 +147,69 @@ steelthumb:
     - source_id: worldveg-kenya2024
       relation: supports
       locator: Printed page 14 (PDF page 18), 3.4 Healthy seedling production, Hardening off
+  - id: direct-depth
+    kind: recommendation
+    statement: WorldVeg’s Kenyan manual specifies direct sowing into prepared beds at 0.5–1 cm depth.
+    applicability:
+      conditions: Kenyan open-ground guidance for identified cultivated African-nightshade vegetables
+        grown for leaves; species and selection recorded. No wild identification or berry-food claim.
+    evidence:
+    - source_id: worldveg-kenya2024
+      relation: supports
+      locator: African nightshade, Seeding and planting, printed page 16 (PDF page 20)
+    quantity:
+      property: sowing_depth
+      unit: cm
+      basis: Below prepared bed surface; direct seed, not transplant placement.
+      min: 0.5
+      max: 1
+  - id: direct-rows
+    kind: recommendation
+    statement: SHEP PLUS drills direct-sown seed thinly in rows 30–40 cm apart.
+    applicability:
+      conditions: Kenyan open-ground guidance for identified cultivated African-nightshade vegetables
+        grown for leaves; species and selection recorded. No wild identification or berry-food claim.
+    evidence:
+    - source_id: shep-nightshade2019
+      relation: supports
+      locator: 3.3.2 Recommended Spacing, slide 11/23, PDF page 24
+    quantity:
+      property: direct_sown_row_spacing
+      unit: cm
+      basis: Between direct-sown rows; separate from the transplant layouts.
+      min: 30
+      max: 40
+  - id: direct-emergence
+    kind: descriptive
+    statement: SHEP PLUS reports germination in 4–7 days.
+    applicability:
+      conditions: Kenyan open-ground guidance for identified cultivated African-nightshade vegetables
+        grown for leaves; species and selection recorded. No wild identification or berry-food claim.
+    evidence:
+    - source_id: shep-nightshade2019
+      relation: supports
+      locator: 3.3.2 Recommended Spacing, slide 11/23, PDF page 24
+    quantity:
+      property: reported_germination_interval
+      unit: day
+      basis: After sowing in the source context; not a guarantee for every seed lot or temperature.
+      min: 4
+      max: 7
+  - id: direct-thin
+    kind: recommendation
+    statement: SHEP PLUS thins direct-sown seedlings to 15 cm between plants after 30 days.
+    applicability:
+      conditions: Kenyan open-ground guidance for identified cultivated African-nightshade vegetables
+        grown for leaves; species and selection recorded. No wild identification or berry-food claim.
+    evidence:
+    - source_id: shep-nightshade2019
+      relation: supports
+      locator: 3.3.2 Recommended Spacing, slide 11/23, PDF page 24
+    quantity:
+      property: thinned_in_row_spacing
+      unit: cm
+      basis: Within direct-sown rows; source timing is 30 days after sowing.
+      value: 15
   relations:
   - predicate: applies_to
     target: ../crops/african-nightshade-vegetables.md
@@ -176,6 +242,26 @@ AFA separately specifies 30 cm between transplant rows and 10–15 cm between pl
 
 The layouts serve different source contexts. Choose and record one rather than averaging them. WorldVeg also describes wider commercial/seed-production planting, which is outside this home leaf-picking branch. AFA’s nursery-readiness wording differs; this page retains the WorldVeg branch instead of merging its leaf count with AFA’s date.
 
+## Direct-sown Kenyan bed alternative
+
+Choose direct sowing before beginning the nursery sequence above. Obtain labeled vegetable seed, a prepared fine seedbed, a local soil/nutrient plan and a reliable water source. This branch combines separately attributed instructions from two Kenyan manuals; the combination has not been field-tested here.
+
+<a id="direct-depth"></a>
+WorldVeg’s Kenyan manual specifies direct sowing into prepared beds at 0.5–1 cm depth.[^worldveg-kenya2024]
+
+<a id="direct-rows"></a>
+SHEP PLUS drills direct-sown seed thinly in rows 30–40 cm apart.[^shep-nightshade2019]
+
+<a id="direct-emergence"></a>
+SHEP PLUS reports germination in 4–7 days.[^shep-nightshade2019]
+
+<a id="direct-thin"></a>
+SHEP PLUS thins direct-sown seedlings to 15 cm between plants after 30 days.[^shep-nightshade2019]
+
+Editorial task sequence: mark the chosen rows, sow, cover to the selected source depth, and record the date and seed lot. Use the [moisture and waterlogging checks](tend-african-nightshade.md) while seedlings establish. Thin the direct-sown stand using its own spacing; do not apply the home-transplant square layout at the same time. Continue [leaf harvest](harvest-african-nightshade-leaves.md) when the supported harvest criteria are met.
+
+The reported germination interval is a check-in point, not a re-sowing deadline. If emergence is poor, inspect moisture, surface crusting and seed condition before changing the sowing date or rate; these are investigation prompts, not a confirmed diagnosis. Record emergence and losses. Exact irrigation quantities, local sowing season and nutrient inputs remain site decisions. Direct sowing avoids the unresolved lifting/root-placement operation; it does not establish species-specific cooking or suitability for other climates and controlled systems.
+
 ## Transplant day
 
 <a id="transplant-day"></a>
@@ -188,3 +274,5 @@ The nursery directions give light soil cover but no numerical seed depth. Liftin
 [^afa-nightshade]: [Kenya Agriculture and Food Authority, Horticultural Crops Directorate — African Nightshade (Solanum spp.) Growers Manual; publication date unspecified](https://www.afa.go.ke/wp-content/uploads/2025/05/African-Nigntshades-Growers-Manual.pdf).
 
 [^worldveg-kenya2024]: [Nancy Rapando, Lukas Pawera, Martin Barare, Carolyne Wangungu and Srinivasan Ramasamy — Agroecological vegetable production: A field manual for Kenya, June 2024, WorldVeg Publication 24-1077](https://worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf).
+
+[^shep-nightshade2019]: [MOALF, AFA/HCD and JICA, SHEP PLUS — Black Nightshade Production, revised 2019, Version 6](https://www.jica.go.jp/project/english/kenya/015/materials/c8h0vm0000f7o8cj-att/materials_19.pdf).

@@ -33,6 +33,8 @@ WorldVeg’s leaf-vegetable group includes Solanum americanum, S. scabrum and S.
 
 This is a production-group hub, not a species-identification key. Obtain seed or nursery plants explicitly identified as a cultivated leaf vegetable, retaining the species, selection and supplier label. A common name, berry color or spontaneous plant is insufficient to select material for this route. Food preparation needs a separate species-appropriate source; no raw-leaf, berry or unidentified-plant consumption instruction is supplied.
 
+[Kenyan direct-sown bed alternative](../procedures/raise-african-nightshade.md#direct-depth) provides a route that does not require transplant lifting.
+
 ## Quick reference
 
 | Decision | Supported guidance |

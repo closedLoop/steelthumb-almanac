@@ -74,3 +74,7 @@ The [crop](../crops/african-nightshade-vegetables.md) is an explicitly identifie
 [^resewo-tanzania-cooking]: [RESEWO, Regent Estate Senior Women Group — Cooking with Traditional Leafy Vegetables: Indigenous Plants in Tanzania’s Kitchen; editors Pendael Esther, Chale Freda, Mwasha Israel and Shao Sylvia; date unspecified](https://www.b4fn.org/fileadmin/templates/b4fn.org/upload/documents/Reports/Cooking_with_ALVs_Tanzania.pdf).
 
 [^aiv-cooking-leaflet]: [African Indigenous Vegetables: A Guide to Cooking AIVs — educational leaflet hosted by UC Davis Horticulture Innovation Lab; author/date unspecified in inspected text](https://www.horticulture.ucdavis.edu/sites/g/files/dgvnsk1816/files/extension_material_files/AIV_guide_2019.pdf).
+
+## Direct-sowing follow-up — 2026-12-31
+
+Reopened the original SHEP PLUS 2019 Version 6 PDF, cover/rights and section 3.3.2 (slide 11/23, PDF page 24), and WorldVeg 2024 printed page 16 (PDF page 20). Added four claims in the existing establishment owner. All new values come from prose, not illustrations or tables. Separate source attribution is retained for WorldVeg seed depth and SHEP row layout/emergence/thinning; their combination is an editorial route, not a trial. No current pesticide registration, seed price, direct-sown harvest-age claim or raw/berry food advice imported. AFA's PDF failed browser retrieval this turn; no new claim is attributed to that retrieval. Root placement remains unresolved for the transplant alternative. Original summaries retain source credit and do not reproduce figures or passages.

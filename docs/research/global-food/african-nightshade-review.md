@@ -31,3 +31,18 @@ Task walk: identify harvested material, distinguish culinary source scopes, insp
 Rubric I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/2/3/4/4/4 = 85/100**. Deductions: common-name ambiguity in one source, incomplete exact preparation/quantities and no named-seed culinary route. Full fidelity is scoped to descriptive recipe statements, not validation of cooking safety. Crop remains scoped-draft; global coverage unassessed.
 
 Validation: repository and standalone-copy checks passed at **744 documents, 2723 claims, 5487 local references**. Four statements match their readable bodies and the recipe-stage quantity retains its starting event. Registry integrity passed at 447 candidates, 135 linked profiles and 22 system queues. `git diff --check` passed. Complete OKF conformance and food-preparation safety remain untested.
+
+## Kenyan direct-sown alternative — 2026-12-31
+
+Previous turn was progress: Polish aronia nitrogen guide committed and pushed as 3756b0b; starting worktree clean. Rechecked regional registry gaps and inspected existing nightshade task/source owners. Opened WorldVeg's original 2024 manual and SHEP PLUS 2019 Version 6; the new claims use printed page 16 and slide 11/23 respectively. AFA PDF browser access failed; it contributes no new evidence. No numerical table or photograph interpretation used.
+
+Added four attributed claims to the existing establishment procedure rather than duplicating crop or procedure concepts. The new direct-sown route bypasses the nursery root-placement gap, while retaining both original transplant branches. Source-specific sowing depth, row spacing, emergence interval and thinning spacing preserve their starting events and denominators. The two-source combination is editorial and not field validated. Source metadata retained; registry next action updated.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Direct-sown Kenyan branch | 3/4/4/4/3/3/3/4/4/4 | 88.75 | Establishment sequence supplied; named selection, local season, water/nutrient quantities and performance unresolved |
+| Source follow-up | 4/4/4/4/3/3/3/4/4/4 | 91.25 | Original institutional prose inspected; no independent local trial or source-combination validation |
+
+Reader walk: obtain identified vegetable seed and local inputs, prepare bed, mark rows, sow at attributed depth, monitor emergence and moisture, thin the direct-sown stand and continue maintained care/harvest tasks. Missing seedlings trigger investigation rather than a guaranteed germination deadline. The transplant gap and species-specific food-preparation gap remain explicit. No complete global, controlled-system or food-safety route is claimed. Ratings apply to the addition, not a fresh audit of all earlier claims. Global goal stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2717 documents, 8922 claims, 16565 local references), inventory integrity/regeneration (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. No concept added or renamed; existing index entries remain applicable. Full specification conformance, local efficacy, food preparation and global completeness remain unproven.
