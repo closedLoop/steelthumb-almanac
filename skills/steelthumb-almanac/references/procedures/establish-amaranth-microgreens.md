@@ -28,10 +28,10 @@ sources:
   title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
-  title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
+  title: 'Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red lettuce (Bucky et al., 2024)'
   resource: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
 - id: souza-2025
-  title: 'Seeding density and electrical conductivity for Amaranthus cruentus cv. Asteca microgreens (Souza et al., 2025)'
+  title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 steelthumb:
   ontology_version: '0.2'
@@ -114,24 +114,14 @@ steelthumb:
       locator: Continuous airflow and bottom hydration once roots establish
   - id: establish-amaranth-light-and-ec
     kind: recommendation
-    statement: After uncovering, provide bright cool LED lighting (with elevated blue fraction where deeper betalain color is desired) and supply 1.0 to 1.8 dS/m dilute nutrient solution on inert coir or foam beds, while plain clean water suffices on nutrient-amended peat mixes.
+    statement: For short-cycle home microgreens in lightweight soilless mix, use about 16 hours of light daily, add no fertilizer and keep the medium moist rather than saturated.
     applicability:
-      conditions: Post-blackout canopy growth phase on either unfertilized inert media or pre-charged peat substrates.
-    quantity:
-      property: solution_ec_inert
-      unit: dS/m
-      min: 1.0
-      max: 1.8
+      conditions: General UMD home-microgreen guidance applied to amaranth; not a cultivar optimum, commercial yield promise or inert-foam/coir nutrient recipe.
     evidence:
-    - source_id: bucky-2024
+    - source_id: umd-microgreens
       relation: supports
-      locator: EC 1.7 to 1.8 dS/m fertigation and higher blue LED spectrum effect
-    - source_id: souza-2025
-      relation: supports
-      locator: Optimal Asteca EC 1.0 to 2.0 dS/m on phenolic foam
-    - source_id: johnny-prod
-      relation: qualifies
-      locator: Pre-moistened peat/coir tray mix grown with clean water in short-cycle production
+      locator: Growing media, Light and Moisture
+
 ---
 This procedure establishes [amaranth microgreens](../crops/amaranth-microgreens.md) inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) with explicit thermal and moisture controls designed to prevent *Pythium* damping-off, aligned with hygienic water handling in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md).[^psu-damping-off][^johnny-prod]
 
@@ -145,7 +135,7 @@ This procedure establishes [amaranth microgreens](../crops/amaranth-microgreens.
 3. **Uncover promptly, switch to gentle bottom watering, and maximize airflow**: Once tiny magenta hooks and radicles anchor (usually day 2 in warm chambers or within 1 to 2 days after visible germination in room-temp flats), remove humidity domes or lids immediately rather than pushing prolonged tall blackout.[^bucky-2024][^lsu-microgreens] Transition at once to shallow bottom-watering pulses (draining unabsorbed reservoir water promptly) or careful sub-root wash-bottle irrigation below the canopy, and aim gentle continuous horizontal fan airflow across tray edges so hypocotyl collars stay dry.[^lsu-microgreens][^kyriacou-2019][^johnny-prod]
 
 <a id="establish-amaranth-light-and-ec"></a>
-4. **Supply strong light and match EC to substrate**: Position grow LEDs closely enough to sustain upright crimson hypocotyls without overheating stems (increasing blue spectrum fraction deepens betalain reds in *A. tricolor* 'Red Aztec').[^bucky-2024] On inert foam or low-nutrient coir:vermiculite, deliver dilute balanced nutrient solution around 1.0 to 1.8 dS/m via bottom pulses; the nitrate content of a harvested crop cannot be inferred from using water alone on an enriched mix; see the [assay scope note](../sources/amaranth-microgreens-research.md#assay-scope).[^bucky-2024][^souza-2025][^johnny-prod]
+4. **Choose the appropriate feeding route**: For short-cycle home trays in lightweight soilless mix, UMD advises about 16 hours of light daily, no added fertilizer, and moist rather than saturated medium.[^umd-microgreens] This is general home guidance, not a promise of the research yields. The former 1.0–1.8 dS/m blend is withdrawn: the [nutrient-study comparison](../sources/amaranth-microgreens-research.md#feeding-scope) separates species, substrates and experimental questions. Inert foam/coir culture needs a complete applicable nutrient and irrigation plan; this procedure does not yet supply one. If growth stalls, record medium, moisture, light, seed lot and stage before assuming nutrient deficiency; use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) for damaged or collapsed seedlings.
 
 [^sdsu-microgreens]: South Dakota State University Extension, *Growing Microgreens at Home*: https://extension.sdstate.edu/growing-microgreens-home
 [^psu-damping-off]: Penn State Extension Plant Pathology, *Damping-Off*: https://extension.psu.edu/damping-off

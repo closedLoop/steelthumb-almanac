@@ -19,10 +19,10 @@ sources:
   title: 'Amaranth, Garnet Red Organic Microgreen Seed (Johnny''s Selected Seeds 2247MG)'
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-garnet-red-organic-microgreen-seed-2247MG.html
 - id: bucky-2024
-  title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
+  title: 'Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red lettuce (Bucky et al., 2024)'
   resource: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
 - id: souza-2025
-  title: 'Seeding density and electrical conductivity for Amaranthus cruentus cv. Asteca microgreens (Souza et al., 2025)'
+  title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 - id: digioia-2023
   title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'

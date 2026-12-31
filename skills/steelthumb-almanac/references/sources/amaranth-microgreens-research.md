@@ -49,10 +49,10 @@ sources:
   title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
-  title: 'Blue LED spectrum boosts betalains and phenols in Amaranthus tricolor Red Aztec microgreens (Bucky et al., 2024)'
+  title: 'Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red lettuce (Bucky et al., 2024)'
   resource: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
 - id: souza-2025
-  title: 'Seeding density and electrical conductivity for Amaranthus cruentus cv. Asteca microgreens (Souza et al., 2025)'
+  title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 - id: senevirathne-2019
   title: 'Seed dormancy and slow emergence in tropical leafy vegetable microgreen lots including Amaranthus (Senevirathne et al., 2019)'
@@ -111,7 +111,7 @@ This source dossier documents primary taxonomic, extension, seed-trial, and peer
 
 - **Botanical taxonomy**: USDA GRIN-Global anchors both leafy ornamental/vegetable *Amaranthus tricolor* L. ('Garnet Red', 'Red Aztec', 'Bicolor')[^grin-tricolor] and grain/vegetable *Amaranthus cruentus* L. (e.g., cv. 'Asteca' evaluated in Brazil's microgreen foam trials)[^grin-cruentus][^souza-2025].
 - **Extension pathology, sanitation, and food safety**: Penn State Extension's damping-off pathology note explains why saturated media below 68 °F triggers *Pythium* collapse and sets 70 to 75 °F root-zone warming and air movement as core cultural controls[^psu-damping-off]. LSU AgCenter adds the practical diagnostic separating fuzzy white root hairs from fungal mold and emphasizes lifting covers 1 to 2 days post-emergence plus switching to bottom watering[^lsu-microgreens]. UMD, Penn State, and SDSU supply indoor seed safety (untreated seed only), light-mist surface sowing, and postharvest hygiene, while UNH Extension and US FDA anchor Produce Safety Rule vs. Subpart M sprout boundaries[^umd-microgreens][^psu-microgreens][^sdsu-microgreens][^psu-food-safety][^unh-fsma][^fda-produce-safety].
-- **Seed-house trials and horticultural experiments**: Johnny's production guide and Garnet Red (`2247MG`) / Bicolor (`4426M`) records supply real grower metrics (7.5 g/1020 tray, 3.5 d germination, 6.5 oz yield, 17 d understory recovery vs. 16 to 25 d span)[^johnny-prod][^johnny-garnet-2247][^johnny-bicolor-4426]. Di Gioia et al. (2023) and Kyriacou et al. (2019) quantify thousand-seed weights (0.75 to 0.78 g/1,000), yields (0.90 to 1.36 kg/m2), mineral and nitrate measurements (scope corrected below), and sub-root irrigation via wash bottle[^digioia-2023][^kyriacou-2019]. Bucky et al. (2024) and Souza et al. (2025) define coir-vermiculite and foam hydroponic EC regimes (1.0 to 2.0 dS/m) alongside early 9 to 10 DAS harvests, while Senevirathne et al. (2019) exposes severe commercial seed-lot dormancy (`G75 > 14 d` despite `>80%` label), and the 2024 juice paper documents 12-day first-true-leaf harvest for microgreen juicing[^bucky-2024][^souza-2025][^senevirathne-2019][^pmc-10930722].
+- **Seed-house trials and horticultural experiments**: Johnny's production guide and Garnet Red (`2247MG`) / Bicolor (`4426M`) records supply real grower metrics (7.5 g/1020 tray, 3.5 d germination, 6.5 oz yield, 17 d understory recovery vs. 16 to 25 d span)[^johnny-prod][^johnny-garnet-2247][^johnny-bicolor-4426]. Di Gioia et al. (2023) and Kyriacou et al. (2019) quantify thousand-seed weights (0.75 to 0.78 g/1,000), yields (0.90 to 1.36 kg/m2), mineral and nitrate measurements (scope corrected below), and sub-root irrigation via wash bottle[^digioia-2023][^kyriacou-2019]. Bucky et al. (2024) and Souza et al. (2025) are distinct experiments, scoped in the feeding review below, while Senevirathne et al. (2019) exposes severe commercial seed-lot dormancy (`G75 > 14 d` despite `>80%` label), and the 2024 juice paper documents 12-day first-true-leaf harvest for microgreen juicing[^bucky-2024][^souza-2025][^senevirathne-2019][^pmc-10930722].
 
 <a id="amaranth-microgreens-source-gaps"></a>
 ## Open Research Gaps
@@ -150,3 +150,14 @@ Opened Di Gioia (2023), whose actual title specifies seventeen species. Its nitr
 Removed the combined 2386–2600 mg/kg range: the former upper endpoint was not supported by its listed evidence and the combination did not represent a measured prediction interval. Removed the compound blue-light/betalain assertion from this mineral claim; lighting responses need separate treatment-specific review. Source titles are corrected throughout this collection. The other growth, fertilizer, yield, identity and seed-lot claims remain outside this audit; a source catalog's earlier verification wording does not establish their fidelity.
 
 Next: inspect the original substrate/EC trials before revising feeding, and assess the complete home establishment/harvest route. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.
+
+<a id="feeding-scope"></a>
+## Feeding studies: methods inspected 2026-12-31
+
+Bucky et al. §2.1 studied *A. tricolor* ‘Red Aztec’ in a Scottish vertical farm using coir/vermiculite. Nutrition and watering were held constant across light treatments; EC was 1.7–1.8 dS/m. That setting is not a tested nutrient optimum.[^bucky-2024]
+
+Souza et al., Methodology pp. 4–6, studied *A. cruentus* ‘Asteca’ on phenolic foam in a naturally lit greenhouse in Cruz das Almas, Bahia. The design compared supply water at 0.3 dS/m with nutrient solutions at 1.0 and 2.0 dS/m, prepared in deionized water. Treatments began after germination; harvest was ten days after sowing. This is not the same substrate, cultivar, nutrient formulation or question as the Scottish light experiment.[^souza-2025]
+
+The two papers do not validate a continuous 1.0–1.8 dS/m recommendation across media. Removed that merged target and the crop's composite yield range pending result-specific assessment. The [home feeding instruction](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) uses UMD's general short-cycle mix guidance, with no equivalent-yield promise. Other establishment claims still require review.
+
+For a complete controlled-system route, inspect nutrient formulation, source-water composition, irrigation duration/flow, drainage, solution management and harvest criterion together. The related Brazilian substrate/irrigation paper identified in the contributor backlog is a further research target, not an adopted recipe. No new result-table values, fertilizer formulation or field outcome is published in this pass.
