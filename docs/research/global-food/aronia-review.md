@@ -67,3 +67,16 @@ Added three recommendations to the existing task owner and one source record: se
 Reader walk: select healthy nursery stock and local site, choose hand harvest, mark row/within-row distances, preserve the nursery reference level and backfill at the selected depth, monitor establishment using a local water/nutrient plan. Existing older-bush pruning is not automatically a planting cut. All three claim statements/anchors and quantity bases checked. No blocker for the bounded draft; other source branches were not re-audited. Complete Polish production, containers and controlled systems remain unfinished. Global objective stays active.
 
 Validation PASS: repository and standalone-copy structural checks (2715 documents, 8911 claims, 16547 local references), regenerated index (2714 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent translation review and field efficacy remain unproven.
+
+## Polish preplant soil sampling — 2026-12-31
+
+Previous turn was progress: Polish planting branch committed/pushed as 6edc315, starting worktree clean. Reopened the same January 2023 IO-PIB manual and read II.1.1, printed pages 10–11. Added a task-specific preplant sampling procedure with four claims and updated existing source/crop/establishment links. The naranjilla sampling procedure was not reused as crop evidence. No chemical assay table, legal requirement or fertilizer rate imported.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Preplant sampling procedure | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Sampling groups and submission sequence supported; actual lab method/instructions and interpretation remain inputs |
+| Expanded source record | 4/3/4/4/4/4/4/4/4/4 | 97.5 | New original section inspected; independent translation and local performance untested |
+
+Task walk: arrange lab and map management zones; retain distinct depth groups; collect subsamples consistently; mix only compatible groups; label and submit representative portions; preserve method/basis in returned results before choosing a nutrient action. The source's depth boundary is retained explicitly, not normalized without explanation. Changed claim statements, anchors and quantity meanings checked. Existing drip-irrigated rows, containers and fertilizer-dose interpretation are outside this preplant route. No blocker for the scoped draft and no field outcomes invented. Global research remains active.
+
+Validation PASS: repository and standalone-copy structural checks (2716 documents, 8915 claims, 16555 local references), regenerated index (2715 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent translation review and local analytical-method compatibility remain unproven.

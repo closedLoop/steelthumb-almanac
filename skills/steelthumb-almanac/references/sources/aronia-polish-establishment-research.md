@@ -20,3 +20,8 @@ Accessed 2026-12-31. Read the January 2023 third revised edition's cover, editor
 Three recommendations are adopted in the [planting branch](../procedures/establish-aronia.md#poland-plant-season), with hand-harvest layout and nursery-relative depth explicit. English paraphrases are editorial translations. No table, figure, pesticide dose, certification rule or current legal-status assertion imported. Independent translation review remains open.
 
 The manual is institutional guidance, not a trial of every cultivar or home site. Next evidence: local water/nutrient inputs, planting-stage pruning and measured home harvest/storage. Existing source branches retain their separate applicability. No garden outcomes invented. Original summaries are MIT; external document retains its rights. [Crop](../crops/aronia.md).
+
+
+## Preplant soil sampling extension — 2026-12-31
+
+Also read section II.1.1, printed pages 10–11, in the same original manual. The [sampling procedure](../procedures/sample-preplant-aronia-soil-poland.md) adopts four recommendations from prose. No nutrient classification table or fertilizer dose imported. Laboratory submission requirements and interpretation remain local inputs; no new evidence source or independent field trial is implied.
