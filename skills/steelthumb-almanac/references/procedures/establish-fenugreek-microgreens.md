@@ -68,11 +68,10 @@ sources:
     (2025)
   resource: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
 - id: pmc12546169_jambor
-  title: Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum
-    microgreens - Jambor et al. (2025)
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+  title: Determination of phytonutrients, antioxidant properties and in vitro effect of the microgreen
+    Trigonella foenum-graecum L. on H295R carcinoma cells — Jambor et al. (2025)
+  resource: https://link.springer.com/article/10.1007/s13205-025-04578-x
 ---
-
 # Establish Fenugreek Microgreens in Home Trays
 
 For [fenugreek microgreens](../crops/fenugreek-microgreens.md), use Seedmart's supplier route below with the [water and handling guide](../guides/microgreen-water-and-handling.md). These are starting instructions, not a validated optimum across climates or cultivars.
@@ -105,4 +104,4 @@ Continue to [harvest guidance](harvest-fenugreek-microgreens.md), which distingu
 [^seedmart_fenugreek]: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
 [^urbanharvest_fenugreek]: https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/
 [^demirci_2025]: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
-[^pmc12546169_jambor]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+[^pmc12546169_jambor]: https://link.springer.com/article/10.1007/s13205-025-04578-x

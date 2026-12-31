@@ -23,3 +23,13 @@ Inspected Seedmart steps 6–7, storage and mold sections; Purdue FoodLink Prepa
 Harvest task now has supplier developmental cues and a clean above-medium cut; storage uses explicitly general Purdue home guidance. Mold/spoilage stops food use, without a patch-salvage promise. Clinical note preserves the individual spice challenge, inferred protein identity and cohort denominator; no microgreen threshold or universal allergy prevalence is claimed. Identity/material, controlled cultivation, yield and sensory evidence still need review. All collection dimensions remain NR; no global completion or field-validation claim.
 
 Follow-up checks passed: bundle and standalone-copy structural validation (2,724 documents, 8,973 claims), inventory, index and diff whitespace. Final prose expansion repeats the checked claim values so rendered guidance is self-contained. Source fidelity was reviewed manually for the changed claims only.
+
+## Controlled cultivation and yield follow-up, 2026-12-31
+
+Original sources inspected: Jambor et al. publisher HTML, Material and methods (cultivation/extraction and HPLC); Nishanth et al. original Frontiers PDF §§2.1–2.4, §2.10, Table 3 rendered visually on p.6. PMC was challenged for Jambor; the publisher returned the full article. Local inspection copies are temporary, not bundle dependencies.
+
+Added linked study scopes, corrected Jambor's bibliographic title and publisher URL consistently, and replaced speculative experiment prescriptions with evidence-retrieval gaps. Confidential production inputs prevent importing the chamber method into a complete home recipe. The UAE trial now supplies yield evidence, with its sampling ambiguity and differing harvest ages preserved. No density optimum, fresh-serving chemical value, measured window PPFD or outdoor desert suitability is inferred. A secondary Garden & Acre summary was a discovery lead only; its single rounded harvest age was not adopted.
+
+The full collection remains incomplete: identity/material, seed-versus-microgreen composition, original sensory and clinical cohort/proteomics evidence still require review. All collection dimensions remain NR, with structural validation reported separately. Source scope is improved; no field validation or global coverage is claimed.
+
+Study follow-up checks passed: bundle and standalone copy (2,724 documents, 8,975 claims, 16,898 local references), inventory (497 candidates, 485 linked profiles, 22 system queues), and diff whitespace. Manual review checked the new method statements against original passages and the yield/harvest values against the rendered table. No indexed title or description changed.

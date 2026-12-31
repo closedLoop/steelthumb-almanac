@@ -27,6 +27,27 @@ steelthumb:
     - source_id: pmc11260561_takei
       relation: supports
       note: '2024 case report: oral-food-challenge results and discussion; full article inspected.'
+  - id: jambor-cultivation-scope
+    kind: descriptive
+    statement: Jambor et al. report six-day fenugreek microgreens at 5–6 cm under 22–24°C, 45–50%
+      RH and a 16/8-hour regime; production details were withheld for supplier confidentiality.
+    confidence: medium
+    evidence:
+    - source_id: pmc12546169_jambor
+      relation: supports
+      note: 'Material and methods: Microgreen cultivation, harvesting, processing and extraction.
+        Original publisher HTML inspected.'
+  - id: nishanth-fenugreek-yield-scope
+    kind: descriptive
+    statement: Nishanth et al. Table 3 reports fenugreek fresh weight per tray of 232.33 ± 7.51 g
+      in sand and 163.67 ± 11.93 g in rockwool (mean ± SD). These are study observations, not home
+      yield forecasts.
+    confidence: medium
+    evidence:
+    - source_id: nishanth_2025
+      relation: supports
+      note: Original PDF Table 3, p.6 visually inspected; methods §§2.3–2.4 and statistics §2.10.
+        Sampling-to-tray-yield mapping is unclear.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -63,9 +84,9 @@ sources:
     (2025)
   resource: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
 - id: pmc12546169_jambor
-  title: Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum
-    microgreens - Jambor et al. (2025)
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+  title: Determination of phytonutrients, antioxidant properties and in vitro effect of the microgreen
+    Trigonella foenum-graecum L. on H295R carcinoma cells — Jambor et al. (2025)
+  resource: https://link.springer.com/article/10.1007/s13205-025-04578-x
 - id: pmc9182856_visuvanathan
   title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan
     et al. (2022)'
@@ -82,10 +103,11 @@ sources:
   title: 'Fenugreek allergy caused by cross-reactivity with peanut: in vitro and OFC analysis - Takei
     et al. (2024)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
+- id: nishanth_2025
+  title: 'Harnessing desert resources: a comparative study of microgreens growth, nutrient dynamics,
+    and performance in desert sand and rockwool — Nishanth et al. (2025)'
+  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1677009/full
 ---
-
-
-
 # Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
 Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) (contrasted with mature [Fenugreek](../crops/fenugreek.md)).
@@ -96,7 +118,16 @@ Source inventory for [Fenugreek Microgreens](../crops/fenugreek-microgreens.md) 
 <a id="demirci-soak-scope"></a>
 - **Demirci, Dogan & Emsen 2025:** Methods (p.105) describe vermiculite, three replicates and 16/8-hour lighting, but omit cultivar, seed count, harvest age and numerical temperature/humidity. Figure 1 (p.106) labels germination groups 0/12/24 hours `a`, 48 hours `ab`, and 72 hours `b` (Duncan test). The prose also calls 72 hours different from all other groups, conflicting with its shared letter with 48 hours. Oxygen deficiency is a proposed explanation, not a measured mechanism. Neither this experiment nor its tested intervals establish a universal safety ceiling or a mucilage-rinsing benefit.[^demirci_2025]
 
-- **Jambor et al. 2025 (`pmc12546169_jambor`)** — Standardized controlled-environment cultivation (`22-24 C`, `45-50% RH`, `16/8 h` light) cutting fenugreek microgreens at **Day 6 (`5-6 cm`, expanded cotyledons)** and quantifying rutin, quercetin, and p-coumaric acid content[^pmc12546169_jambor].
+<a id="jambor-cultivation-scope"></a>
+**Jambor et al. (2025), controlled cultivation:** Microgreens s.r.o., Bratislava supplied the plants. The reported environment and harvest stage are recorded in the claim above; the substrate and other cultivation inputs are confidential. Cultivar, sowing density, irrigation and measured light intensity are not supplied. This does not support a transferable tray recipe or a harvest-age optimum.[^pmc12546169_jambor]
+
+The study dried and crushed plant material for aqueous-ethanol extraction, chemical assays and H295R cell experiments. These endpoints do not establish fresh-serving nutrient values, sensory quality or human health effects. A six-day sample is not evidence that antioxidant content peaks on day six. The cultivation paragraph does not specify the previously attributed six-hour soak or three-day blackout.[^pmc12546169_jambor]
+
+<a id="nishanth-fenugreek-yield-scope"></a>
+**Nishanth et al. (2025), UAE indoor substrate comparison:** Methods use 30 g seed in 50 × 25 × 5 cm trays, overnight soaking, bottom watering, no added nutrients, and a south-facing window at 22–28°C/60–70% RH. There are three replicates per treatment; cultivar is unspecified. Light ranges are contextual estimates, not measurements.[^nishanth_2025]
+
+Table 3 reports harvest at 13.67 ± 0.58 days in sand and 11.68 ± 0.58 in rockwool. The fresh-weight observations above have different significance letters (`a`, `d`; Tukey HSD, p≤0.05). Methods describe cutting above substrate but also uprooting 20-plant samples; the mapping to whole-tray edible yield is unclear. Irrigation volume, exact soak hours and matched-age yield are unresolved. This is not evidence for outdoor desert performance or arbitrary local sand.[^nishanth_2025]
+
 - **Visuvanathan et al. 2022 (`pmc9182856_visuvanathan`) & Pandey & Awasthi 2015 (`pmc4325032_pandey`)** — Detail `~28%` galactomannan seed mucilage, steroidal saponins (`0.6-1.7%`), and trigonelline (`0.2-0.38%`), plus soaking/germination leaching of bitter astringents and phytic acid[^pmc9182856_visuvanathan][^pmc4325032_pandey].
 
 ## Clinical allergy evidence
@@ -114,8 +145,9 @@ Other retained supplier, extension and composition references are research leads
 
 ## Key Open Evidence Gaps
 
-1. Side-by-side replicated `1020` tray biomass yield (`g/tray`) comparing **`15 g` vs `25 g` per `1020`** on sterile coconut coir under controlled RH (`45%` vs `70%`) tracking gray mold loss vs harvest weight.
-2. Blind sensory panel profiling bitterness (`trigonelline/saponins`) vs maple sweetness (`sotolon`) daily between **Day 6 (cotyledon)** and **Day 14 (true leaf)** under defined LED spectra.
+1. Yield planning: locate complete density-comparison methods and clarify edible fresh-weight sampling before converting study observations to a tray forecast.
+2. Harvest choice: inspect original cultivar/stage sensory comparisons rather than deriving bitterness from seed chemistry or a single analytical harvest.
+3. Controlled-system transfer: seek independently documented substrate, light and irrigation inputs; confidential commercial methods cannot fill those decisions.
 
 ## Footnotes
 
@@ -130,8 +162,10 @@ Other retained supplier, extension and composition references are research leads
 [^seedmart_fenugreek]: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
 [^urbanharvest_fenugreek]: https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/
 [^demirci_2025]: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
-[^pmc12546169_jambor]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+[^pmc12546169_jambor]: https://link.springer.com/article/10.1007/s13205-025-04578-x
 [^pmc9182856_visuvanathan]: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
 [^pmc4325032_pandey]: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
 [^pmc2894366_faeste]: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/
 [^pmc11260561_takei]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
+
+[^nishanth_2025]: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1677009/full

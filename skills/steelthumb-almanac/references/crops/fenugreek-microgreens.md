@@ -71,9 +71,9 @@ sources:
     (2025)
   resource: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
 - id: pmc12546169_jambor
-  title: Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum
-    microgreens - Jambor et al. (2025)
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+  title: Determination of phytonutrients, antioxidant properties and in vitro effect of the microgreen
+    Trigonella foenum-graecum L. on H295R carcinoma cells — Jambor et al. (2025)
+  resource: https://link.springer.com/article/10.1007/s13205-025-04578-x
 - id: pmc9182856_visuvanathan
   title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan
     et al. (2022)'
@@ -91,9 +91,6 @@ sources:
     et al. (2024)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
 ---
-
-
-
 # Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
 > This profile covers culinary tray shoots, separate from mature [fenugreek](../crops/fenugreek.md) and whole-eaten sprouts. Read the [clinical allergy scope](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) before interpreting spice evidence as microgreen evidence.
@@ -128,6 +125,10 @@ Harvest readiness is maintained in the [harvest procedure](../procedures/harvest
 <a id="fenugreek-mg-peanut-allergen-caution"></a>
 The [clinical source note](../sources/fenugreek-microgreens-research.md#takei-allergy-scope) distinguishes a spice case report from microgreen exposure and population risk.
 
+## Controlled cultivation and yield evidence
+
+The [controlled-chamber study](../sources/fenugreek-microgreens-research.md#jambor-cultivation-scope) withholds key growing inputs. The [UAE substrate comparison](../sources/fenugreek-microgreens-research.md#nishanth-fenugreek-yield-scope) supplies scoped observations with unresolved yield sampling; neither establishes a universal recipe or forecast.
+
 ## Related Documents
 
 - [Fenugreek (mature field & spice profile)](../crops/fenugreek.md)
@@ -150,7 +151,7 @@ The [clinical source note](../sources/fenugreek-microgreens-research.md#takei-al
 [^seedmart_fenugreek]: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
 [^urbanharvest_fenugreek]: https://urbanharvestlab.com/blog/microgreens/fenugreek-microgreens/
 [^demirci_2025]: https://as-proceeding.com/index.php/ijanser/article/download/2460/2407/4708
-[^pmc12546169_jambor]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+[^pmc12546169_jambor]: https://link.springer.com/article/10.1007/s13205-025-04578-x
 [^pmc9182856_visuvanathan]: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
 [^pmc4325032_pandey]: https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/
 [^pmc2894366_faeste]: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/

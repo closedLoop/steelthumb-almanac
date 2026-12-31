@@ -57,9 +57,9 @@ sources:
   title: How to Grow Fenugreek Microgreens - Seedmart Australia
   resource: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
 - id: pmc12546169_jambor
-  title: Phytonutrients, antioxidant properties and cellular effects of Trigonella foenum-graecum
-    microgreens - Jambor et al. (2025)
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+  title: Determination of phytonutrients, antioxidant properties and in vitro effect of the microgreen
+    Trigonella foenum-graecum L. on H295R carcinoma cells — Jambor et al. (2025)
+  resource: https://link.springer.com/article/10.1007/s13205-025-04578-x
 - id: pmc9182856_visuvanathan
   title: 'Revisiting Trigonella foenum-graecum L.: Pharmacology and Potentialities - Visuvanathan
     et al. (2022)'
@@ -73,7 +73,6 @@ sources:
     et al. (2024)'
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
 ---
-
 # Harvest and Store Home-Grown Fenugreek Microgreens
 
 Use after [home-tray establishment](establish-fenugreek-microgreens.md) for [fenugreek microgreens](../crops/fenugreek-microgreens.md). See the [handling guide](../guides/microgreen-water-and-handling.md) for shared hygiene practices.
@@ -108,7 +107,7 @@ Matched cultivar/stage sensory comparisons, fenugreek-specific refrigerated shel
 [^johnnys_8079]: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
 [^mumms_fenugreek]: https://sprouting.com/products/fenugreek
 [^seedmart_fenugreek]: https://seedmart.com.au/how-to-grow-fenugreek-microgreens/
-[^pmc12546169_jambor]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12546169/
+[^pmc12546169_jambor]: https://link.springer.com/article/10.1007/s13205-025-04578-x
 [^pmc9182856_visuvanathan]: https://pmc.ncbi.nlm.nih.gov/articles/PMC9182856/
 [^pmc2894366_faeste]: https://pmc.ncbi.nlm.nih.gov/articles/PMC2894366/
 [^pmc11260561_takei]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11260561/
