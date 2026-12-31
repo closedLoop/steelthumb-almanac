@@ -2160,6 +2160,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Turnip in Japanese field and container guidance](guides/turnip-japan.md): Takii small-turnip branches with distinct spacing, moisture and harvest decisions.
 - [Udo cultivation and blanching routes](guides/udo-cultivation.md): Outdoor orientation and Japanese crown/forcing distinctions, with incomplete setup decisions.
 - [Understand grain-maize drying decisions](guides/grain-maize-drying.md): Separate grain moisture, regional bin drying and home-scale drying gaps.
+- [Understanding Cypriot carob names and landraces](guides/carob-cyprus-landrace-identity.md): Understanding Cypriot carob names and landraces; source scope and plant-selection implications.
 - [Use the Spanish almond rootstock trial in planting decisions](guides/almond-rootstock-trial-spain.md): Interpret cultivar-specific size and management evidence without exporting a universal stock ranking.
 - [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
 - [Walnut pollen and rootstock choices in Oregon](guides/walnut-pollination-and-rootstocks-oregon.md): Separate flowering overlap from graft-rootstock suitability.
@@ -2316,6 +2317,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cultivated enoki research](sources/enoki-research.md): Mori kit evidence, instruction-version differences and FDA cooking context.
 - [Cumin: inspected sources](sources/cumin-research.md): Source locators, regional limits and unresolved production inputs for cumin.
 - [Curry leaf research sources](sources/curry-leaf-research.md): Identity, Tamil Nadu language differences and protected-culture limits.
+- [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
 - [Dessert banana source research and evidence synthesis](sources/banana-dessert-research.md): Source dossier for Musa acuminata dessert bananas covering AA/AAA taxonomy vs AAB plantains, wind/temperature physiology, high-K/early-water bunch fixation, 3-sucker mat thinning, BBTV aphid-first roguing, Fusarium TR4 containment, and mature-green off-plant ripening.

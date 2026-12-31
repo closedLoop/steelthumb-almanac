@@ -155,6 +155,8 @@ steelthumb:
 
 # Carob
 
+[Cypriot names and landrace evidence](../guides/carob-cyprus-landrace-identity.md) explains why local names, genetic groupings and nursery identity require separate records.
+
 Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family Fabaceae, subfamily Caesalpinioideae) valued for drought resilience and dual-fraction pods used in pulp flour and locust bean gum [^grin_carob] [^icraf_carob] [^pmc_carob_review]. Successful production hinges on sex-type pollination planning, gentle container planting of taproot stock, dry harvest ahead of autumn rains while sparing active flowers, and clean kibbling separation of sweet pulp from hard seed endosperm [^icraf_carob] [^pmc_carob_drying] [^fao_carob_gum].
 
 ## Quick reference

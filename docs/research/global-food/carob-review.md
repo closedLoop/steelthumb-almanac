@@ -14,3 +14,20 @@ Dimensions follow `RUBRIC.md`: `I/S/F/C` (Research `/40`), `Q/T/D/G` (Usefulness
 | `sources/carob-research.md` | 9/9/14/5/8/13/9/5/10/10 | 37.0 | 35.0 | 20.0 | 92.0 | -3.0 Research (pending cultivar chemistry & pest IPM field trials), -5.0 Usefulness (source index awaiting field logs) |
 
 Validation note: `audit_crop.py persimmon-asian jujube olive carob` passed (`PASS`, exit code 0 across all 17 `w1-c6` documents); standalone `check_bundle.py` on the 17-file `w1-c6` slice passed (`PASS: 17 documents, 80 claims, 87 local references`), and whole-repo `check_bundle.py` flagged zero issues in `carob` (remaining repo-wide exit 1 failures belong solely to pre-existing/unrelated slugs). Field reports and smallholder fertilization/roasting trials remain pending.
+
+## Cyprus landrace identity — 2026-12-31
+
+Previous turn was progress, confirmed by committed/pushed Sudanese trial guide 6f91e71 and a clean starting worktree. Inspected a Cyprus-led primary paper to address the named Cyprus anchor without assuming that broader Mediterranean descriptions settle local identity. Added a guide and source record, three qualitative claims and crop navigation. No new cultivar profile or synonym merge inferred from a shared landrace grouping.
+
+Read original author/date information, introduction, methods and genetic-diversity discussion. Publication is January 2021 despite the 2020 volume/DOI identifier. No numerical table/figure claim adopted. The authors' account of disagreement with an earlier paper remains secondhand, explicitly not independently verified. Marker-resolution limitations are retained. This pass does not endorse or re-audit the older collection's compound cultivation, nutrition or safety claims; those remain a separate citation-review task.
+
+| Concept | Type | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- | --- |
+| [Landrace guide](../../../skills/steelthumb-almanac/references/guides/carob-cyprus-landrace-identity.md) | Guide | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Local naming and marker limitations explicit; cross-study resolution and actual nursery identity unresolved |
+| [Source inspection](../../../skills/steelthumb-almanac/references/sources/carob-cyprus-landrace-research.md) | Source | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Primary discussion inspected with full credit; comparison paper and source-stock tracing still needed |
+
+These new rows use the rubric's 0–4 dimensions; older review rows above display weighted component points and are retained as historical assessments, not recomputed approval. Crop change is navigation only; its earlier factual claims were not rescored.
+
+Task walk: retain supplier spelling/locality/graft status, request mother-tree provenance and actual observed performance, avoid inferring genetic identity from a name, and obtain site-specific pollination/establishment inputs. Poor bearing requires stage-specific observation and local diagnosis, not a label-based assumption. All three added statements and anchors checked. No blocker for this bounded identity guide. No field outcome or global coverage closure claimed.
+
+Validation PASS: repository and standalone-copy structural checks (2713 documents, 8905 claims, 16526 local references), regenerated index (2712 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, nursery identity verification, field efficacy and worldwide completeness remain unproven.
