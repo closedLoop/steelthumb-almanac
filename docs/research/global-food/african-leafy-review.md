@@ -103,3 +103,18 @@ Source lineage is explicit: MAFF/FSC repeat the same advisory evidence, and the 
 Reader walk: retain cultivated identity, distinguish established crop from seedlings, follow the household flowering boundary, exclude seed/pod contamination, and obtain a supported preparation method. Pruning guidance does not authorize consumption of every removed part. No new health outcome or safety certification asserted. Global coverage, culinary routes and controlled systems remain incomplete; objective stays active.
 
 Validation PASS: repository and standalone-copy structural checks (2719 documents, 8939 claims, 16584 local references), regenerated index (2718 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), four claim/body passage judgments, and `git diff --check`. These checks do not establish full specification conformance, independent translation, laboratory verification or complete food-preparation safety.
+
+## Partial jute-mallow analytical-study inspection — 2026-12-31
+
+Previous turn was progress: public food-stage guidance committed/pushed as 29ccccb; starting worktree clean. Located and opened the 2001 paper cited by FSC. Read publisher metadata/English abstract and original PDF printed page 128 methods. Subsequent PDF/screenshot retrieval failed, and the direct download ended with connection reset. This is partial original inspection, not a completed assay audit or a live wait.
+
+Added three qualitative scope claims in the existing Guide: seed origin, later greenhouse setting and the authors' warning about fruit appearance. No numerical table, graph, food deadline or assay threshold adopted. Source catalog distinguishes publication from online release, preserves full author credit and names remaining unread material. The original and citing advisories are one lineage, not independent replications.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Study-scope addition | 3/4/4/4/3/2/3/4/4/4 | 85 | Experimental context clarified; rendered results, method performance and complete food route remain open |
+| Source update | 4/3/4/4/3/3/3/4/4/4 | 88.75 | Partial original inspected; full-paper visual/analytical and independent translation review still required |
+
+Reader implication: keep the household precautionary boundary and do not convert one study's setting or sampling dates into universal home harvest instructions. Existing food-stage guide's assay limitations remain. No field validation, safety certification or complete global coverage claimed. Next: retrieve/render the full paper and inspect methods/results, while other regional/system research remains actionable. Goal stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2719 documents, 8942 claims, 16585 local references), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), three claim/body passage judgments and `git diff --check`. No concept added or renamed; index entries remain applicable. Full specification conformance, full-paper analytical verification, independent translation and complete food-preparation safety remain unproven.
