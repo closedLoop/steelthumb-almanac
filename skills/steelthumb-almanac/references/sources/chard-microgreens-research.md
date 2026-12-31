@@ -1,8 +1,8 @@
 ---
 type: Source
 title: 'Research Notes and Source Synthesis: Chard Microgreens'
-description: Source evaluation, yield comparisons across light and seeding density, seed-coat burial divergences,
-  and research gaps for Swiss chard microgreens.
+description: Source inspection scopes and unresolved cultivar, production, composition and system evidence
+  for chard microgreens.
 status: draft
 sources:
 - id: grin_beta_vulgaris
@@ -52,19 +52,6 @@ steelthumb:
   ontology_version: '0.2'
   license: MIT
   claims:
-  - id: chard-yield-gap-psu-vs-johnnys
-    kind: descriptive
-    statement: 'Primary yield benchmarks differ markedly by seeding rate and light intensity: PSU unlit
-      greenhouse cycles seeded Ruby Red Chard at 10–15 g/flat to harvest 70.6 g (0.16 lb) in 2 weeks,
-      whereas Johnny''s farm trials seeded Bright Lights (703DM) at 31.5 g/flat to average 9.5 oz (~269
-      g) at 16.5 days.'
-    evidence:
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: Estimated Yield table (Ruby Red Chard 70.6 g/tray over 2 weeks without supplemental lights)
-    - source_id: johnny_yield_trial
-      relation: qualifies
-      locator: 703DM Bright Lights (31.5 g seed, 9.5 oz yield, 16.5 d avg)
   - id: cover-burial-emphasis-on-chard
     kind: descriptive
     statement: IFAS lists Swiss chard among crops best covered with medium; that advice does not establish
@@ -77,12 +64,13 @@ steelthumb:
 
 
 
-This dossier includes reviewed passages and claims still requiring audit for [Chard Microgreens](../crops/chard-microgreens.md) (*Beta vulgaris* subsp. *vulgaris* Cicla / Flavescens cultivars harvested at the microgreen stage).
+
+This dossier includes reviewed passages and claims still requiring audit for [Chard Microgreens](../crops/chard-microgreens.md) (*Beta vulgaris* subsp. *vulgaris*, leaf-beet selections grown for shoots).
 
 ## Source Base Summary
 
-1. **Botany & Seed Processing:** USDA GRIN-Global (`id=7057`) maps leaf beet (*var. cicla*) and Swiss chard (*var. flavescens*) directly under *Beta vulgaris* subsp. *vulgaris* [^grin_beta_vulgaris]. Johnny's `'Bright Lights'` (`703D`) specifies decorticated (`rubbed`) multigerm seed averaging `~30,400 seeds/lb` versus unrubbed `Rainbow Sprinkles Mix` (`4106MG`, `~25,700 seeds/lb`) [^johnny_bright_lights][^johnny_rainbow_sprinkles].
-2. **Cultivar Trial Benchmarks:** Johnny's 2017 farm yield trial provides exact metrics for `703DM Chard, Bright Lights` (`31.5 g` seed/1020 flat -> `9.5 oz` avg yield at `16.5 d`) [^johnny_yield_trial], sharply contrasted with Penn State Extension's 14–28 cycle unlit greenhouse `'Ruby Red Chard'` runs (`10–15 g` seed -> `70.6 g/tray` in 2 weeks) [^psu_growing_microgreens].
+1. **Identity and material:** Use the [crop identity and supplier distinctions](../crops/chard-microgreens.md#multigerm-seed-and-color-stagger). Product counts do not isolate a processing effect; a changing beet-and-chard blend is not a pure-chard comparison.
+2. **Supplier trial:** The original Johnny’s table and methods support the scoped [Bright Lights observation](../crops/chard-microgreens.md#cultivar-trial-yield-contrast). Comparison with other trials requires matched cultivar, area, harvest stage and growing conditions.
 3. **Home establishment:** The [revised task](../procedures/establish-chard-microgreens.md) selects UMD’s chard soak and general indoor care, with IFAS covered sowing and emergence cues. Mechanistic seed-treatment claims and weighted-tray schedules remain unresolved.[^umd_microgreens][^ufl_microgreens]
 4. **Harvest and composition:** The [home harvest task](../procedures/harvest-chard-microgreens.md) uses general extension guidance. Chard-specific pathology, commercial storage and composition claims still require original-source inspection.
 
@@ -90,8 +78,8 @@ This dossier includes reviewed passages and claims still requiring audit for [Ch
 <a id="cover-burial-emphasis-on-chard"></a>
 ## Explicit Disagreements & Remaining Evidence Gaps
 
-- **Seeding-rate & light-driven yield span (`70.6 g` vs `269 g`):** Rather than averaging away a ~`3.8×` yield difference between PSU unlit greenhouse flats (`10–15 g` seed -> `70.6 g`) and Johnny's lit/outdoor 1020 flats (`31.5 g` seed -> `9.5 oz` / `269 g`), both figures are preserved with their exact seed rates and lighting regimes [^psu_growing_microgreens][^johnny_yield_trial].
-- **Remaining Gaps:** Cultivar-level germination stagger distributions across individual `'Bright Lights'` color segregates (yellow/gold vs crimson vs white), replicated soluble-oxalate (`mg/100 g FW`) measurements specifically on chard microgreens, and formal *Cercospora beticola* seed-lot thresholds in 16-day indoor flats.
+- **Yield comparison:** The prior cross-trial attribution to light and density is not established. Inspect the original Penn State table and trial methods before adopting its quantities; a side-by-side comparison would be needed to isolate causes.
+- **Remaining Gaps:** Cultivar-level germination stagger distributions across individual `'Bright Lights'` color segregates (yellow/gold vs crimson vs white), replicated soluble-oxalate (`mg/100 g FW`) measurements specifically on chard microgreens, and crop-specific disease evidence for indoor trays.
 
 [^grin_beta_vulgaris]: [GRIN-Global: Beta vulgaris L. subsp. vulgaris](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=7057)
 [^johnny_bright_lights]: [Johnny's Selected Seeds: Bright Lights Swiss Chard Seed (703D)](https://www.johnnyseeds.com/vegetables/swiss-chard/bright-lights-swiss-chard-seed-703D.html)

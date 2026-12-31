@@ -1,8 +1,8 @@
 ---
 type: Crop
-title: Chard Microgreens (Beta vulgaris Cicla / Flavescens Group — Microgreen Stage)
-description: Indoor and greenhouse production hub for rainbow, Bright Lights, and ruby Swiss chard microgreens
-  grown from multigerm Beta vulgaris seed clusters through first true-leaf harvest.
+title: Chard microgreens (Beta vulgaris, leaf beet selections)
+description: Swiss chard microgreen identity, supplier material distinctions and a scoped Bright Lights
+  yield observation.
 status: draft
 sources:
 - id: grin_beta_vulgaris
@@ -45,90 +45,71 @@ steelthumb:
   identity:
     preferred_common_name: Chard Microgreens
     scientific_name: Beta vulgaris L. subsp. vulgaris
-    cultivar_group: Leaf Beet / Swiss Chard (Cicla & Flavescens Groups, microgreen stage)
+    cultivar_group: Leaf Beet Group / Swiss chard, microgreen use
   claims:
   - id: botany-and-stage-separation
     kind: descriptive
-    statement: Swiss chard microgreens belong to Beta vulgaris subsp. vulgaris (Leaf Beet / Cicla and
-      Swiss Chard / Flavescens cultivar groups in Amaranthaceae) harvested above the media at expanded
-      cotyledons through the emerging first true leaf (~12–25 days), strictly separated from root-consumed
-      dark-jar sprouts and from mature 55-day bunching Swiss chard crops.
+    statement: This profile covers leaf-beet/Swiss chard selections of Beta vulgaris subsp. vulgaris grown
+      for microgreen shoots; the subspecies also includes other cultivated beet groups.
     evidence:
     - source_id: grin_beta_vulgaris
       relation: supports
-      locator: Taxon detail uniting Leaf Beet (var. cicla) and Swiss Chard (var. flavescens) under Beta
-        vulgaris subsp. vulgaris
-    - source_id: johnny_bright_lights
-      relation: supports
-      locator: Bright Lights 55-day bunching mature crop maturity vs microgreen use
-    - source_id: psu_food_safety
-      relation: supports
-      locator: Food-safety separation between soil/media microgreens and dark sprouts
+      locator: 'Summary/Comment: included Garden Beet, Leaf Beet, Sugar Beet and Fodder Beet Groups'
   - id: multigerm-seed-and-color-stagger
     kind: descriptive
-    statement: Swiss chard uses corky multigerm glomerules (typically ~25,700 seeds/lb unrubbed in Rainbow
-      Sprinkles mixes up to ~30,400 seeds/lb when decorticated/rubbed as in Bright Lights) with variable
-      coat thickness and phenolic inhibitors; multicolor lots naturally show slightly staggered emergence
-      and are often held ~12–25 days until bright gold, orange, pink, crimson, and white petiole pigments
-      express cleanly.
-    quantity:
-      property: seed_count_per_pound
-      unit: count/lb
-      min: 25700
-      max: 30400
-      basis: unrubbed multicolor mix (25,700/lb) vs decorticated Bright Lights (30,400/lb)
+    statement: Johnny’s describes Bright Lights 703D as rubbed seed, whereas Rainbow Sprinkles 4106MG
+      is a beet-and-chard blend whose varieties can change; their catalog seed counts do not demonstrate
+      a seed-processing effect.
     evidence:
-    - source_id: johnny_rainbow_sprinkles
-      relation: supports
-      locator: 4106MG Rainbow Sprinkles Mix (~25,700 seeds/lb, 16–25 d maturity)
     - source_id: johnny_bright_lights
       relation: supports
-      locator: Decorticated (rubbed) Bright Lights seed averaging 30,400 seeds/lb
-    - source_id: murphy_2006_thesis
-      relation: supports
-      locator: Lee et al. (2004) asynchronous emergence in both beet and chard microgreens
+      locator: Product description and Specs
+    - source_id: johnny_rainbow_sprinkles
+      relation: qualifies
+      locator: 'Product description: beet-and-chard mix; varieties subject to change'
   - id: cultivar-trial-yield-contrast
     kind: descriptive
-    statement: 'Measured Swiss chard microgreen yields span nearly fourfold with seed rate and light:
-      Penn State''s unlit 2-week greenhouse trials averaged 70.6 g (0.16 lb) per 12x20 in flat for Ruby
-      Red Chard sown at 10–15 g/tray, whereas Johnny''s 2017 high-density outdoor/tunnel trials averaged
-      9.5 oz (~269 g) per 1020 flat for Bright Lights (703DM) sown at 31.5 g/tray and harvested at 16.5
-      days.'
+    statement: Johnny’s 2017 Bright Lights 703DM trial row reports averages of 31.5 g seed per 1020 tray,
+      9.5 oz harvested shoots and 16.5 days to first-true-leaf harvest; these rounded observations are
+      not a density optimum or a household yield forecast.
     quantity:
       property: fresh_yield_per_1020_tray
       unit: oz/tray
-      min: 2.5
-      max: 9.5
-      basis: PSU unlit Ruby Red (~2.5 oz / 70.6 g at 10–15 g seed) vs Johnny's Bright Lights (9.5 oz at
-        31.5 g seed, 16.5 d)
+      value: 9.5
+      basis: Bright Lights 703DM, 2017 repeated sowings; 31.5 g seed/tray; first true-leaf stage; obvious
+        outliers excluded
     evidence:
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: 'Estimated Yield table: Ruby Red Chard 70.6 g/tray (0.16 lb) at 10–15 g seed over 2 weeks'
     - source_id: johnny_yield_trial
       relation: supports
-      locator: Table row 703DM Chard, Bright Lights (31.5 g seed, 9.5 oz yield, 16.5 d avg)
+      locator: Page 1, row 703DM and rounding note; page 2, About the Yield Trial and harvest stage
 ---
 
 
 
 
-Chard microgreens are young shoots of *Beta vulgaris* L. subsp. *vulgaris* (Leaf Beet / Cicla and Swiss Chard / Flavescens selections such as `'Bright Lights'`, `'Ruby Red'`, and multicolor blends like `'Rainbow Sprinkles Mix'`), grown for vibrant yellow, orange, crimson, pink, and white petioles capped by glossy green or bronze leaves. Unlike the multi-harvest 55-day garden vegetable profiled in [Swiss Chard](../crops/swiss-chard.md), microgreen trays finish as a dense single cut within roughly 12–25 days using the bench architecture in [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and food-safety workflow in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
+
+Chard microgreens are young Swiss chard shoots grown for a single cut above the medium. Use the [home establishment](../procedures/establish-chard-microgreens.md) and [harvest](../procedures/harvest-chard-microgreens.md) tasks. Mature leaf harvesting is a separate route in [Swiss chard](swiss-chard.md).
 
 <a id="botany-and-stage-separation"></a>
-## Botany and Stage Separation
+## Crop identity and stage
 
-Within Amaranthaceae, USDA GRIN-Global groups Swiss chard (*var. flavescens*) and leaf beet (*var. cicla*) under the same subspecies as table beet (*Beta vulgaris* subsp. *vulgaris*) [^grin_beta_vulgaris]. Unlike roots-eaten, dark-grown jar sprouts, Swiss chard microgreens require clean substrate and bright light for petiole pigment development and first true leaf expansion; unlike field-grown bunching chard (55+ days, harvested repeatedly by pulling outer stalks), microgreens are harvested once at the soil line [^johnny_bright_lights][^psu_food_safety][^psu_growing_microgreens].
+This profile selects leaf beet/Swiss chard within *Beta vulgaris* L. subsp. *vulgaris*. GRIN includes several cultivated beet groups within that subspecies, so the scientific name alone does not select the crop purpose.[^grin_beta_vulgaris] Use the selected [leaf-stage harvest cue](../procedures/harvest-chard-microgreens.md#staggered-first-true-leaf-harvest), not a universal calendar. Johnny’s 55-day label for Bright Lights concerns bunching, not microgreens.[^johnny_bright_lights]
 
 <a id="multigerm-seed-and-color-stagger"></a>
-## Seed-Ball Structure & Staggered Color Expression
+## Supplier material distinctions
 
-Swiss chard shares the **corky multigerm seed-ball (glomerule)** fruit structure of beet, typically running `~25,700 seeds/lb` raw in multicolor mixes (`4106MG`) up to `~30,400 seeds/lb` when mechanically **decorticated (rubbed)** as in `'Bright Lights'` (`703D`) [^johnny_rainbow_sprinkles][^johnny_bright_lights]. Two biological consequences shape tray management:
-- **Staggered emergence and pigment timing:** Multicolor Swiss chard blends blend distinct yellow, red, pink, and white color lines whose germination speed can stagger slightly; waiting until the `12–25 day` first-true-leaf window (`16.5 d` average in Johnny's `'Bright Lights'` yield trial) allows slow-emerging pastel lines to catch up and express saturated stem color [^johnny_yield_trial][^murphy_2006_thesis].
-- **Retained coats:** Use the [covered-sowing task](../procedures/establish-chard-microgreens.md#cover-burial-and-weighted-cap); the cause of retention and any benefit of weight need separate evidence.
+Johnny’s describes Bright Lights 703D as decorticated (rubbed) seed and lists an average 30,400 seeds/lb. Rainbow Sprinkles 4106MG is explicitly a beet-and-chard mixture, with varieties subject to availability; its separate average is 25,700 seeds/lb.[^johnny_bright_lights][^johnny_rainbow_sprinkles] These are different products, not a controlled rubbed-versus-unrubbed comparison. No faster emergence, improved hull shedding or fixed color-development schedule follows from the count difference.
+
+Record the actual product, lot and processing. Rainbow Sprinkles’ supplier description selects components for similar maturity; it does not establish that the mix must be held to let particular colors catch up.[^johnny_rainbow_sprinkles] Use the [covered-sowing procedure](../procedures/establish-chard-microgreens.md#cover-burial-and-weighted-cap) while investigating retained coats separately.
+
+<a id="cultivar-trial-yield-contrast"></a>
+## Bright Lights supplier trial
+
+Johnny’s 2017 row 703DM reports averages of 31.5 g seed per 1020 tray, 9.5 oz shoots and 16.5 days to maturity. Harvest was at first true leaf. Each variety was sown at least three times from mid-August through late October; density was judged by eye, seed mass measured by packet-weight difference, obvious outliers excluded and results rounded to half units.[^johnny_yield_trial]
+
+This observation is neither a randomized density comparison nor a yield forecast for the home route. A separate trial with a different cultivar, tray and environment cannot isolate a light or seeding-rate effect. Record actual growing area, seed lot and harvest stage before comparing results.
 
 <a id="burial-and-weight-hull-shedding"></a>
-<a id="cultivar-trial-yield-contrast"></a>
 ## Quick Reference
 
 | Attribute | Microgreen Guidance |
@@ -140,7 +121,7 @@ Swiss chard shares the **corky multigerm seed-ball (glomerule)** fruit structure
 | **Diagnostics / Investigate** | Use [seedling-failure checks](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific diagnostic assertions remain under review. |
 | **Harvest & Postharvest / Preparation** | Follow the [selected home harvest stage](../procedures/harvest-chard-microgreens.md#staggered-first-true-leaf-harvest) and [refrigerator/preparation route](../procedures/harvest-chard-microgreens.md#postharvest-chill-storage). Chard-specific commercial shelf life remains unresolved. |
 | **Safety / Nutrition / Lookalikes** | Use the [shared handling guide](../guides/microgreen-water-and-handling.md). Composition, oxalate and cultivar-specific nitrate values need original-method review; no dietary prescription or identification by stem color alone is established here. |
-| **Sources / Gaps** | Home establishment and harvest now have scoped extension routes. Identity, seed-processing effects, yield comparisons, composition and controlled systems remain under review; see [sources](../sources/chard-microgreens-research.md). |
+| **Sources / Gaps** | Home establishment and harvest now have scoped extension routes. Seed-processing effects, cross-trial yield attribution, composition and controlled systems remain unresolved; see [sources](../sources/chard-microgreens-research.md). |
 
 <a id="cercospora-and-cold-storage"></a>
 ## Workflow Navigation
