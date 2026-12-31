@@ -1,48 +1,21 @@
 ---
 type: Crop
-title: 'Komatsuna microgreens: rapid-uniformity Japanese mustard-spinach shoots'
+title: 'Komatsuna microgreens: home trays and research scope'
 status: draft
 sources:
-- id: grin-perviridis
-  title: 'USDA GRIN-Global Taxonomy: Brassica rapa L. subsp. nipposinica var. perviridis L. H. Bailey
-    (komatsuna)'
-  resource: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=7687
 - id: takii-komatsuna
   title: Komatsuna Cultivation Manual (Takii Seed)
   resource: https://www.takii.co.jp/tsk/manual/komatsuna.html
 - id: ifas-gs-micro
   title: Microgreens (University of Florida IFAS Gardening Solutions)
   resource: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
-- id: ifas-edis-hs1164
-  title: 'Microgreens: A New Specialty Crop (UF/IFAS Extension EDIS HS1164)'
-  resource: https://journals.flvc.org/edis/en/article/download/123356/124773
-- id: umd-microgreens
-  title: Growing Microgreens and Baby Greens Indoors (University of Maryland Extension)
-  resource: https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors
-- id: psu-microgreens
-  title: Growing Microgreens (Penn State Extension)
-  resource: https://extension.psu.edu/growing-microgreens
-- id: psu-damping-off
-  title: Damping-Off (Penn State Extension Plant Pathology)
-  resource: https://extension.psu.edu/damping-off
-- id: lsu-microgreens
-  title: 'Microgreens: Small Plants, Big Flavors (LSU AgCenter)'
-  resource: https://www.lsuagcenter.com/articles/page1625257098667
-- id: johnny-prod
-  title: 'Micro Greens Production: Growing From Seed (Johnny''s Selected Seeds)'
-  resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
 - id: kyriacou-2021
   title: Kyriacou et al. (2021) — Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes
     of Brassicaceous Microgreens
   resource: https://www.mdpi.com/2304-8158/10/5/1032
-- id: saito-goto-2023
-  title: Saito and Goto (2023) — Evaluation of the enhancement of photosynthetic rate in a komatsuna (Brassica
-    rapa L. var. perviridis) canopy with upward lighting using an optical simulation in a plant factory
-    with artificial light
-  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/full
-- id: gupta-2023
-  title: 'Brassicaceae microgreens: bioactive phytochemicals and cultivation review (Gupta et al., 2023)'
-  resource: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
+- id: kew-perviridis
+  title: Kew Plants of the World Online — Brassica rapa var. perviridis L.H.Bailey
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -93,8 +66,22 @@ steelthumb:
     - source_id: kyriacou-2021
       relation: supports
       locator: p. 6, Table 1, Komatsuna × S1/S2 rows; §§2.1–2.2 for conditions/stages
+  - id: komatsuna-name-treatment
+    kind: descriptive
+    statement: Kew treats Brassica rapa var. perviridis L.H.Bailey as a synonym of Brassica rapa.
+    applicability:
+      conditions: POWO taxonomic treatment inspected December 31, 2026; does not identify a seed lot or
+        make all Brassica rapa crop forms interchangeable.
+    evidence:
+    - source_id: kew-perviridis
+      relation: supports
+      locator: Taxon heading and synonym status
 ---
-Komatsuna microgreens (*Brassica rapa* L. subsp. *nipposinica* var. *perviridis*, Japanese mustard spinach) deliver an even, upright stand of crisp succulent stems and sweet-mild mustard leaves prized raw in salads, sandwiches, and finishing garnishes.[^grin-perviridis][^kyriacou-2021] <a id="komatsuna-microgreens-taxonomy-stage"></a>This profile concerns komatsuna grown for microgreen harvest rather than mature [field greens](komatsuna.md).[^ifas-gs-micro] Use the [tray system](../systems/indoor-microgreen-trays.md) and [handling guidance](../guides/microgreen-water-and-handling.md).
+Komatsuna is treated here as a named leafy crop within *Brassica rapa*; the inspected microgreen experiment uses *B. rapa* var. *perviridis*.[^kyriacou-2021]
+
+<a id="komatsuna-name-treatment"></a>Kew treats Brassica rapa var. perviridis L.H.Bailey as a synonym of Brassica rapa.[^kew-perviridis] Preserve the crop name and cultivar/seed-lot identity when applying guidance; species-level synonymy does not establish equivalent cultivation or food use across every crop form.
+
+<a id="komatsuna-microgreens-taxonomy-stage"></a>This profile concerns komatsuna grown for microgreen harvest rather than mature [field greens](komatsuna.md).[^ifas-gs-micro] Use the [tray system](../systems/indoor-microgreen-trays.md) and [handling guidance](../guides/microgreen-water-and-handling.md).
 
 <a id="komatsuna-microgreens-germ-speed-conflict"></a>Takii reports germination timing, while UF/IFAS lists komatsuna among slow-growing microgreens; these are different endpoints, not conflicting harvest measurements.[^takii-komatsuna][^ifas-gs-micro] Takii’s 2–3 days at 20–25 °C describes germination. The current UF/IFAS list supplies no numerical range for its slow-growing category. Neither establishes a matched cool-bench versus warm-chamber comparison. For planting see [establishment](../procedures/establish-komatsuna-microgreens.md).
 
@@ -111,24 +98,17 @@ Study fresh yields were 2.34 ± 0.05 at S1 and 2.95 ± 0.09 kg FW/m² at S2 (mea
 
 | Field | Summary |
 | :--- | :--- |
-| **Material** | Untreated culinary *Brassica rapa* subsp. *nipposinica* var. *perviridis* seed (green types e.g. 'F1 Kuroba Pino Green' and high-anthocyanin purple komatsuna cultivars); confirm untreated status for microgreen use. |
+| **Material** | Komatsuna seed identified for microgreen use; follow the [untreated-seed check](../procedures/establish-komatsuna-microgreens.md#seed-hygiene). Keep seed-lot and cultivar records; the research genotype is not a recommendation for every seed product. |
 | **Site/Soil/pH or Substrate** | Home trays with lightweight soilless mix; nutrient and hydroponic limits are explained in the [establishment task](../procedures/establish-komatsuna-microgreens.md). |
 | **Planting/Spacing/Propagules** | See the [tray-specific sowing benchmark](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-unsoaked-broadcast); research density is not a home-tray prescription. |
 | **Care/Pruning/Training or Sanitation** | Follow [home-tray care](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift). No automatic day-seven fertilizer change; a complete komatsuna hydroponic nutrient route remains unresolved. |
 | **Diagnostics/Investigate** | Record sowing date, germination, and true-leaf appearance separately. A slow-growing classification is not a diagnosis of failed germination; investigate failed emergence through the [establishment task](../procedures/establish-komatsuna-microgreens.md). |
 | **Harvest & Postharvest/Preparation** | Use [cotyledon-to-first-leaf readiness](../procedures/harvest-komatsuna-microgreens.md#harvest-komatsuna-cotyledon-vs-first-leaf). The [research stage comparison](#komatsuna-microgreens-stage-pigment-flavor) used different endpoints; its dates are study observations. |
-| **Safety/Toxins/Lookalikes** | Raw ready-to-eat green using untreated seed and sanitized tools; exclude substrate grit and unsprouted coats below cut height. |
-| **Sources/Gaps** | Grounded in USDA GRIN, Takii, UF/IFAS (`Gardening Solutions` & `HS1164`), UMD, Penn State, LSU, Kyriacou 2021, Saito & Goto 2023; direct 1020 soil-tray ounce benchmarks (`oz/tray`) and komatsuna-specific 10-day cold shelf-life curves remain sparse. |
+| **Safety/Toxins/Lookalikes** | Use the [harvest and handling task](../procedures/harvest-komatsuna-microgreens.md). A crop name or clean appearance does not verify a particular tray’s condition. |
+| **Sources/Gaps** | [Inspected sources and limits](../sources/komatsuna-microgreens-research.md). Home procedures combine general extension guidance; cultivar optimization, disease diagnosis, storage duration and complete hydroponic routes remain unresolved. |
 
-[^grin-perviridis]: USDA GRIN-Global Taxonomy, *Brassica rapa* L. subsp. *nipposinica* var. *perviridis* L. H. Bailey: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=7687
 [^takii-komatsuna]: Takii Seed, *Komatsuna Cultivation Manual*: https://www.takii.co.jp/tsk/manual/komatsuna.html
 [^ifas-gs-micro]: UF/IFAS Gardening Solutions, *Microgreens*: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
-[^ifas-edis-hs1164]: UF/IFAS EDIS HS1164, *Microgreens: A New Specialty Crop*: https://journals.flvc.org/edis/en/article/download/123356/124773
-[^umd-microgreens]: University of Maryland Extension, *Growing Microgreens and Baby Greens Indoors*: https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors
-[^psu-microgreens]: Penn State Extension, *Growing Microgreens*: https://extension.psu.edu/growing-microgreens
-[^psu-damping-off]: Penn State Extension Plant Pathology, *Damping-Off*: https://extension.psu.edu/damping-off
-[^lsu-microgreens]: LSU AgCenter, *Microgreens: Small Plants, Big Flavors*: https://www.lsuagcenter.com/articles/page1625257098667
-[^johnny-prod]: Johnny's Selected Seeds, *Micro Greens Production: Growing From Seed* (8079): https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
 [^kyriacou-2021]: [Kyriacou et al. (2021) — Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes of Brassicaceous Microgreens](https://www.mdpi.com/2304-8158/10/5/1032).
-[^saito-goto-2023]: [Saito and Goto (2023) — Evaluation of the enhancement of photosynthetic rate in a komatsuna (Brassica rapa L. var. perviridis) canopy with upward lighting using an optical simulation in a plant factory with artificial light](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/full).
-[^gupta-2023]: Gupta et al. (2023), *Frontiers in Genetics* 14:1053810: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
+
+[^kew-perviridis]: [Kew Plants of the World Online — Brassica rapa var. perviridis](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2), inspected December 31, 2026.

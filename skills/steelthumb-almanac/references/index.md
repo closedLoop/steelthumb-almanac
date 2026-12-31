@@ -258,7 +258,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kodo millet / varagu](crops/kodo-millet.md): Indian field grain guidance with maturity cues and an explicitly incomplete food-processing route.
 - [Kohlrabi](crops/kohlrabi.md): Edible swollen-stem crop with a UK direct-sown route and explicit US care and harvest transfers.
 - [Kola Nut: Cola nitida and Cola acuminata](crops/kola-nut.md)
-- [Komatsuna microgreens: rapid-uniformity Japanese mustard-spinach shoots](crops/komatsuna-microgreens.md)
+- [Komatsuna microgreens: home trays and research scope](crops/komatsuna-microgreens.md)
 - [Komatsuna — 小松菜](crops/komatsuna.md): Japanese leafy Brassica crop, with a named Wakami soil-bed route and separate container research.
 - [Konjac (Amorphophallus konjac)](crops/konjac.md)
 - [Kumquat: Cold-Hardy Edible-Rind Citrus (Citrus japonica)](crops/kumquat.md)

@@ -55,6 +55,9 @@ sources:
 - id: gupta-2023
   title: 'Brassicaceae microgreens: bioactive phytochemicals and cultivation review (Gupta et al., 2023)'
   resource: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
+- id: kew-perviridis
+  title: Kew Plants of the World Online — Brassica rapa var. perviridis L.H.Bailey
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -116,3 +119,7 @@ Reopened UF/IFAS harvest definition, SDSU hygiene/harvest, Purdue preparation/st
 ## Selected result-table audit, 2026-12-31
 
 Visually inspected original PDF pages 6, 9 and 11 (Tables 1, 3 and 5). The [yield claim](../crops/komatsuna-microgreens.md#komatsuna-study-yield) retains the reported uncertainty. Pigment and antioxidant responses do not establish a uniformly better later harvest. No chlorophyll, pigment or health-benefit prescription is restored. Tables and PDF are not redistributed; original summaries only. Other analytical results and reproducibility of the nutrient method remain outside this audit.
+
+## Identity and summary review, 2026-12-31
+
+Kew's [POWO record](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2) supplies the [crop's explicit name treatment](../crops/komatsuna-microgreens.md#komatsuna-name-treatment). GRIN initially returned a title-level browser result, but detailed access failed and direct retrieval returned HTTP 403; its listed title is not a fresh verification of accepted status. Retained as a catalog lead, not used for the revised identity claim. Removed unsourced uniformity/sensory promises and unsupported cultivar-wide pigment generalization from the crop hub. Source lists and review records do not establish a field outcome or complete global coverage.
