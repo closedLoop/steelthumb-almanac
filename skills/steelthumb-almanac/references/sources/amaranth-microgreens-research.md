@@ -69,6 +69,9 @@ sources:
 - id: arya-2023
   title: Microgreens of tropical edible-seed species, an economical source of phytonutrients- insights into nutrient content, growth environment and shelf life
   resource: https://www.sciencedirect.com/science/article/pii/S2666833523000485?via%3Dihub=
+- id: berba-uchanski-2012
+  title: Post-harvest Physiology of Microgreens (Berba and Uchanski, 2012)
+  resource: https://www.jyi.org/s/JYI-Volume-24-Issue-1-Berba-Kenneth-_Post-harvest-physiology-of-microgreens-2.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -211,3 +214,9 @@ Use the [home storage task](../procedures/harvest-amaranth-microgreens.md#home-r
 
 [^arya-2023]: Arya, K.S., M. Sangeeta Kutty and T. Pradeepkumar (2023), *Future Foods* 8:100262, DOI 10.1016/j.fufo.2023.100262: https://www.sciencedirect.com/science/article/pii/S2666833523000485?via%3Dihub=
 [^gudzinskaite-2025]: Gudžinskaitė, I., K. Laužikė, A. Pukalskas and G. Samuoliene (2025), *Horticulturae* 11(2):176, DOI 10.3390/horticulturae11020176: https://www.mdpi.com/2311-7524/11/2/176
+
+## Origin of the visual-quality scale
+
+Arya cites Berba and Uchanski's visual assessment. The original study set marketability at score 3 on a five-point scale, with lower scores unmarketable; it studied radish, arugula and red cabbage, not amaranth. This clarifies the cited method, not Arya's unreported implementation details or microbial safety.[^berba-uchanski-2012]
+
+[^berba-uchanski-2012]: Berba and Uchanski (2012), *Post-harvest Physiology of Microgreens*, Methods, Visual quality evaluation: https://www.jyi.org/s/JYI-Volume-24-Issue-1-Berba-Kenneth-_Post-harvest-physiology-of-microgreens-2.pdf
