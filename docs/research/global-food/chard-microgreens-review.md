@@ -16,7 +16,7 @@ Identity uses the GRIN subspecies record’s included cultivated groups, inspect
 
 The prior whole-collection score is withdrawn. Full I/S/F/C/Q/T/D/G/O/N assessment: NR; no normalized global score. The separate home establishment and harvest reviews retain their explicitly scoped assessments. This increment manually checks identity, supplier evidence scope, yield units and basis, claim/body agreement, retained anchors and recommendation ownership. It does not establish global climate or system coverage.
 
-The subsequent [floating-system review](chard-floating-review.md) inspects original methods and narrative nitrate results. Next inspect labeled composition artifacts and resolve the remaining operating inputs. Seed-processing effects, cultivar/color emergence distributions, matched yield comparisons and chard-specific commercial storage remain unresolved. No new field observations or validation events were invented.
+The subsequent [floating-system review](chard-floating-review.md) inspects original methods and narrative nitrate results. The [composition-method review](chard-composition-review.md) records assay qualifications and table-access limits. Next resolve rendered-table units/arithmetic and the remaining operating inputs. Seed-processing effects, cultivar/color emergence distributions, matched yield comparisons and chard-specific commercial storage remain unresolved. No new field observations or validation events were invented.
 
 Skill feedback: the existing original-passage, applicability and uncertainty rules cover this repair. Their practical application must distinguish a mixed-species product from a cultivar control and distinguish descriptive trial results from isolated causal effects. No additional skill rule was needed.
 

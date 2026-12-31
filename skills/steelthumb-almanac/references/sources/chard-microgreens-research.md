@@ -87,6 +87,14 @@ steelthumb:
       relation: supports
       locator: 'Results: Nitrates, chlorophylls, carotenoids, phenols, and anthocyanins content; Methods:
         Nitrogen and nitrates content'
+  - id: composition-assay-basis
+    kind: descriptive
+    statement: Bulgari et al. measured total phenols using Folin–Ciocalteu, expressed as gallic-acid equivalents
+      per fresh mass; their separate phenolic index is an absorbance measure, not the same quantity.
+    evidence:
+    - source_id: bulgari_2017_hydroponic
+      relation: supports
+      locator: 'Methods, printed page 121: Chlorophylls, carotenoids, phenols, and anthocyanins content'
 ---
 
 
@@ -139,6 +147,14 @@ These describe a trial, not optimized settings. Cultivar identity, aeration and 
 <a id="floating-study-nitrate"></a>
 ## Composition applicability
 
-Shoot nitrate was 1061 mg/kg fresh weight, measured colorimetrically.[^bulgari_2017_hydroponic] It does not establish oxalate content or a dietary recommendation. Other composition tables and figures still require labeled-artifact inspection before adopting their numbers.
+Shoot nitrate was 1061 mg/kg fresh weight, measured colorimetrically.[^bulgari_2017_hydroponic] It does not establish oxalate content or a dietary recommendation. See the [assay basis and pending table checks](#composition-assay-basis) before using other composition numbers.
 
 [^bulgari_2017_hydroponic]: [Bulgari et al. (2017), DOI](https://doi.org/10.1080/01140671.2016.1259642). Original methods and results inspected in the [author-posted full text](https://www.researchgate.net/publication/310800278_Yield_and_quality_of_basil_Swiss_chard_and_rocket_microgreens_grown_in_a_hydroponic_system).
+
+
+<a id="composition-assay-basis"></a>
+## Composition assay basis and unresolved table values
+
+The original methods distinguish Folin–Ciocalteu total phenols (µg gallic-acid equivalents/g fresh weight) from a separate absorbance-based phenolic index. They also report an anthocyanin assay as cyanidin-3-glucoside equivalents; this measurement description does not establish individual pigment identities.[^bulgari_2017_hydroponic]
+
+The secondary review omits these assay-equivalent qualifications from its chard row.[^pmc9864543_review] Use the original assay basis when comparing studies. Pigment and phenol values remain withheld pending inspection of the rendered primary table, including its unit headings and an apparent total/component inconsistency in extracted text. Do not silently repair a published number or transfer a secondary unit into a food profile.
