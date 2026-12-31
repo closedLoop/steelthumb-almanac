@@ -1,38 +1,17 @@
 ---
 type: Procedure
-title: 'Establish amaranth microgreens: warm germination and damping-off prevention'
+title: 'Establish amaranth microgreens: home tray sowing and care'
 status: draft
 sources:
 - id: sdsu-microgreens
-  title: Growing Microgreens at Home (South Dakota State University Extension)
+  title: Growing Microgreens at Home (SDSU, updated October 17, 2022)
   resource: https://extension.sdstate.edu/growing-microgreens-home
-- id: psu-damping-off
-  title: Damping-Off (Penn State Extension Plant Pathology)
-  resource: https://extension.psu.edu/damping-off
-- id: lsu-microgreens
-  title: 'Microgreens: Small Plants, Big Flavors (LSU AgCenter)'
-  resource: https://www.lsuagcenter.com/articles/page1625257098667
 - id: umd-microgreens
-  title: Growing Microgreens and Baby Greens Indoors (University of Maryland Extension)
+  title: Growing Microgreens and Baby Greens Indoors (UMD, updated May 8, 2026)
   resource: https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors
-- id: johnny-prod
-  title: 'Micro Greens Production: Growing From Seed (Johnny''s Selected Seeds)'
-  resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
-- id: johnny-garnet-2247
-  title: 'Amaranth, Garnet Red Organic Microgreen Seed (Johnny''s Selected Seeds 2247MG)'
-  resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-garnet-red-organic-microgreen-seed-2247MG.html
-- id: digioia-2023
-  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
-  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
-- id: kyriacou-2019
-  title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
-  resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
-- id: bucky-2024
-  title: 'Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red lettuce (Bucky et al., 2024)'
-  resource: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
-- id: souza-2025
-  title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
-  resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
+- id: ifas-gs-micro
+  title: Microgreens (UF/IFAS Gardening Solutions)
+  resource: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -42,108 +21,83 @@ steelthumb:
   claims:
   - id: establish-amaranth-untreated-dry-seed
     kind: recommendation
-    statement: Use untreated or certified organic food-safe seed and broadcast dry without pre-soaking, targeting about 7.5 g per standard 1020 tray (7.5 to 8.0 seeds/cm2, or 67 to 70 g/m2 in Asteca trials).
+    statement: Use untreated seed, clean hands and new or sanitized trays.
     applicability:
-      conditions: Standard 10x20-inch indoor propagation flats or equivalent hydroponic mats.
-    quantity:
-      property: seeding_rate
-      unit: seeds/cm2
-      min: 7.5
-      max: 8.0
+      conditions: General extension guidance applied to amaranth home microgreens in lightweight soilless
+        mix; not a cultivar optimum or inert-system recipe.
     evidence:
     - source_id: sdsu-microgreens
       relation: supports
-      locator: Seed selection warning against fungicide/insecticide-treated packet seed
-    - source_id: johnny-garnet-2247
-      relation: supports
-      locator: Trial rate 7.5 g per 1020 tray, unsoaked
-    - source_id: digioia-2023
-      relation: supports
-      locator: Garnet red 7.5 seeds/cm2 seeding density
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Red garnet 8 seeds/cm2 seeding density
-    - source_id: souza-2025
-      relation: qualifies
-      locator: Optimal Asteca density 67 g/m2 (at 2.0 dS/m) to 70 g/m2 (at 1.0 dS/m)
+      locator: Seed Selection; Keeping it Safe
   - id: establish-amaranth-warm-bed-light-mist
     kind: recommendation
-    statement: Pre-wet sterile fine coir-vermiculite (such as 75:25) or peat mix evenly before sowing, warm the root zone to 70 to 75 °F (or 25 °C in controlled rooms), cover lightly without compressing mud, and use only light surface misting until emergence at 2 to 3.5 days.
+    statement: Use lightweight soilless mix, 1–1½ inches deep; general indoor conditions are 70–75 °F.
     applicability:
-      conditions: Pre-emergence phase in indoor trays prior to root anchoring.
-    quantity:
-      property: germination_window
-      unit: d
-      min: 2.0
-      max: 3.5
+      conditions: General extension guidance applied to amaranth home microgreens in lightweight soilless
+        mix; not a cultivar optimum or inert-system recipe.
     evidence:
-    - source_id: bucky-2024
-      relation: supports
-      locator: 75:25 coir-vermiculite mix, 2 d dark cover at 25 °C
-    - source_id: johnny-garnet-2247
-      relation: supports
-      locator: 3.5 day average germination period
-    - source_id: psu-damping-off
-      relation: supports
-      locator: 70 to 75 °F bottom heat and strict avoidance of oversaturated germination surfaces
     - source_id: umd-microgreens
       relation: supports
-      locator: Surface sowing and gentle misting to settle fine seed without burying
+      locator: Growing media; Sowing steps; Temperature
+  - id: home-small-seed-sowing
+    kind: recommendation
+    statement: Use 10–12 seeds per square inch as a general small-seed starting density; press onto moist
+      medium and give amaranth a light covering.
+    applicability:
+      conditions: General extension guidance applied to amaranth home microgreens in lightweight soilless
+        mix; not a cultivar optimum or inert-system recipe.
+    evidence:
+    - source_id: ifas-gs-micro
+      relation: supports
+      locator: Growing, small-seed density and amaranth light cover
   - id: establish-amaranth-early-un-dome-bottom-water
     kind: recommendation
-    statement: Remove humidity domes or blackout lids 1 to 2 days after germination (about 2 days dark total in chamber setups), switch immediately to gentle bottom-watering or sub-root irrigation, and run horizontal fans to prevent Pythium damping-off.
+    statement: Remove the tray cover the day after leaves emerge and move seedlings into light.
     applicability:
-      conditions: Emerged magenta hypocotyls past radicle anchoring in humid or indoor environments.
-    quantity:
-      property: dome_removal_after_germ
-      unit: d
-      min: 1
-      max: 2
+      conditions: General extension guidance applied to amaranth home microgreens in lightweight soilless
+        mix; not a cultivar optimum or inert-system recipe.
     evidence:
-    - source_id: lsu-microgreens
+    - source_id: ifas-gs-micro
       relation: supports
-      locator: Uncover trays 1 to 2 days post-germination and bottom-water onward
-    - source_id: bucky-2024
-      relation: supports
-      locator: Uncover after 2 d dark period under controlled humidity 70 to 75% RH
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Wash-bottle sub-root watering to keep fragile stems dry
-    - source_id: johnny-prod
-      relation: supports
-      locator: Continuous airflow and bottom hydration once roots establish
+      locator: Growing, germination and uncovering paragraph
   - id: establish-amaranth-light-and-ec
     kind: recommendation
-    statement: For short-cycle home microgreens in lightweight soilless mix, use about 16 hours of light daily, add no fertilizer and keep the medium moist rather than saturated.
+    statement: Provide about 16 hours of light daily and gentle airflow; add no fertilizer for this short-cycle
+      route and keep mix moist, not saturated.
     applicability:
-      conditions: General UMD home-microgreen guidance applied to amaranth; not a cultivar optimum, commercial yield promise or inert-foam/coir nutrient recipe.
+      conditions: General extension guidance applied to amaranth home microgreens in lightweight soilless
+        mix; not a cultivar optimum or inert-system recipe.
     evidence:
     - source_id: umd-microgreens
       relation: supports
-      locator: Growing media, Light and Moisture
-
+      locator: Growing media; Light; Moisture; Airflow
 ---
-This procedure establishes [amaranth microgreens](../crops/amaranth-microgreens.md) inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) with explicit thermal and moisture controls designed to prevent *Pythium* damping-off, aligned with hygienic water handling in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md).[^psu-damping-off][^johnny-prod]
+
+# Establish amaranth microgreens
+
+This home route applies general extension guidance to [amaranth microgreens](../crops/amaranth-microgreens.md). Prepare seed identified for edible microgreen use, a food-grade draining tray and catch tray, lightweight soilless mix, water, cover and light. Consult the [tray arrangement](../systems/indoor-microgreen-trays.md) and [water and handling guide](../guides/microgreen-water-and-handling.md).
 
 <a id="establish-amaranth-untreated-dry-seed"></a>
-1. **Verify clean, untreated seed and measure dry seeding weight**: Use only untreated or organic seed labeled for microgreens or edible greens—never chemically treated garden seed—and avoid pre-soaking, which makes fine *Amaranthus* seed glue into suffocating clumps.[^sdsu-microgreens][^johnny-garnet-2247] Weigh roughly 7.5 g of seed per 1020 tray (or target 7.5 to 8.0 seeds/cm2 in 'Garnet Red'; 67 to 70 g/m2 in 'Asteca' trays) for a uniform single-layer carpet without double-stacked mounds.[^johnny-garnet-2247][^digioia-2023][^kyriacou-2019][^souza-2025]
+1. **Prepare clean materials**: Use untreated seed, wash hands and use new or sanitized trays.[^sdsu-microgreens] An organic label alone does not establish microbiological safety. Dry sowing is the editorial route here; a universal no-soak rule is not established.
 
 <a id="establish-amaranth-warm-bed-light-mist"></a>
-2. **Prepare a warm, pre-moistened fine bed and mist gently to anchor seed**: Sanitize trays thoroughly, fill evenly with fine peat/compost mix, 75:25 coir:vermiculite, or clean hydroponic foam, and moisten evenly to field capacity before scattering seed (leaving no standing puddles).[^psu-damping-off][^bucky-2024][^souza-2025] Scatter dry seed evenly across the surface without deep soil burial, mist lightly once to seat seeds against damp fibers, apply a loose breathable blackout cover (avoiding heavy stacked bricks that compact wet fine seed into mud), and hold the seed zone at 70 to 75 °F (or 25 °C in chambers) during the 2 to 3.5 day emergence window.[^umd-microgreens][^psu-damping-off][^bucky-2024][^johnny-garnet-2247] Do not re-mist repeatedly unless the upper 1 to 2 mm visibly dries out; cold, saturated surface film (`<68 °F`) triggers rapid damping-off losses.[^psu-damping-off]
+2. **Prepare the bed**: Fill with 1–1½ inches of moist, lightweight soilless mix. UMD's general indoor range is 70–75 °F.[^umd-microgreens] This is not a pathogen threshold.
+
+<a id="home-small-seed-sowing"></a>
+3. **Sow and cover**: IFAS gives 10–12 seeds per square inch for small seeds. Press onto the surface, lightly cover amaranth seed with medium, mist and cover the tray.[^ifas-gs-micro] Treat density as a general starting point, not an optimized amaranth rate. Record actual area and seed count or weight; do not equate this benchmark with experimental density estimates.
 
 <a id="establish-amaranth-early-un-dome-bottom-water"></a>
-3. **Uncover promptly, switch to gentle bottom watering, and maximize airflow**: Once tiny magenta hooks and radicles anchor (usually day 2 in warm chambers or within 1 to 2 days after visible germination in room-temp flats), remove humidity domes or lids immediately rather than pushing prolonged tall blackout.[^bucky-2024][^lsu-microgreens] Transition at once to shallow bottom-watering pulses (draining unabsorbed reservoir water promptly) or careful sub-root wash-bottle irrigation below the canopy, and aim gentle continuous horizontal fan airflow across tray edges so hypocotyl collars stay dry.[^lsu-microgreens][^kyriacou-2019][^johnny-prod]
+4. **Watch emergence**: Remove the tray cover the day after leaves emerge and move into light.[^ifas-gs-micro] Distinguish the removable tray cover from the light medium covering. Use the visible event instead of a fixed blackout duration.
 
 <a id="establish-amaranth-light-and-ec"></a>
-4. **Choose the appropriate feeding route**: For short-cycle home trays in lightweight soilless mix, UMD advises about 16 hours of light daily, no added fertilizer, and moist rather than saturated medium.[^umd-microgreens] This is general home guidance, not a promise of the research yields. The former 1.0–1.8 dS/m blend is withdrawn: the [nutrient-study comparison](../sources/amaranth-microgreens-research.md#feeding-scope) separates species, substrates and experimental questions. Inert foam/coir culture needs a complete applicable nutrient and irrigation plan; this procedure does not yet supply one. If growth stalls, record medium, moisture, light, seed lot and stage before assuming nutrient deficiency; use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) for damaged or collapsed seedlings.
+5. **Maintain the short-cycle crop**: Provide about 16 hours of light daily and gentle airflow; vent covers periodically. Keep mix moist, not saturated, with no added fertilizer. After initial misting, bottom watering is an option.[^umd-microgreens] Lamp placement depends on the fixture; no universal PPFD is prescribed.
 
-[^sdsu-microgreens]: South Dakota State University Extension, *Growing Microgreens at Home*: https://extension.sdstate.edu/growing-microgreens-home
-[^psu-damping-off]: Penn State Extension Plant Pathology, *Damping-Off*: https://extension.psu.edu/damping-off
-[^lsu-microgreens]: LSU AgCenter, *Microgreens: Small Plants, Big Flavors*: https://www.lsuagcenter.com/articles/page1625257098667
-[^umd-microgreens]: University of Maryland Extension, *Growing Microgreens and Baby Greens Indoors*: https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors
-[^johnny-prod]: Johnny's Selected Seeds, *Micro Greens Production: Growing From Seed* (8079): https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
-[^johnny-garnet-2247]: Johnny's Selected Seeds, *Amaranth, Garnet Red Organic Microgreen Seed (2247MG)*: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-garnet-red-organic-microgreen-seed-2247MG.html
-[^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
-[^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
-[^bucky-2024]: Bucky et al. (2024), *Frontiers in Nutrition* 11:1386988: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
-[^souza-2025]: Souza et al. (2025), *Revista de la Facultad de Agronomia* / Lapprudes Amaranthus cruentus 'Asteca': https://revista.lapprudes.net/RM/en/article/download/1573/1451
+## Follow-up and limits
+
+Editorial record: seed identity/lot, sowing date, tray area, emergence, leaf stage and visible losses. Check drainage, moisture and light if development stalls. For collapsed stems, mold or unexplained failure, follow the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and its referral/recheck steps; appearance alone does not establish a pathogen or food safety.
+
+Continue with [harvest and home storage](harvest-amaranth-microgreens.md). Review crowding and emergence before repeating a density. This route is an editorial application of extension advice, not a tested integrated amaranth protocol. Longer-grown crops and inert systems need separate plans; consult the [research-system limits](../sources/amaranth-microgreens-research.md#amaranth-capillary-bench-method).
+
+[^sdsu-microgreens]: [Growing Microgreens at Home (SDSU, updated October 17, 2022)](https://extension.sdstate.edu/growing-microgreens-home).
+[^umd-microgreens]: [Growing Microgreens and Baby Greens Indoors (UMD, updated May 8, 2026)](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
+[^ifas-gs-micro]: [Microgreens (UF/IFAS Gardening Solutions)](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/).

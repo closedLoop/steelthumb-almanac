@@ -1,6 +1,6 @@
 ---
 type: Crop
-title: 'Amaranth microgreens: warm-germinating magenta shoots vulnerable to damping-off'
+title: 'Amaranth microgreens: home trays and research evidence'
 status: draft
 sources:
 - id: grin-tricolor
@@ -25,28 +25,34 @@ sources:
   title: 'Micro Greens Production: Growing From Seed (Johnny''s Selected Seeds)'
   resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf
 - id: johnny-garnet-2247
-  title: 'Amaranth, Garnet Red Organic Microgreen Seed (Johnny''s Selected Seeds 2247MG)'
+  title: Amaranth, Garnet Red Organic Microgreen Seed (Johnny's Selected Seeds 2247MG)
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-garnet-red-organic-microgreen-seed-2247MG.html
 - id: johnny-bicolor-4426
-  title: 'Amaranth, Bicolor Microgreen Seed (Johnny''s Selected Seeds 4426M)'
+  title: Amaranth, Bicolor Microgreen Seed (Johnny's Selected Seeds 4426M)
   resource: https://www.johnnyseeds.com/vegetables/microgreens/microgreen-vegetables/amaranth-bicolor-microgreen-seed-4426M.html
 - id: digioia-2023
-  title: 'Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen species (Di Gioia et al., 2023)'
+  title: Yield performance, mineral profile, and nitrate content in a selection of seventeen microgreen
+    species (Di Gioia et al., 2023)
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 - id: kyriacou-2019
-  title: 'Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical Composition of Microgreens (Kyriacou et al., 2019)'
+  title: Genotype-Specific Modulatory Effects of Select Spectral Bandwidths on the Nutritive and Phytochemical
+    Composition of Microgreens (Kyriacou et al., 2019)
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 - id: bucky-2024
-  title: 'Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red lettuce (Bucky et al., 2024)'
+  title: Light manipulation as a route to enhancement of antioxidant properties in red amaranth and red
+    lettuce (Bucky et al., 2024)
   resource: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
 - id: souza-2025
-  title: 'Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas das soluções nutritivas (Souza et al., 2025)'
+  title: Densidade de semeio de microverdes de Amaranthus cruentus sob diferentes condutividades elétricas
+    das soluções nutritivas (Souza et al., 2025)
   resource: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 - id: senevirathne-2019
-  title: 'Seed dormancy and slow emergence in tropical leafy vegetable microgreen lots including Amaranthus (Senevirathne et al., 2019)'
+  title: Seed dormancy and slow emergence in tropical leafy vegetable microgreen lots including Amaranthus
+    (Senevirathne et al., 2019)
   resource: https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
 - id: pmc-10930722
-  title: 'Bioactive properties and phenolic profile of microgreen juices including amaranth (Frontiers / PMC10930722, 2024)'
+  title: Bioactive properties and phenolic profile of microgreen juices including amaranth (Frontiers
+    / PMC10930722, 2024)
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10930722
 steelthumb:
   ontology_version: '0.2'
@@ -54,9 +60,13 @@ steelthumb:
   claims:
   - id: amaranth-microgreens-taxonomy-stage
     kind: descriptive
-    statement: Amaranth microgreens are immature tender shoots of Amaranthus tricolor (commonly red-magenta Garnet Red, Red Aztec, or Bicolor types) and Amaranthus cruentus (such as cv. Asteca) harvested indoors at the cotyledon to second-true-leaf stage, distinct from mature field-grown greens and grain crops.
+    statement: Amaranth microgreens are immature tender shoots of Amaranthus tricolor (commonly red-magenta
+      Garnet Red, Red Aztec, or Bicolor types) and Amaranthus cruentus (such as cv. Asteca) harvested
+      indoors at the cotyledon to second-true-leaf stage, distinct from mature field-grown greens and
+      grain crops.
     applicability:
-      conditions: Protected indoor tray, greenhouse, or controlled-environment cultivation using untreated culinary-stage seed.
+      conditions: Protected indoor tray, greenhouse, or controlled-environment cultivation using untreated
+        culinary-stage seed.
     evidence:
     - source_id: grin-tricolor
       relation: supports
@@ -70,99 +80,25 @@ steelthumb:
     - source_id: bucky-2024
       relation: supports
       locator: Amaranthus tricolor Red Aztec microgreen trial, Introduction and Methods
-  - id: amaranth-microgreens-seed-size-no-soak
-    kind: recommendation
-    statement: Sow ultra-fine amaranth seed dry without pre-soaking because seeds average about 0.75 to 0.78 g per 1,000 seeds (approximately 670,200 seeds/lb in Bicolor) and clump unevenly when wetted.
-    applicability:
-      conditions: Broadcast sowing onto damp peat, coir-vermiculite, or inert mat substrates.
-    quantity:
-      property: thousand_seed_weight
-      unit: g/1000 seeds
-      min: 0.75
-      max: 0.78
-    evidence:
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Table 1, Red garnet 75 mg per 100 seeds
-    - source_id: digioia-2023
-      relation: supports
-      locator: Table 1, Garnet red 0.779 g per 1,000 seeds
-    - source_id: johnny-bicolor-4426
-      relation: supports
-      locator: Seed specs, 670,200 seeds/lb
-    - source_id: johnny-garnet-2247
-      relation: supports
-      locator: Cultural guidelines, no pre-soak broadcast sowing
-  - id: amaranth-microgreens-warm-germination
-    kind: recommendation
-    statement: Maintain a warm germination zone around 70 to 75 °F (21 to 24 °C, and up to 25 °C in controlled rooms) because cold wet substrate below 68 °F delays emergence and strongly predisposes ultra-fine seedlings to Pythium damping-off.
-    applicability:
-      conditions: Imbibition and emergence window in trays or growth chambers prior to canopy opening.
-    quantity:
-      property: germination_temperature
-      unit: °F
-      min: 70
-      max: 75
-    evidence:
-    - source_id: psu-damping-off
-      relation: supports
-      locator: Warmth and Pythium sections, bottom heat 70 to 75 °F vs under 68 °F risk
-    - source_id: bucky-2024
-      relation: qualifies
-      locator: Controlled chamber germination at 25 °C and 70 to 75% RH
-  - id: amaranth-microgreens-damping-off-airflow
-    kind: recommendation
-    statement: Mist only lightly to settle seed on pre-moistened medium, remove humidity domes within 1 to 2 days after germination, switch early to gentle bottom watering, and provide high horizontal post-blackout airflow to suppress Pythium and Rhizoctonia damping-off.
-    applicability:
-      conditions: Fine-seeded Amaranthus trays where dense thin stems trap stem-base humidity after emergence.
-    evidence:
-    - source_id: lsu-microgreens
-      relation: supports
-      locator: Dome removal 1 to 2 days after germination and bottom watering
-    - source_id: psu-damping-off
-      relation: supports
-      locator: Cultural sanitation, moisture management, and air circulation controls
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Sub-root wash-bottle fertigation around stem bases to minimize stem-collar wetness
-    - source_id: johnny-prod
-      relation: supports
-      locator: Production watering and airflow guidance to reduce damping-off pressure
-  - id: amaranth-microgreens-harvest-window-split
-    kind: descriptive
-    statement: Harvest timing diverges sharply by production system, taking 9 to 12 days after sowing at cotyledon to early first-true-leaf expansion in warm high-EC vertical farms versus 16 to 25 days at the first-to-second true leaf in standard soil trays so slower understory stems catch up.
-    applicability:
-      conditions: Comparing rapid controlled-environment hydroponics against dense peat/compost 1020 tray trials.
-    quantity:
-      property: days_to_harvest
-      unit: d
-      min: 9
-      max: 25
-    evidence:
-    - source_id: johnny-garnet-2247
-      relation: supports
-      locator: Product range 16 to 25 days and trial harvest at 17 days / second true leaf
-    - source_id: bucky-2024
-      relation: qualifies
-      locator: Red Aztec harvested 9 days after sowing in coir-vermiculite chamber
-    - source_id: souza-2025
-      relation: qualifies
-      locator: Asteca harvested 10 days after sowing (2 d cover plus 8 d greenhouse)
-    - source_id: pmc-10930722
-      relation: qualifies
-      locator: Harvested 12 days after germination at first true leaf for microgreen juice
   - id: amaranth-microgreens-minerals-nitrates
     kind: descriptive
-    statement: Kyriacou et al. reported amaranth species means of 2386 ± 139 mg nitrate/kg fresh weight and 20.17 ± 0.94 g magnesium/kg dry weight in Table 1 (mean ± standard error).
+    statement: Kyriacou et al. reported amaranth species means of 2386 ± 139 mg nitrate/kg fresh weight
+      and 20.17 ± 0.94 g magnesium/kg dry weight in Table 1 (mean ± standard error).
     applicability:
-      conditions: Amaranthus tricolor 'Red garnet' from Condor Seed Production, peat trays in Nicosia growth chambers, harvested just after second true-leaf appearance at 19 days after sowing; species means across three spectral treatments, not a prediction range or safety threshold.
+      conditions: Amaranthus tricolor 'Red garnet' from Condor Seed Production, peat trays in Nicosia
+        growth chambers, harvested just after second true-leaf appearance at 19 days after sowing; species
+        means across three spectral treatments, not a prediction range or safety threshold.
     evidence:
     - source_id: kyriacou-2019
       relation: supports
-      locator: Plant Material and Growth-Chamber Conditions; Sampling and Fresh Yield Assessment; Table 1 species row and uncertainty footnote
+      locator: Plant Material and Growth-Chamber Conditions; Sampling and Fresh Yield Assessment; Table
+        1 species row and uncertainty footnote
   - id: amaranth-microgreens-seed-germ-variability
     kind: descriptive
-    statement: Unverified commercial amaranth seed lots can carry deep dormancy or low vigor, in one trial producing only 7 to 10% paper-towel germination by day 7 at 25 °C (over 14 days to 75% germination) despite greater than 80% package labeling, mimicking disease failure when cool or dry spots compound emergence lag.
+    statement: Unverified commercial amaranth seed lots can carry deep dormancy or low vigor, in one trial
+      producing only 7 to 10% paper-towel germination by day 7 at 25 °C (over 14 days to 75% germination)
+      despite greater than 80% package labeling, mimicking disease failure when cool or dry spots compound
+      emergence lag.
     applicability:
       conditions: Unprimed lots lacking lot-specific germination verification prior to heavy misting.
     quantity:
@@ -175,13 +111,17 @@ steelthumb:
       relation: supports
       locator: Germination assay of red amaranth at 25 °C in light and dark, G75 >14 d
 ---
-Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown for crisp, vivid crimson-magenta hypocotyls, delicate cotyledons, and tender early true leaves used raw as bright garnishes, salads, and juices.[^grin-tricolor][^grin-cruentus][^pmc-10930722] <a id="amaranth-microgreens-taxonomy-stage"></a>Unlike outdoor [leaf amaranth](../crops/leaf-amaranth.md) or [grain amaranth](../crops/grain-amaranth.md) managed through full canopy branching or seed-head maturity, culinary amaranth microgreens are cropped indoors or in protected benches inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) before stem fiber develops, following hygienic raw produce rules outlined in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md) rather than mature field agronomy.[^umd-microgreens][^johnny-prod]
 
-<a id="amaranth-microgreens-seed-size-no-soak"></a>Because amaranth seeds are ultra-fine—measured at 0.75 to 0.78 g per 1,000 seeds in 'Garnet Red' trials and roughly 670,200 seeds/lb in 'Bicolor'—pre-soaking causes clumping and patchy stands; seed is always broadcast dry onto an even, pre-wetted fine bed as detailed in [establishing amaranth microgreens](../procedures/establish-amaranth-microgreens.md).[^kyriacou-2019][^digioia-2023][^johnny-bicolor-4426][^johnny-garnet-2247] <a id="amaranth-microgreens-warm-germination"></a>Amaranth is a warm-season crop requiring 70 to 75 °F (21 to 24 °C, or up to 25 °C in controlled rooms) to emerge quickly; temperatures below 68 °F stall germination and shift competitive advantage sharply toward *Pythium* and *Rhizoctonia* damping-off.[^psu-damping-off][^bucky-2024]
+Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown for crisp, vivid crimson-magenta hypocotyls, delicate cotyledons, and tender early true leaves used raw as bright garnishes, salads, and juices.[^grin-tricolor][^grin-cruentus][^pmc-10930722] <a id="amaranth-microgreens-taxonomy-stage"></a>Unlike outdoor [leaf amaranth](../crops/leaf-amaranth.md) or [grain amaranth](../crops/grain-amaranth.md) managed through full canopy branching or seed-head maturity, culinary amaranth microgreens are cropped indoors or in protected benches inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) before stem fiber develops, following hygienic raw produce rules outlined in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md) rather than mature field agronomy.[^umd-microgreens][^johnny-prod][^bucky-2024][^souza-2025]
 
-<a id="amaranth-microgreens-damping-off-airflow"></a>Above all other troubleshooting issues, excessive surface misting and stagnant humidity decimate young amaranth stands. Fine stems lie close together and rot rapidly at the media line when kept under domes too long or overhead-watered after emergence: growers should mist only lightly until seedlings anchor, remove domes 1 to 2 days post-germination, transition early to bottom-watering (or careful sub-root irrigation), and maintain brisk horizontal airflow across the tray rim.[^lsu-microgreens][^psu-damping-off][^kyriacou-2019][^johnny-prod]
+<a id="amaranth-microgreens-seed-size-no-soak"></a><a id="amaranth-microgreens-warm-germination"></a>
+Use the [home establishment task](../procedures/establish-amaranth-microgreens.md) for material selection, sowing and care. It distinguishes general home guidance from cultivar experiments and does not assert that seed size establishes a universal soaking rule.
 
-<a id="amaranth-microgreens-harvest-window-split"></a>Commercial and trial sources report two distinct harvest windows depending on system intensity: warm controlled-environment hydroponics or coir chambers frequently harvest *A. tricolor* 'Red Aztec' or *A. cruentus* 'Asteca' at 9 to 12 days after sowing (cotyledon to early first true leaf), whereas dense peat-based 1020 trays of 'Garnet Red' or 'Bicolor' commonly run 16 to 25 days (averaging 17 days in Johnny's trials) so shorter understory stems grow past the initial emergence lag before cutting in [harvesting amaranth microgreens](../procedures/harvest-amaranth-microgreens.md).[^bucky-2024][^souza-2025][^pmc-10930722][^johnny-garnet-2247]
+<a id="amaranth-microgreens-damping-off-airflow"></a>
+Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) to investigate symptoms and determine follow-up. The home route does not promise disease prevention or prescribe a temperature cutoff for pathogen activity.
+
+<a id="amaranth-microgreens-harvest-window-split"></a>
+Use [visible harvest readiness and home handling](../procedures/harvest-amaranth-microgreens.md). Different study endpoints do not establish a universal two-window harvest schedule.
 
 <a id="amaranth-microgreens-fertility-yield"></a>Use the [feeding-route guidance](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) and [research comparison](../sources/amaranth-microgreens-research.md#feeding-scope). Results from different species, substrates and experimental designs are not combined into a universal yield range or EC target. <a id="amaranth-microgreens-minerals-nitrates"></a>In Kyriacou et al.'s chamber experiment, *A. tricolor* ‘Red garnet’ was harvested just after the second true leaf appeared, at 19 days after sowing. The amaranth species means were **2386 ± 139 mg nitrate/kg fresh weight** and **20.17 ± 0.94 g magnesium/kg dry weight** (mean ± standard error).[^kyriacou-2019] These differently based measurements are not a food-safety limit, a serving-value estimate or a home nitrate forecast. See the [assay scope note](../sources/amaranth-microgreens-research.md#assay-scope) before interpreting them. <a id="amaranth-microgreens-seed-germ-variability"></a>Finally, growers diagnosing weak early stands should test seed vigor before blaming pathogens alone: one germination trial found a red amaranth lot labeled over 80% germination yielded only 7 to 10% sprouting by day 7 at 25 °C and required more than 14 days to reach 75% emergence.[^senevirathne-2019]
 
@@ -189,14 +129,14 @@ Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown
 
 | Field | Summary |
 | :--- | :--- |
-| **Material** | Untreated culinary microgreen seed of *Amaranthus tricolor* (e.g., 'Garnet Red', 'Red Aztec', 'Bicolor') or *A. cruentus* (e.g., 'Asteca'); ultra-fine ~0.75–0.78 g/1,000 seeds; dry-sown only. |
-| **Site/Soil/pH or Substrate** | Sterile fine peat/coir-vermiculite (e.g., 75:25) or clean hydroponic phenolic foam/mats; warm zone 70–75 °F (up to 25 °C), 70–75% RH max early, high horizontal airflow after un-doming. |
-| **Planting/Spacing/Propagules** | No pre-soak; ~7.5 g per 1020 tray (7.5–8 seeds/cm2; ~67–70 g/m2 in 'Asteca'); very light surface mist to settle seed on pre-wetted medium; brief 2–3.5 d blackout/cover without muddy compaction. |
-| **Care/Pruning/Training or Sanitation** | Remove dome 1–2 d post-emergence; switch immediately to gentle bottom-watering or sub-root irrigation; maintain strong canopy airflow; use the [scoped home feeding guidance](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec); a complete inert-system recipe remains unresolved. |
-| **Diagnostics/Investigate** | Separate bright white taproot **root hairs** (disappear when misted, no odor) from *Pythium*/damp-off webbing and pinched/water-soaked magenta stems at media line; inspect unsprouted seed coats for dormant slow lots (`>14 d` G75) vs. mushy rot before over-misting; wait for 2nd true leaf (~17 d) when dense stands show understory lag. |
-| **Harvest & Postharvest/Preparation** | Cut ~5 mm above substrate with sanitized sharp scissors at 9–12 DAS (uniform hydroponic/VF cotyledons) or 16–25 d (soil trays waiting for 2nd true leaf); delicate magenta stems crush if washed roughly. |
-| **Safety/Toxins/Lookalikes** | Use untreated non-pelleted seed under GAP clean-tray sanitation (raw ready-to-eat crop, distinct from mature [leaf amaranth](../crops/leaf-amaranth.md) / [grain amaranth](../crops/grain-amaranth.md)); the [inspected nitrate assays](../sources/amaranth-microgreens-research.md#assay-scope) do not establish a universal safe concentration or fertilizer rule. |
-| **Sources/Gaps** | Grounded in USDA GRIN, Penn State, UMD, LSU, Johnny's trials, Kyriacou 2019, Di Gioia 2023, Bucky 2024, Souza 2025, Senevirathne 2019; cold shelf-life curves and amaranth-specific cotyledon oxalate assays remain open gaps. |
+| **Material** | Identify the edible microgreen seed and treatment status using the [material-selection step](../procedures/establish-amaranth-microgreens.md#establish-amaranth-untreated-dry-seed). |
+| **Site/Soil/pH or Substrate** | Home soilless-mix trays: [bed preparation](../procedures/establish-amaranth-microgreens.md#establish-amaranth-warm-bed-light-mist). Inert-system guidance remains incomplete. |
+| **Planting/Spacing/Propagules** | Use the explicitly general [small-seed starting density and covering instructions](../procedures/establish-amaranth-microgreens.md#home-small-seed-sowing); record actual tray area. |
+| **Care/Pruning/Training or Sanitation** | [Uncover by emergence](../procedures/establish-amaranth-microgreens.md#establish-amaranth-early-un-dome-bottom-water), then follow [light, moisture and feeding care](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec). |
+| **Diagnostics/Investigate** | Inspect symptoms using the [seedling-failure guide](../guides/microgreen-seedling-failure.md). A mist or odor test does not establish food safety. |
+| **Harvest & Postharvest/Preparation** | [Harvest by leaf stage, cut above the medium, and use or refrigerate](../procedures/harvest-amaranth-microgreens.md). No cultivar-specific storage duration is established. |
+| **Safety/Toxins/Lookalikes** | Follow [water and handling guidance](../guides/microgreen-water-and-handling.md); [nitrate assays](../sources/amaranth-microgreens-research.md#assay-scope) are not a universal safety threshold. |
+| **Sources/Gaps** | [Reviewed evidence and unresolved decisions](../sources/amaranth-microgreens-research.md). Identity and seed-lot claims still need audit; global system/climate coverage remains unassessed. |
 
 [^grin-tricolor]: USDA GRIN-Global Taxonomy, *Amaranthus tricolor* L.: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=2807
 [^grin-cruentus]: USDA GRIN-Global Taxonomy, *Amaranthus cruentus* L.: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=70070
@@ -210,6 +150,6 @@ Amaranth microgreens (*Amaranthus tricolor* and *Amaranthus cruentus*) are grown
 [^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 [^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 [^bucky-2024]: Bucky et al. (2024), *Frontiers in Nutrition* 11:1386988: https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1386988/pdf
-[^souza-2025]: Souza et al. (2025), *Revista de la Facultad de Agronomia* / Lapprudes Amaranthus cruentus 'Asteca': https://revista.lapprudes.net/RM/en/article/download/1573/1451
+[^souza-2025]: Souza et al. (2025), *Revista Macambira* 9(1), DOI 10.35642/rm.v9i1.1573: https://revista.lapprudes.net/RM/en/article/download/1573/1451
 [^senevirathne-2019]: Senevirathne et al. (2019), *Ceylon Journal of Science* (seed dormancy and germination): https://storage.googleapis.com/jnl-sljo-j-cjs-files/journals/1/articles/7593/submission/proof/7593-1-26819-1-10-20190311.pdf
 [^pmc-10930722]: *Broccoli, Amaranth, and Red Beet Microgreen Juices* (2024, PMC10930722): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10930722

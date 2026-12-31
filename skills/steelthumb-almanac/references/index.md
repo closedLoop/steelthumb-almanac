@@ -26,7 +26,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Allspice](crops/allspice.md): Pimenta dioica field establishment and green-berry spice harvest.
 - [Almond](crops/almond.md): Kernel-purpose almond with initial western US outdoor guidance.
 - [Almond mushroom (Agaricus subrufescens)](crops/almond-mushroom.md)
-- [Amaranth microgreens: warm-germinating magenta shoots vulnerable to damping-off](crops/amaranth-microgreens.md)
+- [Amaranth microgreens: home trays and research evidence](crops/amaranth-microgreens.md)
 - [American Persimmon (Diospyros virginiana)](crops/persimmon-american.md)
 - [Amla](crops/amla.md)
 - [Anise (Pimpinella anisum)](crops/anise.md): Direct-sown seed-spice anise with scoped UK and US guidance.
@@ -877,7 +877,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish a wine cap bed](procedures/establish-wine-cap-bed.md): Separate supplier methods for a hardwood-chip bed and a fall-planted straw bed.
 - [Establish African Plum Groves and Vegetable Coppice Beds](procedures/establish-african-plum.md): Clean seed extraction and dormancy breaking, vigorous sapling selection (>=30 mm stem diameter), coppice height selection (20-40 cm vs standard timber/fruit trees), and bee-pollinator integration for Vitex doniana.
 - [Establish Agave Food Cultivars from Cured Offset Pups](procedures/establish-agave-food-cultivars.md): Frost-safe site drainage, PPE for spines and caustic oxalate-saponin sap, 10-30 day pup wound callusing, and multi-year quiote flower-stalk suppression.
-- [Establish amaranth microgreens: warm germination and damping-off prevention](procedures/establish-amaranth-microgreens.md)
+- [Establish amaranth microgreens: home tray sowing and care](procedures/establish-amaranth-microgreens.md)
 - [Establish and care for a clove tree](procedures/establish-and-care-for-clove.md): Regional seedling field route with moisture and decline checks.
 - [Establish and care for allspice trees](procedures/establish-and-care-for-allspice.md): Jamaican field layout and young-tree care, with explicit pollen uncertainty.
 - [Establish and care for annatto](procedures/establish-and-care-for-annatto.md): Brazilian field establishment from identified nursery stock; drainage-focused follow-up.
@@ -1203,7 +1203,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Dry Monk Fruit by DAP for Peak Mogroside V](procedures/harvest-monk-fruit.md): Pollination-date 70-85 DAP harvesting before bitter immature harvest, controlled 70 C hot-air dehydration from ~74.5% down to <=15% storage moisture, and avoiding >90 C scorching.
 - [Harvest and dry-clean naranjilla](procedures/harvest-naranjilla.md): Ecuadorian market-stage picking and initial handling; direct-use maturity and storage remain separate decisions.
 - [Harvest and handle acerola](procedures/harvest-acerola.md): Gloved early-morning harvest, orange-red vs. bright-red picking stage, shallow <=2-layer clamshell packing, dry rapid cooling (never water tanks), and seed-ingestion safety for Malpighia emarginata.
-- [Harvest and handle amaranth microgreens: stage selection and fragile-stem care](procedures/harvest-amaranth-microgreens.md)
+- [Harvest and handle amaranth microgreens: home harvest and storage](procedures/harvest-amaranth-microgreens.md)
 - [Harvest and handle buckwheat microgreens: cut above hulls before true-leaf bitterness](procedures/harvest-buckwheat-microgreens.md)
 - [Harvest and handle jaboticaba](procedures/harvest-jaboticaba.md): Rapid ripening cueing, bird/mammal cluster bagging, shallow vented clamshell packing, immediate cold-wash pre-cooling against 1–3 day fermentation, and tannin-safe preparation for Plinia cauliflora.
 - [Harvest and handle komatsuna microgreens: crisp cotyledon cut and food-safety care](procedures/harvest-komatsuna-microgreens.md)

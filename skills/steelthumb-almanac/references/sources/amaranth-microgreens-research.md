@@ -95,7 +95,7 @@ This dossier links evidence for [amaranth microgreens](../crops/amaranth-microgr
 <a id="amaranth-microgreens-source-evidence-scope"></a>
 ## Reviewed evidence
 
-The [assay review](#assay-scope) distinguishes measured mineral and nitrate values from safety thresholds. The [feeding review](#feeding-scope) separates experimental systems and questions. Remaining identity, seed-lot, establishment and harvest assertions need their own source checks; earlier catalog-wide verification language has been withdrawn.
+The [assay review](#assay-scope) distinguishes measured mineral and nitrate values from safety thresholds. The [feeding review](#feeding-scope) separates experimental systems and questions. Identity and seed-lot assertions still need their own source checks; earlier catalog-wide verification language has been withdrawn.
 
 <a id="amaranth-microgreens-source-gaps"></a>
 ## Unresolved reader decisions
@@ -131,7 +131,7 @@ Opened Di Gioia (2023), whose actual title specifies seventeen species. Its nitr
 
 Removed the combined 2386–2600 mg/kg range: the former upper endpoint was not supported by its listed evidence and the combination did not represent a measured prediction interval. Removed the compound blue-light/betalain assertion from this mineral claim; lighting responses need separate treatment-specific review. Source titles are corrected throughout this collection. The other growth, fertilizer, yield, identity and seed-lot claims remain outside this audit; a source catalog's earlier verification wording does not establish their fidelity.
 
-The feeding review below supersedes the former combined EC advice. Assessment of the complete home establishment/harvest route remains pending. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.
+The feeding review below supersedes the former combined EC advice. The home route has since been rewritten using scoped extension guidance; see the home-tray review below. No legal compliance determination, nitrate-safe recipe, health benefit or field outcome is supplied.
 
 <a id="feeding-scope"></a>
 ## Feeding studies: methods inspected 2026-12-31
@@ -140,7 +140,7 @@ Bucky et al. §2.1 studied *A. tricolor* ‘Red Aztec’ in a Scottish vertical 
 
 Souza et al., Methodology pp. 4–6, studied *A. cruentus* ‘Asteca’ on phenolic foam in a naturally lit greenhouse in Cruz das Almas, Bahia. The design compared supply water at 0.3 dS/m with nutrient solutions at 1.0 and 2.0 dS/m, prepared in deionized water. Treatments began after germination; harvest was ten days after sowing. This is not the same substrate, cultivar, nutrient formulation or question as the Scottish light experiment.[^souza-2025]
 
-The two papers do not validate a continuous 1.0–1.8 dS/m recommendation across media. Removed that merged target and the crop's composite yield range pending result-specific assessment. The [home feeding instruction](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) uses UMD's general short-cycle mix guidance, with no equivalent-yield promise. Other establishment claims still require review.
+The two papers do not validate a continuous 1.0–1.8 dS/m recommendation across media. Removed that merged target and the crop's composite yield range pending result-specific assessment. The [home feeding instruction](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) uses UMD's general short-cycle mix guidance, with no equivalent-yield promise. The home route is scoped in the review below.
 
 For a complete controlled-system route, inspect nutrient formulation, source-water composition, irrigation duration/flow, drainage, solution management and harvest criterion together. The Brazilian capillary-bench study is scoped below; its settings are not adopted as a home recipe. No new result-table values, fertilizer formulation or field outcome is published in this pass.
 
@@ -154,3 +154,10 @@ Both Brazilian reports give the same sowing date and overlapping authors. Their 
 A reproducible route still needs explicit solution maintenance, drainage/return behavior and sanitation instructions appropriate to the actual apparatus. Keep the [home-mix feeding route](../procedures/establish-amaranth-microgreens.md#establish-amaranth-light-and-ec) separate. Resolve the schedule discrepancy and inspect original result tables before drawing treatment-performance conclusions.
 
 [^silva-2025]: Silva et al. (2025), *Horticulturae* 11(8):870, methods §§2.1–2.3: https://www.mdpi.com/2311-7524/11/8/870
+
+<a id="home-tray-review"></a>
+## Home route review
+
+The [establishment](../procedures/establish-amaranth-microgreens.md) and [harvest](../procedures/harvest-amaranth-microgreens.md) tasks apply inspected extension guidance to home trays. They separate a general starting density from an amaranth optimum and select an early harvest endpoint. Their source metadata identifies the supporting passages. This editorial route is not an experimental outcome or a commercial-system validation.
+
+Identity and seed-lot claims remain outside that review. Hydroponic reproduction, cultivar-specific density trials and refrigerated shelf-life validation require further evidence. Follow the task-specific limits rather than combining settings from the research papers into a new recipe.
