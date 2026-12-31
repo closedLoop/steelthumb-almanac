@@ -16,6 +16,34 @@ steelthumb:
       relation: supports
       locator: 'Materials and Methods: Plant material; Growth conditions; Results: UV-B inhibits shade
         avoidance responses in coriander'
+  - id: psu-cilantro-yield-scope
+    kind: descriptive
+    statement: Penn State’s Estimated Yield table reports cilantro at 46.8 g/tray in its 2016–17 greenhouse
+      series; cultivar and seed form are not specified.
+    quantity:
+      property: harvested_yield_per_tray
+      value: 46.8
+      unit: g/tray
+      basis: Reported 2016–17 greenhouse series, no supplemental light; general trial seed rate 10–15
+        g and two-week cycle; exact cilantro seed mass unspecified
+    evidence:
+    - source_id: psu_growing_microgreens
+      relation: supports
+      locator: Estimated Yield introduction and Cilantro row; Planting section
+  - id: johnnys-cilantro-yield-scope
+    kind: descriptive
+    statement: Johnny’s 2017 Cilantro 919M row reports 6 oz/tray at 26 g seed/1020 tray and 20 days to
+      first-true-leaf harvest; it is not identified as Monogerm 3446M.
+    quantity:
+      property: harvested_yield_per_tray
+      value: 6
+      unit: oz/tray
+      basis: Cilantro 919M; 1020 tray; rounded repeated-sowing average with obvious outliers excluded
+    evidence:
+    - source_id: johnnys_yield_2017
+      relation: supports
+      locator: Page 1, 919M row and rounding note; page 2, About the Yield Trial and Stage of Maturity
+        at Harvest
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -76,6 +104,9 @@ sources:
   title: 'Fraser et al. (2017): UV-B antagonises shade avoidance and increases levels of the flavonoid
     quercetin in coriander'
   resource: https://doi.org/10.1038/s41598-017-18073-8
+- id: johnnys_yield_2017
+  title: 'Johnny’s Micro Greens Yield Trial: Comparison Chart for 29 Popular Varieties (2017)'
+  resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf
 ---
 
 # Cilantro microgreen evidence scopes
@@ -91,7 +122,7 @@ USU’s weighted-tray sequence changes from direct contact to an inverted cover 
 
 ## Unreviewed source inventory
 
-The [supplier description](../crops/cilantro-microgreens.md#cilantro-mg-schizocarp-monogerm) and [original Fraser methods](#fraser-pretreatment-scope) now have scoped reviews. Taxonomic authority, original yield tables and commercial storage still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
+The [supplier description](../crops/cilantro-microgreens.md#cilantro-mg-schizocarp-monogerm) and [original Fraser methods](#fraser-pretreatment-scope) now have scoped reviews. The [original yield observations](#psu-cilantro-yield-scope) are now scoped separately. Taxonomic authority and commercial storage still need claim-level audit. The prior inventory overextended source scope and is not evidence of their verification. Inspect original passages and tables before reinstating its interpretations. Resolve hull-retention treatment, seed-form comparisons and controlled-system operation with directly applicable evidence; no field outcomes have been supplied.
 
 ## Footnotes
 
@@ -130,3 +161,16 @@ Fraser et al. used Slow Bolt and Cruiser. They manually separated fruits into me
 No whole-versus-split or soak-duration comparison is reported in these methods/results. This does not validate a commercial monogerm advantage, a household soak recommendation, hull-detachment percentage or marketable tray yield. Selection after germination also prevents treating later plant measurements as an unbiased measure of seed-lot establishment. The study’s UV-B work needs a separate methods and applicability review before any growing recommendation.
 
 [^fraser_2017_original]: [Fraser et al. (2017), original article](https://www.nature.com/articles/s41598-017-18073-8), Materials and Methods and Results; DOI 10.1038/s41598-017-18073-8.
+
+
+<a id="psu-cilantro-yield-scope"></a>
+## Separate yield observations
+
+Penn State’s cilantro row gives 46.8 g/tray. Its series covered 14–28 crop cycles during 2016–17, without supplemental greenhouse lighting, using 10–15 g seed and a two-week production cycle. The planting section describes 12 × 20-inch ten-row trays, but the yield section does not restate tray dimensions or name cilantro’s cultivar/seed form.[^psu_growing_microgreens]
+
+<a id="johnnys-cilantro-yield-scope"></a>
+Johnny’s row 919M gives 26 g seed, 6 oz shoots and 20 days per 1020 tray. Each variety had at least three sowings during mid-August–late October 2017. Density was chosen by eye, seed weighed by packet difference, obvious outliers excluded and results rounded to half units. Harvest was at first true leaf.[^johnnys_yield_2017]
+
+Neither comparison isolates seed-form, density or light effects. Keep the trial labels and units; do not pool them into a household forecast or identify 919M as the current Monogerm 3446M. Record actual tray area, seed form, lot, harvest stage and growing conditions for local comparison.
+
+[^johnnys_yield_2017]: [Johnny’s 2017 original yield table and methods](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf), pages 1–2.
