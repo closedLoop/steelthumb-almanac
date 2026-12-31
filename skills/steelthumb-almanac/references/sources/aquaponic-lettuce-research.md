@@ -8,6 +8,10 @@ sources:
   title: 'Small-scale aquaponic food production: Integrated fish and plant farming — Somerville, Cohen,
     Pantanella, Stankus and Lovatelli, FAO Technical Paper 589 (2014)'
   resource: https://gofarmhawaii.org/wp-content/uploads/2020/11/FAO-Small-Scale-Aquaponics.pdf
+- id: nmsu-water-quality-2026
+  title: Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680
+    (revised June 2026)
+  resource: https://pubs.nmsu.edu/_circulars/CR680/index.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -39,3 +43,11 @@ FAO retains copyright in the publication. This collection contains original fact
 
 
 [^fao-aquaponics-2014]: [Small-scale aquaponic food production: Integrated fish and plant farming — Somerville, Cohen, Pantanella, Stankus and Lovatelli, FAO Technical Paper 589 (2014)](https://gofarmhawaii.org/wp-content/uploads/2020/11/FAO-Small-Scale-Aquaponics.pdf).
+
+## Startup-monitoring supplement, inspected 2026-12-31
+
+Rossana Sallenave, NMSU Circular 680, revised June 2026: opened the university HTML, including **Source Water**, **Testing Frequency**, cycling discussion and revision footer. Three readiness claims use the first two sections. This is extension guidance, not a local trial.[^nmsu-water-quality-2026]
+
+Chemical treatment, stocking thresholds, ammonia conversion tables and branded products are not adopted. The ammonia paragraph contains an apparent ratio-direction inconsistency; resolve against primary chemistry evidence before using it for calculations. No table-derived values were added. Original summaries only; source rights remain with NMSU.
+
+[^nmsu-water-quality-2026]: [Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680 (revised June 2026)](https://pubs.nmsu.edu/_circulars/CR680/index.html).

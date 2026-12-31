@@ -8,6 +8,10 @@ sources:
   title: 'Small-scale aquaponic food production: Integrated fish and plant farming — Somerville, Cohen,
     Pantanella, Stankus and Lovatelli, FAO Technical Paper 589 (2014)'
   resource: https://gofarmhawaii.org/wp-content/uploads/2020/11/FAO-Small-Scale-Aquaponics.pdf
+- id: nmsu-water-quality-2026
+  title: Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680
+    (revised June 2026)
+  resource: https://pubs.nmsu.edu/_circulars/CR680/index.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -83,6 +87,42 @@ steelthumb:
     - source_id: fao-aquaponics-2014
       relation: supports
       locator: §8.5.2, p. 136
+  - id: source-water
+    kind: recommendation
+    statement: Test source water for compatibility with the intended fish and plants.
+    applicability:
+      conditions: NMSU aquaponic water-quality guidance; source-water selection or startup monitoring,
+        not fish-stocking authorization.
+    evidence:
+    - source_id: nmsu-water-quality-2026
+      relation: supports
+      locator: Source Water
+  - id: municipal-water
+    kind: recommendation
+    statement: Remove chlorine and chloramines from municipal water before use.
+    applicability:
+      conditions: NMSU aquaponic water-quality guidance; source-water selection or startup monitoring,
+        not fish-stocking authorization.
+    evidence:
+    - source_id: nmsu-water-quality-2026
+      relation: supports
+      locator: Source Water
+  - id: startup-tests
+    kind: recommendation
+    statement: Test startup systems daily; keep measurement records to identify trends.
+    applicability:
+      conditions: NMSU aquaponic water-quality guidance; source-water selection or startup monitoring,
+        not fish-stocking authorization.
+    evidence:
+    - source_id: nmsu-water-quality-2026
+      relation: supports
+      locator: Testing Frequency
+    quantity:
+      property: startup_water_testing_interval
+      value: 1
+      unit: day
+      basis: General startup schedule; parameter-specific needs and abnormal conditions require separate
+        assessment.
   relations:
   - predicate: applies_to
     target: /systems/aquaponic-media-beds.md
@@ -95,6 +135,19 @@ This task decides whether the linked [media-bed system](../systems/aquaponic-med
 ## 1. Confirm the operating system
 
 Identify the existing fish species, biomass/feeding regime and its documented temperature, oxygen, pH and nitrogen tolerances. Confirm working circulation, aeration, solids handling and overflow protection. Check actual water movement and bed flooding/draining; the existence of a pump alone is insufficient. Missing fish requirements or an uncommissioned unit means resolve those inputs before introducing this crop route.
+
+## Source-water and startup records
+
+<a id="source-water"></a>
+Test source water for compatibility with the intended fish and plants.[^nmsu-water-quality-2026]
+
+<a id="municipal-water"></a>
+Remove chlorine and chloramines from municipal water before use.[^nmsu-water-quality-2026]
+
+<a id="startup-tests"></a>
+Test startup systems daily; keep measurement records to identify trends.[^nmsu-water-quality-2026]
+
+For this checklist, attach the water analysis, treatment method and test results to the existing fish plan. Select treatment and acceptance criteria from documented compatibility with that system; this task supplies neither a treatment dose nor a universal waiting time. Record sampling time, analyte, units, method, and relevant feeding or equipment changes. Missing treatment evidence or startup measurements leaves readiness unresolved. Daily testing alone does not establish biological readiness: continue with the nitrogen-trend assessment below. These record fields are editorial implementation guidance, not a tested commissioning protocol.
 
 ## 2. Check biological readiness and current water
 
@@ -132,3 +185,5 @@ Record **ready for the scoped crop addition**, **not ready**, or **unresolved**,
 
 
 [^fao-aquaponics-2014]: [Small-scale aquaponic food production: Integrated fish and plant farming — Somerville, Cohen, Pantanella, Stankus and Lovatelli, FAO Technical Paper 589 (2014)](https://gofarmhawaii.org/wp-content/uploads/2020/11/FAO-Small-Scale-Aquaponics.pdf).
+
+[^nmsu-water-quality-2026]: [Important Water Quality Parameters in Aquaponics Systems — Rossana Sallenave, NMSU Circular 680 (revised June 2026)](https://pubs.nmsu.edu/_circulars/CR680/index.html).
