@@ -90,7 +90,17 @@ steelthumb:
     applicability:
       conditions: Peat-based growth-chamber crop; cultivar and beet-specific harvest day not identified
         in the inspected methods.
+  - id: commercial-pregermination-scope
+    kind: descriptive
+    statement: Murphy’s commercial Early Wonder Tall Top experiment incubated seed in moist vermiculite
+      before trough planting; days after planting exclude the 4.5-day incubation, and dimension/result
+      inconsistencies prevent an exact reproduction claim.
+    evidence:
+    - source_id: murphy_2006_thesis
+      relation: supports
+      locator: Chapter 9, printed pp. 76–80 and Tables 9.4–9.5
 ---
+
 
 
 
@@ -155,3 +165,12 @@ The inspected methods and table footnotes do not identify the ± statistic or re
 The crop grew in peat-based medium in a growth chamber. Methods give a general first-true-leaf harvest window of 7–21 days after germination, without a beet-specific day or named cultivar. Nutrient reporting combines “¼ strength” with listed concentrations; the dilution basis needs clarification before interpreting this as an applied dose. The study does not compare fertilizer rates or establish an optimum.[^pmc11842852_nutrition]
 
 Do not transfer these means to all cultivars or the home tray route. Obtain cultivar, replication, exact harvest stage/date and nutrient dilution details before designing a matched comparison. Soluble/total oxalate, betalain quantities and dietary interpretation remain separate unresolved questions.
+
+<a id="commercial-pregermination-scope"></a>
+## Commercial pregermination: timing and reproduction limits
+
+Murphy’s January 2006 commercial experiment used ‘Early Wonder Tall Top’ seed incubated in fine vermiculite for 4.5 days at 20 °C before trough planting. Water was specified relative to dry vermiculite mass. The harvest clock starts at trough planting; this is not a comparison at equal time since first hydration.[^murphy_2006_thesis]
+
+Printed dimensions conflict: the trough width is both 254 cm and 10 inches; the incubation container width is both 143 cm and 7.5 inches. Resolve these before scaling area, density or container geometry. The reported 18% final yield gain also does not reconcile with the displayed treatment means; Tables 9.4 and 9.5 disagree slightly on the control mean.[^murphy_2006_thesis]
+
+This study is evidence about a commercial treatment, not an executable home recipe. Resolve dimensions, outcome arithmetic, [fertilizer reporting](#fertility-response-tradeoff), and hygiene requirements before replication. Use the separate [home presoak route](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options) for home guidance.
