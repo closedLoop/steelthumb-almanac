@@ -119,7 +119,7 @@ This route applies extension guidance to [beet microgreens](../crops/beet-microg
 
 Record emergence, crowding, leaf stage and visible losses. For stalled or pale growth, check moisture, drainage and light before assuming nutrient deficiency. Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition) for persistent abnormalities, then record subsequent development. Retained seed coats do not by themselves establish a cause or food safety.
 
-The linked [harvest page](harvest-beet-microgreens.md) remains under separate review. This establishment task is not a complete collection-wide pass. Commercial pregermination, inert substrates and longer cycles need separately supported routes. The [fertilizer trial](../sources/beet-microgreens-research.md#fertility-response-tradeoff) is not a mixing recipe.
+Continue with the scoped [home harvest task](harvest-beet-microgreens.md). This establishment task is not a complete collection-wide pass. Commercial pregermination, inert substrates and longer cycles need separately supported routes. The [fertilizer trial](../sources/beet-microgreens-research.md#fertility-response-tradeoff) is not a mixing recipe.
 
 [^umd_microgreens]: [Growing Microgreens and Baby Greens Indoors — University of Maryland Extension](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors).
 

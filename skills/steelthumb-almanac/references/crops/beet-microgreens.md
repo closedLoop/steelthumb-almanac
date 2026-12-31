@@ -94,25 +94,8 @@ steelthumb:
     - source_id: johnny_yield_trial
       relation: supports
       locator: Table row 2912M Beet, Bull's Blood (23 g seed, 7.5 oz yield, 17 d)
-  - id: postharvest-chill-and-bioactives
-    kind: descriptive
-    statement: Red beet microgreens concentrate betalains (reported at ~432.7 mg betaxanthins and ~226.7
-      mg betacyanins per 100 g in 10-day shoots) and phylloquinone; chill-tolerant Beta vulgaris microgreens
-      hold 10–14 days in dark cold storage at 41 °F (5 °C) when harvested dry with clean scissors, while
-      commercial product should not be pre-washed and home harvests should be rinsed immediately before
-      raw service.
-    evidence:
-    - source_id: pmc9864543_review
-      relation: supports
-      locator: Table 2 (Red Beets 10-day betalains/polyphenols) & Sec. 5.2 (Xiao et al. 2015 Bull's Blood
-        phylloquinone)
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: 41 °F dark storage shelf life and unwashed commercial rule
-    - source_id: psu_food_safety
-      relation: supports
-      locator: Potable water, scissor sanitation, and consumer raw-produce handling
 ---
+
 
 
 Beet microgreens are tender culinary shoots of *Beta vulgaris* L. subsp. *vulgaris* (commonly 'Bull's Blood', 'Early Wonder Tall Top', 'Red Beet', or 'Yellow') harvested cleanly above the substrate at full cotyledon expansion through the emerging first true leaf pair. Unlike the mature 50–65+ day root and top crop described in [Beet](../crops/beet.md), microgreen-stage trays finish in roughly 14–25 days inside protected shelves or greenhouses using the tray baseline in [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and sanitation standards in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
@@ -134,6 +117,8 @@ Each planted unit of standard open-pollinated beet seed is not a single seed but
 <a id="bulls-blood-yield-benchmark"></a>
 ## Quick Reference
 
+The retained Bull’s Blood benchmark comes from Johnny’s 2017 trial; its original density and methods still need a dedicated beet review before use as a sowing recommendation.[^johnny_yield_trial]
+
 | Attribute | Microgreen Guidance |
 | :--- | :--- |
 | **Material** | [Untreated seed and clean materials](../procedures/establish-beet-microgreens.md#seed-lot-and-untreated-requirement). |
@@ -141,9 +126,9 @@ Each planted unit of standard open-pollinated beet seed is not a single seed but
 | **Planting / Spacing / Propagules** | [Scoped presoak](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options), [starting density](../procedures/establish-beet-microgreens.md#seeding-rate-density), and [light covering/emergence cue](../procedures/establish-beet-microgreens.md#thin-cover-and-weighted-blackout). |
 | **Care / Sanitation** | Use the [short-cycle home care guidance](../procedures/establish-beet-microgreens.md#emergence-temperature-lighting-and-fertigation). Commercial fertilizer treatments have [unresolved dosing and interpretation limits](../sources/beet-microgreens-research.md#fertility-response-tradeoff). |
 | **Diagnostics / Investigate** | Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific pathology claims remain under review. |
-| **Harvest & Postharvest / Preparation** | Cut **one-cut** cleanly above media at expanded cotyledons to 1st true leaf (`~14–25 d`; Johnny's `'Bull's Blood'` trial mean `17 d`, `7.5 oz` yield from `23 g` seed) using sanitized sharp scissors so perlite/peat never contaminates pack-outs [^johnny_yield_trial][^psu_growing_microgreens]. Do not wash commercial cuts before packing; chill dark at `41 °F (5 °C)` (`10–14 d` commercial life vs `2–4 d` ambient). Home growers rinse gently under cool running potable water immediately before raw consumption [^psu_growing_microgreens][^umd_microgreens]. |
-| **Safety / Nutrition / Lookalikes** | High betalains (`432.7 mg` betaxanthins & `226.7 mg` betacyanins per `100 g` in 10-day red beet) and phylloquinone (`~2.1–4 µg/g` across *Xiao et al.* microgreen surveys) [^pmc9864543_review]. Caution: mature *Beta vulgaris* greens are high-oxalate and nitrate-accumulating, while cultivar-level soluble oxalate and nitrate data across N-fertilized microgreen harvests remain limited; treat severe calcium-oxalate stone diets conservatively. Distinguish beet microgreens (succulent crimson/burgundy or bright red stems, sweet earthy flavor) from crimson-stemmed amaranth (smaller smooth oval leaves, tiny seeds) and brassicas. |
-| **Sources / Gaps** | See [Beet Microgreens Research Sources](../sources/beet-microgreens-research.md). Fertility scope is corrected; propagation, storage and nutritional claims still need passage-level review; quantitative soluble-oxalate ranges across cultivar × N-rate microgreen harvests and *Cercospora* transmission thresholds in 14–21 day indoor flats remain priority gaps. |
+| **Harvest & Postharvest / Preparation** | Follow the [selected home leaf-stage harvest](../procedures/harvest-beet-microgreens.md#harvest-timing-and-one-cut-method), [refrigerator method](../procedures/harvest-beet-microgreens.md#chill-tolerant-cold-storage) and [preparation links](../procedures/harvest-beet-microgreens.md#consumer-rinse-and-oxalate-safety). Commercial shelf life remains unresolved. |
+| **Safety / Nutrition / Lookalikes** | Use the shared [handling guidance](../guides/microgreen-water-and-handling.md). Composition and cultivar-specific oxalate/nitrate quantities need original-method review; no therapeutic advice or identification by color alone is established here. |
+| **Sources / Gaps** | See [research scope](../sources/beet-microgreens-research.md). Home establishment and harvest have scoped extension routes; identity, seed morphology, original trial density, composition and controlled-system routes remain under review. |
 
 <a id="beet-slow-crop-protocol"></a>
 <a id="cercospora-and-damping-off-risk"></a>

@@ -79,6 +79,7 @@ steelthumb:
         or toxicity ceiling.
 ---
 
+
 This dossier contains reviewed passages and claims still requiring audit for [Beet Microgreens](../crops/beet-microgreens.md) (`Beta vulgaris` subsp. `vulgaris`, table/garden beet cultivars harvested at the expanded cotyledon to first-true-leaf stage).
 
 ## Primary Source Inventory
@@ -86,7 +87,7 @@ This dossier contains reviewed passages and claims still requiring audit for [Be
 1. **Botanical Identity & Trait Group:** USDA-ARS GRIN-Global (`id=7057`) anchors *Beta vulgaris* L. subsp. *vulgaris* in Amaranthaceae, separating red/table beet (`Conditiva` group) cleanly from leaf beet / Swiss chard varieties (`cicla` / `flavescens`) while noting shared multigerm fruit biology [^grin_beta_vulgaris].
 2. **Experimental growing evidence:** Murphy (2006) covers seed, medium and fertilizer experiments. The [commercial-trial limits](#fertility-response-tradeoff) below have been inspected; other chapter-specific claims remain outside this pass.
 3. **Home establishment:** UMD and IFAS support the scoped [home procedure](../procedures/establish-beet-microgreens.md). Supplier trial, product and commercial handling claims retained elsewhere still need their own passage reviews.
-4. **Pathology & Phytochemistry:** UDel/Rutgers Weekly Crop Update documents seed-borne *Cercospora beticola* epidemiology and overhead-splash risk on beet foliage [^udel_cercospora]. Two peer-reviewed open-access papers (`PMC9864543` and `PMC11842852`) supply red beet microgreen betalain (`betaxanthins 432.7 mg/100 g`, `betacyanins 226.7 mg/100 g`), polyphenol, ascorbic acid (`32.72 mg/100 g FW`), organic acid, and vitamin K data [^pmc9864543_review][^pmc11842852_nutrition].
+4. **Composition and pathology:** Original methods, cultivar/stage applicability and quantitative interpretation still need review. No beet-specific nutrient or dietary claim is established by this dossier.
 
 <a id="soak-versus-vermiculite-divergence"></a>
 
@@ -118,3 +119,8 @@ This dossier contains reviewed passages and claims still requiring audit for [Be
 Murphy's Table 9.4 distinguishes preplant mg N/L of growth medium from daily mg N/L of solution. The cited yield comparison changes both pregermination and fertilization, so it does not isolate a fertilizer-only gain. The discussion proposes salt toxicity and describes moisture/light confounding.[^murphy_2006_thesis]
 
 A reproduction gap remains: printed p. 77 reports incorporating 40 g calcium nitrate into 38 L medium, while the treatment table labels 1000 mg N/L medium. Reconcile the material amount and nutrient basis before deriving a dose; no corrected value is inferred here. A treatment label is not a mixing recipe.[^murphy_2006_thesis]
+
+<a id="storage-scope"></a>
+## Home storage scope
+
+The [harvest task](../procedures/harvest-beet-microgreens.md#chill-tolerant-cold-storage) selects Purdue’s general home refrigerator method.[^purdue_foodlink] UMD instead describes rinsing and drying before immediate use or refrigeration.[^umd_microgreens] These are differently described handling routes, not a controlled comparison proving washing improves or reduces beet shelf life. Neither establishes a beet-specific commercial holding guarantee. Resolve cultivar, harvest stage, package, temperature and quality-rejection endpoints in an original beet storage trial before adding one.
