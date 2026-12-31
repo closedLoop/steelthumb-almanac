@@ -92,6 +92,15 @@ steelthumb:
     - source_id: kyriacou_2020_substrates
       relation: supports
       locator: Table 2, M × S coriander rows, Yield column and statistical notes; §2.4 harvest stage
+  - id: cyprus-coriander-nitrate-basis
+    kind: descriptive
+    statement: Kyriacou et al. report nitrate as mg/kg fresh weight after sample-specific dry-matter conversion,
+      while the other Table 3 minerals are g/kg dry weight; coriander substrate means must retain that
+      distinction.
+    evidence:
+    - source_id: kyriacou_2020_substrates
+      relation: supports
+      locator: Section 2.5; Table 3 headings, coriander interaction rows and notes
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -265,7 +274,7 @@ Kyriacou et al. used Micro Splits coriander at 46,000 seeds/m² in 14 × 19 × 6
 
 Reported growth conditions were 300 ± 10 µmol/m²/s PPFD, a 12-hour photoperiod and 22/18 ± 1°C day/night. Daily manual fertigation used modified Hoagland solution at EC 0.4 ± 0.1 dS/m and pH 6 ± 0.2. Harvest followed second-true-leaf emergence.[^kyriacou_2020_substrates]
 
-These are study settings, not optimized recommendations. Irrigation volume, drainage/recovery, substrate fill depth and an executable nutrient preparation need clarification before a complete growing task. The nutrient solution EC is distinct from substrate-extract EC. Chamber location does not demonstrate local outdoor performance; neither aquaponic nor aeroponic operation was tested. The [coriander yield rows](#cyprus-coriander-yield-outcomes) are inspected separately; composition outcomes still need labeled-artifact review.
+These are study settings, not optimized recommendations. Irrigation volume, drainage/recovery, substrate fill depth and an executable nutrient preparation need clarification before a complete growing task. The nutrient solution EC is distinct from substrate-extract EC. Chamber location does not demonstrate local outdoor performance; neither aquaponic nor aeroponic operation was tested. The [coriander yield rows](#cyprus-coriander-yield-outcomes) are inspected separately; the [nitrate basis and rows](#cyprus-coriander-nitrate-basis) are also inspected, while other composition outcomes remain under review.
 
 [^kyriacou_2020_substrates]: [Kyriacou et al. (2020), original full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139710/), §§2.2–2.4, DOI 10.3390/antiox9030252.
 
@@ -284,3 +293,19 @@ Table 2 distinguishes species averages, substrate averages and their interaction
 | Peat moss | 2.27 ± 0.10 | b |
 
 The source uses Duncan’s comparison at p=0.05; shared letters do not establish a significant pairwise difference. Peat’s result is distinct from the other coriander treatments.[^kyriacou_2020_substrates] Preserve the [study conditions](#cyprus-substrate-method-scope): these are observations, not a household forecast or a universal substrate ranking. Substrates differed in several properties, so the comparison does not isolate salinity as the cause. Mat reuse, commercial throughput and microbial safety were not established by this yield table.
+
+
+<a id="cyprus-coriander-nitrate-basis"></a>
+## Coriander nitrate: retain the measurement basis
+
+The study measured nitrate and minerals by ion chromatography. Nitrate was converted using each sample’s dry matter to mg/kg fresh weight; Table 3’s other minerals remain g/kg dry weight.[^kyriacou_2020_substrates]
+
+| Coriander substrate | Nitrate, mg/kg fresh weight (mean ± SE; n=3) | Reported grouping |
+| --- | ---: | --- |
+| Agave fiber | 236.8 ± 25.2 | ef |
+| Capillary mat | 186.5 ± 43.2 | f |
+| Cellulose sponge | 255.4 ± 15.9 | ef |
+| Coconut fiber | 333.1 ± 49.0 | def |
+| Peat moss | 980.6 ± 37.2 | a |
+
+These are the coriander interaction rows, not pooled means. The shared-letter comparison follows Table 3’s Duncan test at p=0.05.[^kyriacou_2020_substrates] Preserve the [chamber and harvest context](#cyprus-substrate-method-scope). Do not treat these as serving recommendations, a universal composition profile or a safety threshold. No fresh-serving mineral conversion or nutrient-withdrawal recipe is inferred from the table. An independently applicable growing or dietary claim needs separate evidence.
