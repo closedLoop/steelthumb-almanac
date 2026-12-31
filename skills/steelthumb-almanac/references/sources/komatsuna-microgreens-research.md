@@ -66,7 +66,7 @@ This source catalog records sources assembled for [komatsuna microgreens](../cro
 
 - **Japanese cultivation manual**: Takii’s germination passage is distinct from its field-crop development and disease guidance. It does not support the former claim that microgreens completely bypass cold responses.[^takii-komatsuna]
 - **Extension growth category**: UF/IFAS lists komatsuna as slow-growing without a numerical category duration on the inspected page.[^ifas-gs-micro] Other extension and sanitation entries below remain leads for detailed review.
-- **Peer-reviewed trials**: the [crop stage claim](../crops/komatsuna-microgreens.md#komatsuna-microgreens-stage-pigment-flavor) now preserves the original phenological endpoints. Prior yield/pigment summaries were removed pending a separate table-level audit. Saito and Goto’s study is discussed in the nutrient-scope note below; other retained references remain outside this review.
+- **Peer-reviewed trials**: the [crop stage claim](../crops/komatsuna-microgreens.md#komatsuna-microgreens-stage-pigment-flavor) now preserves the original phenological endpoints. The table audit below supersedes the earlier pending status for selected results. Saito and Goto’s study is discussed in the nutrient-scope note below; other retained references remain outside this review.
 
 <a id="komatsuna-microgreens-source-gaps"></a>
 ## Open Research Gaps
@@ -112,3 +112,7 @@ The [establishment task](../procedures/establish-komatsuna-microgreens.md) now s
 ## Harvest review, 2026-12-31
 
 Reopened UF/IFAS harvest definition, SDSU hygiene/harvest, Purdue preparation/storage, UNH's 2021 FSMA explanation and FDA's current rule overview/exclusions. Penn State's page failed to open in this pass; earlier inspection is not treated as a new verification. The [harvest task](../procedures/harvest-komatsuna-microgreens.md) now uses inspected home guidance. Removed the blanket commercial-coverage statement and unsupported irrigation-withholding/pack-out combination. Shared consumer-rinsing guidance remains in its existing owner. No holding-duration guarantee, sanitizer dose, Subpart M determination or commercial compliance assessment is adopted. Other source-catalog leads remain outside this review.
+
+## Selected result-table audit, 2026-12-31
+
+Visually inspected original PDF pages 6, 9 and 11 (Tables 1, 3 and 5). The [yield claim](../crops/komatsuna-microgreens.md#komatsuna-study-yield) retains the reported uncertainty. Pigment and antioxidant responses do not establish a uniformly better later harvest. No chlorophyll, pigment or health-benefit prescription is restored. Tables and PDF are not redistributed; original summaries only. Other analytical results and reproducibility of the nutrient method remain outside this audit.

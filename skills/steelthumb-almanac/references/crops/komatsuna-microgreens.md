@@ -82,6 +82,17 @@ steelthumb:
     - source_id: kyriacou-2021
       relation: supports
       locator: §§2.1–2.2, growth conditions and phenological harvest stages
+  - id: komatsuna-study-yield
+    kind: descriptive
+    statement: Study fresh yields were 2.34 ± 0.05 at S1 and 2.95 ± 0.09 kg FW/m² at S2 (mean ± SE, n
+      = 3).
+    applicability:
+      conditions: Red-pigmented CN Seeds komatsuna, controlled peat-tray experiment in Nicosia; S1/S2
+        as defined in the linked stage claim. Not home-tray predictions.
+    evidence:
+    - source_id: kyriacou-2021
+      relation: supports
+      locator: p. 6, Table 1, Komatsuna × S1/S2 rows; §§2.1–2.2 for conditions/stages
 ---
 Komatsuna microgreens (*Brassica rapa* L. subsp. *nipposinica* var. *perviridis*, Japanese mustard spinach) deliver an even, upright stand of crisp succulent stems and sweet-mild mustard leaves prized raw in salads, sandwiches, and finishing garnishes.[^grin-perviridis][^kyriacou-2021] <a id="komatsuna-microgreens-taxonomy-stage"></a>This profile concerns komatsuna grown for microgreen harvest rather than mature [field greens](komatsuna.md).[^ifas-gs-micro] Use the [tray system](../systems/indoor-microgreen-trays.md) and [handling guidance](../guides/microgreen-water-and-handling.md).
 
@@ -90,6 +101,11 @@ Komatsuna microgreens (*Brassica rapa* L. subsp. *nipposinica* var. *perviridis*
 <a id="komatsuna-microgreens-unsoaked-uniform-canopy"></a>Use the [home-tray establishment task](../procedures/establish-komatsuna-microgreens.md) for sowing, cover removal and early care. General extension guidance is separated there from research-chamber settings.
 
 <a id="komatsuna-microgreens-stage-pigment-flavor"></a>Kyriacou et al. defined S1 as first true leaf appearance and S2 as second true leaf appearance, reached at 7 and 12 days after sowing in their chamber experiment.[^kyriacou-2021] These observations apply to red-pigmented material in controlled peat-tray culture. Use the [harvest task](../procedures/harvest-komatsuna-microgreens.md) for the general readiness cue; this study does not establish a universal harvest date or sensory benefit. <a id="komatsuna-microgreens-hydroponic-feed-shift"></a>The former day-seven feeding prescription is withdrawn. Use the [home-tray nutrient guidance](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift); [source notes](../sources/komatsuna-microgreens-research.md#nutrient-scope) distinguish research methods from tested nutrient recommendations.
+
+## Research yield, not a production guarantee
+
+<a id="komatsuna-study-yield"></a>
+Study fresh yields were 2.34 ± 0.05 at S1 and 2.95 ± 0.09 kg FW/m² at S2 (mean ± SE, n = 3).[^kyriacou-2021] See the [study stage definition](#komatsuna-microgreens-stage-pigment-flavor) before using these values. The difference is about 26.1% of the earlier mean (editorial arithmetic), not a prediction for another cultivar, tray or nutrient plan. Standard errors describe these reported means; they are not a likely yield range for home growers. No area-to-tray forecast or preferred harvest date is inferred.
 
 ## Quick Reference
 
