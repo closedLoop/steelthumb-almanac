@@ -59,3 +59,9 @@ Quantitative fresh refrigerated cold-storage duration benchmarks in days/weeks, 
 [^isu-aronia]: [ISU Extension AnswerLine — Aronia Berries: Old Fruit with a New Name](https://blogs.extension.iastate.edu/answerline/2020/09/01/aronia-berries-old-fruit-with-a-new-name/).
 [^umd-pmc9893470]: [Green et al. 2023 (PMC9893470) — Cultural Management, Yield, °Brix, and Phytochemicals of Aronia mitschurinii](https://pmc.ncbi.nlm.nih.gov/articles/PMC9893470/).
 [^uw-swd-aronia]: [UW-Madison Fruit — Is Aronia Susceptible To Spotted Wing Drosophila?](https://fruit.wisc.edu/2016/05/13/is-aronia-susceptible-to-spotted-wing-drosophila/).
+
+
+<a id="spacing-correction"></a>
+## Spacing correction — 2026-12-31
+
+Reopened UW Aronia Berries, Production, and UMaine Culture of Aronia for Fruit Production, Plant spacing. Corrected the [owning claim and procedure](../procedures/establish-aronia.md#hedgerow-vs-specimen-spacing) and crop card to retain Wisconsin's complete mechanical-harvest layout. Maine is a synthesis of differing source recommendations; the Knudson original was not inspected in this pass. Removed the inferred home-layout classification and mixed-source range. Metric values are labeled editorial conversions, not independent agronomic evidence. No other collection claim was reverified here.

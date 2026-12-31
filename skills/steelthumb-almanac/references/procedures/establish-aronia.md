@@ -40,27 +40,21 @@ steelthumb:
       locator: Propagation
   - id: hedgerow-vs-specimen-spacing
     kind: recommendation
-    statement: 'Match plant spacing to harvest gear: plant 3 to 4 feet (0.8 to 1.5 m) apart in rows spaced 10 to 14 feet apart to form a continuous hedgerow suited to over-row mechanical blueberry harvesters, or space open specimen bushes 4 to 6 feet apart in home rows (up to 10 feet for uncrowded hand-picking light).'
+    statement: Wisconsin recommends 3–4 ft within rows and 12–14 ft between rows for mechanically harvested
+      aronia hedgerows.
     quantity:
       property: hedgerow_in_row_spacing_ft
       min: 3
       max: 4
       unit: ft
+      basis: Within-row distance only; the separate between-row range is stated in the claim.
     applicability:
-      conditions: Plant bareroot dormant stock in spring after severe frost or containerized stock spring to mid-summer with steady irrigation.
+      conditions: UW commercial over-row mechanical-harvester guidance; not a home-specimen layout or
+        a Polish recommendation.
     evidence:
     - source_id: uw-aronia
       relation: supports
-      locator: Production
-    - source_id: umaine-aronia-culture
-      relation: supports
-      locator: Plant spacing
-    - source_id: usda-arme6
-      relation: supports
-      locator: Establishment
-    - source_id: ndsu-aronia
-      relation: supports
-      locator: Growing Aronia
+      locator: Production — mechanical harvesting paragraph
   - id: mulch-sucker-control
     kind: recommendation
     statement: 'Control weeds strictly during years 1 to 3 using organic mulch or removable landscape fabric/plastic mulch pulled up before suckering hedgerows close in around year 3 to 4; use shallow cultivation between rows to check excess outward suckers without tearing shallow roots.'
@@ -164,7 +158,7 @@ Plant clonal rooted cuttings or micropropagated agronomic cultivars (`'Viking'`,
 ## Spacing, mulching, and sucker width control
 
 <a id="hedgerow-vs-specimen-spacing"></a>
-Match plant spacing to harvest gear: plant 3 to 4 feet (0.8 to 1.5 m) apart in rows spaced 10 to 14 feet apart to form a continuous hedgerow suited to over-row mechanical blueberry harvesters, or space open specimen bushes 4 to 6 feet apart in home rows (up to 10 feet for uncrowded hand-picking light).[^uw-aronia][^umaine-aronia-culture][^usda-arme6][^ndsu-aronia] Set bareroot plants in spring at nursery collar depth (or slightly deeper if needed) and irrigate reliably through the first season.[^ndsu-aronia][^usda-arme6]
+Wisconsin recommends 3–4 ft within rows and 12–14 ft between rows for mechanically harvested aronia hedgerows.[^uw-aronia] Set bareroot plants in spring at nursery collar depth (or slightly deeper if needed) and irrigate reliably through the first season.[^ndsu-aronia][^usda-arme6]
 
 <a id="mulch-sucker-control"></a>
 Control weeds strictly during years 1 to 3 using organic mulch or removable landscape fabric/plastic mulch pulled up before suckering hedgerows close in around year 3 to 4; use shallow cultivation between rows to check excess outward suckers without tearing shallow roots.[^umaine-aronia-culture][^usda-arme6][^ndsu-aronia] Expect meaningful yields around Years 4 to 5 (commercial benchmarks roughly 15–20 lb/plant or ~5–8+ tons/acre depending on site and cultivar), starting lightly in Years 2–3.[^uw-aronia][^ndsu-aronia][^umaine-aronia-culture]
@@ -202,3 +196,10 @@ Editorial work sequence: distinguish older from replacement shoots, mark those s
 Record which shoots were removed and inspect later replacement growth, flowering and fruiting separately. Poor fruiting does not by itself identify excessive shoot age: document plant health and fruit-set stage before choosing another intervention. [Crop](../crops/aronia.md) · [Harvest](harvest-aronia.md) · [Polish source inspection](../sources/aronia-polish-pruning-research.md).
 
 [^pzd-pruning]: [Maciej Aleksandrowicz — Jak i kiedy przycinać krzewy aronii?, PZD Mazowiecki, 25 March 2021](https://mazowiecki.pzd.pl/jak-i-kiedy-przycinac-krzewy-aronii/).
+
+
+### Spacing alternatives and conversions
+
+The Wisconsin distances convert to approximately 0.91–1.22 m within rows and 3.66–4.27 m between rows (editorial conversion, 1 ft = 0.3048 m). They are not equivalent to the former 0.8–1.5 m range.
+
+Maine summarizes several different source layouts; its Knudson example uses 4–6 ft within rows and 10 ft between rows for commercial production.[^umaine-aronia-culture] That is not evidence for relabeling the same distances as a home-specimen recommendation. Select a locally suitable complete layout for cultivar and harvest access; do not combine the endpoints of different sources. A sourced home-specimen or Polish planting layout remains unresolved in this subsection. [Correction record](../sources/aronia-research.md#spacing-correction).
