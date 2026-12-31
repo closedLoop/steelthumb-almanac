@@ -2056,6 +2056,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
 - [Interpreting stevia hydroponic evidence](guides/stevia-hydroponic-evidence.md): Separate reported cultivation conditions from unresolved treatment and product claims.
+- [Interpreting Sudanese sorghum cultivar trials](guides/sorghum-sudan-trial-evidence.md): Interpreting Sudanese sorghum cultivar trials; interpretation and transfer limits.
 - [Investigate irregular apple cropping](guides/apple-irregular-cropping.md): Separate fruit-size management from diagnosis of alternating heavy and light crops.
 - [Italian seasonal routes for broccoli raab](guides/raab-italian-seasonal-routes.md): Separate regional and named-supplier choices for cima di rapa.
 - [Jack bean and sword bean: food evidence boundaries](guides/canavalia-food-boundaries.md): Distinguish crop production from a validated preparation pathway.
@@ -2659,6 +2660,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Stevia research](sources/stevia-research.md): Supplier and extension source inspection with retained harvest, cold and product distinctions.
 - [Stone Pine Research Sources](sources/stone-pine-research.md)
 - [Sudachi Research Summary](sources/sudachi-research.md): Synthesized genomic, UCR germplasm evaluation, green-only harvest timing, and postharvest LDPE cold-storage evidence supporting Citrus × sudachi documents.
+- [Sudanese sorghum trial research](sources/sorghum-sudan-trial-research.md): Sudanese sorghum trial research; interpretation and transfer limits.
 - [Sudanese spate sorghum research](sources/sorghum-sudan-spate-research.md): Sudanese spate sorghum research with evidence boundaries and next decisions.
 - [Sugar Apple Research & Source Verification Ledger](sources/sugar-apple-research.md): Verified HTTP 200 taxonomic, university extension, IPM entomology, germplasm, and acetogenin toxicology sources supporting the Annona squamosa OKF collection.
 - [Sugar Beet Research Notes and Source Appraisal](sources/sugar-beet-research.md): Verified agronomic, soil chemistry, micronutrient, and pathology literature supporting sucrose sugar beet cultivation.

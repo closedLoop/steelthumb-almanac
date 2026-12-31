@@ -44,11 +44,13 @@ Choose a cultivar tested under local conditions before expanding the planted are
 
 This hub is for mature grain intended for food processing. [Sweet-stem syrup](sweet-sorghum.md), forage, sudangrass hybrids, sprouts and microgreens are separate research purposes. Record cultivar, seed lot, height class, local season and intended processor or food use; do not choose a seed product solely because its name contains “sorghum.”
 
+[Sudanese cultivar trial evidence](../guides/sorghum-sudan-trial-evidence.md) adds historical irrigated/rainfed comparisons with management and reporting limits.
+
 ## Quick reference
 
 | Decision | Owner |
 | --- | --- |
-| Local cultivar | [Selection above](#selection); named cultivar performance remains unreviewed |
+| Local cultivar | [Selection above](#selection); see the scoped Sudanese trial interpretation above |
 | Start | [Rain-onset preparation and Nigerian row route](../procedures/plant-sorghum-grain.md) |
 | Nigerian layout | [75 cm rows, 25–30 cm hills](../procedures/plant-sorghum-grain.md#layout) |
 | Seed and thinning | [3–5 seeds per hole](../procedures/plant-sorghum-grain.md#seeds); [two plants per hill at two weeks after sowing](../procedures/plant-sorghum-grain.md#thin) |

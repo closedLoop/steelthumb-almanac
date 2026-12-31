@@ -53,3 +53,19 @@ Opened the publisher's Practical Note 7, read the introduction, Sudan prose on P
 Reader walk: identify intended food grain, locality and water context before selecting a planting route; keep historical local-type names separate from verified seed identity; obtain missing measurements locally; distinguish emergence failure from later stress or grain loss; record any response and subsequent outcome. Source-specific harvest sequence is contextual, not a complete home protocol. No blocker for these scoped drafts. All three statements and anchors checked manually. No global axis closed and no field efficacy claimed.
 
 Validation PASS: repository and standalone-copy structural checks (2709 documents, 8899 claims, 16511 local references), regenerated index (2708 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, current local field efficacy and worldwide completeness remain unproven.
+
+## Sudanese cultivar trial interpretation — 2026-12-31
+
+Previous turn was progress: regional research was committed and pushed as 4625355; the starting worktree was clean. Inspected a primary Sudanese journal paper linked from the prior discovery search, rather than relying on its abstract. Read methods, results and conclusion; visually inspected Table 1 on printed page 35 through a locally rendered publisher PDF after browser screenshot failure. Added one guide, one source record and three descriptive claims, with hub navigation.
+
+Retained full-paper author credit because the landing page omits two authors. Study management differs between water regimes, so the comparison cannot isolate irrigation alone. Flagged numerical reporting inconsistencies without silently correcting them or importing yield forecasts. No current seed availability, trial reproduction, food-quality conclusion or complete local management recommendation inferred.
+
+| Concept | Type | I/S/F/C/Q/T/D/G/O/N | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- | --- |
+| [Trial guide](../../../skills/steelthumb-almanac/references/guides/sorghum-sudan-trial-evidence.md) | Guide | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Historical primary evidence; reporting issues, current identity/performance and local production inputs unresolved |
+| [Source inspection](../../../skills/steelthumb-almanac/references/sources/sorghum-sudan-trial-research.md) | Source | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Full text and table visually inspected; underlying data and author clarification remain open |
+| [Crop hub](../../../skills/steelthumb-almanac/references/crops/sorghum-grain.md) | Crop | 3/4/4/4/3/2/3/4/4/4 | 85 | Cultivar research linked; no universal selection or complete Sudan route asserted |
+
+Task walk: use study candidates to ask local identity/suitability questions, choose a supported regional growing route, document actual management, distinguish establishment from later stress before causal attribution, and obtain local harvest/storage inputs. All three claim statements and anchors checked; no quantitative production setting imported. No blocker for the qualified interpretation guide. Global research remains active.
+
+Validation PASS: repository and standalone-copy structural checks (2711 documents, 8902 claims, 16519 local references), regenerated index (2710 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent trial reproduction and worldwide coverage remain unproven.
