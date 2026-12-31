@@ -103,6 +103,8 @@ steelthumb:
 
 # Aronia (*Aronia melanocarpa* & *A. mitschurinii*)
 
+[Polish hand-picked planting](../procedures/establish-aronia.md#poland-plant-season) now has a scoped ground branch.
+
 [Polish allotment pruning](../procedures/establish-aronia.md#poland-timing) adds a separately scoped older-bush renewal method.
 
 <a id="identity-taxon"></a>

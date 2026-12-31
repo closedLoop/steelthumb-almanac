@@ -2563,6 +2563,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plantain source research and evidence synthesis](sources/plantain-research.md): Source dossier for Musa × paradisiaca (AAB cooking plantains) covering French vs Horn classification, clean corm paring and hot-water treatment, intensive spacing and potassium demand, banana weevil IPM, Black Sigatoka deleafing, and stage-separated green-to-blackened culinary processing.
 - [Pointed-gourd research sources](sources/pointed-gourd-research.md): Original regional reports and limits on propagation and protected-culture transfer.
 - [Pole snap bean: inspected sources](sources/pole-bean-research.md): Species and purpose boundaries, regional establishment alternatives and care limitations.
+- [Polish aronia establishment research](sources/aronia-polish-establishment-research.md): Hand-picked ground planting guidance from a dated Polish production manual.
 - [Polish aronia renewal-pruning research](sources/aronia-polish-pruning-research.md): Local allotment advice and limits of its transfer.
 - [Polish sour-cherry selection and pruning research](sources/sour-cherry-poland-research.md): Inspected INHORT producer-manual passages with stage-specific boundaries.
 - [Pomegranate Indian research sources](sources/pomegranate-india-research.md): ICAR nursery/season guidance and TNAU postharvest pruning with retained protocol gaps.

@@ -52,3 +52,18 @@ While inspecting the establishment owner, found mixed-source spacing and incorre
 Task walk: match planting layout to harvest access and cultivar, retain row and within-row dimensions from the selected source, and avoid mixing endpoints or transferring commercial geometry to a small garden without local support. Scope is this correction, not reapproval of other compound claims. Global goal remains active; Polish establishment is still an open research need.
 
 Validation PASS: repository and standalone-copy structural checks (2714 documents, 8908 claims, 16541 local references), index (2713 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), conversion assertions and `git diff --check`. Full specification conformance, underlying alternative-source verification, local suitability and field efficacy remain unproven.
+
+## Polish hand-picked ground establishment — 2026-12-31
+
+Previous turn was progress: spacing correction committed/pushed as 6ebfe1b and starting worktree clean. Located and opened an accessible IPRcert-hosted copy of the IO-PIB collective production manual, third revised edition, January 2023, edited by Paweł Wójcik. This is distinct from the previous failed InHort URL. Read cover/credits and sections I.4–I.5, printed pages 8–9; no source access or current regulatory compliance inferred from search metadata.
+
+Added three recommendations to the existing task owner and one source record: season, hand-picked layout and nursery-relative depth. Retained both layout dimensions and distinguished the source's commercial machine-harvest alternative. Depth is not combined with the older North American collar-level wording. English paraphrases are editorial translations; no table, figure or pesticide/regulatory instruction adopted.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Polish ground-planting branch | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Material, season, layout and depth linked; local water/nutrients and planting-stage pruning still required |
+| Source record | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Dated institutional document inspected; independent translation and local performance open |
+
+Reader walk: select healthy nursery stock and local site, choose hand harvest, mark row/within-row distances, preserve the nursery reference level and backfill at the selected depth, monitor establishment using a local water/nutrient plan. Existing older-bush pruning is not automatically a planting cut. All three claim statements/anchors and quantity bases checked. No blocker for the bounded draft; other source branches were not re-audited. Complete Polish production, containers and controlled systems remain unfinished. Global objective stays active.
+
+Validation PASS: repository and standalone-copy structural checks (2715 documents, 8911 claims, 16547 local references), regenerated index (2714 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent translation review and field efficacy remain unproven.

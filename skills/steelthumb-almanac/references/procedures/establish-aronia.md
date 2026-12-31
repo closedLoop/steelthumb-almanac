@@ -22,6 +22,10 @@ sources:
 - id: pzd-pruning
   title: Maciej Aleksandrowicz — Jak i kiedy przycinać krzewy aronii?, PZD Mazowiecki, 25 March 2021
   resource: https://mazowiecki.pzd.pl/jak-i-kiedy-przycinac-krzewy-aronii/
+- id: poland-ip-2023
+  title: IO-PIB, edited by Paweł Wójcik — Metodyka Integrowanej Produkcji Aronii, third revised edition,
+    January 2023
+  resource: https://iprcert.pl/img/content/gFcCiTVX7XnHw5M/metodyka-integrowanej-produkcji-aronia.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -141,6 +145,50 @@ steelthumb:
     - source_id: pzd-pruning
       relation: supports
       locator: Jak ciąć starsze krzewy? — final paragraph
+  - id: poland-plant-season
+    kind: recommendation
+    statement: The Polish manual favors autumn planting because aronia resumes growth early in spring.
+    applicability:
+      conditions: Polish 2023 ground-plantation guidance; hand-picked small planting branch, not container
+        or universal cultivar guidance.
+    evidence:
+    - source_id: poland-ip-2023
+      relation: supports
+      locator: I.5 Sadzenie, printed pages 8–9
+  - id: poland-hand-layout
+    kind: recommendation
+    statement: For hand-picked small plantations, it specifies 3–4 m between rows and about 1.5 m within
+      rows.
+    applicability:
+      conditions: Polish 2023 ground-plantation guidance; hand-picked small planting branch, not container
+        or universal cultivar guidance.
+    evidence:
+    - source_id: poland-ip-2023
+      relation: supports
+      locator: I.5 Sadzenie, printed pages 8–9
+    quantity:
+      property: hand_harvest_row_spacing
+      min: 3
+      max: 4
+      unit: m
+      basis: Between rows; separate approximate within-row distance is 1.5 m. Not the mechanical-harvest
+        layout.
+  - id: poland-plant-depth
+    kind: recommendation
+    statement: It sets plants 3–5 cm deeper than their nursery soil level.
+    applicability:
+      conditions: Polish 2023 ground-plantation guidance; hand-picked small planting branch, not container
+        or universal cultivar guidance.
+    evidence:
+    - source_id: poland-ip-2023
+      relation: supports
+      locator: I.5 Sadzenie, printed pages 8–9
+    quantity:
+      property: additional_planting_depth
+      min: 3
+      max: 5
+      unit: cm
+      basis: Relative to nursery soil mark; not hole depth or depth below root tips.
   relations:
   - predicate: applies_to
     target: /crops/aronia.md
@@ -202,4 +250,26 @@ Record which shoots were removed and inspect later replacement growth, flowering
 
 The Wisconsin distances convert to approximately 0.91–1.22 m within rows and 3.66–4.27 m between rows (editorial conversion, 1 ft = 0.3048 m). They are not equivalent to the former 0.8–1.5 m range.
 
-Maine summarizes several different source layouts; its Knudson example uses 4–6 ft within rows and 10 ft between rows for commercial production.[^umaine-aronia-culture] That is not evidence for relabeling the same distances as a home-specimen recommendation. Select a locally suitable complete layout for cultivar and harvest access; do not combine the endpoints of different sources. A sourced home-specimen or Polish planting layout remains unresolved in this subsection. [Correction record](../sources/aronia-research.md#spacing-correction).
+Maine summarizes several different source layouts; its Knudson example uses 4–6 ft within rows and 10 ft between rows for commercial production.[^umaine-aronia-culture] That is not evidence for relabeling the same distances as a home-specimen recommendation. Select a locally suitable complete layout for cultivar and harvest access; do not combine the endpoints of different sources. A general home-specimen layout remains unresolved; the separate Polish hand-picked branch below now supplies a regional small-plantation layout. [Correction record](../sources/aronia-research.md#spacing-correction).
+
+
+## Polish hand-picked ground establishment
+
+Select healthy, well-rooted nursery material and a locally suitable site; the manual emphasizes planting-stock quality.[^poland-ip-2023] Choose the intended harvest method before marking a layout. This branch is for small hand-picked plantings, not a machine-access hedgerow.
+
+<a id="poland-plant-season"></a>
+The Polish manual favors autumn planting because aronia resumes growth early in spring.[^poland-ip-2023]
+
+<a id="poland-hand-layout"></a>
+For hand-picked small plantations, it specifies 3–4 m between rows and about 1.5 m within rows.[^poland-ip-2023]
+
+<a id="poland-plant-depth"></a>
+It sets plants 3–5 cm deeper than their nursery soil level.[^poland-ip-2023]
+
+Editorial implementation: preserve the nursery soil mark, mark both layout dimensions, prepare planting holes that accommodate the roots, position each plant using the selected depth reference, then backfill. Establish a local watering and soil-test-based nutrient plan before planting; the statements here do not supply irrigation volumes or fertilizer doses. Record starting material, season, layout and final level, then check establishment and root-zone moisture. Seek local diagnosis if plants fail to grow rather than automatically increasing fertilizer.
+
+The nursery-depth instruction differs from the North American collar-level wording above. Choose the locally applicable branch; do not add their depths together. The [Polish allotment pruning branch](#poland-timing) addresses established bushes, not a mandatory planting cut. Complete local early pruning, nutrition, container care and harvest handling remain separate inputs. The manual also describes a different machine-harvest layout, which is not substituted here.
+
+[Manual inspection](../sources/aronia-polish-establishment-research.md). These horticultural excerpts do not assert current certification compliance.
+
+[^poland-ip-2023]: [IO-PIB, edited by Paweł Wójcik — Metodyka Integrowanej Produkcji Aronii, third revised edition, January 2023](https://iprcert.pl/img/content/gFcCiTVX7XnHw5M/metodyka-integrowanej-produkcji-aronia.pdf).
