@@ -1776,6 +1776,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise clove seedlings from fresh seed](procedures/raise-clove-seedlings.md): Shaded nursery route, separate from culinary buds and field-stock age.
 - [Raise couve seedlings using Epagri nursery guidance](procedures/raise-couve-seedlings.md): A Brazilian regional adaptation of shared vegetable nursery instructions to seed-grown leaf couve.
 - [Raise endive and escarole transplants](procedures/raise-endive-transplants.md): A supplier flat-sown nursery route with explicit field-establishment gaps.
+- [Raise napa cabbage in nursery pots: Sakata home-garden branch](procedures/raise-napa-cabbage-pots-japan.md): Sowing, staged thinning and transplant handling for a Japanese general nursery method.
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
 - [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
 - [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.

@@ -16,6 +16,9 @@ sources:
 - id: sakata-tiny
   title: Sakata — タイニーシュシュ (Tiny Shushu), product 922624
   resource: https://www.sakataseed.co.jp/product/item/?code=922624
+- id: sakata-hakusai-lesson-2025
+  title: Sakata 園芸通信 — ハクサイの育て方・栽培方法 (updated 13 May 2025)
+  resource: https://sakata-tsushin.com/lesson-vegetable/detail_15/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -104,3 +107,10 @@ Also followed the original linked [Sakata general lesson](https://sakata-tsushin
 Downloaded and text-extracted the short Tiny Shushu leaflet as a discovery lead; no adopted claim depends on its uninspected graphics. Named stock is now documented, but exact local seasonal/nursery and nutrient instructions remain open. No comparative performance, food-safety, guaranteed day count or field outcome asserted.
 
 [^sakata-tiny]: [Sakata — タイニーシュシュ (Tiny Shushu), product 922624](https://www.sakataseed.co.jp/product/item/?code=922624).
+
+<a id="sakata-pot-lesson"></a>
+## Sakata pot lesson
+
+Inspected 2026-12-31: Japanese original, updated 2025-05-13, supervised by 菅野紹雄. Nursery prose supports four claims. Calendar images, fertilizer doses and pesticide guidance were not adopted. General method, not a cultivar trial. Original English summaries only.[^sakata-hakusai-lesson-2025]
+
+[^sakata-hakusai-lesson-2025]: [Sakata 園芸通信 — ハクサイの育て方・栽培方法 (updated 13 May 2025)](https://sakata-tsushin.com/lesson-vegetable/detail_15/).

@@ -51,3 +51,5 @@ Japanese regional evidence: [nursery branches, maturity-class layout and nitroge
 
 
 Named Japanese stock: [Tiny Shushu](../cultivars/napa-tiny-shushu.md), with separate cell-tray and nursery-pot transplant stages.
+
+Japanese general nursery task: [pot sowing, staged thinning and transplant handling](../procedures/raise-napa-cabbage-pots-japan.md), distinct from named Tiny Shushu stages.
