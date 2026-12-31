@@ -100,21 +100,16 @@ steelthumb:
           locator: 6-7 years to commercial bearing on grafted trees
     - id: carob-dry-pod-harvest-moisture
       kind: recommendation
-      statement: Harvest year-old leathery brown pods in dry late-summer weather before autumn rains cause spoilage, take care not to strip concurrent September-November flowers, and dry whole pods to roughly 8% moisture before storage.
-      quantity:
-        property: safe dried pod storage moisture
-        value: 8
-        unit: "%"
+      statement: Harvest year-old leathery brown pods in dry late-summer weather before autumn rains cause
+        spoilage, take care not to strip concurrent September-November flowers; a validated home drying/storage
+        endpoint remains unresolved.
       evidence:
-        - source_id: pmc_carob_drying
-          relation: supports
-          locator: 8% moisture target to avoid rotting and slow intact-tunica drying
-        - source_id: pmc_carob_future
-          relation: supports
-          locator: Negative yield and quality effect of autumn rainfall
-        - source_id: morton_carob
-          relation: supports
-          locator: Pre-rain harvest and blossom protection during shaking
+      - source_id: pmc_carob_future
+        relation: supports
+        locator: Negative yield and quality effect of autumn rainfall
+      - source_id: morton_carob
+        relation: supports
+        locator: Pre-rain harvest and blossom protection during shaking
     - id: carob-pulp-vs-seed-lbg
       kind: descriptive
       statement: Mature carob pods consist of 80 to 90% sugar-rich pericarp/mesocarp pulp (48 to 56% total sugars, theobromine- and caffeine-free cocoa substitute) and 10 to 20% hard seeds (8 to 12% in grafted pulp cultivars vs. 16 to 20% in wild types) whose separated endosperm yields locust bean gum (LBG, E410 galactomannan, ~20 kg gum per 100 kg seeds).
@@ -140,17 +135,17 @@ steelthumb:
           locator: Zeuzera pyrina, Myelois ceratoniae, Asphondylia, Oidium, gophers, and rats
     - id: carob-seed-tannin-safety
       kind: descriptive
-      statement: Whole raw pods enclose rock-hard 8-to-10-mm seeds capable of fracturing teeth or posing a choking hazard, ripe pulp contains 16 to 20% dry-weight condensed tannins (astringent when immature/damp), and rain-soaked pods spoil with mold and fermentation; also verify Ceratonia siliqua separately from unrelated Prosopis ("algarrobo") species.
+      statement: Whole raw pods enclose rock-hard 8-to-10-mm seeds capable of fracturing teeth or posing
+        a choking hazard, ripe pulp contains 16 to 20% dry-weight condensed tannins (astringent when immature/damp),
+        and rain-soaked pods spoil with mold and fermentation; also verify Ceratonia siliqua separately
+        from unrelated Prosopis ("algarrobo") species.
       evidence:
-        - source_id: icraf_carob
-          relation: supports
-          locator: Hard glossy seeds, 16-20% dry-weight condensed tannins
-        - source_id: pmc_carob_review
-          relation: supports
-          locator: Hard seed traits and Prosopis "algarrobo" common-name confusion
-        - source_id: pmc_carob_drying
-          relation: supports
-          locator: Spoilage risk above 8% storage moisture
+      - source_id: icraf_carob
+        relation: supports
+        locator: Hard glossy seeds, 16-20% dry-weight condensed tannins
+      - source_id: pmc_carob_review
+        relation: supports
+        locator: Hard seed traits and Prosopis "algarrobo" common-name confusion
 ---
 
 # Carob
@@ -168,9 +163,9 @@ Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family F
 | **Planting, spacing, and propagules** | 100-175 trees/ha (7x8 m to 9x9 m); plant gently from containers; intersperse male/hermaphrodites with females; 6-7 yr to commercial yield | [Spacing](#carob-spacing-and-juvenility), [Establish procedure](../procedures/establish-carob.md) |
 | **Care, pruning, and training** | Minimal pruning to preserve cauliflorous >=2-yr fruiting spurs; irrigate young stands cleanly without waterlogging | [Spacing & pruning](#carob-spacing-and-juvenility), [Establish procedure](../procedures/establish-carob.md) |
 | **Diagnostics & Investigate** | Separate rat limb-bark stripping and leopard moth trunk boring from carob moth larval pod tunneling, midge stunting, or powdery mildew | [Diagnostics](#carob-diagnostics-pests-rats) |
-| **Harvest & Postharvest** | Pick/knock dry pods late summer before rain rot (spare Sept-Nov flowers); dry to ~8% moisture; kibble pulp flour (80-90%) vs. seeds -> LBG (E410) | [Harvest & moisture](#carob-dry-pod-harvest-moisture), [Pulp vs. LBG](#carob-pulp-vs-seed-lbg), [Harvest procedure](../procedures/harvest-carob.md) |
+| **Harvest & Postharvest** | Pick/knock dry pods late summer before rain rot (spare Sept-Nov flowers); home drying/storage endpoint unresolved; kibble pulp flour (80-90%) vs. seeds -> LBG (E410) | [Harvest & moisture](#carob-dry-pod-harvest-moisture), [Pulp vs. LBG](#carob-pulp-vs-seed-lbg), [Harvest procedure](../procedures/harvest-carob.md) |
 | **Safety & Handling** | Remove rock-hard 8-10 mm seeds before milling/biting pods; discard rain-molded/fermented pods; note 16-20% pulp tannins & separate *Ceratonia* from *Prosopis* (`"algarrobo"`) | [Safety & lookalikes](#carob-seed-tannin-safety) |
-| **Sources & Gaps** | 8 GRIN/ICRAF/FAO/Purdue/peer-reviewed sources verified; U.S. cultivar chill/heat thresholds and small-scale kibbling sieve tolerances remain open | [Research notes](../sources/carob-research.md) |
+| **Sources & Gaps** | 8 source records; drying interpretation corrected, broader citation audit pending; U.S. cultivar chill/heat thresholds and small-scale kibbling sieve tolerances remain open | [Research notes](../sources/carob-research.md) |
 
 ## Ecology, sex types, and nitrogen biology
 
@@ -184,7 +179,7 @@ Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family F
 
 ## Pod harvest, pulp-vs-seed separation, diagnostics, and safety
 
-<a id="carob-dry-pod-harvest-moisture"></a>Pods require nearly a full year to ripen into leathery, dark brown fruits (10–30 cm long) [^icraf_carob]. Harvest promptly in dry late summer to early autumn **before autumn rain initiates fungal rot and fermentation**, avoid knocking off concurrent Sept–Nov flower racemes that set next year's crop, and dry whole pods to ~8% moisture prior to storage [^pmc_carob_future] [^morton_carob] [^pmc_carob_drying].
+<a id="carob-dry-pod-harvest-moisture"></a>Pods require nearly a full year to ripen into leathery, dark brown fruits (10–30 cm long) [^icraf_carob]. Harvest promptly in dry late summer to early autumn **before autumn rain initiates fungal rot and fermentation**, avoid knocking off concurrent Sept–Nov flower racemes that set next year's crop, and use a separately validated drying/storage method (still unresolved here) [^pmc_carob_future] [^morton_carob] [^pmc_carob_drying].
 
 <a id="carob-pulp-vs-seed-lbg"></a>Do not grind whole pods indiscriminately—kibble dried pods to separate two sharply distinct food fractions [^pmc_carob_drying] [^fao_carob_gum] [^icraf_carob] [^pmc_carob_review]:
 
@@ -193,7 +188,7 @@ Carob (*Ceratonia siliqua* L.) is an ancient evergreen leguminous tree (family F
 
 <a id="carob-diagnostics-pests-rats"></a>Diagnose canopy damage by looking first at limbs and pods: rats (*Rattus* spp.) strip bark right around old limbs causing sudden dead branches (`girdling`), gophers (*Pitymys*) chew young roots, leopard moth (*Zeuzera pyrina*) larvae bore trunks/young wood, carob moth (*Myelois ceratoniae*) tunnels ripening pods before harvest, and carob midge (*Asphondylia*) or *Oidium ceratoniae* mildew disfigure pods and shoots [^icraf_carob].
 
-<a id="carob-seed-tannin-safety"></a>Inspect whole pods before chewing: intact 8–10 mm stony seeds fracture teeth easily and present choking hazards, immature or damp pulp carries 16–20% dry-weight astringent condensed tannins, wet-harvested pods rapidly mold above ~8% moisture, and regional names such as `"algarrobo"` in Spanish sometimes denote unrelated *Prosopis* mesquites rather than *Ceratonia siliqua* [^icraf_carob] [^pmc_carob_review] [^pmc_carob_drying].
+<a id="carob-seed-tannin-safety"></a>Inspect whole pods before chewing: intact 8–10 mm stony seeds fracture teeth easily and present choking hazards, immature or damp pulp carries 16–20% dry-weight astringent condensed tannins, rain-soaked pods can spoil, and regional names such as `"algarrobo"` in Spanish sometimes denote unrelated *Prosopis* mesquites rather than *Ceratonia siliqua* [^icraf_carob] [^pmc_carob_review] [^pmc_carob_drying].
 
 [^grin_carob]: USDA-ARS GRIN-Global taxon detail for *Ceratonia siliqua* L. (https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=9918)
 [^icraf_carob]: World Agroforestry (Orwa et al. 2009): *Ceratonia siliqua Agroforestree Database* (https://apps.worldagroforestry.org/treedb/AFTPDFS/Ceratonia_siliqua.PDF)

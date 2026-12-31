@@ -31,3 +31,18 @@ These new rows use the rubric's 0–4 dimensions; older review rows above displa
 Task walk: retain supplier spelling/locality/graft status, request mother-tree provenance and actual observed performance, avoid inferring genetic identity from a name, and obtain site-specific pollination/establishment inputs. Poor bearing requires stage-specific observation and local diagnosis, not a label-based assumption. All three added statements and anchors checked. No blocker for this bounded identity guide. No field outcome or global coverage closure claimed.
 
 Validation PASS: repository and standalone-copy structural checks (2713 documents, 8905 claims, 16526 local references), regenerated index (2712 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, nursery identity verification, field efficacy and worldwide completeness remain unproven.
+
+## Drying and storage fidelity correction — 2026-12-31
+
+Previous turn was progress: Cyprus identity guide committed/pushed as 0d70e98, with a clean starting worktree. This pass audits an existing consequential claim rather than adding breadth. PMC challenged browser access, so opened the original Benković et al. journal PDF through Hrčak. Read Introduction and Drying experiment, printed pages 433–434. No table or figure value adopted.
+
+The article's introductory processing moisture was previously promoted to a universal home-storage endpoint, a rapid-mold cutoff and a household oven schedule. Corrected the harvest claim to descriptive background, specified the unresolved percentage basis, removed the safe-storage quantity from the crop hub and repaired card/body/source-summary references. Kept the original claim anchor so incoming links still resolve to the correction. No microbiological storage validation or new field outcome inferred. Remaining compound crop/harvest claims need their own citation audit.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Result and remaining work |
+| --- | --- | --- | --- |
+| Corrected drying subsection only | 3/3/4/4/3/2/3/4/4/4 | 82.5 | Source scope repaired; executable home drying/storage still blocked pending validated method and measurement basis |
+| Source correction record only | 4/3/4/4/4/4/4/4/4/4 | 97.5 | Original prose inspected; wider source catalog not reverified |
+
+These are scoped correction assessments, not reapproval of the entire older crop or harvest collection. A reader can identify why the previous numerical guarantee is invalid but cannot complete a validated storage route from the present evidence. Crop card now exposes that gap. Next evidence must cover pod form, equipment, measured endpoint, packaging and conditions. Global goal remains active.
+
+Validation PASS: repository and standalone-copy structural checks (2713 documents, 8905 claims, 16528 local references), index (2712 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Final frontmatter formatting was minimized and parsed metadata equality asserted. Checked removal of the obsolete safe-storage cutoff in all three affected bundle pages. Full specification conformance, microbiological storage validation and wider collection citation fidelity remain unproven.

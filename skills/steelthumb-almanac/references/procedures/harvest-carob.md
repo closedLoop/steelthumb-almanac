@@ -8,7 +8,7 @@ sources:
     resource: https://apps.worldagroforestry.org/treedb/AFTPDFS/Ceratonia_siliqua.PDF
   - id: pmc_carob_drying
     title: "Benkovic et al. 2016 (PMC5253987): Assessment of Drying Characteristics and Texture of Carob Pods and Seeds"
-    resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC5253987/
+    resource: https://hrcak.srce.hr/en/file/250766
   - id: fao_carob_gum
     title: "FAO/WHO JECFA 2008: Carob Bean Gum Chemical and Technical Assessment"
     resource: https://www.fao.org/fileadmin/templates/agns/pdf/jecfa/cta/69/Carob_bean_gum.pdf
@@ -43,16 +43,22 @@ steelthumb:
           relation: supports
           locator: Concurrent Sept-Nov bloom on old wood
     - id: harvest-carob-dry-8-percent
-      kind: recommendation
-      statement: Dry harvested carob pods cleanly to approximately 8% moisture content before storage to prevent rotting, noting that intact whole pods lose moisture slower than chopped 2-to-3-cm pieces or loose seeds because of the outer leathery tunica barrier.
+      kind: descriptive
+      statement: Benković et al. mention drying pods to around 8% moisture in their introduction to commercial
+        processing.
       quantity:
-        property: target pod storage moisture
+        property: reported_processing_moisture
         value: 8
-        unit: "%"
+        unit: '%'
+        basis: Approximate introductory figure; wet/dry basis not specified in that passage. Not a safe-storage
+          acceptance limit.
       evidence:
-        - source_id: pmc_carob_drying
-          relation: supports
-          locator: ~8% storage moisture target and 60 C vs 40 C thin-layer drying kinetics
+      - source_id: pmc_carob_drying
+        relation: supports
+        locator: Introduction, printed page 433; distinguish from Drying experiment on pages 433–434
+      applicability:
+        conditions: Background description in a 2016 drying study; not a validated home-storage safety
+          endpoint.
     - id: harvest-carob-kibble-separation
       kind: recommendation
       statement: Separate dried pods mechanically by kibbling into the sugar-rich pulp fraction (80-90% of pod mass, milled and roasted into carob flour/cocoa substitute) and the intact hard seed kernels (10-20% by mass), never attempting to grind unseparated stony seeds with culinary pulp flour.
@@ -96,9 +102,14 @@ Applies to [Carob](../crops/carob.md).
 
 <a id="harvest-carob-before-rain"></a>Harvest pods roughly one year after bloom once pods have dried from green to tough, wrinkled dark brown (10–30 cm long) [^icraf_carob]. Complete harvest during dry late-summer or early-autumn weather **before first autumn rains**, because wetted 48–56%-sugar pods quickly sour, ferment, and mold both on branches and on the orchard floor [^pmc_carob_future] [^morton_carob] [^icraf_carob]. When knocking pods onto tarps with light poles or picking by hand, work carefully around branches and trunks older than 2 years so active September–November blossom racemes—which set the following year's harvest—are not bruised or knocked off [^icraf_carob] [^morton_carob].
 
-## Curing down to ~8% moisture
+## Drying evidence and unresolved storage endpoint
 
-<a id="harvest-carob-dry-8-percent"></a>Spread freshly gathered pods in thin, ventilated layers (typically mild solar curing or warm-air drying around 40–60°C) until moisture drops to **approximately 8%** so pods remain shelf-stable without fungal rotting [^pmc_carob_drying]. Keep in mind that intact pods dry noticeably more slowly than sliced 2–3 cm pod segments or loose seeds because the dense outer *tunica* layer restricts internal moisture migration [^pmc_carob_drying].
+<a id="harvest-carob-dry-8-percent"></a>
+Benković et al. mention drying pods to around 8% moisture in their introduction to commercial processing.[^pmc_carob_drying]
+
+That introductory figure does not establish a universal threshold above which pods rapidly mold, or a guarantee of shelf stability below it. The experiment studied drying behaviour, not microbiological storage acceptance. Its laboratory oven conditions must not be presented as a validated household drying schedule. The retained anchor identifies the corrected claim for existing links.
+
+Before planning storage, obtain a validated method for the actual pod form, moisture measurement basis, equipment, packaging and intended storage conditions. Record the chosen method and measurements; do not infer acceptance from appearance or elapsed drying time alone. A complete home drying/storage route remains unresolved. [Source inspection](../sources/carob-research.md#drying-evidence-correction).
 
 ## Kibbling separation: pod pulp flour vs. locust bean gum seed
 
@@ -113,7 +124,7 @@ Applies to [Carob](../crops/carob.md).
 <a id="harvest-carob-pod-diagnostics"></a>Sort pods before dry storage: cull pods showing larval frass and tunnels from **carob moth (*Myelois ceratoniae*)**, dwarfed early-galled pods from **carob midge (*Asphondylia* spp.)**, or powdery white **mildew (*Oidium ceratoniae*)** lesions [^icraf_carob]. Reject soft, damp, off-odor, or tannin-bitter unripe green-brown pods prior to flour grinding [^pmc_carob_drying] [^pmc_carob_review].
 
 [^icraf_carob]: World Agroforestry (Orwa et al. 2009): *Ceratonia siliqua Agroforestree Database* (https://apps.worldagroforestry.org/treedb/AFTPDFS/Ceratonia_siliqua.PDF)
-[^pmc_carob_drying]: Benkovic et al. 2016 (PMC5253987): *Assessment of Drying Characteristics and Texture in Relation with Micromorphological Traits of Carob (Ceratonia siliqua L.) Pods and Seeds* (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253987/)
+[^pmc_carob_drying]: Benkovic et al. 2016 (PMC5253987): *Assessment of Drying Characteristics and Texture in Relation with Micromorphological Traits of Carob (Ceratonia siliqua L.) Pods and Seeds* (https://hrcak.srce.hr/en/file/250766)
 [^fao_carob_gum]: FAO/WHO JECFA 2008: *Carob Bean Gum Chemical and Technical Assessment* (https://www.fao.org/fileadmin/templates/agns/pdf/jecfa/cta/69/Carob_bean_gum.pdf)
 [^pmc_carob_future]: Martins-Loucao et al. 2024 (PMC11085513): *Carob: A Mediterranean Resource for the Future* (https://pmc.ncbi.nlm.nih.gov/articles/PMC11085513/)
 [^pmc_carob_review]: Dahmani et al. 2023 (PMC10537686): *Exploring Carob (Ceratonia siliqua L.): A Comprehensive Assessment...* (https://pmc.ncbi.nlm.nih.gov/articles/PMC10537686/)
