@@ -57,7 +57,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Bay laurel](crops/bay-laurel.md): Culinary Laurus nobilis with container care and regional winter branches.
 - [Bee Balm: Crop Profile](crops/bee-balm.md): Monarda didyma and M. fistulosa botanical identity distinct from Citrus bergamia, full-sun airflow and resistant cultivars for powdery mildew control, regular division, and leaf/petal tisane harvest.
 - [Beet](crops/beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
-- [Beet Microgreens (Beta vulgaris — Microgreen Stage)](crops/beet-microgreens.md): Indoor and greenhouse production hub for table beet microgreens grown from corky multigerm Beta vulgaris seed balls through first true leaf harvest.
+- [Beet Microgreens (Beta vulgaris — Microgreen Stage)](crops/beet-microgreens.md): Table beet microgreen identity, scoped supplier yield observation and navigation to home tray establishment and harvest.
 - [Belgian forcing chicory](crops/chicory-forcing.md): Outdoor root production followed by indoor dark forcing for chicons.
 - [Bergamot Orange](crops/bergamot-orange.md): Calabria-adapted aromatic citrus grown for terpene- and linalyl-acetate-rich rind oil rather than dessert pulp; cold-pressed peel carries severe UVA-activated bergapten phototoxicity.
 - [Bilimbi](crops/bilimbi.md): Averrhoa bilimbi (cucumber tree / tree-sorrel), an ultra-tropical cauliflorous Oxalidaceae cousin of starfruit bearing intensely sour green-yellow fruits with high oxalic acid and severe CKD neurotoxicity / acute oxalate nephropathy hazards.

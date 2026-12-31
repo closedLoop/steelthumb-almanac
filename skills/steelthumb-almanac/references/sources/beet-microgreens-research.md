@@ -80,13 +80,14 @@ steelthumb:
 ---
 
 
-This dossier contains reviewed passages and claims still requiring audit for [Beet Microgreens](../crops/beet-microgreens.md) (`Beta vulgaris` subsp. `vulgaris`, table/garden beet cultivars harvested at the expanded cotyledon to first-true-leaf stage).
+
+This dossier contains reviewed passages and claims still requiring audit for [Beet Microgreens](../crops/beet-microgreens.md) (table/garden beet cultivars grown for young shoots).
 
 ## Primary Source Inventory
 
-1. **Botanical Identity & Trait Group:** USDA-ARS GRIN-Global (`id=7057`) anchors *Beta vulgaris* L. subsp. *vulgaris* in Amaranthaceae, separating red/table beet (`Conditiva` group) cleanly from leaf beet / Swiss chard varieties (`cicla` / `flavescens`) while noting shared multigerm fruit biology [^grin_beta_vulgaris].
+1. **Botanical scope:** GRIN includes several cultivated groups within *Beta vulgaris* subsp. *vulgaris*, including Garden Beet and Leaf Beet. Its displayed family is Chenopodiaceae; it does not support attributing an Amaranthaceae placement to that page. The crop hub uses the explicit cultivated-group scope.[^grin_beta_vulgaris]
 2. **Experimental growing evidence:** Murphy (2006) covers seed, medium and fertilizer experiments. The [commercial-trial limits](#fertility-response-tradeoff) below have been inspected; other chapter-specific claims remain outside this pass.
-3. **Home establishment:** UMD and IFAS support the scoped [home procedure](../procedures/establish-beet-microgreens.md). Supplier trial, product and commercial handling claims retained elsewhere still need their own passage reviews.
+3. **Home establishment and supplier trial:** UMD and IFAS support the scoped [home procedure](../procedures/establish-beet-microgreens.md). Johnny’s 2017 original chart and methods support the [Bull’s Blood observation and its limits](../crops/beet-microgreens.md#bulls-blood-yield-benchmark). Product and other commercial production claims need separate inspection.
 4. **Composition and pathology:** Original methods, cultivar/stage applicability and quantitative interpretation still need review. No beet-specific nutrient or dietary claim is established by this dossier.
 
 <a id="soak-versus-vermiculite-divergence"></a>

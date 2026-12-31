@@ -1,8 +1,8 @@
 ---
 type: Crop
 title: Beet Microgreens (Beta vulgaris — Microgreen Stage)
-description: Indoor and greenhouse production hub for table beet microgreens grown from corky multigerm
-  Beta vulgaris seed balls through first true leaf harvest.
+description: Table beet microgreen identity, scoped supplier yield observation and navigation to home
+  tray establishment and harvest.
 status: draft
 sources:
 - id: grin_beta_vulgaris
@@ -36,88 +36,76 @@ sources:
 - id: pmc9864543_review
   title: Microgreens—A Comprehensive Review of Bioactive Molecules and Health Benefits
   resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/
+- id: illinois_beet
+  title: It’s hard to beat a good beet — Ryan Pankau, Illinois Extension (2019)
+  resource: https://extension.illinois.edu/blogs/garden-scoop/2019-07-12-its-hard-beat-good-beet
 steelthumb:
   ontology_version: '0.2'
   license: MIT
   identity:
     preferred_common_name: Beet Microgreens
     scientific_name: Beta vulgaris L. subsp. vulgaris
-    cultivar_group: Table Beet / Garden Beet (Conditiva Group, microgreen stage)
+    cultivar_group: Garden Beet Group (table beet grown for microgreens)
   claims:
   - id: taxonomy-and-stage
     kind: descriptive
-    statement: Beet microgreens are young shoots of table beet (Beta vulgaris subsp. vulgaris, family
-      Amaranthaceae) harvested above the growing medium at full cotyledon expansion through the emerging
-      first true leaf pair (~14–25 days after planting), botanically and food-safety distinct from rootless
-      dark-grown sprouts and from mature 50–65 day root-and-greens beet crops.
+    statement: This profile covers table/garden beet grown for microgreen shoots. GRIN includes Garden
+      Beet, Leaf Beet, Sugar Beet and Fodder Beet groups within Beta vulgaris subsp. vulgaris; the subspecies
+      name alone does not distinguish their cropping purposes.
     evidence:
     - source_id: grin_beta_vulgaris
       relation: supports
-      locator: Taxon detail for Beta vulgaris L. subsp. vulgaris
-    - source_id: murphy_2006_thesis
-      relation: supports
-      locator: Ch. 1.2–3.2 (Table Beet microgreen harvest definition)
-    - source_id: psu_food_safety
-      relation: supports
-      locator: Microgreens vs. sprouts food-safety distinction
+      locator: 'Taxon summary, Comment: included cultivated groups'
   - id: multigerm-seed-ball-morphology
     kind: descriptive
-    statement: Table beet planting units are corky multigerm glomerules (seed balls) averaging ~53–56
-      seed balls/g (~1,500/oz; 27,700–32,000/lb), each containing one to several compressed achenes that
-      can yield 3–5 shoots per seed ball along with water-soluble phenolic germination inhibitors and
-      a tight operculum.
-    quantity:
-      property: seed_count_per_gram
-      unit: count/g
-      min: 53
-      max: 56
-      basis: multigerm table beet seed balls (UMD ~53/g; Murphy 2006 56 +/- 0.1/g)
+    statement: Multigerm beet planting units are seed clusters in dried fruit, so several seedlings can
+      emerge from a single planted unit; this is not a guaranteed shoot count for every lot.
     evidence:
-    - source_id: murphy_2006_thesis
+    - source_id: illinois_beet
       relation: supports
-      locator: Sec. 1.2 & Sec. 2.3 Table 2.1 (56 +/- 0.1 seeds/g; Taylor et al. 2003; McDonald & Copeland
-        1997)
-    - source_id: umd_microgreens
-      relation: supports
-      locator: Beet seed count (~1,500 seeds/oz / 53 seeds/g)
+      locator: 'Planning and planting beets: Planting beet seeds'
   - id: bulls-blood-yield-benchmark
     kind: descriptive
-    statement: In replicated 2017 farm trials harvested at the first true-leaf stage in 1020 flats, Bull's
-      Blood beet sown at an average of 23 g per tray matured in an average of 17 days and yielded an average
-      of 7.5 oz (213 g) of cut shoots per tray.
+    statement: Johnny’s 2017 Bull’s Blood microgreen row reports averages of 23 g seed and 7.5 oz harvested
+      shoots per 1020 tray, with 17 days to first-true-leaf harvest; these are rounded supplier trial
+      observations, not a tested density optimum.
     quantity:
       property: fresh_yield_per_1020_tray
       unit: oz/tray
       value: 7.5
-      basis: Bull's Blood beet seeded at 23 g/tray, 17-day mean maturity at first true leaf
+      basis: Rounded supplier average; Bull’s Blood, 2017 research-farm sowings, 23 g/1020 tray, first
+        true-leaf harvest; obvious outliers excluded
     evidence:
     - source_id: johnny_yield_trial
       relation: supports
-      locator: Table row 2912M Beet, Bull's Blood (23 g seed, 7.5 oz yield, 17 d)
+      locator: Page 1, row 2912M and rounding note; page 2, About the Yield Trial and Stage of Maturity
+        at Harvest
 ---
 
 
 
-Beet microgreens are tender culinary shoots of *Beta vulgaris* L. subsp. *vulgaris* (commonly 'Bull's Blood', 'Early Wonder Tall Top', 'Red Beet', or 'Yellow') harvested cleanly above the substrate at full cotyledon expansion through the emerging first true leaf pair. Unlike the mature 50–65+ day root and top crop described in [Beet](../crops/beet.md), microgreen-stage trays finish in roughly 14–25 days inside protected shelves or greenhouses using the tray baseline in [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and sanitation standards in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
+
+Beet microgreens are young table-beet shoots cut above the growing medium. Use the [home establishment task](../procedures/establish-beet-microgreens.md) and [home harvest task](../procedures/harvest-beet-microgreens.md) for the selected tray route. Growing mature roots and tops is a separate task in [Beet](beet.md).
 
 <a id="taxonomy-and-stage"></a>
-## Stage Separation and Botany
+## Identity and edible stage
 
-Botanically placed in Amaranthaceae (historically Chenopodiaceae) alongside Swiss chard and sugar beet [^grin_beta_vulgaris], *Beta vulgaris* microgreens must be kept clearly separate from **sprouts** (germinated without soil or light in stagnant water where the entire seedling and radicle are eaten raw) and from **mature garden beets** harvested for enlarged hypocotyl-taproots and large fibrous leaves [^psu_food_safety][^murphy_2006_thesis].
+GRIN treats *Beta vulgaris* L. subsp. *vulgaris* as including Garden Beet, Leaf Beet, Sugar Beet and Fodder Beet groups. Select table/garden beet material for this profile; the subspecies label alone does not select the crop purpose.[^grin_beta_vulgaris] Microgreens here are harvested stems and leaves above the medium, using the [selected leaf-stage endpoint](../procedures/harvest-beet-microgreens.md#harvest-timing-and-one-cut-method). This page is not a sprout-production procedure or a universal days-to-harvest calendar.
 
 <a id="multigerm-seed-ball-morphology"></a>
 <a id="asynchronous-germination-and-cap-clinging"></a>
-## Why Multigerm Glomerules Dictate Every Step
+## Planting units and emergence
 
-Each planted unit of standard open-pollinated beet seed is not a single seed but a **corky multigerm seed ball (glomerule)**—a woody fruit encapsulating one to several compressed achenes that can send up 3–5 shoots per ball (`~53–56 glomerules/g`, or `~1,500/oz`) [^murphy_2006_thesis][^umd_microgreens]. This fruit anatomy creates three linked grower challenges:
-- **Soluble phenolic inhibitors and tough ovary caps (opercula):** corky pericarp tissues leach germination-inhibiting phenolics unless rinsed/soaked, and dense coats restrict oxygen uptake [^murphy_2006_thesis].
-- **Emergence variation:** cultivar/lot-specific germination measurements need a separate audit before they become a sowing schedule.
-- **Retained seed coats:** use the [establishment route](../procedures/establish-beet-microgreens.md); this page does not establish a required tray weight or diagnose the cause from coat retention alone.
+A multigerm beet planting unit is a cluster of seeds in dried fruit; several seedlings may emerge from it.[^illinois_beet] Count planted units separately from emerged shoots when recording a tray. This does not guarantee a fixed number of shoots per unit or establish that all commercial lots are multigerm. Confirm the supplier’s cultivar and seed processing description. Use the [selected presoak and sowing route](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options); retained coats do not by themselves establish a cause or a need for tray weights.
 
 <a id="bulls-blood-yield-benchmark"></a>
-## Quick Reference
+## Supplier yield observation
 
-The retained Bull’s Blood benchmark comes from Johnny’s 2017 trial; its original density and methods still need a dedicated beet review before use as a sowing recommendation.[^johnny_yield_trial]
+Johnny’s Bull’s Blood row reports 23 g seed per 1020 tray, 7.5 oz harvested shoots and 17 days to maturity, all averages. Each variety was sown at least three times from mid-August through late October 2017; sowing was judged by eye and seed mass measured by packet-weight difference. Obvious outliers, including poor germination, were excluded; values were rounded to half units. All varieties were harvested at first true leaf.[^johnny_yield_trial]
+
+This is a starting observation, not a randomized density comparison, a guaranteed yield or the expected duration of the home route. It does not establish an equivalence between grams per tray and the general planting-unit spacing in the establishment task. Record local seed lot, actual growing area and harvest stage before comparing results.
+
+## Quick Reference
 
 | Attribute | Microgreen Guidance |
 | :--- | :--- |
@@ -128,7 +116,7 @@ The retained Bull’s Blood benchmark comes from Johnny’s 2017 trial; its orig
 | **Diagnostics / Investigate** | Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific pathology claims remain under review. |
 | **Harvest & Postharvest / Preparation** | Follow the [selected home leaf-stage harvest](../procedures/harvest-beet-microgreens.md#harvest-timing-and-one-cut-method), [refrigerator method](../procedures/harvest-beet-microgreens.md#chill-tolerant-cold-storage) and [preparation links](../procedures/harvest-beet-microgreens.md#consumer-rinse-and-oxalate-safety). Commercial shelf life remains unresolved. |
 | **Safety / Nutrition / Lookalikes** | Use the shared [handling guidance](../guides/microgreen-water-and-handling.md). Composition and cultivar-specific oxalate/nitrate quantities need original-method review; no therapeutic advice or identification by color alone is established here. |
-| **Sources / Gaps** | See [research scope](../sources/beet-microgreens-research.md). Home establishment and harvest have scoped extension routes; identity, seed morphology, original trial density, composition and controlled-system routes remain under review. |
+| **Sources / Gaps** | See [research scope](../sources/beet-microgreens-research.md). Home establishment and harvest have scoped extension routes; composition, commercial pregermination, beet-specific storage and controlled-system routes remain under review. |
 
 <a id="beet-slow-crop-protocol"></a>
 <a id="cercospora-and-damping-off-risk"></a>
@@ -149,3 +137,5 @@ The retained Bull’s Blood benchmark comes from Johnny’s 2017 trial; its orig
 [^psu_food_safety]: [Penn State Extension: Ensuring Food Safety in Microgreens Production](https://extension.psu.edu/ensuring-food-safety-in-microgreens-production)
 [^psu_growing_microgreens]: [Penn State Extension: Growing Microgreens](https://extension.psu.edu/growing-microgreens)
 [^pmc9864543_review]: [Bhaswant et al. (2023): Microgreens Bioactive Molecules Review (PMC9864543)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/)
+
+[^illinois_beet]: [Ryan Pankau (2019), Illinois Extension: It’s hard to beat a good beet](https://extension.illinois.edu/blogs/garden-scoop/2019-07-12-its-hard-beat-good-beet), Planning and planting beets.
