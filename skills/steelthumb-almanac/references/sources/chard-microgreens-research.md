@@ -76,6 +76,7 @@ steelthumb:
 ---
 
 
+
 This dossier includes reviewed passages and claims still requiring audit for [Chard Microgreens](../crops/chard-microgreens.md) (*Beta vulgaris* subsp. *vulgaris* Cicla / Flavescens cultivars harvested at the microgreen stage).
 
 ## Source Base Summary
@@ -83,7 +84,7 @@ This dossier includes reviewed passages and claims still requiring audit for [Ch
 1. **Botany & Seed Processing:** USDA GRIN-Global (`id=7057`) maps leaf beet (*var. cicla*) and Swiss chard (*var. flavescens*) directly under *Beta vulgaris* subsp. *vulgaris* [^grin_beta_vulgaris]. Johnny's `'Bright Lights'` (`703D`) specifies decorticated (`rubbed`) multigerm seed averaging `~30,400 seeds/lb` versus unrubbed `Rainbow Sprinkles Mix` (`4106MG`, `~25,700 seeds/lb`) [^johnny_bright_lights][^johnny_rainbow_sprinkles].
 2. **Cultivar Trial Benchmarks:** Johnny's 2017 farm yield trial provides exact metrics for `703DM Chard, Bright Lights` (`31.5 g` seed/1020 flat -> `9.5 oz` avg yield at `16.5 d`) [^johnny_yield_trial], sharply contrasted with Penn State Extension's 14–28 cycle unlit greenhouse `'Ruby Red Chard'` runs (`10–15 g` seed -> `70.6 g/tray` in 2 weeks) [^psu_growing_microgreens].
 3. **Home establishment:** The [revised task](../procedures/establish-chard-microgreens.md) selects UMD’s chard soak and general indoor care, with IFAS covered sowing and emergence cues. Mechanistic seed-treatment claims and weighted-tray schedules remain unresolved.[^umd_microgreens][^ufl_microgreens]
-4. **Pathology, Cold Chain & Composition:** UDel/Rutgers documents seed-borne *Cercospora beticola* splash transmission on Swiss chard [^udel_cercospora]; Penn State (`growing-microgreens`, `food-safety`) and Purdue FoodLink establish scissor harvest, non-wash commercial rule, `41 °F (5 °C)` chill storage (`10–14 d`), and consumer raw rinse [^psu_growing_microgreens][^psu_food_safety][^purdue_foodlink]; `PMC9864543` Table 2 supplies 17-day Swiss chard chlorophyll, phenolic, anthocyanin, carotenoid, and sugar data [^pmc9864543_review].
+4. **Harvest and composition:** The [home harvest task](../procedures/harvest-chard-microgreens.md) uses general extension guidance. Chard-specific pathology, commercial storage and composition claims still require original-source inspection.
 
 <a id="chard-yield-gap-psu-vs-johnnys"></a>
 <a id="cover-burial-emphasis-on-chard"></a>
@@ -106,3 +107,8 @@ This dossier includes reviewed passages and claims still requiring audit for [Ch
 [^murphy_2006_thesis]: [Murphy (2006): Greenhouse Production of Microgreens (UDel MS Thesis)](https://udspace.udel.edu/server/api/core/bitstreams/8fd2e21f-6272-4304-81d8-366616ca9f16/content)
 [^purdue_foodlink]: [Purdue Extension FoodLink: Microgreens](https://extension.purdue.edu/foodlink/food.php?food=microgreens)
 [^pmc9864543_review]: [Bhaswant et al. (2023): Microgreens Bioactive Molecules Review (PMC9864543)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9864543/)
+
+<a id="home-storage-scope"></a>
+## Home storage scope
+
+The [harvest procedure](../procedures/harvest-chard-microgreens.md#postharvest-chill-storage) selects Purdue’s general unwashed refrigerator route.[^purdue_foodlink] UMD instead describes rinsing and drying before immediate use or refrigeration.[^umd_microgreens] These differently described routes do not prove a washing effect on chard shelf life. Obtain a cultivar- and package-specific study with explicit rejection criteria before a commercial holding recommendation.

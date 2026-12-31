@@ -92,7 +92,7 @@ UMD’s general indoor conditions are 70–75 °F, about 16 hours of light, gent
 
 For collapse, discoloration or unexpected fuzz, use the [seedling-failure checks](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Retained coats alone do not identify a pathogen or prove that missing tray weight caused the problem. Record emergence, moisture and visible changes before choosing a response; recheck the affected area and seek local diagnostic help if the cause remains unclear.
 
-The linked [harvest task](harvest-chard-microgreens.md) remains under review. This establishment repair is not a full collection pass. Cultivar processing effects, density response and longer-cycle feeding need separately inspected evidence.
+Continue with the scoped [home harvest task](harvest-chard-microgreens.md). The complete collection still requires further review. Cultivar processing effects, density response and longer-cycle feeding need separately inspected evidence.
 
 [^sdsu_microgreens]: [SDSU Extension: Growing Microgreens at Home](https://extension.sdstate.edu/growing-microgreens-home), Seed Selection and Keeping it Safe.
 [^umd_microgreens]: [UMD Extension: Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors), Seeds, Sowing steps and Caring for microgreens.

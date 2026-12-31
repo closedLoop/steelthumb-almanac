@@ -840,7 +840,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Diagnose ice plant off-flavors, pick young tips, and manage oxalate and sodium](procedures/harvest-ice-plant-culinary.md): Separate bland zero-salt leaves from high-salinity fishy bitterness and ammonium-stunted crowns, harvest crisp young tips cleanly before bolting, and serve with sodium and soluble-oxalate awareness.
 - [Diagnose oyster leaf collapse, pick young foliage, and enforce Boraginaceae PA caution](procedures/harvest-oyster-leaf.md): Distinguish warm-humidity crown rot from slug grazing and salt stress, harvest young oyster-flavored blue leaves cleanly, and minimize 1,2-unsaturated pyrrolizidine alkaloid exposure.
 - [Diagnose Salicornia stress, clip tender tips, and manage high-salt harvests](procedures/harvest-salicornia-food-crop.md): Separate alkaline-seawater iron chlorosis from seasonal senescence and root-zone salt accumulation, clip tender green shoots before woodiness, and address sodium, iodine, and heavy-metal risks.
-- [Diagnose, Harvest, Chill, and Safely Serve Chard Microgreens](procedures/harvest-chard-microgreens.md): Staggered petiole-color harvest timing (~12–25 d), preharvest diagnostics, 41 F chill storage, and oxalate/hygiene practices for Beta vulgaris Swiss chard microgreens.
 - [Dig and handle long-form nagaimo at harvest](procedures/harvest-nagaimo-japan.md): JA Saitama Chuo long-form nagaimo harvest guidance in Japanese garden soil; not all yam shape groups or climates.
 - [Dig culinary burdock roots](procedures/harvest-burdock-roots.md): First-year root purpose, careful excavation and seed-spread control.
 - [Direct sow anise](procedures/sow-anise.md): Select a local season and retain supplier depth and thinning settings.
@@ -1228,6 +1227,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Process Guarana](procedures/harvest-guarana.md)
 - [Harvest and process spelt](procedures/harvest-and-process-spelt.md): Mechanical-harvest checks and the dehulling boundary for mature spelt grain.
 - [Harvest and refrigerate home-grown beet microgreens](procedures/harvest-beet-microgreens.md): A leaf-stage home harvest route with clean cutting, general refrigerator handling and explicit beet-specific storage gaps.
+- [Harvest and refrigerate home-grown chard microgreens](procedures/harvest-chard-microgreens.md): Leaf-stage cutting, general home refrigerator handling and explicit chard-specific evidence gaps.
 - [Harvest and renew common chives](procedures/harvest-renew-chives.md): Repeat leaf clipping and division of established crowded clumps.
 - [Harvest and renew container horseradish](procedures/harvest-horseradish-containers.md): UK partial-root harvest with a separate Minnesota quality warning.
 - [Harvest and Safely Prepare Crisp Water Mimosa Shoots](procedures/harvest-water-mimosa.md)

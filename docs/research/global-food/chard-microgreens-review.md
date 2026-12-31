@@ -1,4 +1,4 @@
-> Current status, 2026-12-31: the initial review below is superseded for establishment by the [home-task repair](chard-home-establishment-review.md). Its prior score is not a current collection pass. Harvest/storage, identity, yield and composition require further audit.
+> Current status, 2026-12-31: the initial review below is superseded for establishment by the [home-task repair](chard-home-establishment-review.md) and for harvest by the [harvest repair](chard-harvest-review.md). Its prior score is not a current collection pass. Identity, seed-processing, yield, composition and controlled systems require further audit.
 
 # Chard Microgreens — Global Food Research Review (`chard-microgreens`)
 

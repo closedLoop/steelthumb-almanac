@@ -112,6 +112,7 @@ steelthumb:
 
 
 
+
 Chard microgreens are young shoots of *Beta vulgaris* L. subsp. *vulgaris* (Leaf Beet / Cicla and Swiss Chard / Flavescens selections such as `'Bright Lights'`, `'Ruby Red'`, and multicolor blends like `'Rainbow Sprinkles Mix'`), grown for vibrant yellow, orange, crimson, pink, and white petioles capped by glossy green or bronze leaves. Unlike the multi-harvest 55-day garden vegetable profiled in [Swiss Chard](../crops/swiss-chard.md), microgreen trays finish as a dense single cut within roughly 12–25 days using the bench architecture in [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and food-safety workflow in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
 
 <a id="botany-and-stage-separation"></a>
@@ -137,9 +138,9 @@ Swiss chard shares the **corky multigerm seed-ball (glomerule)** fruit structure
 | **Planting / Spacing / Propagules** | [Selected presoak](../procedures/establish-chard-microgreens.md#presoak-and-vermiculite-conditioning), [starting density](../procedures/establish-chard-microgreens.md#seeding-rate-low-vs-high-density) and [covered sowing](../procedures/establish-chard-microgreens.md#cover-burial-and-weighted-cap). |
 | **Care / Sanitation** | Follow the [short-cycle home care task](../procedures/establish-chard-microgreens.md#stagger-management-and-bottom-irrigation); inert substrates and longer cycles need separate nutrient guidance. |
 | **Diagnostics / Investigate** | Use [seedling-failure checks](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific diagnostic assertions remain under review. |
-| **Harvest & Postharvest / Preparation** | Cut **one-cut** cleanly above media line with sharp sanitized scissors once first true leaves appear (`~12–16 d` fast warm trays up to `16.5–25 d` full multicolor runs; `9.5 oz` trial avg on `'Bright Lights'` at `31.5 g` seed vs `70.6 g` unlit PSU `'Ruby Red'` at `10–15 g` seed) [^johnny_yield_trial][^psu_growing_microgreens]. Pack dry/unwashed commercially and chill dark at `41 °F (5 °C)` for `10–14 d` shelf life; home consumers wash with running potable water immediately prior to eating raw [^psu_growing_microgreens][^umd_microgreens]. |
-| **Safety / Nutrition / Lookalikes** | 17-day Swiss chard microgreens provide chlorophylls (`0.771 mg/g`), phenolics (`164 µg/g`), anthocyanins (`11.78 µg/g`), and carotenoids (`PMC9864543` Table 2) [^pmc9864543_review]. Carry the conservative **high-oxalate Amaranthaceae** and **nitrate accumulation** awareness from [Swiss Chard](../crops/swiss-chard.md): medical kidney-stone patients should clarify portion limits while cultivar-level microgreen oxalate datasets remain limited. Do not confuse `'Ruby Red'` chard (broad slightly cupped green/bronze cotyledons on glossy crimson stems) with slender brassica microgreens or beet microgreens lacking distinct petiole color blends. |
-| **Sources / Gaps** | Home establishment has a scoped route. Identity, seed-processing effects, yield comparisons, harvest/storage and composition remain under review; see [sources](../sources/chard-microgreens-research.md). |
+| **Harvest & Postharvest / Preparation** | Follow the [selected home harvest stage](../procedures/harvest-chard-microgreens.md#staggered-first-true-leaf-harvest) and [refrigerator/preparation route](../procedures/harvest-chard-microgreens.md#postharvest-chill-storage). Chard-specific commercial shelf life remains unresolved. |
+| **Safety / Nutrition / Lookalikes** | Use the [shared handling guide](../guides/microgreen-water-and-handling.md). Composition, oxalate and cultivar-specific nitrate values need original-method review; no dietary prescription or identification by stem color alone is established here. |
+| **Sources / Gaps** | Home establishment and harvest now have scoped extension routes. Identity, seed-processing effects, yield comparisons, composition and controlled systems remain under review; see [sources](../sources/chard-microgreens-research.md). |
 
 <a id="cercospora-and-cold-storage"></a>
 ## Workflow Navigation
