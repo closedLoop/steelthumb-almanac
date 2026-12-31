@@ -57,20 +57,15 @@ steelthumb:
   claims:
   - id: soak-versus-vermiculite-divergence
     kind: descriptive
-    statement: 'Primary extension and empirical sources disagree on pre-sowing hydration for corky table
-      beet glomerules: UMD advises 6–12 h soaking, UF/IFAS advises 24 h soaking, whereas UDel trials (Murphy
-      2006; Lee et al. 2004) showed water/H2O2 soaks underperformed 4.5-day moist vermiculite pre-germination
-      at 20 °C (+18% 15-DAP yield).'
+    statement: UMD lists a 6–12-hour beet presoak and IFAS lists 24 hours; these recommendations are not
+      a direct comparison with commercial pregermination.
     evidence:
     - source_id: umd_microgreens
       relation: supports
-      locator: 6–12 h pre-soak
+      locator: Seeds
     - source_id: ufl_microgreens
-      relation: contradicts
-      locator: 24 h beet soak
-    - source_id: murphy_2006_thesis
       relation: qualifies
-      locator: Ch. 7 & Ch. 9 vermiculite pre-germination results
+      locator: 'Growing: beet presoak'
   - id: fertility-response-tradeoff
     kind: descriptive
     statement: The commercial beet trial compares combined seed and fertilizer treatments; its preplant
@@ -90,14 +85,14 @@ This dossier contains reviewed passages and claims still requiring audit for [Be
 
 1. **Botanical Identity & Trait Group:** USDA-ARS GRIN-Global (`id=7057`) anchors *Beta vulgaris* L. subsp. *vulgaris* in Amaranthaceae, separating red/table beet (`Conditiva` group) cleanly from leaf beet / Swiss chard varieties (`cicla` / `flavescens`) while noting shared multigerm fruit biology [^grin_beta_vulgaris].
 2. **Experimental growing evidence:** Murphy (2006) covers seed, medium and fertilizer experiments. The [commercial-trial limits](#fertility-response-tradeoff) below have been inspected; other chapter-specific claims remain outside this pass.
-3. **Seed-House & Home/Commercial Extension Benchmarks:** Johnny's Selected Seeds Tech Sheet (`8079`), Yield Trial (`2912M` `'Bull's Blood'`, `23 g` seed/tray -> `7.5 oz` in `17 d`), and `'Red Beet'` (`4544MG`) quantify commercial sowing rates and cultivar appearance [^johnny_production_pdf][^johnny_yield_trial][^johnny_bulls_blood][^johnny_red_beet]. UMD Extension, UF/IFAS, USU Extension (weighted blackout cap `2–5 lb`), Penn State Extension (home + FSMA food safety + `41 °F` dark cold storage), and Purdue FoodLink supply home/small-commercial sanitation and handling protocols [^umd_microgreens][^ufl_microgreens][^usu_microgreens][^psu_growing_microgreens][^psu_food_safety][^purdue_foodlink].
+3. **Home establishment:** UMD and IFAS support the scoped [home procedure](../procedures/establish-beet-microgreens.md). Supplier trial, product and commercial handling claims retained elsewhere still need their own passage reviews.
 4. **Pathology & Phytochemistry:** UDel/Rutgers Weekly Crop Update documents seed-borne *Cercospora beticola* epidemiology and overhead-splash risk on beet foliage [^udel_cercospora]. Two peer-reviewed open-access papers (`PMC9864543` and `PMC11842852`) supply red beet microgreen betalain (`betaxanthins 432.7 mg/100 g`, `betacyanins 226.7 mg/100 g`), polyphenol, ascorbic acid (`32.72 mg/100 g FW`), organic acid, and vitamin K data [^pmc9864543_review][^pmc11842852_nutrition].
 
 <a id="soak-versus-vermiculite-divergence"></a>
 
 ## Explicit Disagreements & Gaps
 
-- **Soak timing vs dry vs pre-germinated vermiculite:** Home extension pages conflict (`UMD` `6–12 h` vs `UF/IFAS` `24 h`), while University of Delaware trials favored rinsing phenolic inhibitors combined with aerated moist vermiculite pre-germination (`4.5–5 d`) over static water/peroxide soaks [^umd_microgreens][^ufl_microgreens][^murphy_2006_thesis]. We preserve all three options scoped by grower context.
+- **Presoak:** The [home task](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options) selects UMD’s 6–12-hour option; IFAS gives 24 hours.[^umd_microgreens][^ufl_microgreens] Commercial pregermination requires its own method audit; these sources do not prove one optimum.
 - **Fertility:** Use the scoped [home care task](../procedures/establish-beet-microgreens.md#emergence-temperature-lighting-and-fertigation). The commercial comparison below is not a substitute nutrient recipe.
 - **Remaining Gaps:** Replicated soluble **oxalate** (`mg/100 g FW`) and tissue **nitrate** benchmarks specifically for red/bull's-blood beet microgreens across zero- vs high-nitrate fertilization regimes, plus direct seed-lot testing thresholds for *Cercospora beticola* transmission in 14–21 day indoor microgreen trays.
 

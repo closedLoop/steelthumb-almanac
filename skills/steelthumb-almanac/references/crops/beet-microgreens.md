@@ -80,27 +80,11 @@ steelthumb:
     - source_id: umd_microgreens
       relation: supports
       locator: Beet seed count (~1,500 seeds/oz / 53 seeds/g)
-  - id: asynchronous-germination-and-cap-clinging
-    kind: descriptive
-    statement: Because multiple achenes sit at different orientations inside a tough corky pericarp that
-      releases phenolics and blocks gas exchange, table beet germination is asynchronous (G10-90 spanning
-      ~2.1–2.7 days even from 15 to 25 °C) and woody husks frequently remain clamped on emerging cotyledons
-      without shallow burial and top weight.
-    quantity:
-      property: germination_spread_window
-      unit: d
-      min: 2.1
-      max: 2.7
-      basis: G10-90 window across 15–25 °C incubation on blotters
-    evidence:
-    - source_id: murphy_2006_thesis
-      relation: supports
-      locator: Sec. 2.3 & Table 2.2 (G50 = 5.1 d at 15 °C vs 2.1 d at 25 °C; G10-90 2.1–2.7 d)
   - id: bulls-blood-yield-benchmark
     kind: descriptive
     statement: In replicated 2017 farm trials harvested at the first true-leaf stage in 1020 flats, Bull's
-      Blood beet sown at an average of 23 g per tray matured in an average of 17 days (listed range 16–25
-      days) and yielded an average of 7.5 oz (213 g) of cut shoots per tray.
+      Blood beet sown at an average of 23 g per tray matured in an average of 17 days and yielded an average
+      of 7.5 oz (213 g) of cut shoots per tray.
     quantity:
       property: fresh_yield_per_1020_tray
       unit: oz/tray
@@ -110,37 +94,6 @@ steelthumb:
     - source_id: johnny_yield_trial
       relation: supports
       locator: Table row 2912M Beet, Bull's Blood (23 g seed, 7.5 oz yield, 17 d)
-    - source_id: johnny_bulls_blood
-      relation: supports
-      locator: 2912M product specs and 16–25 days to maturity range
-  - id: beet-slow-crop-protocol
-    kind: recommendation
-    statement: 'Treat beet microgreens as a slow-growing Amaranthaceae tray crop rather than a fast brassica:
-      use untreated or organic clean seed, pre-soak and rinse corky glomerules (or vermiculite-pregerminate
-      in commercial settings), sow into fresh 1–1.5 in peat-lite or coir, apply thin 2–5 mm media cover
-      under weighted blackout, then switch strictly to sub-irrigation with continuous horizontal airflow.'
-    evidence:
-    - source_id: umd_microgreens
-      relation: supports
-      locator: Amaranthaceae slow-growing group, 6–12 h soak, media depth, bottom watering, airflow
-    - source_id: ufl_microgreens
-      relation: qualifies
-      locator: Prescribes 24 h soak and light cover for beet seed
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: Untreated seed requirement and sub-irrigation against damping-off
-  - id: cercospora-and-damping-off-risk
-    kind: recommendation
-    statement: 'Avoid overhead watering after emergence and never sow untreated field-save seed with unknown
-      disease history: Cercospora beticola (seed-borne leaf spot favored at 77–90 °F day and splashy foliage)
-      and substrate-line damping-off ruin dense Amaranthaceae canopies.'
-    evidence:
-    - source_id: udel_cercospora
-      relation: supports
-      locator: Seed-borne Cercospora beticola symptoms and overhead irrigation warning
-    - source_id: psu_growing_microgreens
-      relation: supports
-      locator: Damping-off control via clean media and bottom watering
   - id: postharvest-chill-and-bioactives
     kind: descriptive
     statement: Red beet microgreens concentrate betalains (reported at ~432.7 mg betaxanthins and ~226.7
@@ -161,6 +114,7 @@ steelthumb:
       locator: Potable water, scissor sanitation, and consumer raw-produce handling
 ---
 
+
 Beet microgreens are tender culinary shoots of *Beta vulgaris* L. subsp. *vulgaris* (commonly 'Bull's Blood', 'Early Wonder Tall Top', 'Red Beet', or 'Yellow') harvested cleanly above the substrate at full cotyledon expansion through the emerging first true leaf pair. Unlike the mature 50–65+ day root and top crop described in [Beet](../crops/beet.md), microgreen-stage trays finish in roughly 14–25 days inside protected shelves or greenhouses using the tray baseline in [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and sanitation standards in [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md).
 
 <a id="taxonomy-and-stage"></a>
@@ -174,19 +128,19 @@ Botanically placed in Amaranthaceae (historically Chenopodiaceae) alongside Swis
 
 Each planted unit of standard open-pollinated beet seed is not a single seed but a **corky multigerm seed ball (glomerule)**—a woody fruit encapsulating one to several compressed achenes that can send up 3–5 shoots per ball (`~53–56 glomerules/g`, or `~1,500/oz`) [^murphy_2006_thesis][^umd_microgreens]. This fruit anatomy creates three linked grower challenges:
 - **Soluble phenolic inhibitors and tough ovary caps (opercula):** corky pericarp tissues leach germination-inhibiting phenolics unless rinsed/soaked, and dense coats restrict oxygen uptake [^murphy_2006_thesis].
-- **Staggered emergence:** because achenes sit at varying angles inside each glomerule, the `10%`-to-`90%` germination spread (`G10–90`) still spans `2.1–2.7 days` across `15–25 °C` even when final germination reaches `97–99%` [^murphy_2006_thesis].
-- **Clinging "helmet head" hulls:** without a light `2–5 mm` media covering and firm weighted contact during blackout, shoots carry hard corky clusters aloft on their cotyledons instead of shedding them below the media line.
+- **Emergence variation:** cultivar/lot-specific germination measurements need a separate audit before they become a sowing schedule.
+- **Retained seed coats:** use the [establishment route](../procedures/establish-beet-microgreens.md); this page does not establish a required tray weight or diagnose the cause from coat retention alone.
 
 <a id="bulls-blood-yield-benchmark"></a>
 ## Quick Reference
 
 | Attribute | Microgreen Guidance |
 | :--- | :--- |
-| **Material** | Untreated or organic multigerm *Beta vulgaris* microgreen seed lots (`'Bull's Blood'` burgundy foliage/stems; `'Early Wonder Tall Top'` / `'Red Beet'` green blades with red stems; `'Yellow'` golden stems). Never sow fungicide/pesticide-treated field seed because persistent corky hulls can carry residue into harvest [^johnny_bulls_blood][^psu_growing_microgreens]. |
-| **Site / Substrate / pH** | Clean, single-use `1–1.5 in` (`2.5–3.8 cm`) peat-lite or coir-vermiculite mix (`Jiffy Mix 921` baseline `CEC ~74.5 meq/L`, `pH ~5.7`) rather than high-C:N wood or paper fiber mulches; target `65–75 °F (18–24 °C)` (`~16 h` light after blackout, `DLI < 20 mol/m²/day`, constant gentle horizontal airflow) [^murphy_2006_thesis][^umd_microgreens][^psu_growing_microgreens]. |
-| **Planting / Spacing / Propagules** | Extension methods diverge cleanly: `UMD` recommends a `6–12 h` cool-water pre-soak [^umd_microgreens]; `UF/IFAS` prescribes `24 h` soaking [^ufl_microgreens]; UDel trials (`Murphy 2006`) achieved `+18%` faster/heavier 15-DAP harvest by pre-germinating seed balls `4.5–5 days` at `20 °C` in fine grade-5 vermiculite (`150–200% w/w` water) [^murphy_2006_thesis]. Sow densely (`6–8 seed balls/sq in`, `~23 g/1020 tray` for `'Bull's Blood'`, or `~200 g/m²` commercial 1X rate), cover lightly (`2–5 mm` fine mix/vermiculite), and press under weighted blackout (`4–5 d`) [^ufl_microgreens][^johnny_yield_trial][^murphy_2006_thesis]. |
+| **Material** | [Untreated seed and clean materials](../procedures/establish-beet-microgreens.md#seed-lot-and-untreated-requirement). |
+| **Site / Substrate / pH** | [Soilless bed depth](../procedures/establish-beet-microgreens.md#peat-lite-media-depth) and [general indoor care](../procedures/establish-beet-microgreens.md#emergence-temperature-lighting-and-fertigation). |
+| **Planting / Spacing / Propagules** | [Scoped presoak](../procedures/establish-beet-microgreens.md#presoak-and-pregermination-options), [starting density](../procedures/establish-beet-microgreens.md#seeding-rate-density), and [light covering/emergence cue](../procedures/establish-beet-microgreens.md#thin-cover-and-weighted-blackout). |
 | **Care / Sanitation** | Use the [short-cycle home care guidance](../procedures/establish-beet-microgreens.md#emergence-temperature-lighting-and-fertigation). Commercial fertilizer treatments have [unresolved dosing and interpretation limits](../sources/beet-microgreens-research.md#fertility-response-tradeoff). |
-| **Diagnostics / Investigate** | **Clinging corky hulls ("helmet heads"):** benign physical coat retention from surface sowing without cover/weight—do not splash overhead; increase dry air movement or improve top-dressing depth on the next flat. **Fuzzy white/gray mold webs:** discard whole tray rather than spot-harvesting [^psu_food_safety] (distinguish true mycelial webs from fine fuzz around individual root crowns). **Tan leaf spots with purple-red halos:** suspect seed-borne *Cercospora beticola* exacerbated by overhead splash and warm nights (`>60 °F`) [^udel_cercospora]. **Pinched brown hypocotyl collapse at soil line:** damping-off favored by wet surface media and weak airflow [^psu_growing_microgreens]. |
+| **Diagnostics / Investigate** | Use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). Crop-specific pathology claims remain under review. |
 | **Harvest & Postharvest / Preparation** | Cut **one-cut** cleanly above media at expanded cotyledons to 1st true leaf (`~14–25 d`; Johnny's `'Bull's Blood'` trial mean `17 d`, `7.5 oz` yield from `23 g` seed) using sanitized sharp scissors so perlite/peat never contaminates pack-outs [^johnny_yield_trial][^psu_growing_microgreens]. Do not wash commercial cuts before packing; chill dark at `41 °F (5 °C)` (`10–14 d` commercial life vs `2–4 d` ambient). Home growers rinse gently under cool running potable water immediately before raw consumption [^psu_growing_microgreens][^umd_microgreens]. |
 | **Safety / Nutrition / Lookalikes** | High betalains (`432.7 mg` betaxanthins & `226.7 mg` betacyanins per `100 g` in 10-day red beet) and phylloquinone (`~2.1–4 µg/g` across *Xiao et al.* microgreen surveys) [^pmc9864543_review]. Caution: mature *Beta vulgaris* greens are high-oxalate and nitrate-accumulating, while cultivar-level soluble oxalate and nitrate data across N-fertilized microgreen harvests remain limited; treat severe calcium-oxalate stone diets conservatively. Distinguish beet microgreens (succulent crimson/burgundy or bright red stems, sweet earthy flavor) from crimson-stemmed amaranth (smaller smooth oval leaves, tiny seeds) and brassicas. |
 | **Sources / Gaps** | See [Beet Microgreens Research Sources](../sources/beet-microgreens-research.md). Fertility scope is corrected; propagation, storage and nutritional claims still need passage-level review; quantitative soluble-oxalate ranges across cultivar × N-rate microgreen harvests and *Cercospora* transmission thresholds in 14–21 day indoor flats remain priority gaps. |
