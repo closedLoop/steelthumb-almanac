@@ -58,6 +58,12 @@ sources:
 - id: kew-perviridis
   title: Kew Plants of the World Online — Brassica rapa var. perviridis L.H.Bailey
   resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2
+- id: pannico-2020-lettuce
+  title: Pannico et al. (2020) — Nutritional stress suppresses nitrate content and positively impacts ascorbic acid concentration and phenolic acids profile of lettuce microgreens
+  resource: https://www.soihs.it/public/02/16/IH2020_3_04_Pannico.pdf
+- id: kyriacou-2020-substrates
+  title: Kyriacou et al. (2020) — Phenolic Constitution, Phytochemical and Macronutrient Content in Three Species of Microgreens as Modulated by Natural Fiber and Synthetic Substrates
+  resource: https://www.mdpi.com/2076-3921/9/3/252
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -103,7 +109,13 @@ Read Takii’s germination and disease sections, the current UF/IFAS page, and K
 
 Saito and Goto §2.1 describes a lighting/photosynthesis experiment using ‘F1 Kuroba Pino Green’. Seedlings moved from polyurethane nursery mats to cultivation panels on day seven; the subsequent solution was aerated. Measurements involved older plants. This is a cultivation method, not a nutrient-start comparison, and does not demonstrate cotyledon-reserve exhaustion on day seven.[^saito-goto-2023]
 
-Kyriacou §2.1 used peat trays with daily nutrient application. Its displayed EC unit is `400 ± 50 mS cm−1`; the former almanac value of `0.4 dS/m` is not a conversion of that printed unit. No corrected unit is inferred here. The referenced Pannico lettuce paper’s landing page was accessible, but its full method was not inspected. Obtain the original method or an authoritative correction before adopting an EC setting.[^kyriacou-2021]
+Kyriacou (2021) §2.1 used peat trays with daily nutrient application. Its displayed EC unit is `400 ± 50 mS cm−1`; the former almanac value of `0.4 dS/m` is not a conversion of that printed unit.[^kyriacou-2021]
+
+**Citation follow-through, 2026-12-31:** the previously inaccessible Pannico original PDF is now inspected (§§2.1–2.2, pp. 42–43; unit visually checked on p. 43). Its ‘Grand Rapids’ lettuce experiment used peat and reports quarter-strength Hoagland at `400 ± 50 µS/cm`, equivalent to `0.40 ± 0.05 dS/m`. That conversion belongs to the lettuce method. Its nutrient composition is referred to Kyriacou (2020).[^pannico-2020-lettuce]
+
+That earlier paper's §2.2 specifies a modified Hoagland formulation and `0.4 ± 0.1 dS/m`, with daily manual fertigation across five substrates for coriander, kohlrabi and pak choi. Komatsuna was not among those crops. The reported tolerance differs from Pannico's; do not silently merge them.[^kyriacou-2020-substrates]
+
+The citation chain makes a unit transcription error in the later paper plausible, but this is an editorial interpretation, not an author correction or confirmation of the komatsuna solution actually used. Obtain an authoritative clarification of that method before claiming its replication. A nutrient formulation and EC alone do not establish a complete komatsuna hydroponic, aquaponic or aeroponic route.
 
 The [home-tray task](../procedures/establish-komatsuna-microgreens.md#establish-komatsuna-day7-nutrient-shift) now uses UMD’s short-cycle guidance. It does not promise equivalent yields to fertilized research crops. Nutrient optimization, commercial performance and inert-system replication remain open. No chemical additions from the lighting experiment are adopted as home instructions.
 
@@ -123,3 +135,6 @@ Visually inspected original PDF pages 6, 9 and 11 (Tables 1, 3 and 5). The [yiel
 ## Identity and summary review, 2026-12-31
 
 Kew's [POWO record](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452357-2) supplies the [crop's explicit name treatment](../crops/komatsuna-microgreens.md#komatsuna-name-treatment). GRIN initially returned a title-level browser result, but detailed access failed and direct retrieval returned HTTP 403; its listed title is not a fresh verification of accepted status. Retained as a catalog lead, not used for the revised identity claim. Removed unsourced uniformity/sensory promises and unsupported cultivar-wide pigment generalization from the crop hub. Source lists and review records do not establish a field outcome or complete global coverage.
+
+[^pannico-2020-lettuce]: Pannico et al. (2020), *Italus Hortus* 27(3):41–52, DOI 10.26353/j.itahort/2020.3.4152, §§2.1–2.2 and bibliography: https://www.soihs.it/public/02/16/IH2020_3_04_Pannico.pdf
+[^kyriacou-2020-substrates]: Kyriacou et al. (2020), *Antioxidants* 9(3):252, DOI 10.3390/antiox9030252, §2.2: https://www.mdpi.com/2076-3921/9/3/252
