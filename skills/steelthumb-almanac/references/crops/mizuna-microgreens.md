@@ -70,55 +70,6 @@ steelthumb:
     - source_id: johnny-mizuna-5343
       relation: qualifies
       locator: Red mizuna cultivar option with spicier flavor profile
-  - id: mizuna-microgreens-no-soak-germ
-    kind: recommendation
-    statement: Sow mizuna dry without pre-soaking (seed averages 1.72 to 2.025 g per 1,000 seeds, or roughly 236,800 to 300,000 seeds/lb) because Brassica rapa seed imbibes rapidly in wet media (~36 h to 3 d) and develops mucilaginous clumping if soaked beforehand.
-    applicability:
-      conditions: Direct broadcast onto pre-moistened media or inert fibrous mats at 70 to 75 °F (22 to 24 °C).
-    quantity:
-      property: germination_time
-      unit: d
-      min: 1.5
-      max: 3.0
-    evidence:
-    - source_id: umd-microgreens
-      relation: supports
-      locator: Brassica microgreens germinate ~36 hours at 72 °F without pre-soak
-    - source_id: johnny-mizuna-2883
-      relation: supports
-      locator: Trial average 3 days germination, unsoaked
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Seed mass 172 mg per 100 seeds (cv. Greens)
-    - source_id: digioia-2023
-      relation: supports
-      locator: Seed mass 2.025 g per 1,000 seeds and 95% germination (cv. America)
-    - source_id: johnny-mizuna-5343
-      relation: qualifies
-      locator: Red mizuna finer at 300,000 seeds/lb vs 236,800 to 271,200 seeds/lb green lots
-  - id: mizuna-microgreens-short-blackout-airflow
-    kind: recommendation
-    statement: Keep blackout brief (2 days in controlled chambers, or remove domes within 1 to 2 days after emergence) and shift promptly to bottom watering with brisk canopy airflow because dense fast-emerging mizuna mats trap humid microclimates vulnerable to damping-off.
-    applicability:
-      conditions: High-density 3 to 7 seeds/cm2 trays where cotyledons close canopy early.
-    quantity:
-      property: chamber_blackout_duration
-      unit: d
-      min: 2
-      max: 3
-    evidence:
-    - source_id: kyriacou-2021
-      relation: supports
-      locator: 2 day dark 24 °C / 100% RH germination before 300 PPFD light phase
-    - source_id: najera-2024
-      relation: supports
-      locator: Red Empire F1 2 day dark period at 23 °C
-    - source_id: lsu-microgreens
-      relation: supports
-      locator: Dome removal 1 to 2 days after emergence and bottom watering transition
-    - source_id: psu-damping-off
-      relation: supports
-      locator: Humidity reduction and airflow to halt Pythium/Rhizoctonia stem collapse
   - id: mizuna-microgreens-fast-vs-true-leaf-harvest
     kind: descriptive
     statement: Mizuna shoots can be cut cleanly at 7 to 10 days after sowing for delicate mild cotyledons, or extended to 10 to 16 days at the first-to-second true leaf, where biomass surged +80.1% between day 7 (1.56 kg/m2) and day 12 (2.81 kg/m2) alongside sharper peppery mustard aromatics.
@@ -146,7 +97,7 @@ steelthumb:
 ---
 Mizuna microgreens (*Brassica rapa* subsp. *nipposinica*, Mizuna Group) produce fast, reliable, mild-to-peppery shoots prized in raw culinary mixes for crisp white-to-green or deep purple-red stems and delicately lobed early leaves.[^grin-nipposinica][^johnny-mizuna-2883][^johnny-mizuna-5343] <a id="mizuna-microgreens-taxonomy-stage"></a>Although botanically identical to outdoor [mizuna](../crops/mizuna.md), culinary microgreens are managed purely as a 7-to-16-day protected indoor crop inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) under raw ready-to-eat hygiene practices defined in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md), rather than field-planted for serrated mature rosettes.[^gupta-2023][^psu-microgreens]
 
-<a id="mizuna-microgreens-no-soak-germ"></a>Seed averages 1.72 to 2.025 g per 1,000 seeds (roughly 236,800 to 271,200 seeds/lb in standard green strains and up to 300,000 seeds/lb in finer red types) and requires zero pre-soaking: moistened *Brassica* coats turn slick and clump when soaked, whereas unsoaked broadcast seed germinates in roughly 36 hours to 3 days at 70 to 75 °F.[^umd-microgreens][^johnny-mizuna-2883][^johnny-mizuna-4546][^johnny-mizuna-5343][^kyriacou-2019][^digioia-2023] <a id="mizuna-microgreens-short-blackout-airflow"></a>Because stands emerge densely at 3 to 7 seeds/cm2, blackout covers should remain short (about 2 days in chambers, lifting domes 1 to 2 days post-emergence) followed immediately by bottom hydration and lively canopy airflow to prevent damp-off lodging in saturated collars as detailed in [establishing mizuna microgreens](../procedures/establish-mizuna-microgreens.md).[^kyriacou-2021][^najera-2024][^lsu-microgreens][^psu-damping-off]
+<a id="mizuna-microgreens-no-soak-germ"></a><a id="mizuna-microgreens-short-blackout-airflow"></a>For a home tray, follow the [sowing and early-care procedure](../procedures/establish-mizuna-microgreens.md). It specifies tray dimensions, a general sowing benchmark, emergence-based uncovering and a home light schedule. Dry sowing is a selected route, not a claim that soaking necessarily causes mucilaginous clumping. Chamber seed densities and continuous-light treatments are not substituted for this home guidance.
 
 <a id="mizuna-microgreens-fast-vs-true-leaf-harvest"></a>Growers face a sharp culinary-versus-biomass choice documented in [harvesting mizuna microgreens](../procedures/harvest-mizuna-microgreens.md): a fast 7-to-10-day cotyledon harvest captures mild flavor and peak phenolic/ascorbate density (1,933 ug phenolics/g DW and 119.3 mg ascorbate/kg FW measured in green mizuna), whereas waiting to 10 to 16 days at the first-to-second true leaf drove an +80.1% fresh-weight jump in Kyriacou et al. (1.56 kg/m2 at 7 DAS vs. 2.81 kg/m2 at 12 DAS, matching Johnny's 10 oz/1020 tray and Penn State's 176.5 g per 12x20 tray) while accentuating characteristic allyl and 3-butenyl isothiocyanate pepperiness.[^kyriacou-2021][^johnny-mizuna-2883][^psu-microgreens][^kyriacou-2019]
 
@@ -157,10 +108,10 @@ Mizuna microgreens (*Brassica rapa* subsp. *nipposinica*, Mizuna Group) produce 
 | Field | Summary |
 | :--- | :--- |
 | **Material** | Untreated culinary *Brassica rapa* subsp. *nipposinica* seed: green types ('2883MG' ~236.8k/lb, '4546M' ~271.2k/lb, 'Greens' 1.72 g/1,000, 'America' 2.025 g/1,000) or spicy purple-red types ('Red 5343M' 300k/lb, 'Red Empire F1'). |
-| **Site/Soil/pH or Substrate** | Lightweight soilless mix for the [home substrate route](../procedures/establish-mizuna-microgreens.md#establish-mizuna-substrate-nitrate-cap); inert-mat nutrition remains unresolved; ~70–75 °F (23–24 °C), moderate RH after day 2, strong horizontal airflow. |
-| **Planting/Spacing/Propagules** | Dry seed only—no pre-soak; ~9.5–15 g per 1020/12x20 tray (or 3–7 seeds/cm2); shallow surface scatter on pre-wet mix; short 2 d dark cover without muddy oversaturation. |
-| **Care/Pruning/Training or Sanitation** | Remove dome within 1–2 d post-emergence; switch to bottom-watering; avoid high-nitrogen over-fertigation given strong basal NO3- uptake; tolerates 16–24 h LEDs at ~300 PPFD. |
-| **Diagnostics/Investigate** | Separate bright white brassica **root hairs** around radicles (vanish with light mist, crisp scent) from spreading gray damping-off cobweb webbing and collapsed pinched hypocotyls caused by trapped dome humidity or excess misting. |
+| **Site/Soil/pH or Substrate** | Lightweight soilless mix; [home conditions and substrate guidance](../procedures/establish-mizuna-microgreens.md). Inert-system nutrition remains unresolved. |
+| **Planting/Spacing/Propagules** | General home benchmark: 10–15 g per **10 × 20-inch** flat in 1–1½ inches of moist mix; [scope and sowing steps](../procedures/establish-mizuna-microgreens.md#establish-mizuna-dry-density). |
+| **Care/Pruning/Training or Sanitation** | [Uncover after leaf emergence](../procedures/establish-mizuna-microgreens.md#establish-mizuna-short-blackout-airflow); [16-hour home light schedule](../procedures/establish-mizuna-microgreens.md#establish-mizuna-light-schedule), gentle airflow and moist, unsaturated mix. |
+| **Diagnostics/Investigate** | Inspect stem and root condition, moisture and drainage using the [seedling-failure guide](../guides/microgreen-seedling-failure.md). A mist response or smell alone does not establish that a tray is safe to eat. |
 | **Harvest & Postharvest/Preparation** | 7–10 d mild cotyledons (~1.56 kg/m2) or 10–16 d first/second true leaf (176.5 g to 10 oz/tray; 2.63–3.52 kg/m2) with sharper peppery ITC bite; shear dry and chill promptly. |
 | **Safety/Toxins/Lookalikes** | Raw ready-to-eat produce hygiene (sanitized blades/trays; distinct from mature [mizuna](../crops/mizuna.md)); no universal compost cap or mizuna nitrate pass/fail threshold is established by the [reviewed evidence](../sources/mizuna-microgreens-research.md#nitrate-scope). |
 | **Sources/Gaps** | Backed by USDA GRIN, UMD, Penn State, LSU, Johnny's trials, Kyriacou 2019 & 2021, Di Gioia 2023, Najera 2024, PMC8781578; multi-day cold clamshell glucosinolate/respiration curves specific to mizuna remain sparse. |

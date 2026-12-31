@@ -63,6 +63,9 @@ sources:
 - id: eu-2023-915-original
   title: Commission Regulation (EU) 2023/915 — original 2023 text, Annex I section 6.1
   resource: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0915
+- id: ifas-gs-micro
+  title: UF/IFAS Gardening Solutions — Microgreens
+  resource: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -73,7 +76,7 @@ This source catalog records sources assembled for [mizuna microgreens](../crops/
 <a id="mizuna-microgreens-source-evidence-scope"></a>
 ## Earlier synthesis: not fully re-inspected
 
-- **Taxonomy & Extension Foundation**: USDA GRIN-Global anchors *Brassica rapa* L. subsp. *nipposinica* (Mizuna Group)[^grin-nipposinica]. UMD, Penn State, LSU, and SDSU define unsoaked *Brassica* tray seeding (`~36 h` germination at `72 °F`), `176.5 g` (`0.39 lb`) yield per `12x20"` tray from `10 to 15 g` seed, damp-off humidity/airflow controls, untreated seed hygiene, and Produce Safety Rule separation from sprouts[^umd-microgreens][^psu-microgreens][^psu-damping-off][^lsu-microgreens][^sdsu-microgreens][^psu-food-safety][^unh-fsma][^fda-produce-safety].
+- **Taxonomy and extension leads**: retained sources still need claim-by-claim review outside the home-tray scope below. Earlier assertions about compulsory dry sowing, fixed blackout timing and disease prevention are superseded by that review.
 - **Seed-House Metrics**: Johnny's production guide and three mizuna cultivars (`2883MG` organic green, `4546M` standard green, `5343M` spicy red) cover `236,800` to `300,000` seeds/lb, `9.5 g/1020` trial seeding, `3 d` emergence, and `10 oz/tray` yield at `12 d` first true leaf (`7–15 d` range)[^johnny-prod][^johnny-mizuna-2883][^johnny-mizuna-4546][^johnny-mizuna-5343].
 - **Peer-Reviewed Quantitative Trials**: Kyriacou et al. (2019, 2021) quantify `1.72 g/1,000` seed weight, `+80.1%` FW expansion from `7 DAS` (`1.56 kg/m2`) to `12 DAS` (`2.81 kg/m2`) and up to `3.52 kg/m2` at `16 DAS`, peak phenolics (`1,933 ug/g DW`), ascorbate (`119.3 mg/kg FW`), and allyl/3-butenyl ITC VOCs[^kyriacou-2019][^kyriacou-2021]. Di Gioia et al. (2023) record `2.025 g/1,000` seed mass (`95%` germ), `1,211.7 g/m2`, and species-high `4,602 mg/kg FW` nitrate[^digioia-2023]. Nájera et al. (2024) tested specific compost blends; the nitrate interpretation is corrected below. Continuous-light assertions from PMC8781578 remain outside this review, and Gupta et al. (2023) reviews *Brassicaceae* phytonutrient dynamics[^najera-2024][^pmc-8781578][^gupta-2023].
 
@@ -113,3 +116,14 @@ The original 2023 regulation's Annex I §6.1 lists spinach, lettuce, named rucol
 Withdrew the former 50% “safe compost cap,” crop-level compliance guarantee and combined nitrate range. Individual assays from different studies are not a prediction interval. Other composition, lighting, harvest-stage and cultivar claims remain unreviewed here. No nitrate-result tables or figure values are newly adopted. The [substrate procedure](../procedures/establish-mizuna-microgreens.md#establish-mizuna-substrate-nitrate-cap) now owns the supported general home-mix recommendation; it does not certify food safety. Historical anchors remain usable.
 
 [^eu-2023-915-original]: Commission Regulation (EU) 2023/915, original text published 5 May 2023, Annex I §6.1: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0915
+
+<a id="home-tray-review"></a>
+## Home-tray establishment review, 2026-12-31
+
+Inspected UMD's suitable crops, containers, growing media, sowing steps and care sections; UF/IFAS Growing; and SDSU Seed Selection and Keeping it Safe.[^umd-microgreens][^ifas-gs-micro][^sdsu-microgreens] The [procedure](../procedures/establish-mizuna-microgreens.md) applies their general home guidance to mizuna. This editorial combination is not a tested integrated cultivar protocol. UMD's sowing benchmark is for a 10 × 20-inch flat; the previous equivalence with a 12 × 20-inch tray and research seeds-per-area densities was withdrawn.
+
+Removed the compulsory no-soak/clumping explanation, fixed blackout prescription, merged 300-PPFD/continuous-light recommendation and root-hair mist/scent diagnosis. These were not established by the extension passages inspected. Laboratory lighting and cultivar seed metrics require their own source audits before becoming recommendations. The shared [seedling-failure guide](../guides/microgreen-seedling-failure.md) supplies symptom checks and referral, not a guarantee of pathogen identification.
+
+SDSU's feeding guidance accompanies a later three-to-four-true-leaf endpoint. The selected route instead uses UMD's short-cycle care; no inference of equivalent yield is made. Harvest-stage, sensory, composition and storage assertions remain outside this establishment review. Cultivar-specific optimum density and complete hydroponic, aquaponic and aeroponic routes remain unresolved.
+
+[^ifas-gs-micro]: UF/IFAS Gardening Solutions, *Microgreens*, Growing: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
