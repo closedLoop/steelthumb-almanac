@@ -13,7 +13,7 @@ sources:
   resource: https://vtechworks.lib.vt.edu/items/ec766826-ac8a-4d95-8051-111228b80361
 - id: usu_microgreens
   title: Grow Your Own Microgreens — Utah State University Extension
-  resource: https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf
+  resource: https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens
 - id: johnny_yield_trial
   title: 'Johnny''s Micro Greens Yield Trial: Comparison Chart for 29 Popular Varieties'
   resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf
@@ -68,28 +68,21 @@ steelthumb:
       conditions: This profile concerns the microgreen use of sweet basil; harvest readiness is maintained
         in the linked harvest task.
   - id: mucilage-dry-sow-requirement
-    kind: recommendation
-    statement: 'Never pre-soak Ocimum basilicum seeds in water before sowing: within minutes of hydration,
-      unfolding pericarp columns exude a sticky polysaccharide mucilage holding ~4x seed water weight
-      that turns loose seed into an unspreadable clump and interferes with hot-water disinfection. Sow
-      dry directly onto pre-moistened media and mist lightly to anchor the gel.'
+    kind: descriptive
+    statement: Sweet basil seeds develop mucilage after hydration; the inspected abstract reports seed
+      anchoring and germination effects, not a fixed irrigation requirement.
     evidence:
     - source_id: vt_basil_mucilage
       relation: supports
-      locator: Abstract (columnar pericarp mucilage, 4x water uptake, soil anchoring, germination requirement)
-    - source_id: usu_microgreens
-      relation: supports
-      locator: 'Table 1 Basil row: Presoak = no'
-    - source_id: cornell_downy_mildew
-      relation: supports
-      locator: Notes gelatinous exudate prevents standard hot-water seed treatment
+      locator: 'Repository abstract: hydrated seeds and comparison after chemical mucilage removal'
+    applicability:
+      conditions: Repository abstract inspected; no microgreen irrigation or contamination-diagnosis trial
+        established.
   - id: warm-root-zone-and-disease-susceptibility
     kind: recommendation
     statement: Keep Ocimum basilicum microgreen media consistently warm (~70–75 °F+; USU recommends 74
       °F germination and 72/68 °F day/night air), limit misting to seed-anchoring before shifting cleanly
-      to sub-irrigation and strong airflow, and source tested or steam-treated seed because cool wet conditions
-      trigger damping-off while contaminated lots introduce Fusarium wilt and Peronospora belbahrii downy
-      mildew.
+      to sub-irrigation and strong airflow.
     quantity:
       property: germination_temperature_target
       unit: degF
@@ -99,9 +92,6 @@ steelthumb:
     - source_id: usu_microgreens
       relation: supports
       locator: Table 1 Basil row (74 °F germination, 72 °F lights-on, 68 °F lights-off, constant airflow)
-    - source_id: ncsu_fusarium_basil
-      relation: supports
-      locator: Seed-borne Fusarium oxysporum f. sp. basilici risk and soak injury warning
     - source_id: cornell_downy_mildew
       relation: supports
       locator: Seed-borne Peronospora belbahrii, steam-treated seed, fan drying, <85% RH
@@ -128,9 +118,6 @@ steelthumb:
       relation: supports
       locator: 'Table 1 Basil row: 28 g/1020 tray, 4–7 d cover, 12–16 d harvest'
 ---
-
-
-
 This profile covers basil grown for young-shoot harvest. Use the linked establishment and harvest tasks alongside [Indoor Microgreen Trays](../systems/indoor-microgreen-trays.md) and [Microgreen Water and Handling](../guides/microgreen-water-and-handling.md). Mature-herb production has separate hubs: [Basil](basil.md) and [Sweet Basil](sweet-basil.md).
 
 <a id="taxonomy-and-culinary-stage"></a>
@@ -139,12 +126,9 @@ This profile covers basil grown for young-shoot harvest. Use the linked establis
 The species scope is *Ocimum basilicum* L.[^grin_ocimum_basilicum] USU includes basil among microgreen crops; the [harvest task](../procedures/harvest-basil-microgreens.md#harvest-at-first-true-leaf) applies its general visible leaf-stage cue.[^usu_microgreens] Cultivar-specific schedules and older-leaf storage studies must retain their own growing and harvest conditions. They do not establish one harvest date or storage regime for every basil microgreen.
 
 <a id="mucilage-dry-sow-requirement"></a>
-## Mucilaginous Seed Biology: Why You Must Sow Dry
+## Seed mucilage and the sowing route
 
-Unlike woody *Beta vulgaris* glomerules (`beet`/`chard` microgreens) or clean bare *Brassica* seeds, tiny *Ocimum basilicum* nutlets (`~279,500–358,700 seeds/lb`) are **myxospermous (mucilage-forming)** [^johnny_genovese_basil][^johnny_dark_opal_basil]. Within minutes of contacting liquid water, specialized pericarp columns unfold and release a thick pectin-polysaccharide gel envelope holding roughly `4×` seed water weight near `0 MPa` water potential [^vt_basil_mucilage]. This adaptive hydro-anchor enforces three unbreakable grower rules:
-1. **Never pre-soak basil seed** in a cup or jar — soaking turns seeds into an unspreadable concrete gel clump [^usu_microgreens] and disables standard hot-water disinfection [^cornell_downy_mildew][^ncsu_fusarium_basil].
-2. **Sow dry directly onto already-moist substrate**, then mist delicately once to hydrate the gel capsule so seeds cement flat to coir or peat-lite [^vt_basil_mucilage].
-3. **Expect the cloudy white gel halo** around damp seeds during days `1–3` — that translucent/milky gel envelope is healthy hydrated mucilage, **not** cobwebby damping-off mold.
+Hydrated sweet basil seeds develop mucilage; the Virginia Tech repository abstract describes anchoring and compares germination after mucilage removal.[^vt_basil_mucilage] It does not establish a fixed water-holding mass ratio for tray irrigation or identify harmless growth by appearance. Use the [dry-sowing instruction](../procedures/establish-basil-microgreens.md#never-presoak-dry-sow-on-premoistened-media) and [source limitations](../sources/basil-microgreens-research.md#mucilage-scope).
 
 <a id="warm-root-zone-and-disease-susceptibility"></a>
 <a id="divergent-seeding-rates-and-purple-lag"></a>
@@ -152,11 +136,11 @@ Unlike woody *Beta vulgaris* glomerules (`beet`/`chard` microgreens) or clean ba
 
 | Attribute | Microgreen Guidance |
 | :--- | :--- |
-| **Material** | Untreated, organic, and preferably **steam-treated / *Peronospora*-tested** dry seed (`'Genovese'` `3303M`, `'Italian Large Leaf'` `944MG`, purple `'Dark Opal'` `902M`, `'Red Rubin'`). Reject hot-water-clumped lots and untreated field-save seed carrying *Fusarium* or downy mildew [^cornell_downy_mildew][^ncsu_fusarium_basil][^johnny_genovese_basil][^johnny_dark_opal_basil]. |
+| **Material** | Use the [seed selection and treatment checks](../procedures/establish-basil-microgreens.md#steam-treated-and-clean-seed-selection). Record the seed lot and supplier information; organic status alone does not establish seed health. |
 | **Site / Substrate / pH** | Warm bench (`~70–75 °F+`; `USU` target `74 °F` root zone, `72 °F` day / `68 °F` night air). Use fresh buffered coir or peat-lite (`1–1.5 in`), never cold wet stagnant soil. Transition promptly to `16–18 h/day` light (`<20 mol/m²/day` DLI) and continuous horizontal fan airflow (`<85% RH` canopy target) [^usu_microgreens][^psu_growing_microgreens][^cornell_downy_mildew]. |
-| **Planting / Spacing / Propagules** | **Do NOT pre-soak.** Spread **dry** onto pre-moistened surface (`10–12 seeds/sq in` baseline). Note three valid primary rates: Johnny's **`5–6.5 g/1020 flat`** for high-aroma true-leaf cuts (`6.5 g` Genovese/Italian; `5–6 g` purple); Penn State **`10–15 g/flat`** (`164.5 g` 2-wk harvest); USU dense tray **`28 g/flat`** (`12–16 d` finish) [^johnny_yield_trial][^psu_growing_microgreens][^usu_microgreens]. Surface-sow under inverted dome/tray (or at most ultra-thin `~1–2 mm` vermiculite dust per UF/IFAS `"light cover"`) and mist delicately just until gel anchors seeds [^vt_basil_mucilage][^usu_microgreens]. |
-| **Care / Sanitation** | Do **not** over-mist hydrated mucilage (excess water suffocates embryos and sparks *Pythium* damping-off in cool rooms). Shift strictly to bottom/ebb-and-flow watering once rooted; keep canopy dry and dehumidified at night [^cornell_downy_mildew][^psu_growing_microgreens]. Supplement coir with `50–100 ppm N` (`20-10-20`) sub-irrigation only if pale chlorosis appears [^psu_growing_microgreens]. |
-| **Diagnostics / Investigate** | **Healthy translucent halo vs mold:** smooth tight gel rings around single seeds on days `1–3` = normal mucilage [^vt_basil_mucilage]; cottony aerial hyphae bridging across seedlings or stems = mold -> **discard tray** [^psu_food_safety]. **Upper vein-bounded yellowing + gray-purple fuzzy underside:** *Peronospora belbahrii* downy mildew (often mistaken for N deficiency!) [^cornell_downy_mildew]. **Pinched cold-wet stem collapse:** damping-off from `<68–70 °F` soaked media. **Brown stem streaks / sudden wilt:** seed-borne *Fusarium* wilt [^ncsu_fusarium_basil]. For stored discoloration, use the [storage-scope note](../sources/basil-microgreens-research.md#storage-scope); appearance alone does not distinguish chilling from decay. |
+| **Planting / Spacing / Propagules** | **Do NOT pre-soak.** Spread **dry** onto pre-moistened surface (`10–12 seeds/sq in` baseline). Note three valid primary rates: Johnny's **`5–6.5 g/1020 flat`** for high-aroma true-leaf cuts (`6.5 g` Genovese/Italian; `5–6 g` purple); Penn State **`10–15 g/flat`** (`164.5 g` 2-wk harvest); USU dense tray **`28 g/flat`** (`12–16 d` finish) [^johnny_yield_trial][^psu_growing_microgreens][^usu_microgreens]. Surface-sow under inverted dome/tray (or at most ultra-thin `~1–2 mm` vermiculite dust per UF/IFAS `"light cover"`) ; use the [dry-sowing instruction](../procedures/establish-basil-microgreens.md#never-presoak-dry-sow-on-premoistened-media). |
+| **Care / Sanitation** | Irrigation and feeding settings still need audit; mucilage behavior alone does not establish them. Shift strictly to bottom/ebb-and-flow watering once rooted; keep canopy dry and dehumidified at night [^cornell_downy_mildew][^psu_growing_microgreens]. Supplement coir with `50–100 ppm N` (`20-10-20`) sub-irrigation only if pale chlorosis appears [^psu_growing_microgreens]. |
+| **Diagnostics / Investigate** | For suspect growth, use the [seedling-failure guide](../guides/microgreen-seedling-failure.md) and [suspect-crop response](../guides/microgreen-water-and-handling.md#mold-disposition). A pale halo is not a contamination test. For stored discoloration, see the [storage-scope note](../sources/basil-microgreens-research.md#storage-scope). |
 | **Harvest & Postharvest / Preparation** | Use the [visible leaf-stage cue, clean cutting and immediate-use handling](../procedures/harvest-basil-microgreens.md). Extended storage and cultivar-specific timing/yield comparisons remain unresolved. |
 | **Safety / Nutrition / Lookalikes** | Low-oxalate herb rich in aromatic volatile oils and vitamin K / phylloquinone (`Dark Opal` surveyed in Xiao et al. 2015 / `PMC9864543`) [^pmc9864543_review]. Rinse home/consumer raw basil lightly under cool water **right before eating** (never pre-wet stored leaves, which triggers blackening and *Botrytis*). Note mature-crop phenylpropanoid chemotype caution (`estragole`/`methyleugenol` variation by cultivar; see [Sweet Basil](../crops/sweet-basil.md)) applies mainly to concentrated chronic essential oil extracts rather than small fresh microgreen garnishes. |
 | **Sources / Gaps** | See [Basil Microgreens Research Sources](../sources/basil-microgreens-research.md). Storage scope reviewed separately; remaining claims require passage-level audit; standardized comparative microgreen trials comparing steam-treated vs untreated commercial microgreen lots and exact purple vs green co-sowing offsets remain key gaps. |
@@ -170,7 +154,7 @@ Unlike woody *Beta vulgaris* glomerules (`beet`/`chard` microgreens) or clean ba
 
 [^grin_ocimum_basilicum]: [GRIN-Global: Ocimum basilicum L.](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=25478)
 [^vt_basil_mucilage]: [Virginia Tech VTechWorks: Production and Function of Mucilage by Sweet Basil Seed](https://vtechworks.lib.vt.edu/items/ec766826-ac8a-4d95-8051-111228b80361)
-[^usu_microgreens]: [USU Extension: Grow Your Own Microgreens](https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens.pdf)
+[^usu_microgreens]: [USU Extension: Grow Your Own Microgreens](https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens)
 [^johnny_yield_trial]: [Johnny's Selected Seeds: Micro Greens Yield Trial Comparison Chart](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf)
 [^johnny_genovese_basil]: [Johnny's Selected Seeds: Basil, Genovese Microgreen Seed (3303M)](https://www.johnnyseeds.com/vegetables/microgreens/microgreen-herbs/basil-genovese-microgreen-seed-3303M.html)
 [^johnny_dark_opal_basil]: [Johnny's Selected Seeds: Basil, Dark Opal Microgreen Seed (902M)](https://www.johnnyseeds.com/vegetables/microgreens/microgreen-herbs/basil-dark-opal-microgreen-seed-902M.html)
