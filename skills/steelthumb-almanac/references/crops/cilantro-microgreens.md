@@ -95,7 +95,7 @@ This profile covers *Coriandrum sativum* grown for microgreen shoots, including 
 | **Harvest & Yield** | Use the [leaf-stage cutting task](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-stage-window). Record actual output; a yield forecast remains unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Postharvest & Culinary Prep** | Use the [home refrigerator method](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-cold-unwashed-storage) and [preparation step](../procedures/harvest-cilantro-microgreens.md#harv-cilantro-consumer-rinse-hygiene). | [Sources](../sources/cilantro-microgreens-research.md) |
 | **Safety & Lookalikes** | Obtain identified culinary seed through the [material-selection task](../procedures/establish-cilantro-microgreens.md#est-cilantro-tray-sanitation). This profile is not a wild-seedling identification key. | [Handling](../guides/microgreen-water-and-handling.md) |
-| **Sources & Gaps** | Home establishment and harvest now have scoped routes. Supplier and research pretreatment scopes are distinguished; yield observations are scoped separately, while comparative seed-form evidence and controlled systems remain unresolved. | [Sources](../sources/cilantro-microgreens-research.md) |
+| **Sources & Gaps** | Home establishment and harvest now have scoped routes. Supplier and research pretreatment scopes are distinguished; yield observations are scoped separately, while comparative seed-form evidence remains unresolved. A [Cyprus substrate study](../sources/cilantro-microgreens-research.md#cyprus-substrate-method-scope) has scoped methods, with operational gaps. | [Sources](../sources/cilantro-microgreens-research.md) |
 
 ## Botanical & Method Specifics
 

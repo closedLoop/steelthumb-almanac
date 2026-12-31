@@ -70,6 +70,14 @@ steelthumb:
     - source_id: misran_ismail_storage_abstract
       relation: supports
       locator: CP_P16, printed page 138 (PDF page 155)
+  - id: cyprus-substrate-method-scope
+    kind: descriptive
+    statement: Kyriacou et al. compared Micro Splits coriander across five substrates in a Nicosia climate
+      chamber; daily manual fertigation is reported, but per-tray irrigation volume is not specified.
+    evidence:
+    - source_id: kyriacou_2020_substrates
+      relation: supports
+      locator: Section 2.2, Plant Material and Climate Chamber Conditions; section 2.4, Harvesting Schedule
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -143,6 +151,10 @@ sources:
   title: 'Misran and Md Ismail: Effect of Storage Duration and Packaging on the Quality and Shelf Life
     of Microgreen Coriandrum sativum L., IAC 2024 abstract CP_P16'
   resource: https://iac-agri.org/wp-content/uploads/2026/02/IAC-Abstract-Book-2024-1.pdf
+- id: kyriacou_2020_substrates
+  title: 'Kyriacou et al. (2020): Phenolic Constitution, Phytochemical and Macronutrient Content in Three
+    Species of Microgreens as Modulated by Natural Fiber and Synthetic Substrates'
+  resource: https://doi.org/10.3390/antiox9030252
 ---
 
 # Cilantro microgreen evidence scopes
@@ -230,3 +242,15 @@ Misran and Md Ismail’s CP_P16 abstract compares open and closed PET packaging 
 [^marsh_split_comparison]: [Todd Marsh: The 6 Benefits of Using Split Cilantro Seeds for Microgreens — Home Microgreens](https://homemicrogreens.com/split-cilantro-seeds/).
 [^marsh_soak_comparison]: [Todd Marsh: Growing Cilantro From Seed — to Soak or Not to Soak the Seed — Home Microgreens](https://homemicrogreens.com/growing-cilantro-from-seed/).
 [^misran_ismail_storage_abstract]: [Misran and Md Ismail: Effect of Storage Duration and Packaging on the Quality and Shelf Life of Microgreen Coriandrum sativum L., IAC 2024 abstract CP_P16](https://iac-agri.org/wp-content/uploads/2026/02/IAC-Abstract-Book-2024-1.pdf).
+
+
+<a id="cyprus-substrate-method-scope"></a>
+## Cyprus chamber substrate comparison
+
+Kyriacou et al. used Micro Splits coriander at 46,000 seeds/m² in 14 × 19 × 6-cm trays, comparing agave fiber, capillary mat, cellulose sponge, coconut fiber and peat. Treatments had three replicates with randomized placement and daily tray rotation.[^kyriacou_2020_substrates]
+
+Reported growth conditions were 300 ± 10 µmol/m²/s PPFD, a 12-hour photoperiod and 22/18 ± 1°C day/night. Daily manual fertigation used modified Hoagland solution at EC 0.4 ± 0.1 dS/m and pH 6 ± 0.2. Harvest followed second-true-leaf emergence.[^kyriacou_2020_substrates]
+
+These are study settings, not optimized recommendations. Irrigation volume, drainage/recovery, substrate fill depth and an executable nutrient preparation need clarification before a complete growing task. The nutrient solution EC is distinct from substrate-extract EC. Chamber location does not demonstrate local outdoor performance; neither aquaponic nor aeroponic operation was tested. Composition and yield outcomes need their own labeled-artifact review before transfer.
+
+[^kyriacou_2020_substrates]: [Kyriacou et al. (2020), original full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139710/), §§2.2–2.4, DOI 10.3390/antiox9030252.
