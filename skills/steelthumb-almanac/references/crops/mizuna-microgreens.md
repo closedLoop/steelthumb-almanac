@@ -40,8 +40,8 @@ sources:
   title: 'Developmental Stage and Genotype Shape Bioactive Phytochemicals in Microgreens (Kyriacou et al., 2021)'
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
 - id: najera-2024
-  title: 'Agro-industrial compost ratios modify yield and nitrate compliance in Mizuna Red Empire F1 microgreens (Najera et al., 2024)'
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10901005
+  title: 'Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens (Nájera et al., 2024)'
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
 - id: pmc-8781578
   title: 'Continuous 24 h LED illumination effects on mizuna microgreens (PMC8781578, 2022)'
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8781578
@@ -142,29 +142,7 @@ steelthumb:
     - source_id: kyriacou-2019
       relation: qualifies
       locator: 16 DAS harvest yielding 2.63 to 3.52 kg/m2
-  - id: mizuna-microgreens-photoperiod-and-nitrate
-    kind: descriptive
-    statement: Green mizuna exhibits very high baseline fresh-weight nitrate accumulation (4,602 mg/kg FW, highest of ten species tested by Di Gioia et al., and 2,856 mg/kg FW in Kyriacou et al.), while blending 50:50 agro-compost:peat tripled yield cleanly below EU nitrate limits whereas 75:25 compost exceeded the EU cap by 30%.
-    applicability:
-      conditions: Fertilized media or compost-rich mixes relative to low-input peat/coir; 16 to 24 h LED illumination tolerances also tested.
-    quantity:
-      property: fresh_nitrate_range
-      unit: mg/kg
-      min: 2856
-      max: 4602
-    evidence:
-    - source_id: digioia-2023
-      relation: supports
-      locator: Highest nitrate among ten microgreens at 4,602 mg/kg FW (cv. America)
-    - source_id: kyriacou-2019
-      relation: supports
-      locator: Mizuna Greens nitrate 2,856 mg/kg FW
-    - source_id: najera-2024
-      relation: supports
-      locator: 50:50 agro-compost:peat (2.60-3.08 kg/m2, 15-35% below EU limit) vs 75:25 (+30% over limit)
-    - source_id: pmc-8781578
-      relation: qualifies
-      locator: 24 h continuous LED boosted FW/DW and antioxidants at 12 DAS without leaf injury
+
 ---
 Mizuna microgreens (*Brassica rapa* subsp. *nipposinica*, Mizuna Group) produce fast, reliable, mild-to-peppery shoots prized in raw culinary mixes for crisp white-to-green or deep purple-red stems and delicately lobed early leaves.[^grin-nipposinica][^johnny-mizuna-2883][^johnny-mizuna-5343] <a id="mizuna-microgreens-taxonomy-stage"></a>Although botanically identical to outdoor [mizuna](../crops/mizuna.md), culinary microgreens are managed purely as a 7-to-16-day protected indoor crop inside [indoor microgreen trays](../systems/indoor-microgreen-trays.md) under raw ready-to-eat hygiene practices defined in the [microgreen water and handling guide](../guides/microgreen-water-and-handling.md), rather than field-planted for serrated mature rosettes.[^gupta-2023][^psu-microgreens]
 
@@ -172,19 +150,19 @@ Mizuna microgreens (*Brassica rapa* subsp. *nipposinica*, Mizuna Group) produce 
 
 <a id="mizuna-microgreens-fast-vs-true-leaf-harvest"></a>Growers face a sharp culinary-versus-biomass choice documented in [harvesting mizuna microgreens](../procedures/harvest-mizuna-microgreens.md): a fast 7-to-10-day cotyledon harvest captures mild flavor and peak phenolic/ascorbate density (1,933 ug phenolics/g DW and 119.3 mg ascorbate/kg FW measured in green mizuna), whereas waiting to 10 to 16 days at the first-to-second true leaf drove an +80.1% fresh-weight jump in Kyriacou et al. (1.56 kg/m2 at 7 DAS vs. 2.81 kg/m2 at 12 DAS, matching Johnny's 10 oz/1020 tray and Penn State's 176.5 g per 12x20 tray) while accentuating characteristic allyl and 3-butenyl isothiocyanate pepperiness.[^kyriacou-2021][^johnny-mizuna-2883][^psu-microgreens][^kyriacou-2019]
 
-<a id="mizuna-microgreens-photoperiod-and-nitrate"></a>Unlike slow amaranth, mizuna tolerates bright continuous 24 h LED schedules without photodamage at 12 DAS, yet it is a vigorous nitrate accumulator: Di Gioia et al. measured 4,602 mg NO3-/kg FW (highest of ten tested species), and Najera et al. showed that while a 50:50 agro-compost:peat substrate nearly tripled 'Red Empire F1' yield cleanly below EU nitrate caps (2.60 to 3.08 vs. 1.03 to 1.27 kg/m2 in 100% peat), raising compost to 75% pushed shoot nitrate 30% past regulatory thresholds.[^pmc-8781578][^digioia-2023][^kyriacou-2019][^najera-2024]
+<a id="mizuna-microgreens-photoperiod-and-nitrate"></a>The [substrate task](../procedures/establish-mizuna-microgreens.md#establish-mizuna-substrate-nitrate-cap) gives home-tray guidance. The [nitrate evidence note](../sources/mizuna-microgreens-research.md#nitrate-scope) explains why a compost percentage is not a food-safety or legal-compliance guarantee. Continuous-light and composition comparisons require separate review before being used as growing targets.
 
 ## Quick Reference
 
 | Field | Summary |
 | :--- | :--- |
 | **Material** | Untreated culinary *Brassica rapa* subsp. *nipposinica* seed: green types ('2883MG' ~236.8k/lb, '4546M' ~271.2k/lb, 'Greens' 1.72 g/1,000, 'America' 2.025 g/1,000) or spicy purple-red types ('Red 5343M' 300k/lb, 'Red Empire F1'). |
-| **Site/Soil/pH or Substrate** | Sterile fine peat/coir mix, 50:50 compost:peat (avoid >=75% heavy compost), or inert hydroponic mat; ~70–75 °F (23–24 °C), moderate RH after day 2, strong horizontal airflow. |
+| **Site/Soil/pH or Substrate** | Lightweight soilless mix for the [home substrate route](../procedures/establish-mizuna-microgreens.md#establish-mizuna-substrate-nitrate-cap); inert-mat nutrition remains unresolved; ~70–75 °F (23–24 °C), moderate RH after day 2, strong horizontal airflow. |
 | **Planting/Spacing/Propagules** | Dry seed only—no pre-soak; ~9.5–15 g per 1020/12x20 tray (or 3–7 seeds/cm2); shallow surface scatter on pre-wet mix; short 2 d dark cover without muddy oversaturation. |
 | **Care/Pruning/Training or Sanitation** | Remove dome within 1–2 d post-emergence; switch to bottom-watering; avoid high-nitrogen over-fertigation given strong basal NO3- uptake; tolerates 16–24 h LEDs at ~300 PPFD. |
 | **Diagnostics/Investigate** | Separate bright white brassica **root hairs** around radicles (vanish with light mist, crisp scent) from spreading gray damping-off cobweb webbing and collapsed pinched hypocotyls caused by trapped dome humidity or excess misting. |
 | **Harvest & Postharvest/Preparation** | 7–10 d mild cotyledons (~1.56 kg/m2) or 10–16 d first/second true leaf (176.5 g to 10 oz/tray; 2.63–3.52 kg/m2) with sharper peppery ITC bite; shear dry and chill promptly. |
-| **Safety/Toxins/Lookalikes** | Raw ready-to-eat produce hygiene (sanitized blades/trays; distinct from mature [mizuna](../crops/mizuna.md)); moderate soluble N fertilization and high-compost blends (`<=50%`) to avoid excess `>4,000 mg/kg FW` shoot nitrate. |
+| **Safety/Toxins/Lookalikes** | Raw ready-to-eat produce hygiene (sanitized blades/trays; distinct from mature [mizuna](../crops/mizuna.md)); no universal compost cap or mizuna nitrate pass/fail threshold is established by the [reviewed evidence](../sources/mizuna-microgreens-research.md#nitrate-scope). |
 | **Sources/Gaps** | Backed by USDA GRIN, UMD, Penn State, LSU, Johnny's trials, Kyriacou 2019 & 2021, Di Gioia 2023, Najera 2024, PMC8781578; multi-day cold clamshell glucosinolate/respiration curves specific to mizuna remain sparse. |
 
 [^grin-nipposinica]: USDA GRIN-Global Taxonomy, *Brassica rapa* L. subsp. *nipposinica* (L. H. Bailey) Hanelt: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=319651
@@ -199,6 +177,6 @@ Mizuna microgreens (*Brassica rapa* subsp. *nipposinica*, Mizuna Group) produce 
 [^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 [^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 [^kyriacou-2021]: Kyriacou et al. (2021), *Foods* 10(5):1032 (PMC8151805): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
-[^najera-2024]: Najera et al. (2024), *Red Empire F1 compost-peat study* (PMC10901005): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10901005
+[^najera-2024]: Najera et al. (2024), *Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens*, Heliyon 10(4):e26390, DOI 10.1016/j.heliyon.2024.e26390: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
 [^pmc-8781578]: Continuous 24 h LED illumination on *Brassica rapa* var. *nipposinica* microgreens (2022, PMC8781578): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8781578
 [^gupta-2023]: Gupta et al. (2023), *Frontiers in Genetics* 14:1053810: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf

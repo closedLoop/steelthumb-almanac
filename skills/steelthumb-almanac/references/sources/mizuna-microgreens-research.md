@@ -52,65 +52,35 @@ sources:
   title: 'Developmental Stage and Genotype Shape Bioactive Phytochemicals in Microgreens (Kyriacou et al., 2021)'
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
 - id: najera-2024
-  title: 'Agro-industrial compost ratios modify yield and nitrate compliance in Mizuna Red Empire F1 microgreens (Najera et al., 2024)'
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10901005
+  title: 'Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens (Nájera et al., 2024)'
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
 - id: pmc-8781578
   title: 'Continuous 24 h LED illumination effects on mizuna microgreens (PMC8781578, 2022)'
   resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8781578
 - id: gupta-2023
   title: 'Brassicaceae microgreens: bioactive phytochemicals and cultivation review (Gupta et al., 2023)'
   resource: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
+- id: eu-2023-915-original
+  title: Commission Regulation (EU) 2023/915 — original 2023 text, Annex I section 6.1
+  resource: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0915
 steelthumb:
   ontology_version: '0.2'
   license: MIT
-  claims:
-  - id: mizuna-microgreens-source-evidence-scope
-    kind: descriptive
-    statement: Verified evidence combines USDA GRIN taxonomy for Brassica rapa subsp. nipposinica, US extension microgreen and damping-off manuals, three Johnny's green and red mizuna cultivar sheets, and six peer-reviewed studies quantifying stage-by-stage biomass, phytochemicals, photoperiod response, and substrate-nitrate boundaries.
-    applicability:
-      conditions: Evidence synthesis supporting the mizuna-microgreens crop hub and procedures.
-    evidence:
-    - source_id: grin-nipposinica
-      relation: supports
-      locator: Brassica rapa subsp. nipposinica taxon record
-    - source_id: psu-microgreens
-      relation: supports
-      locator: Penn State 12x20 tray yield and seeding benchmark
-    - source_id: kyriacou-2021
-      relation: supports
-      locator: S1 (7 DAS) vs S2 (12 DAS) yield and bioactive comparison
-    - source_id: digioia-2023
-      relation: supports
-      locator: cv. America seed weight, shoot mass, and high nitrate measurement
-    - source_id: najera-2024
-      relation: supports
-      locator: Agro-compost ratio threshold (50:50 vs 75:25) against EU nitrate cap
-  - id: mizuna-microgreens-source-gaps
-    kind: descriptive
-    statement: Cultivar-specific refrigerated postharvest decay and sensory curves comparing green vs. red mizuna past harvest day, as well as low-nitrogen rinse finish protocols for reducing 4,600 mg/kg nitrate loads, remain thin in published trials.
-    applicability:
-      conditions: Remaining gaps identified across current extension and journal datasets.
-    evidence:
-    - source_id: psu-food-safety
-      relation: qualifies
-      locator: General microgreen cold storage guidance without mizuna-specific day curves
-    - source_id: digioia-2023
-      relation: qualifies
-      locator: Documents high nitrate at harvest without testing pre-harvest N-deprivation leaching
+
 ---
-This source catalog aggregates all verified primary URLs examined for [mizuna microgreens](../crops/mizuna-microgreens.md).
+This source catalog records sources assembled for [mizuna microgreens](../crops/mizuna-microgreens.md).
 
 <a id="mizuna-microgreens-source-evidence-scope"></a>
-## Verified Source Synthesis
+## Earlier synthesis: not fully re-inspected
 
 - **Taxonomy & Extension Foundation**: USDA GRIN-Global anchors *Brassica rapa* L. subsp. *nipposinica* (Mizuna Group)[^grin-nipposinica]. UMD, Penn State, LSU, and SDSU define unsoaked *Brassica* tray seeding (`~36 h` germination at `72 °F`), `176.5 g` (`0.39 lb`) yield per `12x20"` tray from `10 to 15 g` seed, damp-off humidity/airflow controls, untreated seed hygiene, and Produce Safety Rule separation from sprouts[^umd-microgreens][^psu-microgreens][^psu-damping-off][^lsu-microgreens][^sdsu-microgreens][^psu-food-safety][^unh-fsma][^fda-produce-safety].
 - **Seed-House Metrics**: Johnny's production guide and three mizuna cultivars (`2883MG` organic green, `4546M` standard green, `5343M` spicy red) cover `236,800` to `300,000` seeds/lb, `9.5 g/1020` trial seeding, `3 d` emergence, and `10 oz/tray` yield at `12 d` first true leaf (`7–15 d` range)[^johnny-prod][^johnny-mizuna-2883][^johnny-mizuna-4546][^johnny-mizuna-5343].
-- **Peer-Reviewed Quantitative Trials**: Kyriacou et al. (2019, 2021) quantify `1.72 g/1,000` seed weight, `+80.1%` FW expansion from `7 DAS` (`1.56 kg/m2`) to `12 DAS` (`2.81 kg/m2`) and up to `3.52 kg/m2` at `16 DAS`, peak phenolics (`1,933 ug/g DW`), ascorbate (`119.3 mg/kg FW`), and allyl/3-butenyl ITC VOCs[^kyriacou-2019][^kyriacou-2021]. Di Gioia et al. (2023) record `2.025 g/1,000` seed mass (`95%` germ), `1,211.7 g/m2`, and species-high `4,602 mg/kg FW` nitrate[^digioia-2023]. Najera et al. (2024) test compost blends (`50:50` safe vs. `75:25` over EU nitrate cap), continuous `24 h` LED tolerance is verified in PMC8781578, and Gupta et al. (2023) reviews *Brassicaceae* phytonutrient dynamics[^najera-2024][^pmc-8781578][^gupta-2023].
+- **Peer-Reviewed Quantitative Trials**: Kyriacou et al. (2019, 2021) quantify `1.72 g/1,000` seed weight, `+80.1%` FW expansion from `7 DAS` (`1.56 kg/m2`) to `12 DAS` (`2.81 kg/m2`) and up to `3.52 kg/m2` at `16 DAS`, peak phenolics (`1,933 ug/g DW`), ascorbate (`119.3 mg/kg FW`), and allyl/3-butenyl ITC VOCs[^kyriacou-2019][^kyriacou-2021]. Di Gioia et al. (2023) record `2.025 g/1,000` seed mass (`95%` germ), `1,211.7 g/m2`, and species-high `4,602 mg/kg FW` nitrate[^digioia-2023]. Nájera et al. (2024) tested specific compost blends; the nitrate interpretation is corrected below. Continuous-light assertions from PMC8781578 remain outside this review, and Gupta et al. (2023) reviews *Brassicaceae* phytonutrient dynamics[^najera-2024][^pmc-8781578][^gupta-2023].
 
 <a id="mizuna-microgreens-source-gaps"></a>
 ## Open Research Gaps
 
-- **Pre-harvest nitrate leaching / finish water**: While Di Gioia et al. flags `>4,600 mg/kg FW` nitrate and Najera et al. sets compost bounds, direct trials testing a 2-to-3-day plain-water flush before harvest in mizuna remain absent.[^digioia-2023]
+- **Nitrate management**: inspect cultivar-specific nutrition trials, measured harvest nitrate and the relevant commercial product requirements before proposing a nutrient-withdrawal method. No literature-wide absence or arbitrary flush duration is asserted.
 - **Cultivar cold-storage shelf life**: Comparative clamshell decay, yellowing, and ITC aroma retention over 7 to 14 days at `4–5 °C` comparing green vs. red mizuna require dedicated postharvest studies.[^psu-food-safety]
 
 [^grin-nipposinica]: USDA GRIN-Global Taxonomy, *Brassica rapa* L. subsp. *nipposinica*: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=319651
@@ -129,6 +99,17 @@ This source catalog aggregates all verified primary URLs examined for [mizuna mi
 [^digioia-2023]: Di Gioia et al. (2023), *Frontiers in Plant Science* 14:1220691: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1220691/pdf
 [^kyriacou-2019]: Kyriacou et al. (2019), *Frontiers in Plant Science* 10:1501: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01501/pdf
 [^kyriacou-2021]: Kyriacou et al. (2021), *Foods* 10(5):1032 (PMC8151805): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
-[^najera-2024]: Najera et al. (2024), *Red Empire F1 compost-peat study* (PMC10901005): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10901005
+[^najera-2024]: Najera et al. (2024), *Combined effect of an agro-industrial compost and light spectra composition on yield and phytochemical profile in mizuna and pak choi microgreens*, Heliyon 10(4):e26390, DOI 10.1016/j.heliyon.2024.e26390: https://pmc.ncbi.nlm.nih.gov/articles/PMC10901005/
 [^pmc-8781578]: Continuous 24 h LED illumination on *Brassica rapa* var. *nipposinica* microgreens (2022, PMC8781578): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8781578
 [^gupta-2023]: Gupta et al. (2023), *Frontiers in Genetics* 14:1053810: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1053810/pdf
+
+<a id="nitrate-scope"></a>
+## Compost and nitrate scope review, 2026-12-31
+
+Read Nájera et al. §§2.1–2.4, §3.2 and Figure 1 caption in the original full text. The study used ‘Red Empire F1’ mizuna and ‘Red Wizard F1’ pak choi in a Murcia growth chamber, with a particular agro-industrial compost, peat and two lighting treatments. Figure 1's reference lines are described as winter *Brassica tenuifolia* and greenhouse lettuce limits. Those comparisons do not by themselves establish a mizuna-specific legal limit or a universally safe compost proportion.[^najera-2024]
+
+The original 2023 regulation's Annex I §6.1 lists spinach, lettuce, named rucola taxa, and infant/young-child foods. Its rucola entry is not a blanket category for all *Brassica* species. This historical text is used to check the comparison's category scope, not as a current commercial compliance determination. Current consolidated access failed in this review; applicable current requirements still need checking for any actual product and market.[^eu-2023-915-original]
+
+Withdrew the former 50% “safe compost cap,” crop-level compliance guarantee and combined nitrate range. Individual assays from different studies are not a prediction interval. Other composition, lighting, harvest-stage and cultivar claims remain unreviewed here. No nitrate-result tables or figure values are newly adopted. The [substrate procedure](../procedures/establish-mizuna-microgreens.md#establish-mizuna-substrate-nitrate-cap) now owns the supported general home-mix recommendation; it does not certify food safety. Historical anchors remain usable.
+
+[^eu-2023-915-original]: Commission Regulation (EU) 2023/915, original text published 5 May 2023, Annex I §6.1: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0915

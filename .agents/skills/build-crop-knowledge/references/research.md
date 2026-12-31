@@ -100,3 +100,7 @@ The following official entry points were consulted on 2026-09-27. Use them to fi
 - [National Center for Home Food Preservation](https://nchfp.uga.edu/): food-preservation guidance; use the actual applicable method rather than generalizing from another recipe.
 
 Refresh changeable instructions when researching. A current retrieval does not make an old trial contemporary, and an old primary study may still be relevant when its scope and limitations are retained.
+
+### Regulatory comparisons in growing studies
+
+When a study compares a crop assay with a regulatory threshold, inspect the primary rule's food category, species, edible part, preparation, jurisdiction and effective version before calling the crop compliant. A reference line for a related leafy vegetable is not automatically a limit for microgreens. Separate the measured result, the authors' comparison and the almanac's interpretation; neither a substrate ratio nor a single assay establishes a universal safe recipe.
