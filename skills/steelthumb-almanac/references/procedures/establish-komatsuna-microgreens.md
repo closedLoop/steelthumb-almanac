@@ -22,10 +22,11 @@ sources:
   title: 'Microgreens: Small Plants, Big Flavors (LSU AgCenter)'
   resource: https://www.lsuagcenter.com/articles/page1625257098667
 - id: kyriacou-2021
-  title: 'Developmental Stage and Genotype Shape Bioactive Phytochemicals in Microgreens (Kyriacou et al., 2021)'
-  resource: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
+  title: Kyriacou et al. (2021) — Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes
+    of Brassicaceous Microgreens
+  resource: https://www.mdpi.com/2304-8158/10/5/1032
 - id: saito-goto-2023
-  title: 'Komatsuna F1 Kuroba Pino Green nutrient transition timing (Saito & Goto, 2023)'
+  title: Komatsuna F1 Kuroba Pino Green nutrient transition timing (Saito & Goto, 2023)
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/pdf
 - id: johnny-prod
   title: 'Micro Greens Production: Growing From Seed (Johnny''s Selected Seeds)'
@@ -39,7 +40,9 @@ steelthumb:
   claims:
   - id: establish-komatsuna-unsoaked-broadcast
     kind: recommendation
-    statement: Sow untreated dry komatsuna seed evenly without pre-soaking on pre-moistened peat/coir trays or hydroponic mats at typical brassica rates (~10 to 15 g per 12x20 tray, or up to 70,000 seeds/m2 in aerated vertical chambers).
+    statement: Sow untreated dry komatsuna seed evenly without pre-soaking on pre-moistened peat/coir
+      trays or hydroponic mats at typical brassica rates (~10 to 15 g per 12x20 tray, or up to 70,000
+      seeds/m2 in aerated vertical chambers).
     applicability:
       conditions: Uniform indoor canopy establishment avoiding slick mucilage clumping.
     quantity:
@@ -62,7 +65,9 @@ steelthumb:
       locator: Dense controlled-environment planting at 70,000 seeds/m2
   - id: establish-komatsuna-warm-germ-uncover
     kind: recommendation
-    statement: Germinate covered in dark at 20 to 25 °C (~70 to 75 °F) for 1 to 3 days until radicles anchor uniformly, then remove humidity domes within 1 to 2 days post-emergence, switch to bottom watering, and supply brisk horizontal fan airflow.
+    statement: Germinate covered in dark at 20 to 25 °C (68 to 77 °F) for 1 to 3 days until radicles
+      anchor uniformly, then remove humidity domes within 1 to 2 days post-emergence, switch to bottom
+      watering, and supply brisk horizontal fan airflow.
     applicability:
       conditions: Pre-emergence through cotyledon hook straightening in trays or mats.
     quantity:
@@ -85,7 +90,10 @@ steelthumb:
       locator: Air movement and controlled surface wetness to avoid stem rot
   - id: establish-komatsuna-day7-nutrient-shift
     kind: recommendation
-    statement: In inert polyurethane or capillary mats, irrigate with clean water through 6 DAS and introduce complete nutrient solution (EC 1.50 to 1.67 dS/m, pH 5.5 to 6.5; or quarter-strength EC 0.4 dS/m) from day 7 onward if pushing past cotyledon stage toward true leaves, while fertile peat/compost trays perform well on clean potable water alone.
+    statement: In inert polyurethane or capillary mats, irrigate with clean water through 6 DAS and introduce
+      complete nutrient solution (EC 1.50 to 1.67 dS/m, pH 5.5 to 6.5; or quarter-strength EC 0.4 dS/m)
+      from day 7 onward if pushing past cotyledon stage toward true leaves, while fertile peat/compost
+      trays perform well on clean potable water alone.
     applicability:
       conditions: Inert soilless mats vs nutrient-buffered organic soil mixes.
     quantity:
@@ -121,6 +129,6 @@ This procedure establishes an even, upright stand of [komatsuna microgreens](../
 [^psu-microgreens]: Penn State Extension, *Growing Microgreens*: https://extension.psu.edu/growing-microgreens
 [^psu-damping-off]: Penn State Extension Plant Pathology, *Damping-Off*: https://extension.psu.edu/damping-off
 [^lsu-microgreens]: LSU AgCenter, *Microgreens: Small Plants, Big Flavors*: https://www.lsuagcenter.com/articles/page1625257098667
-[^kyriacou-2021]: Kyriacou et al. (2021), *Foods* 10(5):1032 (PMC8151805): https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8151805
+[^kyriacou-2021]: [Kyriacou et al. (2021) — Ontogenetic Variation in the Mineral, Phytochemical and Yield Attributes of Brassicaceous Microgreens](https://www.mdpi.com/2304-8158/10/5/1032).
 [^saito-goto-2023]: Saito & Goto (2023), *Frontiers in Plant Science* 14:1111338: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1111338/pdf
 [^johnny-prod]: Johnny's Selected Seeds, *Micro Greens Production: Growing From Seed* (8079): https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd3a7cab5/assets/information/8079-micro-greens-production.pdf

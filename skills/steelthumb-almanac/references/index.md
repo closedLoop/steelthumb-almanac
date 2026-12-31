@@ -2449,7 +2449,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
 - [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
 - [Kola Nut Research Sources](sources/kola-nut-research.md)
-- [Komatsuna microgreens research dossier: taxonomy, growth-rate contrast, hydroponic feeds, and bioactives](sources/komatsuna-microgreens-research.md)
+- [Komatsuna microgreens research dossier: growth stages, hydroponic feeds, and bioactives](sources/komatsuna-microgreens-research.md)
 - [Komatsuna: Japanese sources and regional alternatives](sources/komatsuna-japan-research.md): Inspected Japanese-language guidance, translation choices, container gaps and source-specific practices.
 - [Konjac (Amorphophallus konjac) Research Notes and Source Assessment](sources/konjac-research.md)
 - [Kumquat Research Bibliography and Source Gaps](sources/kumquat-research.md)

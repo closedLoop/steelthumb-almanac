@@ -77,7 +77,7 @@ Limitations, linked original study/attempt, and reuse terms:
 
 These are research notes, not an additional mandatory frontmatter schema. Use the repository's established fields in final documents; put information without an agreed field in readable source notes. Keep access date distinct from publication date, source modification date, and claim review date. Never invent them from a web crawler's timestamp.
 
-For disagreements, keep separate claims and their applicability. Convert units transparently, but do not average conflicting recommendations or present their endpoints as one measured range. If selecting one for a particular procedure, state why it fits that scope and link the alternatives.
+Before calling timings contradictory, match the starting event and endpoint: germination, emergence, transplanting and harvest are different events. Preserve each study’s definitions of stage labels such as S1/S2; do not infer them from a generic microgreen definition. For disagreements, keep separate claims and their applicability. Convert units transparently, but do not average conflicting recommendations or present their endpoints as one measured range. If selecting one for a particular procedure, state why it fits that scope and link the alternatives.
 
 For an unsourced tip, identify a falsifiable outcome: what would the gardener observe, when, and compared with what if a comparison is feasible? A suggested experiment remains a proposal, and designing operational experiment contracts belongs in SteelThumb rather than this reference bundle.
 
