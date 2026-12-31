@@ -32,3 +32,15 @@ No release blocker within the explicitly scoped drafts. These passing draft rati
 ## Validation
 
 Repository bundle check passed: **531 documents, 1798 claims, 3992 local references**. Standalone-copy check passed with the same counts. All fourteen claim statements match their readable bodies. Registry check passed: **445 candidates, 92 linked profiles, 22 system queues**. `git diff --check` passed. Full OKF/PROV conformance, independent review and field outcomes remain untested.
+
+## Spring renewal follow-up — 2026-12-31
+
+Codex author review of working tree. Previous turn **progress**: JA Kyoto napa alternative committed as `797ea54`. Inspected current wine-cap crop, care procedure and source catalog, then opened North Spore's original undated support article. The New England perennial-bed paragraph supports both new claims. Preserved regional scope and conditional renewal; no amount, layer thickness, survival guarantee or species identification inferred. The existing substrate specification remains the material owner; construction depth is explicitly not a renewal rate. Same supplier lineage, not an independent trial or field report.
+
+Additional discovery: Fedco-hosted BedBookletWeb.pdf failed browser access and direct retrieval (HTTP 403); not inspected or cited as support. The North Spore garden-kit product page opened, but no new claims depend on it. No search excerpt, image, log-growing or other-species assertion was imported.
+
+Reader task: retain bed/material history; inspect after the first season in the stated regional context; if growth persists, obtain a bed-appropriate addition amount before replenishing; record material and subsequent observations. Uncertain growth or failure requires supplier assessment. Existing moisture and fruitbody-identification tasks remain connected. Quantified renewal, winter engineering, contamination diagnosis and broader climates are still incomplete.
+
+Narrow care-addition rubric I/S/F/C/Q/T/D/G/O/N **3/3/4/4/3/2/3/4/4/4**, **82.5/100** after validation: research 35/40, usefulness 27.5/40, organization 20/20. Deductions: supplier/regional context and unspecified strain, no independent evidence, unspecified replenishment amount, initial investigation rather than a complete diagnosis. No release blocker in the conditional advice; not a full renewal recipe. Existing skill rules handle shared lineage and missing quantities; no amendment needed. Global objective remains active.
+
+Validation: repository and standalone-copy checks both **PASS: 2720 documents, 8966 claims, 16604 local references**. Index regenerated for the changed care description: **2719 concepts, 7 types**. Inventory **PASS: 497 candidate records, 485 linked profiles, 22 system queues**; wine-cap next action updated. `git diff --check` passed. Manual fidelity check covered both added claims. Full OKF/PROV conformance and field outcomes remain untested.

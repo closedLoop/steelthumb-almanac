@@ -16,6 +16,9 @@ sources:
 - id: ff-wine-identity
   title: Normal Looking Wine Cap - Defined — Field & Forest Products, 2025-09-04
   resource: https://fieldforest.net/blog/normal-looking-wine-cap-defined/
+- id: ns-outdoor-troubleshooting
+  title: North Spore — Troubleshooting Your Outdoor Grow (undated)
+  resource: https://north-spore.reamaze.io/kb/outdoor-grows/troubleshooting-your-outdoor-grow
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -32,10 +35,16 @@ Inspected 2026-09-28. Original summaries are MIT; external works retain their ri
 
 ## Remaining evidence
 
-Research local substrate and irrigation practice, tropical/arid/cold-season limits, independent production results, pest differentials, replenishment and commercial handling. Container and protected-system protocols remain absent. The current [crop](../crops/wine-cap.md) and [system](../systems/outdoor-mushroom-beds.md) link the supported tasks. No firsthand attempt or field outcome was supplied.
+Research local substrate and irrigation practice, tropical/arid/cold-season limits, independent production results, pest differentials, quantified replenishment and commercial handling. Container and protected-system protocols remain absent. The current [crop](../crops/wine-cap.md) and [system](../systems/outdoor-mushroom-beds.md) link the supported tasks. No firsthand attempt or field outcome was supplied.
 
 
 [^illinois-beds]: [Bed Farming — Illinois Extension](https://extension.illinois.edu/mushrooms/bed-farming).
 [^ns-wine-spawn]: [Organic Wine Cap Mushroom Sawdust Spawn — North Spore](https://northspore.com/products/wine-cap-sawdust-spawn).
 [^ns-wine-guide]: [How to Grow Wine Cap Mushrooms — Mary Berecka, North Spore, 2025-10-11](https://northspore.com/blogs/the-black-trumpet/species-spotlight-wine-cap).
 [^ff-wine-identity]: [Normal Looking Wine Cap - Defined — Field & Forest Products, 2025-09-04](https://fieldforest.net/blog/normal-looking-wine-cap-defined/).
+
+## Spring-renewal follow-up, 2026-12-31
+
+Opened North Spore’s original support article, undated. The New England perennial-bed question supports two spring-check/renewal claims. No layer thickness or addition rate is supplied. Same supplier lineage as the existing product and blog, not independent corroboration. Broader frost, contamination, log and other-species assertions were not adopted. Original summaries only; source rights retained.[^ns-outdoor-troubleshooting]
+
+[^ns-outdoor-troubleshooting]: [North Spore — Troubleshooting Your Outdoor Grow (undated)](https://north-spore.reamaze.io/kb/outdoor-grows/troubleshooting-your-outdoor-grow).

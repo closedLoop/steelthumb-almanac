@@ -40,12 +40,13 @@ The initial route starts with purchased, labeled sawdust spawn. Preserve supplie
 | Layers | [About 1 in below spawn, 2–3 in above](../procedures/establish-wine-cap-bed.md#base) |
 | Season | [Supplier frost-window guidance](../procedures/establish-wine-cap-bed.md#season); local adaptation required |
 | Moisture | [Establishment and established-bed checks](../procedures/care-for-wine-cap-bed.md) |
+| Renewal | [New England spring check](../procedures/care-for-wine-cap-bed.md#spring-check); addition amount remains unspecified |
 | Harvest | [Identity check, button-stage cue and physical removal](../procedures/harvest-wine-cap.md) |
 | Maturity / yield | No guaranteed date, mass or annual yield adopted |
 
 ## Coverage still needed
 
-This is a North American supplier route, not evidence for every regional climate. Tropical heat, arid irrigation, cold overwintering, local substrate species, replenishment, pest diagnosis, container geometry, greenhouse control and market postharvest practice need separate evidence. Hydroponic, aquaponic and aeroponic plant-root recipes do not form part of this route. [Source conflicts and inspection boundaries](../sources/wine-cap-research.md).
+This is a North American supplier route, not evidence for every regional climate. Tropical heat, arid irrigation, cold overwintering, local substrate species, quantified replenishment, pest diagnosis, container geometry, greenhouse control and market postharvest practice need separate evidence. Hydroponic, aquaponic and aeroponic plant-root recipes do not form part of this route. [Source conflicts and inspection boundaries](../sources/wine-cap-research.md).
 
 
 [^illinois-beds]: [Bed Farming — Illinois Extension](https://extension.illinois.edu/mushrooms/bed-farming).

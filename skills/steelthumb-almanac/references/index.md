@@ -666,7 +666,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Boil taro corm pieces](procedures/boil-taro-corm-pieces.md): A Pacific Community preparation route for identified culinary Colocasia corms.
 - [Build a paddy straw mushroom bed: Odisha branch](procedures/build-paddy-straw-mushroom-bed-odisha.md): A regional straw-bundle sequence with supplement and thermal-control prerequisites.
 - [Care for a tea plant in a UK garden or pot](procedures/care-for-tea-uk.md): Temperate home care for established plants; container setup remains partial.
-- [Care for a wine cap bed](procedures/care-for-wine-cap-bed.md): Observe moisture and establishment in an inoculated outdoor bed.
+- [Care for a wine cap bed](procedures/care-for-wine-cap-bed.md): Observe moisture, assess spring survival and replenish a supplier-scoped outdoor bed.
 - [Care for adzuki bean](procedures/care-for-adzuki-bean.md): Water management and cultivar-aware flowering and feeding decisions.
 - [Care for an asparagus bed](procedures/care-for-asparagus.md): Maintain crowns and ferns and investigate bent spears without assuming a single cause.
 - [Care for and harvest choy sum](procedures/care-and-harvest-choy-sum.md): Water-stress checks and separate leaf versus flowering-stem harvest branches.
