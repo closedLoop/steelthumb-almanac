@@ -44,6 +44,32 @@ steelthumb:
       relation: supports
       locator: Page 1, 919M row and rounding note; page 2, About the Yield Trial and Stage of Maturity
         at Harvest
+  - id: grower-seed-form-comparison
+    kind: descriptive
+    statement: Todd Marsh’s whole-versus-split cilantro comparison uses different seed lots, so it does
+      not isolate seed form from lot differences.
+    evidence:
+    - source_id: marsh_split_comparison
+      relation: supports
+      locator: A Test Using Split Cilantro Seeds; The Pink Elephant in the Room
+  - id: grower-soak-comparison
+    kind: descriptive
+    statement: Todd Marsh reports similar harvest masses from one dry-sown and one pre-soaked cilantro
+      tray; this small comparison does not establish general equivalence.
+    evidence:
+    - source_id: marsh_soak_comparison
+      relation: supports
+      locator: 'Test: No Soaking versus Soaking Cilantro Seeds; Ultimate Decider — Total Harvest Mass;
+        What Was the Result?'
+  - id: storage-abstract-scope
+    kind: descriptive
+    statement: Misran and Md Ismail report a coriander microgreen PET packaging comparison, but the conference
+      abstract does not supply the sensory acceptance criteria or microbiological endpoints needed for
+      a storage recommendation.
+    evidence:
+    - source_id: misran_ismail_storage_abstract
+      relation: supports
+      locator: CP_P16, printed page 138 (PDF page 155)
 sources:
 - id: ars_grin_coriandrum
   title: Coriandrum sativum L. - USDA ARS GRIN-Global Taxonomy
@@ -107,6 +133,16 @@ sources:
 - id: johnnys_yield_2017
   title: 'Johnny’s Micro Greens Yield Trial: Comparison Chart for 29 Popular Varieties (2017)'
   resource: https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf
+- id: marsh_split_comparison
+  title: 'Todd Marsh: The 6 Benefits of Using Split Cilantro Seeds for Microgreens — Home Microgreens'
+  resource: https://homemicrogreens.com/split-cilantro-seeds/
+- id: marsh_soak_comparison
+  title: 'Todd Marsh: Growing Cilantro From Seed — to Soak or Not to Soak the Seed — Home Microgreens'
+  resource: https://homemicrogreens.com/growing-cilantro-from-seed/
+- id: misran_ismail_storage_abstract
+  title: 'Misran and Md Ismail: Effect of Storage Duration and Packaging on the Quality and Shelf Life
+    of Microgreen Coriandrum sativum L., IAC 2024 abstract CP_P16'
+  resource: https://iac-agri.org/wp-content/uploads/2026/02/IAC-Abstract-Book-2024-1.pdf
 ---
 
 # Cilantro microgreen evidence scopes
@@ -174,3 +210,23 @@ Johnny’s row 919M gives 26 g seed, 6 oz shoots and 20 days per 1020 tray. Each
 Neither comparison isolates seed-form, density or light effects. Keep the trial labels and units; do not pool them into a household forecast or identify 919M as the current Monogerm 3446M. Record actual tray area, seed form, lot, harvest stage and growing conditions for local comparison.
 
 [^johnnys_yield_2017]: [Johnny’s 2017 original yield table and methods](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwa67c24b8/assets/information/micro-greens-yield-trial-results-tech-sheet.pdf), pages 1–2.
+
+
+<a id="grower-seed-form-comparison"></a>
+## Grower seed-form comparison
+
+Todd Marsh’s two-tray comparison used equal seed masses but different lots from the same supplier. Both received soaking, peroxide treatment and pregermination; the author reports earlier development in the split-seed tray.[^marsh_split_comparison] Lot/genetic differences remain confounded with form. This is a published grower account, not replicated matched-lot evidence or validation of a sanitation treatment. No peroxide recipe is adopted here.
+
+<a id="grower-soak-comparison"></a>
+## Grower soaking comparison
+
+A separate Marsh account compares 3.5 g dry seed per 38-in² tray, with one portion soaked about 24 hours and one dry-sown. It reports roughly 40 g harvested per tray after 17 days, differing by less than 1 g.[^marsh_soak_comparison] One tray per treatment supplies no estimate of between-tray variation. Early emergence and final yield are distinct outcomes; this does not prove soaking unnecessary for every lot or validate a general harvest calendar.
+
+<a id="storage-abstract-scope"></a>
+## Malaysian packaging abstract
+
+Misran and Md Ismail’s CP_P16 abstract compares open and closed PET packaging at 10°C over 12 days, reporting sensory suitability up to eight days in closed packaging.[^misran_ismail_storage_abstract] It does not specify cultivar, package dimensions/fill, washing, replication, sensory panel/threshold or microbial testing. These missing methods prevent transfer to the home refrigerator procedure. Seek the full study or author clarification before an operational storage claim; its sensory conclusion is not a food-safety limit.
+
+[^marsh_split_comparison]: [Todd Marsh: The 6 Benefits of Using Split Cilantro Seeds for Microgreens — Home Microgreens](https://homemicrogreens.com/split-cilantro-seeds/).
+[^marsh_soak_comparison]: [Todd Marsh: Growing Cilantro From Seed — to Soak or Not to Soak the Seed — Home Microgreens](https://homemicrogreens.com/growing-cilantro-from-seed/).
+[^misran_ismail_storage_abstract]: [Misran and Md Ismail: Effect of Storage Duration and Packaging on the Quality and Shelf Life of Microgreen Coriandrum sativum L., IAC 2024 abstract CP_P16](https://iac-agri.org/wp-content/uploads/2026/02/IAC-Abstract-Book-2024-1.pdf).
