@@ -12,6 +12,10 @@ sources:
 - id: infonet-spider
   title: Spider plant (revised) — Infonet Biovision
   resource: https://infonet-biovision.org/indigenous-plants/spider-plant-revised
+- id: bvat-spider-guide
+  title: Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide;
+    publication date unspecified
+  resource: https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -62,3 +66,11 @@ The source retains Water Research Commission copyright. These are original, shor
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
 
 [^infonet-spider]: [Spider plant (revised) — Infonet Biovision](https://infonet-biovision.org/indigenous-plants/spider-plant-revised).
+
+## Kenyan spider-plant seed route — 2026-12-31
+
+Inspected both pages of the BvAT/EOA *Spider Plant Growing Guide*, especially section 4 and the production/editor credit. The module credits David Amudavi, Hudson Wereh, Pauline Mundia and Venancia Wambua. Publication date is unspecified; the upload path is not a publication date. Four brief factual claims extend the [existing task owner](../procedures/grow-spider-plant.md#kenya-sow). Source references to EcoPort and AVRDC were not independently traced; this is advisory synthesis, not a new trial. No illustration, seed-rate prescription, medicinal assertion, soaking/storage method or complete recipe imported. Original summaries only; external material retains its rights.[^bvat-spider-guide]
+
+Also read [WorldVeg's June 2024 Kenyan manual](https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf), printed page 18: it allows direct sowing and describes transplanting as uncommon. This does not settle the older transplant-success conflict. The SLU-hosted urban vegetable manual yielded cover/credits but later passage retrieval failed, and direct retrieval ended with a DNS error. Its planting search snippets supply no claims here. Next work: named seed-lot germination/dormancy, local water/nutrient inputs and regional harvest/food preparation.
+
+[^bvat-spider-guide]: [Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide](https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf).

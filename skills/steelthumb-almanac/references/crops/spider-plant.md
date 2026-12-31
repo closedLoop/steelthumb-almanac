@@ -35,21 +35,21 @@ The leafy vegetable in the manual is Cleome gynandra.[^wrc-alv-2012]
 | Decision | Scoped guidance |
 | --- | --- |
 | Identity | Cleome gynandra leaf vegetable; require the scientific identity on the planting material. |
-| Starting material | Identified, well-grown seedlings with intact roots; seed propagation remains a separate unresolved route. |
+| Starting material | Identified seedlings for the South African branch, or [labeled seed for Kenyan direct sowing](../procedures/grow-spider-plant.md#kenya-sow). |
 | Season / soil | [Warm season; poor growth below 15 °C](../procedures/grow-spider-plant.md#season); [organic-rich soil](../procedures/grow-spider-plant.md#soil). |
-| Layout | [15 cm between plants, 25–50 cm between rows](../procedures/grow-spider-plant.md#spacing). |
-| Care | [Wet soil at transplanting; water through growth](../procedures/grow-spider-plant.md#moisture). |
+| South African transplant layout | [15 cm between plants, 25–50 cm between rows](../procedures/grow-spider-plant.md#spacing). |
+| South African transplant care | [Wet soil at transplanting; water through growth](../procedures/grow-spider-plant.md#moisture). |
 | Harvest | [Pick leaves/tips or cut back 10–40 cm above ground](../procedures/grow-spider-plant.md#harvest). |
 | Investigate | [Look for actual bagrada bugs with leaf-edge puncture patches](../procedures/grow-spider-plant.md#bagrada). |
-| Timing and systems | Emergence and maturity intervals are not established for the chosen material; observe establishment and regrowth. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
+| Timing and systems | The Kenyan guide reports [6–8 days to emergence](../procedures/grow-spider-plant.md#kenya-emergence), not a seed-lot guarantee; maturity remains unresolved. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
 
-The [transplant evidence conflicts](../sources/african-leafy-vegetables-research.md#spider-transplant-conflict). The seedling route is conditional on local confirmation; a complete direct-sowing alternative still needs research.
+The [transplant evidence conflicts](../sources/african-leafy-vegetables-research.md#spider-transplant-conflict). The seedling route is conditional on local confirmation; a [Kenyan direct-sown alternative](../procedures/grow-spider-plant.md#kenya-sow) now supplies sowing and thinning guidance.
 
 ## Growing task and research boundaries
 
 [Establish, maintain, harvest and investigate](../procedures/grow-spider-plant.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
 
-Seed sowing depth, emergence conditions and transplant survival by seedling age need additional regional evidence; this route starts with established seedlings. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, recipes and other Cleome species are not covered.
+Kenyan seed depth and thinning are documented separately; seed-lot emergence conditions and transplant survival by age still need regional evidence. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, recipes and other Cleome species are not covered.
 
 This is cultivated leaf-production guidance, not a wild-food identification key or a researched recipe. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
 

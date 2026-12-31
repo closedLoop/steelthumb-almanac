@@ -41,3 +41,18 @@ No release blocker found within the stated cultivated soil-bed scope. Amaranth a
 ## Checks
 
 Repository and standalone copied-bundle checks: **PASS**, 164 documents, 469 claims, 1454 local references. All 30 new claim statements appear in their readable bodies; numerical claim records retain principal quantity units/basis. Card links and separate plant/row distances were manually compared with owners and source passages. Registry rendering/validation passed: 440 candidates, 38 linked profiles and 22 system queues. All 12 relative links in this review and the global research README passed. `git diff --check` passed. Checks do not establish full OKF conformance, independent source replication, PROV export validity or garden outcomes.
+
+## Kenyan spider-plant direct sowing — 2026-12-31
+
+Previous turn was progress: Kenyan nightshade direct-sown route committed/pushed as 04e590c; starting worktree clean. Inspected existing spider task, crop and conflict record. Reopened WorldVeg 2024 (www-host fallback worked) and inspected spider management prose. SLU urban manual initially exposed credits but further browser retrieval failed; direct request terminated with DNS failure, not a live wait. Read both pages of the accessible BvAT/EOA original and adopted four prose claims. No source snippet or image supplied numerical evidence.
+
+Added direct sowing to the existing procedure, updated the crop card, source catalog and registry. Kept South African transplant guidance and the unresolved success conflict separate. Timing starts at emergence for thinning; spacing distinguishes rows from plants. The regional synthesis is not a verified cultivar trial. No medicinal, seed-rate, postharvest-soaking or food-preparation claim adopted.
+
+| Reviewed scope | I/S/F/C/Q/T/D/G/O/N (0–4) | Total /100 | Deductions and next evidence |
+| --- | --- | --- | --- |
+| Kenyan direct-sowing branch | 3/3/4/4/3/3/3/4/4/4 | 86.25 | Sowing/thinning sequence supported; named seed, dormancy, local water/nutrients and regional harvest performance open |
+| Source extension | 4/3/4/4/3/3/3/4/4/4 | 88.75 | Practical guide inspected with author credit; underlying EcoPort/AVRDC evidence not independently checked |
+
+Reader walk: identify cultivated seed, obtain local inputs, prepare bed, mark rows, sow/cover, track emergence separately from sowing, thin, and continue care while checking source scope for harvest. Poor emergence prompts investigation, not a guaranteed deadline. This resolves the lack of a documented seed alternative but does not resolve transplant efficacy. Ratings cover the additions; broader collection and global/system coverage remain incomplete. No field report invented. Goal remains active.
+
+Validation PASS: repository and standalone-copy structural checks (2717 documents, 8926 claims, 16569 local references), regenerated index (2716 concepts), inventory integrity (497 candidates, 485 linked profiles, 22 system queues), claim/body and quantity-basis inspection, and `git diff --check`. Final wording clarifies transplant-only card rows and actions without changing metadata, quantities or links. Full specification conformance, seed-lot efficacy, food preparation and global completeness remain unproven.

@@ -1143,7 +1143,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow sand ginger in a tropical pot](procedures/grow-sand-ginger-in-pots.md): Singapore container setup with moisture and heat checks.
 - [Grow small mizuna plants in Japanese planters](procedures/grow-mizuna-in-japanese-planters.md): An explicitly combined Japanese container route with source-specific layout and unresolved feeding inputs.
 - [Grow snow peas in a container](procedures/grow-snow-pea-container.md): Dwarf mangetout container establishment with an explicit rooting-depth gap.
-- [Grow spider plant (leaf vegetable) for leaves](procedures/grow-spider-plant.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Cleome gynandra leaf crop; starting route is identified seedlings.
+- [Grow spider plant (leaf vegetable) for leaves](procedures/grow-spider-plant.md): Separate South African transplant and Kenyan direct-sown soil-bed routes for identified Cleome gynandra leaf vegetables.
 - [Grow stevia transplants for leaves](procedures/grow-stevia-transplants.md): Annual ground route and a partial container branch from supplier guidance.
 - [Grow ulluco in a cool maritime bed](procedures/grow-ulluco-maritime.md): Conditional field establishment with unresolved local nutrition and harvest timing.
 - [Grow wasabi in shaded soil or a container](procedures/grow-wasabi-in-shaded-soil.md): Rooted-plant establishment and care with distinct moisture, heat and pest checks.
