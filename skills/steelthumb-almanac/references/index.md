@@ -953,7 +953,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish chard microgreens in a home tray](procedures/establish-chard-microgreens.md): A source-scoped Swiss chard presoak, covered sowing and emergence-care route in soilless mix.
 - [Establish Chicory Root](procedures/establish-chicory-root.md)
 - [Establish choy sum](procedures/establish-choy-sum.md): Singapore nursery/container branch and a separately scoped direct-sown field alternative.
-- [Establish Cilantro Microgreens (Trays, Thin Cap & Germination Weights)](procedures/establish-cilantro-microgreens.md)
+- [Establish cilantro microgreens in a home tray](procedures/establish-cilantro-microgreens.md)
 - [Establish claytonia for leaves or rosettes](procedures/establish-claytonia.md): Separate direct rosette sowing from a partial module route and local winter timing.
 - [Establish coffee in a Florida landscape](procedures/establish-coffee-florida.md): Nursery-stock selection, rootball placement and establishment observations.
 - [Establish culantro from nursery plugs](procedures/establish-culantro.md): Puerto Rican seedling and field branches, with explicit nursery inputs still to resolve.

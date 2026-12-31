@@ -1,3 +1,5 @@
+> Current status, 2026-12-31: establishment is superseded by the [home establishment review](cilantro-home-establishment-review.md). The initial score below is not a current full-collection pass; identity, yield, harvest/storage and controlled systems remain under audit.
+
 # Research Review: Cilantro Microgreens (`cilantro-microgreens`)
 
 Evidence audit of the OKF v0.2 collection for **Cilantro Microgreens** (*Coriandrum sativum* L., `microgreen-stage`), evaluating [crops/cilantro-microgreens.md](../../../skills/steelthumb-almanac/references/crops/cilantro-microgreens.md), [establish-cilantro-microgreens.md](../../../skills/steelthumb-almanac/references/procedures/establish-cilantro-microgreens.md), [harvest-cilantro-microgreens.md](../../../skills/steelthumb-almanac/references/procedures/harvest-cilantro-microgreens.md), and [cilantro-microgreens-research.md](../../../skills/steelthumb-almanac/references/sources/cilantro-microgreens-research.md) under the 10-dimension rubric (`I/S/F/C/Q/T/D/G/O/N`, scale `0-5`).
