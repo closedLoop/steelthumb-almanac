@@ -55,7 +55,7 @@ Retain the seed/plant label, leaf color and intended use. This leaf-shiso hub do
 | Seed handling | [Soaking, light and moisture](../procedures/establish-shiso.md#soak); germination temperatures disagree |
 | Care | [Water, partial shade, branching and feeding](../procedures/care-for-shiso.md) |
 | Leaf harvest | [Lower-leaf picking and gentle handling](../procedures/harvest-shiso.md) |
-| Other uses | [Red whole-plant harvest](../procedures/harvest-shiso.md#red); preserving, oil and microgreens need separate protocols |
+| Other uses | [Red whole-plant harvest](../procedures/harvest-shiso.md#red); preserving and oil need separate protocols; [young-shoot planning](../guides/mejiso-osaka-planning.md) is now a distinct partial branch |
 
 The container route combines explicitly identified Japanese source instructions, with a fertilizer-label input. It is a proposed synthesis, not a tested combined trial. Local Osaka dates and protected-crop lighting, plus hydroponics, aquaponics and aeroponics, remain open. [Sources and temperature disagreement](../sources/shiso-research.md).
 
@@ -66,3 +66,7 @@ The container route combines explicitly identified Japanese source instructions,
 ## Seed-purpose research
 
 [Perilla for culinary seed and oil](perilla-seed.md) now has a separate Korean seed-route draft. Its flowering and harvest decisions are distinct from this leaf collection.
+
+## Osaka young-shoot purpose
+
+[Mejiso regional context and tray planning](../guides/mejiso-osaka-planning.md) distinguish green/red shoots from mature leaves. [Harvest stages and scissor collection](../procedures/harvest-mejiso.md) extend that purpose; full nursery operation and food-storage endpoints remain open.

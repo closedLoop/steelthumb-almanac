@@ -1480,6 +1480,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest gboma leafy shoots](procedures/harvest-gboma-leafy-shoots.md): Initial shoot-picking task for established cultivated leaf-purpose gboma.
 - [Harvest globe artichoke buds](procedures/harvest-globe-artichoke.md): Readiness and physical cutting for an established flower-bud production route.
 - [Harvest green allspice berries](procedures/harvest-green-allspice-berries.md): Stage selection and small-batch collection before measured processing.
+- [Harvest green and red mejiso](procedures/harvest-mejiso.md): Purpose-specific true-leaf stages and scissor collection for already established food-shoot trays.
 - [Harvest green or dry chickpeas](procedures/harvest-chickpea.md): Separate fresh green-pod picking from mature-seed recovery.
 - [Harvest green pigeon peas for shelling](procedures/harvest-green-pigeon-peas.md): Hand-picked green pods and shelled seeds, with complete cooking and storage still unresolved.
 - [Harvest green tender pointed gourd](procedures/harvest-pointed-gourd.md): Food-stage selection and careful stalk cutting.
@@ -2491,6 +2492,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
 - [Plan Tobago pigeon-pea establishment and care](guides/pigeon-pea-tobago-planning.md): Caribbean home-garden guidance with unresolved depth/layout and photoperiod wording kept visible.
 - [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
+- [Plan young shiso shoots: Osaka context and tray guidance](guides/mejiso-osaka-planning.md): Regional mejiso identity and illustrated sowing sequence, retaining missing medium and operating inputs.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
 - [Polish oilseed flax: separate establishment routes](guides/flax-poland.md): Organic institute and breeder methods with explicit seed-count and stand distinctions.
@@ -3061,6 +3063,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
 - [Osaka kurona research notes](sources/osaka-kurona-research.md): Inspection scope, historical-source boundaries and next evidence for the named Osaka crop.
+- [Osaka mejiso and JA Sakai tray evidence](sources/mejiso-osaka-research.md): Original cultural entry and image-based nursery/harvest inspection, with scope and operational limitations.
 - [Osaka shirona research notes](sources/osaka-shirona-research.md): Identity, product scope and original trial boundaries for a partial regional collection.
 - [Ostrich fern long-term harvest study](sources/ostrich-fern-harvest-study.md): Original Maine trial methods and limits on interpreting partial harvest as sustainable yield.
 - [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.

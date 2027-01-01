@@ -46,3 +46,7 @@ Resolve seed-temperature effects by cultivar, lot age and treatment; obtain fert
 [^zennoh-shiso]: [ZEN-NOH Apron — シソ, February 2026; supervised by 山崎弘一郎](https://apron-web.jp/garden/saien/25027/).
 [^takii-green]: [Takii — 青シソ, catalog 00000634/1000](https://www.takii.co.jp/CGI/tsk/shohin/shohin.cgi?breed_seq=00000634/1000).
 [^takii-germ]: [Takii Q&A — シソのタネをまきましたが、発芽が悪いです](https://shop.takii.co.jp/s/qa/detail/446).
+
+## Osaka young-shoot follow-up
+
+[Mejiso source inspection](mejiso-osaka-research.md), 2027-01-01, adds a prefectural cultural entry and JA Sakai’s illustrated tray/harvest branch. This is partial purpose coverage; it does not resolve the earlier seed-temperature conflict or validate mature-leaf instructions for dense trays. Earlier source claims were not re-audited.
