@@ -56,11 +56,12 @@ Use labeled cultivated planting material; retain its green/red selection and sup
 | Light / soil / support | [Sun, drainage, moisture and trellis](../procedures/care-for-malabar-spinach.md#site) |
 | Slow growth | [Check night temperatures](../procedures/care-for-malabar-spinach.md#cool-nights) |
 | Harvest | [Pick young leaves and stems](../procedures/harvest-malabar-spinach.md#pick); separate [Taiwan repeat-picking interval](../procedures/harvest-malabar-spinach.md#taiwan-repeat) |
+| Kitchen | [Plain stir-fried leaves and tender stems](../procedures/stir-fry-malabar-spinach.md); preparation from a Singapore recipe component |
 | Flowering | [Review dryness and seasonal day length](../procedures/care-for-malabar-spinach.md#flowering) |
 | South Indian planting evidence | [Kerala calendar and Tamil Nadu layout comparison](../guides/malabar-spinach-south-india.md); incomplete regional procedure. |
 | Pot / bag / controlled systems | Final container dimensions, medium, irrigation and nutrient programme remain unresolved; seek crop-specific production instructions before selecting equipment. |
 
-[Inspected sources](../sources/malabar-spinach-research.md). These regional and supplier directions do not establish global performance, year-round production, comparative yield or universal propagation-from-cuttings success. The linked cutting tasks now supply field planting and a scoped planter method; local establishment performance and full planter sizing/feeding remain unresolved. Cultural food preparation, microgreens, hydroponics, aquaponics and aeroponics remain research targets.
+[Inspected sources](../sources/malabar-spinach-research.md). These regional and supplier directions do not establish global performance, year-round production, comparative yield or universal propagation-from-cuttings success. The linked cutting tasks now supply field planting and a scoped planter method; local establishment performance and full planter sizing/feeding remain unresolved. Broader cultural food preparation, microgreens, hydroponics, aquaponics and aeroponics remain research targets.
 
 
 [^wisconsin-malabar]: [Susan Mahr — Malabar spinach, Basella alba; Wisconsin Extension](https://hort.extension.wisc.edu/articles/malabar-spinach-basella-alba/).

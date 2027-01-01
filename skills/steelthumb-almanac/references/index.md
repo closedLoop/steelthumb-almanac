@@ -2061,6 +2061,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
 - [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
 - [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
+- [Stir-fry Malabar spinach leaves and tender stems](procedures/stir-fry-malabar-spinach.md): Plain vegetable component from a Singapore recipe with separate household handling guidance.
 - [Store and reheat refrigerated cooked leftovers](procedures/use-refrigerated-cooked-leftovers.md): Regional storage windows, protected refrigeration and measured reheating for household leftovers.
 - [Store chicory roots before forcing](procedures/store-chicory-roots.md): A supplier cold-storage branch with humidity, packaging and inspection controls.
 - [Store harvested parsnip roots](procedures/store-parsnip.md): Select, trim and refrigerate roots while monitoring conditions and quality.
@@ -2807,6 +2808,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Magenta spreen microgreen research sources](sources/magenta-spreen-microgreens-research.md): Explicit edible-stage support and generic tray guidance, with remaining method gaps.
 - [Magenta spreen research sources](sources/magenta-spreen-research.md): Identity, direct sowing and leaf picking with nursery and winter-system gaps.
 - [Makrut lime: leaf production and care boundaries](sources/makrut-lime-research.md): Species guidance, seasonal citrus adaptation and a bounded Indonesian pruning study.
+- [Malabar spinach cooking evidence](sources/malabar-spinach-cooking-research.md): Recipe-component attribution, measured batch and general produce-handling boundaries.
 - [Malabar spinach: inspected sources](sources/malabar-spinach-research.md): Source scopes, nomenclature and regional establishment differences.
 - [Malabar spinach: Taiwan and Singapore cutting evidence](sources/malabar-spinach-cuttings-research.md): Original field and planter methods with distinct scopes and remaining establishment inputs.
 - [Mandarin Research Synthesis](sources/mandarin-research.md): Curated taxonomic, horticultural extension, cold-hardiness, alternate-bearing thinning, and postharvest references for mandarin and satsuma cultivation (Citrus reticulata and hybrids).

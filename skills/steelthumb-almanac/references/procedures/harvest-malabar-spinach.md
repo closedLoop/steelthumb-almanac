@@ -72,7 +72,7 @@ This is the repeat-harvest branch from the recovered AVRDC guide, including plan
 
 Record the part picked and date; inspect subsequent branching and available young growth before another picking. The original supplier branch supplies no fixed cut height, harvest mass, days-to-first-pick or recovery interval. Check the [flowering and moisture branch](care-for-malabar-spinach.md#flowering) when leaf quality changes.
 
-This task ends at picking. Washing, measured refrigeration, storage life, recipes and nutritional composition need their own evidence. Do not infer a refrigerator setting or shelf life from this growing procedure. [Crop card](../crops/malabar-spinach.md) · [Source boundaries](../sources/malabar-spinach-research.md).
+This task ends at picking. A separate [plain stir-fry task](stir-fry-malabar-spinach.md) now covers one preparation from identified food-purpose greens. Measured refrigeration, storage life, additional recipes and nutritional composition need their own evidence. Do not infer a refrigerator setting or shelf life from this growing procedure. [Crop card](../crops/malabar-spinach.md) · [Source boundaries](../sources/malabar-spinach-research.md).
 
 
 [^johnny-malabar]: [Johnny’s Selected Seeds — Malabar Spinach Key Growing Information](https://www.johnnyseeds.com/growers-library/vegetables/greens/malabar-spinach-key-growing-information.html).
