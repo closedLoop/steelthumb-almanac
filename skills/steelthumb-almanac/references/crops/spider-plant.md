@@ -41,7 +41,7 @@ The leafy vegetable in the manual is Cleome gynandra.[^wrc-alv-2012]
 | South African transplant care | [Wet soil at transplanting; water through growth](../procedures/grow-spider-plant.md#moisture). |
 | Harvest | [Pick leaves/tips or cut back 10–40 cm above ground](../procedures/grow-spider-plant.md#harvest). |
 | Investigate | [Look for actual bagrada bugs with leaf-edge puncture patches](../procedures/grow-spider-plant.md#bagrada). |
-| Timing and systems | The Kenyan guide reports [6–8 days to emergence](../procedures/grow-spider-plant.md#kenya-emergence), not a seed-lot guarantee; maturity remains unresolved. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
+| Timing and systems | The Kenyan guide reports [6–8 days to emergence](../procedures/grow-spider-plant.md#kenya-emergence), not a seed-lot guarantee; use the [delayed-emergence investigation](../guides/spider-plant-seed-emergence.md). Maturity remains unresolved. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
 
 The [transplant evidence conflicts](../sources/african-leafy-vegetables-research.md#spider-transplant-conflict). The seedling route is conditional on local confirmation; a [Kenyan direct-sown alternative](../procedures/grow-spider-plant.md#kenya-sow) now supplies sowing and thinning guidance.
 

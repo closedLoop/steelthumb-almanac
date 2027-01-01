@@ -24,6 +24,10 @@ sources:
   title: Judith Henze, Mary Abukutsa-Onyango and Arnold Opiyo — Production and Marketing of African Indigenous
     Leafy Vegetables; SLE 2020, author upload 2021
   resource: https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables
+- id: blalogoe-2018
+  title: Seho Jelila Blalogoe (2018) — The physiology of germination and dormancy in seeds of Gynandropsis
+    gynandra, MSc thesis, University of KwaZulu-Natal
+  resource: https://researchspace.ukzn.ac.za/server/api/core/bitstreams/771da9ad-16b1-4264-9e19-174a3bfc5709/content
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -98,3 +102,13 @@ Opened the author-uploaded full text of Henze, Abukutsa-Onyango and Opiyo's hand
 Four brief original factual summaries extend the [shared transfer owner](../procedures/transplant-african-leafy-vegetables.md#kenya-afternoon). Numerical spacing/germination tables and nursery soil/seed ratios were not adopted. Generic age and hole depth do not override crop stage or establish stem burial. No illustration reproduced. Direct Egerton retrieval returned HTML rather than a usable PDF, and Humboldt landing-page retrieval failed; the author-uploaded full text supplied the inspected passages. DOI: 10.18452/23190. Complete local nursery sowing and placement inputs remain open.[^hortinlea-handbook]
 
 [^hortinlea-handbook]: [Henze, Abukutsa-Onyango and Opiyo — Production and Marketing of African Indigenous Leafy Vegetables](https://www.researchgate.net/publication/353702325_Production_and_Marketing_of_African_Indigenous_Leafy_Vegetables).
+
+## Spider-plant seed investigation, 2026-12-31
+
+Read Blalogoe's repository metadata and original thesis chapter 4 methods, results prose and conclusion. Added a [seed-emergence guide](../guides/spider-plant-seed-emergence.md). No numerical outcome or optimal treatment adopted; tables/figures were not visually audited. Treatment descriptions conflict, and chemical concentration also differs between general abstract and methods. Clarification remains necessary.[^blalogoe-2018]
+
+Inspected an International Scholars Journals PDF carrying Ochuodho and Modi's *Light-induced transient dormancy* title with a 2017 date, then the [Academic Journals publisher record](https://academicjournals.org/journal/AJAR/article-abstract/C038B7737381), which gives 2007 and DOI 10.5897/AJAR.9000466. Do not count these as independent experiments. The original publisher full-text version was not inspected; no setting from the differently dated copy adopted. Underlying 2005 research remains a lead.
+
+The Kenyatta-hosted *Overcoming Seed Dormancy* PDF failed browser retrieval and direct connection timed out. Its snippets support no claim. Next: retrieve original methods, resolve discrepancies, and match evidence to actual seed lots. Original summaries are MIT; external theses and articles retain their rights, and no PDF or figure is bundled.
+
+[^blalogoe-2018]: [Seho Jelila Blalogoe (2018) — The physiology of germination and dormancy in seeds of Gynandropsis gynandra, MSc thesis, University of KwaZulu-Natal](https://researchspace.ukzn.ac.za/server/api/core/bitstreams/771da9ad-16b1-4264-9e19-174a3bfc5709/content).

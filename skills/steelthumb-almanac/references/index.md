@@ -2164,6 +2164,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
 - [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
+- [Spider-plant seed: investigate delayed emergence](guides/spider-plant-seed-emergence.md): Separate seed-lot dormancy questions from a field-emergence estimate and unresolved laboratory treatments.
 - [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
 - [Stevia recirculating trial: methods and limits](guides/stevia-recirculating-trial.md): Taiwan study conditions and the decisions still needed for a reproducible growing route.
 - [Stevia regional evidence decisions](guides/stevia-regional-evidence.md): How Ontario observations change cold, pest, harvest and nutrient assumptions.

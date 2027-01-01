@@ -214,7 +214,7 @@ Three weeks after emergence, thin to 10–15 cm between plants.[^bvat-spider-gui
 <a id="kenya-water"></a>
 Sow at the onset of rains; water during vegetative growth when rainfall is inadequate.[^bvat-spider-guide]
 
-Editorial sequence: mark the rows, sow and cover, record the sowing date and seed lot, check moisture and emergence, then record the emergence date for the thinning interval. Use this branch's spacing rather than overlaying the transplant layout. Keep weeds from crowding the young stand and continue moisture checks through leaf growth. Do not treat delayed emergence alone as proof of seed failure: inspect moisture, crusting and seed condition before deciding whether to resow.
+Editorial sequence: mark the rows, sow and cover, record the sowing date and seed lot, check moisture and emergence, then record the emergence date for the thinning interval. Use this branch's spacing rather than overlaying the transplant layout. Keep weeds from crowding the young stand and continue moisture checks through leaf growth. Do not treat delayed emergence alone as proof of seed failure: inspect moisture, crusting and seed condition before deciding whether to resow. Use the [seed-lot investigation guide](../guides/spider-plant-seed-emergence.md) for dormancy and test-method limitations.
 
 Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Follow the existing leaf/tip harvest and pest-investigation sections as separately attributed South African guidance; their performance in this Kenyan seed-grown route has not been verified. This is not a cooked-food preparation method.
 
