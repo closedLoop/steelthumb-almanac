@@ -38,6 +38,7 @@ Choose seed labeled for fresh shelling, retaining cultivar height, maturity desc
 | Support and water | [Care route](../procedures/care-for-shelling-peas.md) |
 | Poor pod set | [Heat/water investigation](../procedures/care-for-shelling-peas.md#flower-loss) |
 | Picking and shelling | [Filled tender seed, then cooling](../procedures/harvest-shelling-peas.md) |
+| Cooking | [Usui pea rice](../procedures/cook-usui-pea-rice.md), with appliance prerequisites |
 | Tamil Nadu | [Regional source and missing inputs](../guides/shelling-pea-tamil-nadu.md) |
 | Cultivar, maturity and yield | [Usui regional selection and supplier route](../cultivars/pea-usui.md); maturity and yield need local evidence |
 

@@ -63,3 +63,19 @@ All five claims checked against original passages. True-leaf count, seedling hei
 Reader walk: select local sowing season and actual seed lot, observe plant stage before winter, resolve protection material/installation and support stability, then record damage and subsequent growth. Protection advice remains partial: obtain grade, anchoring, ventilation/removal and mulch depth before treating it as a procedure. Inspect moisture/exposure as well as cold timing before interpreting loss. Guide scope has no known blocker; deductions reflect operational gaps and untested regional transfer. Prior routes not recertified; no field validation or global completion claimed.
 
 Skill reflection: existing distinction between measurements, complete tasks and incomplete references handled this case; no amendment needed. Validation PASS after removing a Guide-incompatible applies_to relation: inventory (540 candidates, 528 linked profiles, 22 system queues), index (3,012 concepts), canonical and standalone copied-bundle checks (3,013 documents, 9,718 claims, 18,597 local references each), five claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Source passages and navigation reviewed manually. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.
+
+## Usui pea rice follow-up — 2026-12-31
+
+Codex author review after `409319e`. Added [cooking procedure](../../../skills/steelthumb-almanac/references/procedures/cook-usui-pea-rice.md), [source ledger](../../../skills/steelthumb-almanac/references/sources/usui-pea-cooking-research.md), four claims and crop/cultivar/harvest navigation. MAFF original ingredient list, six steps and credits inspected. Zojirushi original PDF downloaded after browser failure; visually inspected image-based PDF page 14, printed pages 26–27, with unit table on p. 26. No reliance on extracted blank text or search snippets.
+
+Claim comparison preserves shelled net weight, gō rather than ordinary cups, drained rice rather than an invented soak, and the source's water-before-seasoning sequence. Manual used only for units, not proof this particular model supports the recipe. Arithmetic conversions checked: 3 × 180 = 540 ml dry rice volume; 2 × 15 = 30 ml sake; 1 × 5 = 5 ml salt. No rice mass, universal water dose, clock time or thermal endpoint inferred. Narrative late-pea addition is excluded from the numbered recipe route.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cooking procedure | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| New source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop, cultivar, harvest and prior source navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Deductions: cooker compatibility and its normal water setting remain user-specific prerequisites; no measured cooking or storage trial. Reader walk starts with food-purpose ingredients, compatible appliance and calibrated measures, follows preparation and sequence, ends at serving, and links separate general leftover tasks. Unexpected cooking results prompt measurement/program review; no invented rescue setting. No blocker within the conditional cooking task; no full regional/global coverage implied.
+
+Existing skills handled units, source inspection and appliance prerequisites; no amendment needed. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,014 concepts), canonical and standalone copied-bundle checks (3,015 documents, 9,722 claims, 18,611 local references each), four claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual source and quantity review completed for this addition. Full OKF/PROV conformance, independent review, measured cooking outcomes and global completeness remain untested.

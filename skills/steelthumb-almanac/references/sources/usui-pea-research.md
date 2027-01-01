@@ -31,7 +31,7 @@ Inspected 2026-12-31. Original English summaries are MIT; external material reta
 
 ## Limits and next evidence
 
-[Usui hub](../cultivars/pea-usui.md) and [sowing task](../procedures/sow-usui-peas.md) keep name, food purpose and supplier instructions separate. No measured maturity, yield, disease resistance, fertilizer program or temperature tolerance adopted. Nursery, protected and recirculating systems remain unassessed. Obtain lot identity, local seasonal guidance and soil/support/winter inputs before assembling a complete regional route. Seek actual food preparation sources before authoring cooking or storage tasks.
+[Usui hub](../cultivars/pea-usui.md) and [sowing task](../procedures/sow-usui-peas.md) keep name, food purpose and supplier instructions separate. No measured maturity, yield, disease resistance, fertilizer program or temperature tolerance adopted. Nursery, protected and recirculating systems remain unassessed. Obtain lot identity, local seasonal guidance and soil/support/winter inputs before assembling a complete regional route. The [pea-rice source review](usui-pea-cooking-research.md) now supports one cooking task; other preparations and recipe-specific storage remain open.
 
 [^osaka-usui]: [Osaka Museum — 碓井豌豆, city bulletin attribution October 2008](https://www.osaka-museum.com/spot/search/?act=detail&id=522).
 

@@ -908,6 +908,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
 - [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
+- [Cook Usui pea rice](procedures/cook-usui-pea-rice.md): JA Kishu rice-cooker method with explicit Japanese measures and appliance prerequisites.
 - [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
@@ -3005,6 +3006,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [USask dwarf sour-cherry research](sources/usask-dwarf-sour-cherry-research.md): Hybrid scope, original breeder descriptions and Juliet visual maturity evidence.
 - [USask own-root cherry establishment research](sources/usask-sour-cherry-establishment-research.md): Planting and early-care passages with material-specific depth and remaining inputs.
 - [USask sour-cherry shrub pruning: research](sources/usask-sour-cherry-pruning-research.md): Original pruning prose and visual layout inspected, with measurement limits.
+- [Usui pea rice: inspected sources](sources/usui-pea-cooking-research.md): Recipe attribution, Japanese measurement interpretation and appliance limits.
 - [Usui pea: inspected sources](sources/usui-pea-research.md): Regional name and food-purpose evidence separated from commercial sowing instructions.
 - [Vanilla: source scope and reproductive stages](sources/vanilla-research.md): Florida growing evidence and Indian harvest guidance, with retained conflicts.
 - [Vietnamese coriander: inspected sources](sources/vietnamese-coriander-research.md): Identity, Singapore food use, regional propagation and partial care routes.

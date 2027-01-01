@@ -46,7 +46,7 @@ Shell promptly and cool, or cool the pods immediately and shell later.[^umn-peas
 
 Editorial sequence: select ready pods, detach without pulling over plants, open pods and collect the seeds, then follow the cooling branch appropriate to whether shelling happens now or later. Recheck younger pods on later visits. If samples are already tough, adjust the next picking stage; a full-looking pod alone is insufficient evidence of eating quality.
 
-This is a fresh-seed task, not a dry-seed threshing or edible-pod procedure. Full washing, cooking, storage-time and freezing/canning instructions remain a food-handling research task. No universal shelf life or preservation safety claim is supplied. [Care](care-for-shelling-peas.md) · [Crop](../crops/shelling-pea.md).
+This is a fresh-seed task, not a dry-seed threshing or edible-pod procedure. For Usui fresh seeds, [pea-rice cooking](cook-usui-pea-rice.md) supplies a washing and cooking route. Other preparations, recipe-specific storage-time and freezing/canning instructions remain research tasks. No universal shelf life or preservation safety claim is supplied. [Care](care-for-shelling-peas.md) · [Crop](../crops/shelling-pea.md).
 
 
 [^umn-peas]: [Cindy Tong, Marissa Schuh and Jill MacKenzie — Growing peas in home gardens, reviewed 2024](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas).

@@ -51,7 +51,7 @@ Usui (うすいえんどう / 碓井豌豆) is treated here as a named selection
 
 [Nichinou sowing and thinning](../procedures/sow-usui-peas.md) supplies one ground-establishment option. Use the [winter and support decision guide](../guides/usui-pea-winter-support.md) to resolve local season and support; prepared-soil inputs still need local guidance. [General shelling-pea care](../procedures/care-for-shelling-peas.md) and [harvest](../procedures/harvest-shelling-peas.md) retain their original geographic scope; combining them with this supplier route is an editorial transfer, not an Osaka trial.
 
-No universal maturity, yield, frost limit or container geometry is established. Wakayama's named regional selections require separate lot-specific research. Cooking amounts, heating and storage remain open; food-use names are not complete recipes. [Crop hub](../crops/shelling-pea.md) · [Evidence limits](../sources/usui-pea-research.md).
+No universal maturity, yield, frost limit or container geometry is established. Wakayama's named regional selections require separate lot-specific research. [Pea-rice cooking](../procedures/cook-usui-pea-rice.md) supplies a measured appliance-dependent route; other preparations and recipe-specific storage remain open. [Crop hub](../crops/shelling-pea.md) · [Evidence limits](../sources/usui-pea-research.md).
 
 [^osaka-usui]: [Osaka Museum — 碓井豌豆, city bulletin attribution October 2008](https://www.osaka-museum.com/spot/search/?act=detail&id=522).
 
