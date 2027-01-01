@@ -479,6 +479,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Waterleaf](crops/waterleaf.md): Waterleaf leaves: Singapore garden guidance and African cutting-production and culinary context.
 - [Watermelon](crops/watermelon.md): Sweet mature fruit with a regional seeded ground route and explicit seedless boundary.
 - [Wax gourd / winter melon](crops/wax-gourd.md): Benincasa hispida for young or mature fruit, with a named seed route.
+- [Western golden currant](crops/golden-currant.md): Identified western golden-currant fruit shrubs, with limited landscape care and unresolved fruit-production inputs.
 - [White fonio](crops/fonio.md): Digitaria exilis grain with West African field and postharvest guidance.
 - [White Guinea yam (Dioscorea rotundata)](crops/yam-dioscorea-rotundata.md): Initial West African production orientation and limited care/harvest tasks.
 - [White Sapote: Subtropical Non-Latex Citrus Relative (Casimiroa edulis)](crops/white-sapote.md): Cultivation, Rutaceae non-latex identity, cool-subtropical thresholds, stigma-abortion and cross-pollination biology, bitter peel/bruise physiology, toxic seed warnings, and stem-clipped harvesting for Casimiroa edulis (white sapote).
@@ -669,6 +670,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care for a wine cap bed](procedures/care-for-wine-cap-bed.md): Observe moisture, assess spring survival and replenish a supplier-scoped outdoor bed.
 - [Care for adzuki bean](procedures/care-for-adzuki-bean.md): Water management and cultivar-aware flowering and feeding decisions.
 - [Care for an asparagus bed](procedures/care-for-asparagus.md): Maintain crowns and ferns and investigate bent spears without assuming a single cause.
+- [Care for an established western golden currant](procedures/care-for-golden-currant.md): Limited landscape maintenance and aphid follow-up for an already established, identified shrub.
 - [Care for and harvest choy sum](procedures/care-and-harvest-choy-sum.md): Water-stress checks and separate leaf versus flowering-stem harvest branches.
 - [Care for and harvest gai lan](procedures/care-and-harvest-gai-lan.md): Moisture, caterpillar checks and distinct baby-leaf, floret and stalk harvest branches.
 - [Care for and harvest land cress](procedures/care-and-harvest-land-cress.md): Investigate moisture and leaf damage, then choose repeated picking or a terminal rosette cut.
@@ -2045,6 +2047,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Gboma establishment decisions](guides/gboma-establishment.md): Keep leaf and fruit layouts distinct and identify missing nursery inputs.
 - [Geneva cardoon blanching branches](guides/cardoon-geneva-blanching.md): Field and protected light-exclusion methods with source-specific quality criteria.
 - [Ginger regional production routes](guides/ginger-regional-routes.md): Keep Florida containers, Delaware baby ginger and Tamil Nadu soil guidance distinct.
+- [Golden currant: identity and regional boundaries](guides/golden-currant-contexts.md): Keep western landscape guidance, California ornamental advice and fruit-crop requirements distinct.
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
 - [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
@@ -2734,6 +2737,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Waterleaf: inspected sources](sources/waterleaf-research.md): Singapore garden sources, African PROTA production account and retained identity and route differences.
 - [Watermelon research sources](sources/watermelon-research.md): Original regional guidance and limits of the initial sweet-fruit collection.
 - [Wax-gourd research sources](sources/wax-gourd-research.md): Identity, named seed guidance and regional evidence boundaries.
+- [Western golden currant: research sources](sources/golden-currant-research.md): Inspected landscape and identity references with explicit fruit-production and taxonomy gaps.
 - [White fonio: inspected sources](sources/fonio-research.md): Cultivated identity and scoped West African agronomy with postharvest gaps.
 - [White Guinea yam research](sources/white-yam-research.md): IITA identity, production-purpose boundaries and trial care/harvest sources.
 - [White Sapote Research Bibliography and Source Gaps](sources/white-sapote-research.md): Verified botanical, extension, postharvest, phytosanitary, and toxicological bibliography and research gaps for Casimiroa edulis (white sapote, Rutaceae).

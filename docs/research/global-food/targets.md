@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-497 candidate names/purposes; 1 queued, 171 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
+498 candidate names/purposes; 1 queued, 172 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -396,7 +396,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Blueberry | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/blueberry.md) | Inspect PNW/Michigan commercial highbush guides, named chill-hour cultivar matrices, elemental-sulfur rate tables, and managed lowbush pruning routes. |
 | Cranberry | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/cranberry.md) | Add PNW/Wisconsin cultivar-yield comparisons and phenological frost-sprinkler critical temperature curves. |
 | Lingonberry | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/lingonberry.md) | Add cultivar soluble-solids (Brix) maturity thresholds, European fertigation rates, and container overwintering root-zone limits. |
-| Currant | queued; editorial-candidate | — | Umbrella discovery entry: blackcurrant, redcurrant and whitecurrant have scoped drafts. Resolve other identities/purposes and regional/system gaps; these crop entries are not a distinct-species count. |
+| Currant | queued; editorial-candidate | — | Umbrella discovery entry: black/red/white currants have scoped drafts; western golden currant now has partial landscape guidance. Resolve other taxa/purposes and regional/system gaps; entries are not a distinct-species count. |
 | Gooseberry | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/gooseberry.md) | Verify cultivar-by-cultivar sulfur-phytotoxicity sensitivity rankings (sulfur-shy European vs hybrid lines), minimum chill hours near Zone 7-8 southern edges, and post-2013 vCr blister rust susceptibility updates. |
 | Aronia | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/aronia.md) | Quantify shoot/spur vs. cane fruit-bud distribution (after ISU HTTP 403 block), cold-storage shelf days, and acidulated home-canning validation. |
 | Saskatoon | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/saskatoon.md) | Add fruiting-cultivar Entomosporium and rust susceptibility matrices, commercial row spacing/irrigation inches, and mechanical-shaker bruise thresholds. |
@@ -481,6 +481,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Cornelian cherry | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/cornelian-cherry.md) | Inspect pomological Brix/titratable acidity ripeness curves at fruit drop and chilled fresh storage windows across named Cornus mas cultivars. |
 | Carob | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/carob.md) | Gather empirical male-to-female pollinizer ratios, cultivar sugar and locust-bean-gum yield tables, smallholder fertilization schedules, home carob-pulp roasting profiles, and orchard field reports. |
 | Stone pine | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/stone-pine.md) | Author individual European registered grafted clone sheets (e.g. Spanish/Portuguese elite material) and add quantified North American orchard trials and Leptoglossus occidentalis (Dry Cone Syndrome) exclusion/management thresholds. |
+| Western golden currant | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/golden-currant.md) | Landscape identity and established care inspected; resolve clove-currant naming and complete fruit-focused establishment, pollination, pruning, harvest and regional/system routes. |
 
 ## cultivated-fungi
 
