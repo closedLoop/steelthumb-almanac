@@ -93,7 +93,7 @@ Editorial sequence: support the clump as it leaves the pot, expose enough roots 
 
 The Minnesota observations are retained to make an evidence tension visible: its annually managed ground crop is not identical to the RHS repeat-harvest pot. Neither source demonstrates that every second-autumn pot root has acceptable texture. Inspect samples and seek cultivar/system-specific evidence if repeated harvests are woody. Source comparison does not settle the optimal renewal interval.
 
-This procedure ends at root harvest and replanting. A sauce recipe, preservation protocol, food-use shelf life and saved-cutting winter storage need separate research. [Evidence scope](../sources/horseradish-research.md).
+This procedure ends at root harvest and replanting. A [refrigerated sauce recipe](prepare-refrigerated-horseradish-sauce.md) is now linked separately. Food-use shelf life and saved-cutting winter storage remain unresolved; the recipe is not a canning process. [Evidence scope](../sources/horseradish-research.md).
 
 
 [^rhs-horseradish]: [RHS Advice Team — How to Grow Horseradish](https://www.rhs.org.uk/herbs/horseradish/grow-your-own).

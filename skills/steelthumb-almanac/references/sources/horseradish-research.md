@@ -34,3 +34,8 @@ Regional differences remain explicit: Minnesota's ground production and RHS's re
 ## Polish regional follow-up
 
 [Polish evidence comparison](polish-horseradish-research.md) adds a scoped bed-establishment route and named farm’s harvest purposes. It preserves source lineage and conflicting geometry. Earlier UK/Minnesota claims were not re-reviewed.
+
+
+## Harvest and food follow-up
+
+[Harvest and food-handling evidence](horseradish-harvest-food-research.md) adds a hand-lifting branch, intact-root storage conditions and refrigerated sauce with jar preparation. Minnesota harvest/use passages were re-read; earlier planting and RHS claims were not fully re-reviewed.

@@ -180,7 +180,7 @@ Water amount, irrigation trigger and complete disease diagnosis remain unresolve
 
 ## Plan the harvest purpose
 
-The [Polish production and use guide](../guides/polish-horseradish-purposes.md) separates food-processing roots from later propagation stock. The reported calendars are not universal maturity cues or three harvests from one plant. This task ends with planted stock and early care; physical hand lifting, storage, local root-size readiness and a complete seasonal nutrient/water plan still need evidence. Do not use the UK container’s root-retention fraction as a field-harvest rule.
+The [Polish production and use guide](../guides/polish-horseradish-purposes.md) separates food-processing roots from later propagation stock. The reported calendars are not universal maturity cues or three harvests from one plant. This task ends with planted stock and early care; [Minnesota hand lifting and intact-root storage](lift-horseradish-roots.md) now supply a separate regional branch; local transfer, root-size readiness, storage duration and a complete seasonal nutrient/water plan still need evidence. Do not use the UK container’s root-retention fraction as a field-harvest rule.
 
 
 [^modr-horseradish2020]: [Emilia Sypnik, MODR Oddział Siedlce — Jak uprawiać chrzan?, Wieś Mazowiecka, March 2020, p. 31](https://www.modr.mazowsze.pl/images/wies-mazowiecka/dopobrania/Wies_Mazowiecka_03_2020.pdf).

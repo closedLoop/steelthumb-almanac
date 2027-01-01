@@ -30,3 +30,7 @@ Repository and standalone-copy checks pass: **1188 documents, 3949 claims, 8368 
 ## Polish regional follow-up, 2026-12-31
 
 See [Polish horseradish review](polish-horseradish-review.md) for scoped bed planting, named farm harvest purposes, source lineage and retained gaps. Earlier UK/Minnesota collection claims were not re-reviewed.
+
+## Hand harvest and food follow-up, 2026-12-31
+
+See [harvest and refrigerated-sauce review](horseradish-harvest-food-review.md) for the ground-lifting branch, intact-root storage conditions, jar preparation and fixed refrigerated recipe. Regional transfer and duration-specific storage remain open.

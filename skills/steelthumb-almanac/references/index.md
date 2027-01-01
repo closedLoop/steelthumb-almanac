@@ -1596,6 +1596,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Investigate Jerusalem artichoke problems](procedures/investigate-jerusalem-artichoke.md): Distinguish observations from candidate causes in beds and grow bags.
 - [Investigate suspected rust on oregano](procedures/investigate-oregano-rust.md): Observe rust-like signs, obtain identification and choose a scoped response.
 - [Lay out a Crandall currant row](procedures/lay-out-crandall-currant.md): Mark a supplier-described layout before planting; transplant inputs must be obtained separately.
+- [Lift and hold ground-grown horseradish roots](procedures/lift-horseradish-roots.md): Minnesota hand digging and trimming, with separately scoped intact-root refrigeration and Iowa storage conditions.
 - [Lift and prepare forcing-chicory roots](procedures/prepare-chicory-for-forcing.md): Select, trim and hold outdoor-grown roots for the RHS home forcing route.
 - [Lift and renew saffron corms](procedures/divide-saffron-corms.md): Recover sound dormant planting stock from an established saffron bed.
 - [Lift arracacha storage roots in the Brazilian field route](procedures/lift-arracacha-brazil.md): Manual harvest handling after a separately established readiness decision.
@@ -1799,6 +1800,8 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Prepare oyster paddy-straw bags using North Goa guidance](procedures/prepare-oyster-paddy-straw-goa.md): Regional thermal preparation, wet-mass spawning inputs and incubation conditions; unresolved operational details retained.
+- [Prepare refrigerated horseradish sauce](procedures/prepare-refrigerated-horseradish-sauce.md): NCHFP small-batch formulation with sterile jars, specified vinegar and refrigeration.
+- [Prepare sterile empty jars for a recipe](procedures/prepare-sterile-empty-jars.md): Washing, boiling-water preparation and altitude adjustment, distinct from processing filled jars.
 - [Process a small black-walnut harvest](procedures/process-black-walnuts-home-scale.md): Source-based home hulling, washing, air drying, cracking and freezer storage.
 - [Propagate and Establish Pandan](procedures/establish-pandan.md): Vegetative division of basal offsets and nodal stem cuttings, semi-shade moist-loam siting, container depth rules, and root-bound pest recovery for Pandanus amaryllifolius.
 - [Propagate and Establish Pepino Cuttings](procedures/establish-pepino.md)
@@ -2541,6 +2544,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hops research: Pacific Northwest, Northeast, and Intermountain home routes](sources/hops-research.md): Inspected extension cultivation and ASPCA veterinary toxicology sources for dioecious Humulus lupulus brewing cone production.
 - [Horned melon research sources](sources/horned-melon-research.md): Inspected identity, cultivation and harvest evidence with color and scope limits.
 - [Horse gram: inspected regional sources](sources/horse-gram-research.md): Species, regional establishment, disease descriptions and harvest evidence.
+- [Horseradish harvest and food-handling evidence](sources/horseradish-harvest-food-research.md): Annual ground harvest, intact-root storage and refrigerator-only sauce with jar preparation lineage.
 - [Horseradish research sources](sources/horseradish-research.md): Container guidance and Minnesota ground-production comparison.
 - [Huacatay research sources](sources/huacatay-research.md): Inspected farm instructions and historical Peruvian evidence boundaries.
 - [Hyacinth bean research sources](sources/hyacinth-bean-research.md): Inspected sources, distinct purposes and unresolved regional and preparation inputs.
