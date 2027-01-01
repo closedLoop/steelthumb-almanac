@@ -101,3 +101,15 @@ Manually checked manufacturer A-column product masses, 1000 L basis, low-EC note
 Deductions: unresolved historical preparation, incomplete mixing/handling and water-analysis inputs, no field transfer. Prior claims not recertified. Existing skill instructions cover product revision, conditional notes and provenance; no amendment needed. Next work is to establish actual preparation controls and historical supplementation or retain the replication gap explicitly.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,864 claims, 18,927 local references each); twelve claim/body/anchor joins including three new claims, manual Japanese table/footnote/basis review and `git diff --check`. Full specification conformance, independent review, field performance and global completeness remain untested.
+
+## Roodeplaat repeat-harvest branch — 2027-01-01
+
+Codex working-tree author review after `eac39d4`. Added [methods guide](../../../skills/steelthumb-almanac/references/guides/swiss-chard-roodeplaat-harvest.md) and [source record](../../../skills/steelthumb-almanac/references/sources/swiss-chard-roodeplaat-research.md), six claims, crop/cultivar navigation and backlog. Original publisher PDF text inspected, including methods on printed page 937. Direct downloads returned 403 and screenshot calls supplied no inspectable image; no graph outcome was adopted.
+
+Guide: I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/2/3/4/4/4, groups 35 + 27.5 + 20 = 82.5. Source: 3/3/4/4/3/3/3/4/4/4, groups 35 + 31.25 + 20 = 86.25. Navigation: only O/N assessed at 4/4, 20 assessed points each, no normalized total.
+
+Reader distinguishes named supplier material, continuous total inlet flow, nutrient controls and outer-leaf harvest retaining four small inner leaves. Interval treatments are not a preferred household schedule. No five-centimeter outdoor cut was imported. Deductions: density-list conflict, unresolved fertilizer analysis basis and apparatus, no graph/statistical audit, incomplete operating/harvest controls. The methods guide passes within its limited scope; complete growing-route readiness remains unproved. Prior claims not recertified.
+
+Skill reflection: existing source inspection, experimental-unit and uncertainty rules cover the abstract/methods conflict and cumulative harvest reporting. No skill change needed. Next inspect original apparatus methods, labels and outcome figures before issuing an operational schedule or performance claim.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,069 concepts); canonical and standalone copied-bundle checks (3,070 documents, 9,870 claims, 18,936 local references each); six claim/body/anchor joins, manual method/units/scope review, navigation links and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.

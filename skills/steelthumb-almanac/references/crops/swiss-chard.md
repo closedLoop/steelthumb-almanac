@@ -64,6 +64,8 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Tottori circulation methods](../guides/swiss-chard-tottori-flow.md) document Seiyou Shirokuki in a specific greenhouse container experiment. Nutrient composition, operating details and transferable performance remain unresolved. [Source scope](../sources/swiss-chard-tottori-flow-research.md).
 
+[Roodeplaat repeat-harvest research](../guides/swiss-chard-roodeplaat-harvest.md) adds named-material gravel-film methods and retained-leaf details, with [density and nutrient-reporting gaps](../sources/swiss-chard-roodeplaat-research.md).
+
 ## Remaining decisions
 
 The [RHS heat-bolting claim](../procedures/care-for-swiss-chard.md#heat-bolting) and [NC State’s contrary statement](../procedures/care-for-swiss-chard.md#heat-disagreement) disagree. That causal disagreement is unresolved: record cultivar, age, overwintering and conditions instead of diagnosing a flower stem from heat alone. The response here is tied to an observed stalk.

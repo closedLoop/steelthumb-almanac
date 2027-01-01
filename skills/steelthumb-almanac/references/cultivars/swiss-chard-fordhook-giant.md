@@ -97,6 +97,10 @@ Firm the soil lightly after sowing and keep it evenly moist.[^seedsplants-fordho
 
 Inspect emergence and record lot, sowing date, placement and moisture. Resolve multiple seedlings or uneven establishment with the lot’s instructions; this source supplies no thinning stage. The retailer’s seed interval is not the WRC final plant spacing and must not silently replace it.
 
+## Research context
+
+[Roodeplaat gravel-film research](../guides/swiss-chard-roodeplaat-harvest.md) used Hygrotech-supplied Ford Hook Giant. It does not establish equivalence to the supplier lots described above.
+
 ## Tasks and open decisions
 
 [WRC bed sowing](../procedures/sow-swiss-chard-south-africa.md) and [outer-leaf harvest](../procedures/harvest-swiss-chard-south-africa.md) are generic chard references, not a tested Fordhook Giant package. No cultivar-specific container, nursery, protected or soilless route is established. Local nutrient and water programs, full harvest readiness and postharvest handling remain open.

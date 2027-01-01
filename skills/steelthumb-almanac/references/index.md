@@ -2397,6 +2397,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swedish rutabaga establishment and harvest context](guides/rutabaga-sweden.md): Swedish garden and archived field guidance, with source-specific layouts and remaining local inputs.
 - [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
 - [Swiss chard circulation evidence from Tottori](guides/swiss-chard-tottori-flow.md): A scoped greenhouse methods reference with unresolved recipe and operational details.
+- [Swiss chard repeat-harvest research at Roodeplaat](guides/swiss-chard-roodeplaat-harvest.md): Named-material gravel-film methods with explicit reporting and transfer limits.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
@@ -2935,6 +2936,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ridge-gourd research sources](sources/ridge-gourd-research.md): Species, photoperiod and food-stage evidence with regional limits.
 - [Rocoto research sources](sources/rocoto-research.md): Peruvian field guidance, context boundaries and retained research gaps.
 - [Romanesco research sources](sources/romanesco-research.md): Named route, reused cauliflower tasks and unresolved covering and repeat-head claims.
+- [Roodeplaat Swiss chard harvest evidence](sources/swiss-chard-roodeplaat-research.md): Inspected methods, conflicting density lists and unresolved operational inputs.
 - [Rooibos (Aspalathus linearis) Primary Research Dossier](sources/rooibos-research.md): Source evaluation, primary provenance notes, and verified open gaps for rooibos fynbos cultivation, phosphorus sensitivity, diseases, and tea curing.
 - [Root parsley: inspected sources](sources/root-parsley-research.md): Supplier, RHS and Polish field-production evidence with scope boundaries.
 - [Rose Petals and Hips Research](sources/rose-petals-and-hips-research.md): Primary extension, botanical, and food-safety evidence summary for culinary Rosa petals and rose hips, including unresolved cultivar and yield gaps.
