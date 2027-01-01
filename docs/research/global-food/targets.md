@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 5 queued, 193 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 4 queued, 194 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -179,7 +179,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Konjac | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/konjac.md) | Locate household-scale Ca(OH)2 alkaline coagulation stoichiometry for fresh grated corm vs flour, dormant chilling-injury curves across 40-50 F (reconciling UW 42-50 F vs subtropical >=45-50 F), and corm-size NPK/spacing rates. |
 | Enset | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/enset.md) | Synthesize controlled hot-water thermal disinfestation thresholds for Pratylenchus goodeyi elimination across enset sucker sizes and quantitative soil pH boundary responses beyond fertile Nitisols. |
 | Suita kuwai | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/suita-kuwai.md) | Resolve product-specific feeding for one local container setup, current stock access, food keeping and seed-tuber storage; basic peeled-tuber cooking is now linked. |
-| Yam Daisy / Murnong | queued; australian-native-food-discovery | — | Resolve the historical Microseris lanceolata/scapigera naming against a current flora and nursery identity; retain community/source attribution; research cultivated-stock establishment, tuber harvest and preparation before a food route. See australian-native-food-discovery-review.md. |
+| Yam Daisy / Murnong | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/murnong-yam-daisy.md) | Microseris walteri scoped; obtain full nursery/storage trial methods, harvest and renewal protocol, food handling and locally attributed cultural sources. Other Microseris species and regional/system routes remain open. See murnong-review.md. |
 
 ## pulse-and-seed
 

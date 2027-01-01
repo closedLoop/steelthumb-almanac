@@ -328,6 +328,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mulberry](crops/mulberry.md)
 - [Mungbean (green gram)](crops/mungbean.md): Grain-purpose mungbean with distinct regional establishment and harvest evidence.
 - [Muntries](crops/muntries.md): Fruit-crop identity, supplier care and trellis guidance, with evidence on pollination limitations.
+- [Murnong yam daisy](crops/murnong-yam-daisy.md): Microseris walteri identity, seasonal growth and unresolved tuber-production methods.
 - [Mushroom plant (Rungia klossii)](crops/mushroom-plant-rungia.md): Herbaceous perennial leafy vegetable in Acanthaceae from Papua New Guinea whose crisp glossy leaves taste mildly of button mushrooms; not a fungus.
 - [Mustard greens](crops/mustard-greens.md): Leaf-purpose mustards, initially Brassica juncea, with a scoped Utah garden route.
 - [Mustard microgreens](crops/mustard-microgreens.md): Taxonomic overview, growing stage separation, substrate and blackout management, diagnostics, and food-safety profile for Brassiceae mustard microgreens harvested cleanly above the substrate at cotyledon to emerging first true leaf.
@@ -1898,6 +1899,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
 - [Select and hold harvested Tamatsukuri shiro-uri](procedures/hold-tamatsukuri-shiro-uri.md): Local produce-source quality cues and refrigerated holding for whole fruit.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
+- [Select botanically identified murnong stock](procedures/select-murnong-stock.md): Resolve nursery labels before applying species-specific tuber guidance.
 - [Select Cucurbita maxima leaves for harvest](procedures/select-maxima-leaves.md): Leaf-position selection on identified food plants, with unresolved repeat-harvest limits.
 - [Select mountain pepper stock for leaves or berries](procedures/select-mountain-pepper-stock.md): A nursery selection task that separates crop purpose from reproductive requirements.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
@@ -2240,6 +2242,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mountain pepper site and heat-stress checks](guides/mountain-pepper-care.md): Tasmanian home-growing guidance and a supplier-scoped symptom check.
 - [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
 - [Muntries pollination: why stock identity matters](guides/muntries-pollination.md): Controlled-cross evidence and a cautious diagnostic path for poor fruit set.
+- [Murnong establishment evidence](guides/murnong-establishment-evidence.md): Distinguish dormant-tuber findings from complete nursery and food-production protocols.
 - [Myanmar tea: beverage and edible products](guides/myanmar-tea-products.md): Regional product distinctions and the evidence needed for processing instructions.
 - [Nameko long logs: Japanese seasonal management](guides/nameko-japanese-log-management.md): Kinokkusu incubation and harvest decisions, with cross-supplier differences retained.
 - [Naranjilla greenhouse reproduction decisions](guides/naranjilla-greenhouse-pollination.md): Pollination and seasonal-light evidence, with boundaries for planning protected fruit production.
@@ -2691,6 +2694,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mungbean: inspected sources](sources/mungbean-research.md): Regional evidence, historical limits and next research for grain mungbean.
 - [Muntries propagation research inspection](sources/muntries-propagation-research.md): Original cutting-trial methods and independent nursery seed evidence, with endpoint and denominator limitations.
 - [Muntries research sources and gaps](sources/muntries-research.md): Identity, supplier trellis instructions and controlled-pollination evidence with retained uncertainties.
+- [Murnong research sources and gaps](sources/murnong-research.md): Botanical concepts, attributed restoration evidence and unresolved harvest methods.
 - [Mushroom plant (Rungia klossii) — Source Research](sources/mushroom-plant-rungia-research.md): Primary ethnobotanical, agronomic, botanical, and nursery literature dossier for Rungia klossii, contrasting PNG highland cropping with temperate/subtropical garden practice.
 - [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.
 - [Mustard microgreens: research sources and evidence gaps](sources/mustard-microgreens-research.md): Source registry and evidence assessment for Brassica juncea and Sinapis alba mustard microgreens across extension food safety, seeding density trials, diagnostics, and controlled-environment lighting studies.
