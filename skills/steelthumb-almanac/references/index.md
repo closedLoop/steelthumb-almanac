@@ -440,6 +440,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sugar Maple](crops/sugar-maple.md): Deciduous North American hardwood (Acer saccharum) managed in healthy maple stands for freeze-thaw spring xylem sap boiled in lead-free equipment to 66-67% sucrose syrup.
 - [Sugar snap peas](crops/sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
 - [Sugarcane](crops/sugarcane.md): Warm-season perennial tropical grass (Saccharum officinarum and interspecific Saccharum hybrids) grown from nodal stalk cuttings for fresh juice, syrup, and jaggery/cane sugar.
+- [Suita kuwai](crops/suita-kuwai.md): Local tuber crop identity and a partial Osaka bucket route.
 - [Summer savory](crops/summer-savory.md): Satureja hortensis leaf crop with species-specific establishment and scoped shared care.
 - [Sunflower shoots](crops/sunflower-shoots.md): Young annual-sunflower shoots harvested before the true-leaf stage.
 - [Surinam cherry](crops/surinam-cherry.md): Eugenia uniflora (pitanga), a ribbed tropical-subtropical Myrtaceae shrub-tree with dark-purple sweeter selections, resinous unripe fruit, seed toxicity, and regional invasiveness restrictions.
@@ -1161,6 +1162,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow snow peas in a container](procedures/grow-snow-pea-container.md): Dwarf mangetout container establishment with an explicit rooting-depth gap.
 - [Grow spider plant (leaf vegetable) for leaves](procedures/grow-spider-plant.md): Separate South African transplant and Kenyan direct-sown soil-bed routes for identified Cleome gynandra leaf vegetables.
 - [Grow stevia transplants for leaves](procedures/grow-stevia-transplants.md): Annual ground route and a partial container branch from supplier guidance.
+- [Grow Suita kuwai in a bucket](procedures/grow-suita-kuwai-bucket.md): Partial municipal soil-and-water method with unresolved setup inputs and contrasting workshop practice.
 - [Grow ulluco in a cool maritime bed](procedures/grow-ulluco-maritime.md): Conditional field establishment with unresolved local nutrition and harvest timing.
 - [Grow wasabi in shaded soil or a container](procedures/grow-wasabi-in-shaded-soil.md): Rooted-plant establishment and care with distinct moisture, heat and pest checks.
 - [Grow water chestnut through the Australian season](procedures/grow-water-chestnut-australia.md): Seasonal planting, water transitions and pre-harvest draining; final lifting and full container design require a continuation.
@@ -2733,6 +2735,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sugar Beet Research Notes and Source Appraisal](sources/sugar-beet-research.md): Verified agronomic, soil chemistry, micronutrient, and pathology literature supporting sucrose sugar beet cultivation.
 - [Sugar Maple Research Notes and Source Appraisal](sources/sugar-maple-research.md): Verified botanical, silvicultural DBH, freeze-thaw climatology, lead-prevention, sanitation, and syrup-boiling evidence for Acer saccharum.
 - [Sugarcane Research Notes and Source Appraisal](sources/sugarcane-research.md): Verified botanical, extension, and pathology evidence base for Saccharum officinarum and hybrid sugarcane cultivation, seedcane sanitation, and harvest.
+- [Suita kuwai research notes](sources/suita-kuwai-research.md): Original Japanese sources, operating-method differences and remaining route decisions.
 - [Sumac primary studies and Iranian food context](sources/sumac-primary-studies.md): Inspected phenology, selection research and an Iranian cultural nomination, with unresolved data conflicts.
 - [Sunflower shoot research](sources/sunflower-shoots-research.md): Product-specific harvest and hull handling with bounded hydroponic evidence.
 - [Surinam cherry: inspected sources](sources/surinam-cherry-research.md): Synthesized botanical, extension, agroforestry, and Florida invasive-assessment evidence for Eugenia uniflora.
