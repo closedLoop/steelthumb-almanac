@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Winter squash
-description: Mature-fruit squash with an initial outdoor bed route and type-dependent curing.
+description: Mature-fruit squash routes, type-dependent curing and a scoped Cucurbita maxima leaf task.
 status: draft
 sources:
 - id: umd-winter-squash
@@ -38,11 +38,12 @@ Choose labeled culinary seed and retain its species, cultivar and harvest-purpos
 | Moisture / feeding | [Care and soil-test inputs](../procedures/care-for-winter-squash.md) |
 | Fruit failure | [Pollination investigation](../procedures/care-for-winter-squash.md#investigate) |
 | Harvest | [Maturity check and stem cut](../procedures/harvest-winter-squash.md) |
+| C. maxima leaves | [Leaf-position selection](../procedures/select-maxima-leaves.md#select); repeat harvest and food preparation unresolved |
 | After harvest | [Acorn exception, curing and storage](../procedures/cure-store-winter-squash.md) |
 | Calendar / yield | Obtain a locally suitable cultivar packet; no universal maturity or yield promised |
 | Pots / bags / protected / soilless | Geometry, root medium, nutrition, support and pollination controls unresolved |
 
-[Sources and next research](../sources/winter-squash-research.md). This is a regional starter collection, not global cultivar coverage. Seed, leaf and flower food uses need their own evidence.
+[Sources and next research](../sources/winter-squash-research.md). This is a regional starter collection, not global cultivar coverage. The linked leaf task applies only to identified C. maxima; it does not complete leaf production. Seed, flower and other species’ leaf uses need separate evidence.
 
 
 [^umd-winter-squash]: [University of Maryland Extension — Growing Winter Squash in a Home Garden, updated April 5, 2023](https://extension.umd.edu/resource/growing-winter-squash-home-garden).

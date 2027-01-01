@@ -496,7 +496,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Wine cap mushroom](crops/wine-cap.md): Cultivated wine cap with a supplier-scoped outdoor wood-chip bed route.
 - [Winged bean](crops/winged-bean.md): Young-pod winged bean with supplier establishment and Singapore/Florida context.
 - [Winter savory](crops/winter-savory.md): Satureja montana leaf crop with species-specific establishment and scoped shared care.
-- [Winter squash](crops/winter-squash.md): Mature-fruit squash with an initial outdoor bed route and type-dependent curing.
+- [Winter squash](crops/winter-squash.md): Mature-fruit squash routes, type-dependent curing and a scoped Cucurbita maxima leaf task.
 - [Wood ear mushroom (Auricularia heimuer, A. cornea, A. auricula-judae)](crops/wood-ear.md)
 - [Wormwood (Artemisia absinthium)](crops/wormwood.md): Drought-adapted, lean-soil bitter Asteraceae perennial (Artemisia absinthium) requiring sharp drainage, spring cutback, cool shade drying, and strict thujone dosing and biliary/pregnancy exclusions.
 - [Yacon](crops/yacon.md): Smallanthus sonchifolius with initial maritime growing and Peruvian harvest guidance.
@@ -1824,6 +1824,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Save garden orach seed](procedures/save-orach-seed.md): Separate seed production, staged branch harvest and careful cleaning.
 - [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
+- [Select Cucurbita maxima leaves for harvest](procedures/select-maxima-leaves.md): Leaf-position selection on identified food plants, with unresolved repeat-harvest limits.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
 - [Separate and clean dried cumin seed](procedures/clean-and-dry-cumin-seed.md): Manual seed separation and batch handling; drying endpoint and storage validation remain unresolved.
 - [Shell and winnow dried flour corn](procedures/shell-and-winnow-grain-maize.md): Small-batch removal of kernels and cob debris, with drying and food acceptance kept separate.
