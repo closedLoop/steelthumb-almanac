@@ -39,14 +39,14 @@ steelthumb:
 
 # Acerola: inspected sources
 
-Accessed 2026-11-14. All eight sources returned HTTP 200 and were read directly. Applies to [acerola](../crops/acerola.md).
+Applies to [acerola](../crops/acerola.md). The original catalog recorded inspection of eight sources on 2026-11-14. The current [harvest evidence review](acerola-harvest-research.md) re-inspects only Morton’s relevant passages and UH-CTAHR F_N-36 p. 1. Other source summaries below remain pending passage-level reassessment; accessibility alone does not confirm their claims.
 
 - **USDA-ARS GRIN-Global (`Malpighia emarginata`)**: confirms *Malpighia emarginata* DC. as the accepted species for cultivated Barbados cherry / acerola while tracing historic synonyms (*M. glabra*, *M. punicifolia*) across agronomic texts.[^grin-emarginata]
-- **Morton, *Fruits of Warm Climates* (1987)**: primary cultivation monograph covering `'Florida Sweet'` vs. `'B-15'`/`'B-17'`, frost limits (-1.1 °C young / -2.2 °C mature), **soil pH >=5.5 liming to 6.5 (>=20 cm deep)**, 60-day misted cutting protocol and resistant-rootstock grafting rationale, bee pollination vs. wind failure, 22-day bloom-to-harvest speed, orange-red vs. full-red harvest, no-water-tank handling, -12.2 °C freezing, **Meloidogyne incognita var. acrita / Radopholus similis**, **glove/long-sleeve protection against irritating shoot hairs**, **Curaçao pediatric seed-obstruction cases**, and MIT/INCAP vitamin C assays.[^morton-acerola]
+- **Morton, *Fruits of Warm Climates* (1987)**: primary cultivation monograph covering `'Florida Sweet'` vs. `'B-15'`/`'B-17'`, frost limits (-1.1 °C young / -2.2 °C mature), **soil pH >=5.5 liming to 6.5 (>=20 cm deep)**, 60-day misted cutting protocol and resistant-rootstock grafting rationale, bee pollination vs. wind failure, 22-day bloom-to-harvest speed, orange-red vs. full-red harvest, no-water-tank handling, -12.2 °C freezing, **Meloidogyne incognita var. acrita / Radopholus similis**, **glove/long-sleeve protection against irritating shoot hairs**, and MIT/INCAP vitamin C assays.[^morton-acerola]
 - **UF/IFAS Extension FPS-390 (rev. Oct 2023)**: supplies landscape siting (Zones 9B–11, well-drained **nematode-free** non-saline soil, 3–6 ft spacing, layering/cuttings) and lists nematodes/stinkbugs/scales.[^uf-fp390]
 - **Singapore NParks Flora & Fauna Web**: confirms shrub/tree habit to 6 m, bee pollination, and seed/grafting/air-layering methods.[^nparks-glabra]
 - **World Agroforestry Database 4.0 (2009)**: verifies `(4 + 2) × 3 m` double-row and 3–4 m orchard spacing, `'Florida Sweet'` & `'B-15'` fruit metrics, drought tolerance vs. waterlogging sensitivity, and root-knot nematode impact.[^icraf-glabra]
-- **UH-CTAHR F_N-36 (2014) & F_N-49 (2017)**: F_N-36 enforces <=2-layer clamshell packing and immediate field cooling (extending life 4 -> 10 d); F_N-49 lists cutting media/humidity requirements.[^ctahr-fn36][^ctahr-fn49]
+- **UH-CTAHR F_N-36 (2014) & F_N-49 (2017)**: use the [harvest source record](acerola-harvest-research.md) for F_N-36’s inspected scope and storage limits.[^ctahr-fn36] F_N-49 propagation guidance remains pending reassessment.[^ctahr-fn49]
 - **PMC9902769 (2023)**: confirms *Malpighia emarginata* in Table 2 as a documented host of virulent *Meloidogyne enterolobii* root-knot nematodes.[^pmc-9902769]
 
 ## Open evidence gaps

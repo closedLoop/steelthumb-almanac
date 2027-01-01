@@ -85,32 +85,6 @@ steelthumb:
     - source_id: morton-acerola
       relation: supports
       locator: Description and Harmful Effects
-  - id: orange-red-vs-full-red-harvest
-    kind: recommendation
-    statement: 'Pick thin-skinned fruits at orange-red (turning yellow-to-red) for juicing, jelly, or maximum vitamin C retention, or almost fully bright red for fresh table eating, packing <=2 layers in clamshells with field cooling.'
-    applicability:
-      conditions: 'Fruits mature in ~22 days from flowering; fresh fruit bruises within hours and spoils in 3–4 days unchilled.'
-    evidence:
-    - source_id: morton-acerola
-      relation: supports
-      locator: Harvesting, Keeping Quality, and Food Value
-    - source_id: ctahr-fn36
-      relation: supports
-      locator: Acerola, p. 1
-    quantity:
-      property: bloom_to_ripeness_days
-      unit: d
-      min: 21
-      max: 28
-  - id: whole-fruit-seed-caution
-    kind: recommendation
-    statement: 'Separate and spit out the 3 ridged triangular inedible stones when eating fresh fruit and supervise young children eating wild or abundant cherries: clinicians in Curaçao documented intestinal inflammation and obstruction in children swallowing large quantities whole.'
-    applicability:
-      conditions: 'Applies to fresh out-of-hand eating; strained purees remove seeds mechanically.'
-    evidence:
-    - source_id: morton-acerola
-      relation: supports
-      locator: Description, Food Uses, and Harmful Effects
 ---
 
 # Acerola
@@ -132,11 +106,12 @@ Because seed germination is erratic (5–50%) and seedlings segregate widely tow
 **Wear gloves and long sleeves:** Young shoots and petioles bear fine, white silky hairs that irritate bare skin during pruning and inside-canopy picking.[^morton-acerola]
 
 <a id="orange-red-vs-full-red-harvest"></a>
-- **Harvest stage:** Pick fruit **orange-red (turning yellow to red)** for jam, puree, and top ascorbic acid yield (green-to-half-ripe fruit retains the highest vitamin C and travels slightly firmer), or pick **almost fully bright red** for fresh eating.[^morton-acerola][^ctahr-fn36]
-- **Fragility:** Pack <=2 layers deep in vented clamshells and chill within 3 hours—**never immerse picked fruit in water tanks**, which rapidly leaches pigment and vitamin C.[^ctahr-fn36][^morton-acerola]
+Use the [harvest and field-packing procedure](../procedures/harvest-acerola.md): the Hawaii almost-red picking cue and Morton’s earlier processing stage remain distinct. Packing and immediate cooling are maintained there; no general storage lifetime is established.
 
 <a id="whole-fruit-seed-caution"></a>
-**Seed-ingestion caution:** Each cherry holds 3 winged, corrugated, leathery, inedible stones; spit out seeds or strain cooked pulp, as doctors in Curaçao have repeatedly treated children for intestinal inflammation and bowel obstruction after swallowing large quantities of whole fruits.[^morton-acerola]
+See [stone separation](../procedures/harvest-acerola.md#morton-remove-stones) for subsequent preparation. A complete food-processing route remains unresolved.
+
+The Hawaii harvest entry names its crop *Malpighia emarginata*.[^ctahr-fn36] Harvest guidance has a [separate evidence scope](../sources/acerola-harvest-research.md). The remaining cultivation and taxonomy guidance has not been reassessed in that review.
 
 ## Quick reference
 
@@ -147,11 +122,11 @@ Because seed germination is erratic (5–50%) and seedlings segregate widely tow
 | Planting and pollination | Space **3–4 m** square (or 1.5–1.8 m screens / `(4+2) × 3 m` double rows); [maintain bee activity for good fruit set](../procedures/establish-acerola.md#spacing-and-bees) |
 | Pruning, water, and feeding | Water regularly during establishment (older shrubs drought-hardy yet bloom after rains); fertilize balanced NPK+Mg after main crop with [Cu/Zn/Mn foliar sprays on limestone](../procedures/establish-acerola.md#feeding-and-pruning) |
 | Diagnostics / investigate | Canopy decline/yellowing with root galls = [root-knot (`Meloidogyne`) or burrowing nematodes](../procedures/establish-acerola.md#diagnostics-nematodes-flies); deformed fruit/maggots = [Caribbean fruit fly or stinkbugs](../procedures/establish-acerola.md#diagnostics-nematodes-flies); leaf spots = *Cercospora bunchosiae* |
-| Harvest and postharvest | Wear **gloves & long sleeves**; pick cool early morning **every 1–3 d** (orange-red processing / bright red fresh); [pack <=2 layers in clamshells & cool within 3 h (never water-dump)](../procedures/harvest-acerola.md#thin-skin-packing) |
-| Safety and handling | **Irritating leaf hairs** (PPE required); **discard/strain 3 triangular stones** (pediatric obstruction risk); rapid **3–4 day** non-frozen spoilage |
+| Harvest and postharvest | [Almost-red picking; at most two layers; immediate field cooling](../procedures/harvest-acerola.md). The historical three-hour transfer limit is not a cooling delay. |
+| Handling and preparation | [Protect against irritating hairs and separate stones](../procedures/harvest-acerola.md); washing, storage temperature and validated preservation remain separate work. |
 | Sources and gaps | Florida, Hawaii, Puerto Rico, GRIN, and PMC nematology sources; named nematode-resistant commercial rootstock availability and indoor pot yield curves remain open — see [sources](../sources/acerola-research.md) |
 
-[Establishment & care procedure](../procedures/establish-acerola.md) · [Harvest & postharvest procedure](../procedures/harvest-acerola.md) · [Sources & synthesis](../sources/acerola-research.md).
+[Establishment & care procedure](../procedures/establish-acerola.md) · [Harvest & field-packing procedure](../procedures/harvest-acerola.md) · [Sources & synthesis](../sources/acerola-research.md).
 
 [^grin-emarginata]: [USDA-ARS GRIN-Global — Taxon: Malpighia emarginata DC.](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=404858).
 [^morton-acerola]: [Julia F. Morton — Barbados Cherry (Malpighia punicifolia / emarginata), Fruits of Warm Climates, 1987](https://hort.purdue.edu/newcrop/morton/barbados_cherry.html).

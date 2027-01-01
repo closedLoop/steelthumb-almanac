@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "f835bd565e8c000ad642c87d8a804f658c49a20b037848b5ff08976395a383d7",
+  "registry_sha256": "d376fc85bd6b3bb6237d2684f49e6f188b8679a6c7e7ba699e12cc33f4157c3f",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -22,55 +22,39 @@
       "findings": []
     },
     {
-      "path": "docs/research/global-food/acerola-review.md",
-      "sha256": "d5eb02a334db88378bcd652de0f0a2c8c5a4d7aaf59536640de8f5abc2e1c250",
+      "path": "docs/research/global-food/acerola-harvest-repair-review.md",
+      "sha256": "906392e6bee8f69150f0ad1ce6aac61edfa37719dbfe9db7f1e998ffe0e539cf",
       "target_ids": [
         "acerola"
       ],
       "records": [
         {
-          "line": 15,
-          "notation": "5/13/10/10/9/9/9/10/10/10",
-          "kind": "outside-both-ranges"
+          "line": 30,
+          "notation": "4/4/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
         },
         {
-          "line": 16,
-          "notation": "5/13/10/9/9/9/10/10/10/10",
-          "kind": "outside-both-ranges"
+          "line": 31,
+          "notation": "4/4/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
         },
         {
-          "line": 17,
-          "notation": "5/14/10/10/9/9/9/10/10/10",
-          "kind": "outside-both-ranges"
+          "line": 32,
+          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
+          "kind": "partial-raw"
         },
         {
-          "line": 18,
-          "notation": "5/14/10/10/9/9/9/10/10/10",
-          "kind": "outside-both-ranges"
+          "line": 33,
+          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
+          "kind": "partial-raw"
+        },
+        {
+          "line": 34,
+          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
+          "kind": "partial-raw"
         }
       ],
-      "findings": [
-        {
-          "line": 15,
-          "kind": "outside-both-ranges",
-          "excerpt": "5/13/10/10/9/9/9/10/10/10"
-        },
-        {
-          "line": 16,
-          "kind": "outside-both-ranges",
-          "excerpt": "5/13/10/9/9/9/10/10/10/10"
-        },
-        {
-          "line": 17,
-          "kind": "outside-both-ranges",
-          "excerpt": "5/14/10/10/9/9/9/10/10/10"
-        },
-        {
-          "line": 18,
-          "kind": "outside-both-ranges",
-          "excerpt": "5/14/10/10/9/9/9/10/10/10"
-        }
-      ]
+      "findings": []
     },
     {
       "path": "docs/research/global-food/achira-review.md",

@@ -1352,7 +1352,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Dry Garden Angelica](procedures/harvest-angelica.md): Part-specific harvest windows, pre-cut hemlock verification, furocoumarin PPE handling, coarse root washing, and low-heat drying for Angelica archangelica leaves, stems, roots, and fruits.
 - [Harvest and Dry Monk Fruit by DAP for Peak Mogroside V](procedures/harvest-monk-fruit.md): Pollination-date 70-85 DAP harvesting before bitter immature harvest, controlled 70 C hot-air dehydration from ~74.5% down to <=15% storage moisture, and avoiding >90 C scorching.
 - [Harvest and dry-clean naranjilla](procedures/harvest-naranjilla.md): Ecuadorian market-stage picking and initial handling; direct-use maturity and storage remain separate decisions.
-- [Harvest and handle acerola](procedures/harvest-acerola.md): Gloved early-morning harvest, orange-red vs. bright-red picking stage, shallow <=2-layer clamshell packing, dry rapid cooling (never water tanks), and seed-ingestion safety for Malpighia emarginata.
+- [Harvest and field-pack acerola](procedures/harvest-acerola.md): Gentle picking and shallow field packing for cultivated acerola; cooling guidance is separate from unresolved storage and food-processing endpoints.
 - [Harvest and handle amaranth microgreens: home harvest and storage](procedures/harvest-amaranth-microgreens.md)
 - [Harvest and handle buckwheat microgreens: cut above hulls before true-leaf bitterness](procedures/harvest-buckwheat-microgreens.md)
 - [Harvest and handle cultivated king oysters](procedures/harvest-king-oyster.md): Product-specific harvest cues, supplier refrigeration advice and a separately scoped retail-study interval.
@@ -2606,6 +2606,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 ## Sources
 
 - [Acai Research Sources](sources/acai-research.md): Verified HTTP 200 taxonomy, Embrapa Amazonian upland and floodplain cultivation guides, SciELO varzea ecology and thermal blanching protocols, and peer-reviewed Chagas disease, anthocyanin stability, and Euterpe conservation studies.
+- [Acerola harvest: inspected evidence and limits](sources/acerola-harvest-research.md): Passage-level harvest and field-packing evidence, with unresolved temperature, processing and storage decisions.
 - [Acerola: inspected sources](sources/acerola-research.md): Synthesized botanical, extension, postharvest, and root-knot nematology sources for Malpighia emarginata (Barbados cherry).
 - [Achira: initial source review](sources/achira-research.md): Colombian field manual and Kew name reconciliation, with processing and regional gaps.
 - [Adzuki bean: inspected sources](sources/adzuki-bean-research.md): Japanese cultivar, home-growing and seasonal evidence with explicit limits.

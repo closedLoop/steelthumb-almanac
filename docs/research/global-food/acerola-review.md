@@ -1,5 +1,7 @@
 # Acerola Initial Research Review
 
+Historical assessment; its rating notation does not conform to the current rubric. See the [harvest repair review](acerola-harvest-repair-review.md) for the replacement harvest assessment and unresolved collection review. The original record below is retained, not re-certified.
+
 Author review (`w3-c8-myrtaceae-averrhoa-acerola`), 2026-11-14. OKF v0.2 collection for `acerola` (*Malpighia emarginata* DC.), integrating USDA GRIN taxonomy, Julia Morton's cultivation/postharvest monograph, UF/IFAS FPS-390, Singapore NParks, World Agroforestry 4.0, UH-CTAHR F_N-36/F_N-49, and PMC9902769 root-knot nematology.
 
 ## Narrative Walk and Synthesis
