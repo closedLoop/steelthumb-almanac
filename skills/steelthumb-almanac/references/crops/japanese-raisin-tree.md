@@ -43,7 +43,7 @@ steelthumb:
 
 <a id="edible-part"></a>Oregon State identifies the swollen flower stalk as edible and distinguishes it from the small seed-bearing fruit.[^osu-hovenia]
 
-Use identified nursery material; Chinese raisin tree is another name used by the linked RHS profile. This entry does not authenticate a specimen or establish edible uses for other plant parts.
+Check [regional identity and provenance](../guides/japanese-raisin-tree-identity.md) before transferring nursery instructions. Use identified nursery material; Chinese raisin tree is another name used by the linked RHS profile. This entry does not authenticate a specimen or establish edible uses for other plant parts.
 
 ## Quick reference
 

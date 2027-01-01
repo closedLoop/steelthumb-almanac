@@ -80,7 +80,7 @@ steelthumb:
 
 # Japanese raisin tree seed-treatment decisions
 
-For identified [Japanese raisin tree](../crops/japanese-raisin-tree.md), use this guide to assess nursery instructions and reported success. The [site guide](japanese-raisin-tree-site.md) covers the broader choice between seeds and cuttings.
+Resolve the [regional identity check](japanese-raisin-tree-identity.md) before importing another source’s settings. For identified [Japanese raisin tree](../crops/japanese-raisin-tree.md), use this guide to assess nursery instructions and reported success. The [site guide](japanese-raisin-tree-site.md) covers the broader choice between seeds and cuttings.
 
 ## Obtain a complete lot-specific route
 

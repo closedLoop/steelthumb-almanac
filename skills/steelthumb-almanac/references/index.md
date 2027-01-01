@@ -2368,6 +2368,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum care and fruit-set investigation](guides/japanese-plum-care.md): Separate moisture, inadequate set and excessive fruit load.
 - [Japanese plum pollination: Japanese source context](guides/japanese-plum-pollination-japan.md): Directed donor matches and handling prerequisites from a regional advisory.
 - [Japanese plum pruning: Yamanashi cultivar distinctions](guides/japanese-plum-pruning-yamanashi.md): Assess cultivar and vigor before choosing cuts or framework changes.
+- [Japanese raisin tree regional identity checks](guides/japanese-raisin-tree-identity.md): Resolve Hovenia names and material provenance before transferring Thai nursery guidance.
 - [Japanese raisin tree seed-treatment decisions](guides/japanese-raisin-tree-seed-evidence.md): Supplier scarification options and laboratory result interpretation with unresolved nursery inputs.
 - [Japanese raisin tree site and propagation decisions](guides/japanese-raisin-tree-site.md): Scoped landscape guidance and propagation leads without a complete production route.
 - [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
