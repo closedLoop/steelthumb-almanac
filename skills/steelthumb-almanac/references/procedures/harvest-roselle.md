@@ -26,6 +26,9 @@ sources:
   title: 'Hibiscus: Post-Production Management for Improved Market Access — Anne Plotto, FAO, reviewed
     22 April 2004'
   resource: https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_Hibiscus.pdf
+- id: reap-roselle-27
+  title: Roselle — REAP Teaching Leaflet 27
+  resource: https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -105,6 +108,16 @@ steelthumb:
     - source_id: fao-roselle-2004
       relation: supports
       locator: Printed p. 13, section 2.2
+  - id: reap-calyx
+    kind: recommendation
+    statement: Pick tender, plump, fleshy fruits 15–20 days after flowering; remove
+      the calyx by hand.
+    applicability:
+      conditions: REAP home-garden calyx harvest; cultivar unspecified.
+    evidence:
+    - source_id: reap-roselle-27
+      relation: supports
+      locator: PDF p. 2, Cultivation, second paragraph
   relations:
   - predicate: applies_to
     target: /crops/roselle.md
@@ -136,6 +149,14 @@ Use clean harvest tools and containers; any water used to wash roselle should be
 <a id="keep-off-soil"></a>
 FAO advises keeping harvested calyces off soil and transporting them in clean containers.[^fao-roselle-2004]
 
+
+## REAP calyx branch
+
+<a id="reap-calyx"></a>
+Pick **tender, plump, fleshy fruits 15–20 days after flowering**, removing the calyx by hand.[^reap-roselle-27]
+
+The clock starts at flowering, not sowing, and accompanies an observed readiness cue. Record the actual material and stage; this does not establish a fixed maturity date for every cultivar. Follow the clean-handling steps above. REAP's separate medicinal and drying statements are not a food-storage validation or treatment recommendation here.
+
 ## Follow-up and boundaries
 
 For a small leaf harvest, selective picking with stems retained is an editorial adaptation of the repeated-harvest research. No precise cutting height or safe maximum removal fraction was established. Record the material taken and observe regrowth before another substantial cut. Leaf stripping cannot be assumed to preserve the same calyx yield; use separately labeled plants if comparing purposes.
@@ -153,3 +174,5 @@ Seed saving is a later endpoint than tender calyx harvest. This procedure does n
 [^sare-roselle]: [ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves and Calyces — Richard VanVranken, Rutgers Cooperative Extension](https://projects.sare.org/project-reports/one11-151/).
 [^rutgers-roselle]: [FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez, October 2018](https://njaes.rutgers.edu/fs1298/).
 [^fao-roselle-2004]: [Hibiscus: Post-Production Management for Improved Market Access — Anne Plotto, FAO, reviewed 22 April 2004](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_Hibiscus.pdf).
+
+[^reap-roselle-27]: [Roselle — REAP Teaching Leaflet 27](https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf).

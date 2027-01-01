@@ -77,3 +77,22 @@ Reader task: distinguish the rainfed Damazin evidence from older irrigated Shamb
 No release blocker within the declared evidence-comparison scope; useful partial drafts, not field validation. The source-fitness deduction reflects the reporting weaknesses; fidelity scores cover only the narrowly retained statements and explicit limits. No global climate/culture queue is closed. Existing skill requirements for original methods, table inspection and preserved conflicts were sufficient; no skill edit needed.
 
 Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9085 claims, 17107 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Both roselle purpose rows retain the same crop hub. Manual claim/body/source comparisons and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, field efficacy or complete global coverage.
+
+## African leaf-purpose and REAP home-garden extension — 2026-12-31
+
+Previous turn: **progress**, `de033e5` committed/pushed; clean worktree verified. Codex author review of four new claims across planting and harvest, crop links, source notes and both roselle registry rows. The original PROTA4U article and REAP two-page PDF were opened; adopted passages and author/date metadata were read directly. Claims rely on prose rather than numerical figures or tables. Underlying PROTA references and REAP illustrations were not independently inspected. Neither a synthesis nor a teaching leaflet is treated as a replicated named-cultivar trial.
+
+Reader task: choose leaf versus calyx purpose before adopting a layout; use the purpose-specific depth/geometry, identify the remaining stand target, or follow the separate home-garden branch after obtaining its missing seed-depth instruction. Follow the harvest-stage cue with its correct clock. Units and between-hole versus between-row distances were checked against source prose; the approximate metric gloss was not substituted for two distinct imperial distances. A reported regional practice is not a current universal Sudan recommendation. No calyx-trial thinning count is inserted into the leaf branch, and no seed-depth substitution is hidden.
+
+The planting instructions now include a direct leaf-purpose sow/cover sequence with the final stand and local inputs explicitly unresolved. Failed establishment leads to checking seed identity, measured moisture and actual depth with the provider, without a fabricated rescue dose. Harvest retains clean handling and separate food-storage limits. No clinical, yield, drying, seed-oil or recipe claims are adopted. No firsthand outcome was supplied.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop navigation | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Local cultivar and complete regional route remain unresolved. |
+| Planting branches | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Final leaf stand and REAP seed depth require compatible local instructions. |
+| Harvest addition | 3/3/4/4/3/3/3/4/4/4 | 35 | 31.25 | 20 | 86.25 | Stage cue usable; cultivar response and calibrated postharvest process still needed. |
+| Source additions | 3/3/4/4/4/3/3/4/4/4 | 35 | 33.75 | 20 | 88.75 | Trace synthesis to original regional methods; no independent trial inspection. |
+
+Usable partial drafts; no release blocker within stated scope. Source-fitness deductions retain synthesis/teaching limitations. Older source claims are not renewed by these scores; no global region or system is marked complete. Existing skill rules about purpose, original passages, time origins and untested adaptations covered this work, so no skill change was needed.
+
+Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9089 claims, 17112 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual source/claim/body quantities and `git diff --check` passed. These checks establish neither exhaustive OKF conformance nor field efficacy or complete global coverage.

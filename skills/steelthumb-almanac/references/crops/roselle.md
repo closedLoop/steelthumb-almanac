@@ -87,6 +87,7 @@ Use labeled cultivated food roselle, not an unidentified ornamental hibiscus or 
 | Material / purpose | [Thai Red supplier differences](../cultivars/roselle-thai-red.md); select leaves, calyces or seed before scheduling |
 | Light / season | [Florida light, water and planting context](../procedures/plant-roselle.md#florida); [regional flowering evidence](../guides/roselle-regional-evidence.md) |
 | Seed depth | [FAO ground branch](../procedures/plant-roselle.md#direct-depth); [Molokai Thai Red nursery branch](../procedures/plant-roselle.md#hawaii-start) |
+| African leaf / home-garden branches | [Purpose-specific sowing and spacing](../procedures/plant-roselle.md#african-leaf-layout); [REAP calyx readiness](../procedures/harvest-roselle.md#reap-calyx) |
 | Spacing | [Virginia calyx-oriented layout](../procedures/plant-roselle.md#virginia-layout); do not replace it with a dense leaf layout |
 | Nursery / emergence | [Singapore tray care](../procedures/plant-roselle.md#nursery); temperature- and seed-lot-specific performance remains unknown |
 | Water / feed | [Moisture and purpose-dependent nutrient decisions](../procedures/care-for-roselle.md) |

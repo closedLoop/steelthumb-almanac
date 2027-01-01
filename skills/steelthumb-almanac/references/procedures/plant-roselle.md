@@ -24,6 +24,12 @@ sources:
   title: 'FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez,
     October 2018'
   resource: https://njaes.rutgers.edu/fs1298/
+- id: prota-roselle-2011
+  title: Hibiscus sabdariffa — McClintock and El Tahir, PROTA4U, 2011
+  resource: https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa
+- id: reap-roselle-27
+  title: Roselle — REAP Teaching Leaflet 27
+  resource: https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -128,6 +134,34 @@ steelthumb:
       unit: cm
       value: 15
       basis: Source container soil-depth lead only; not pot volume or width.
+  - id: african-leaf-layout
+    kind: recommendation
+    statement: For leaves, sow 3–5 seeds/hole, 2–3 cm deep; space holes 40–60 cm and
+      rows 60–90 cm apart.
+    applicability:
+      conditions: PROTA African leafy-vegetable guidance; cultivar unspecified.
+    evidence:
+    - source_id: prota-roselle-2011
+      relation: supports
+      locator: Propagation and planting, first paragraph
+  - id: african-rainfed-start
+    kind: recommendation
+    statement: Sow rainfed roselle at the beginning of the rainy season.
+    applicability:
+      conditions: PROTA rainfed soil cultivation; local onset must be established.
+    evidence:
+    - source_id: prota-roselle-2011
+      relation: supports
+      locator: Propagation and planting, third paragraph
+  - id: reap-layout
+    kind: recommendation
+    statement: Direct-sow in full sun; thin after emergence to 4 × 3 feet.
+    applicability:
+      conditions: REAP home-consumption guidance; cultivar unspecified.
+    evidence:
+    - source_id: reap-roselle-27
+      relation: supports
+      locator: PDF p. 2, Cultivation, first paragraph
   relations:
   - predicate: applies_to
     target: /crops/roselle.md
@@ -156,6 +190,24 @@ NParks sows individually in seedling or potting mix, mists to dampness daily and
 <a id="soil-assessment"></a>
 Rutgers advises a soil test before establishment and fertilizer based on the test 2–4 weeks after field planting.[^rutgers-roselle]
 
+
+## African leaf-purpose and REAP home-garden branches
+
+<a id="african-leaf-layout"></a>
+For leaf production, PROTA gives **3–5 seeds/hole at 2–3 cm depth**, with **40–60 cm between holes and 60–90 cm between rows**.[^prota-roselle-2011]
+
+<a id="african-rainfed-start"></a>
+Its rainfed branch starts at the **beginning of the rainy season**.[^prota-roselle-2011]
+
+Use identified food-roselle seed selected for leaves; mark the intended layout, sow, cover and retain the seed-lot instructions. This is a broad regional synthesis, not a named Sudanese cultivar trial. The inspected leaf-layout passage does not establish the final plants per hole. Confirm that stand target and the local water/fertility plan before making a complete production prescription. Do not borrow the Damazin calyx trial's thinning count automatically.
+
+<a id="reap-layout"></a>
+REAP's home-garden branch uses **direct sowing in full sun**, followed by thinning after emergence to **4 × 3 feet**.[^reap-roselle-27]
+
+Keep those two distances distinct; the leaflet's approximate metric gloss is not a square-grid conversion. Its seed depth is not specified. Confirm the lot's depth before sowing rather than silently borrowing the separate leaf-purpose branch. [REAP's harvest cue](harvest-roselle.md#reap-calyx) belongs to its own home-consumption context.
+
+For both branches, document emergence and losses. Investigate seed identity, actual moisture and planting depth with the provider if establishment is poor; no emergence deadline, fertilizer dose or rescue treatment is invented. Continue with the separately scoped [care guidance](care-for-roselle.md), recording any cross-source adaptation.
+
 ## Follow one branch through establishment
 
 For the FAO ground branch, sow and cover at its depth/layout in prepared draining soil. For nursery-grown Thai Red, the Hawai‘i depth can be paired with NParks moisture/shelter checks and the Virginia field layout only as an explicit cross-source adaptation. Record that combination and observe emergence, rooting and transplant condition; no fixed emergence deadline or irrigation volume is established for that combination. Keep the actual packet's instructions with the crop record.
@@ -179,3 +231,7 @@ Label sowing/transplant dates and purpose, record emergence and losses, then use
 [^sese-roselle-culture]: [Roselle Culture — Southern Exposure Seed Exchange](https://www.southernexposure.com/growing-guides/roselle-culture.pdf).
 [^nparks-roselle]: [Roselle — NParks GardeningSG, 25 April 2025](https://gardeningsg.nparks.gov.sg/gardening-resource-library/roselle/).
 [^rutgers-roselle]: [FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez, October 2018](https://njaes.rutgers.edu/fs1298/).
+
+[^prota-roselle-2011]: [Hibiscus sabdariffa — McClintock and El Tahir, PROTA4U, 2011](https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa).
+
+[^reap-roselle-27]: [Roselle — REAP Teaching Leaflet 27](https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf).

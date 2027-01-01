@@ -36,6 +36,12 @@ sources:
   title: Response of Roselle and Soybean to inter-row spacing — Adlan et al., NJAS
     10(2), 2025
   resource: https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/
+- id: prota-roselle-2011
+  title: Hibiscus sabdariffa — McClintock and El Tahir, PROTA4U, 2011
+  resource: https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa
+- id: reap-roselle-27
+  title: Roselle — REAP Teaching Leaflet 27
+  resource: https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -87,3 +93,14 @@ Read the original eleven-page paper's methods, results and conclusions; visually
 Reporting conflicts remain: abstract says 2×2, methods 2×3; first-season calyx significance differs between results prose and Table 5. Plot-area reporting needs clarification. Only the two [method descriptions](../guides/roselle-regional-evidence.md#damazin-layout) are adopted. Tables beyond the inspected pages were not visually audited; no yield superiority, LER forecast or pesticide instruction is imported. This is source inspection, not field validation.
 
 [^damazin-roselle-2025]: [Full paper](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/) and [publisher metadata](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/view/242).
+
+## African planting and REAP harvest extension — 2026-12-31
+
+PROTA4U credits N. C. McClintock and I. M. El Tahir (2011). Read Propagation and planting, Management, Harvesting and bibliographic metadata. It is a synthesis; its underlying references were not independently inspected. No yield, medical, historical trade or fertilizer-efficacy claims are adopted. Original factual summaries are provided here; PROTA's text is licensed CC BY-NC-SA 3.0 Netherlands and is not reproduced.[^prota-roselle-2011]
+
+Read REAP's original two-page leaflet, including Cultivation and Using Roselle. Its contact address is Nairobi; publication date is unspecified, and the URL directory is not used as a publication date. Adopted claims use prose, not illustrations. This is home-garden teaching, not a named-cultivar trial or clinical evidence. No medicinal, preservation or recipe claims are imported.[^reap-roselle-27]
+
+The [planting branches](../procedures/plant-roselle.md#african-leaf-layout) retain purpose and source scope. Resolve final leaf stand, seed-lot depth for REAP, local inputs and cultivar response before asserting complete regional establishment.
+
+[^prota-roselle-2011]: [PROTA4U](https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa).
+[^reap-roselle-27]: [REAP Teaching Leaflet 27](https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf).
