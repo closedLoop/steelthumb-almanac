@@ -551,6 +551,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Amarela de Senador Amaral arracacha](cultivars/arracacha-amarela-senador-amaral.md): Named Brazilian arracacha selection with breeder origin, root description and qualified harvest timing.
 - [ARC-NE-2 nectarine](cultivars/arc-ne-2-nectarine.md): South African nectarine selection with model-specific chilling and fruit-use descriptors.
 - [Arka Anamika okra](cultivars/okra-arka-anamika.md): Breeder-scoped pod and disease-tolerance description; regional growing settings unresolved.
+- [Ayakaze cabbage (彩風)](cultivars/cabbage-ayakaze.md): Named Japanese cabbage material with source-specific maturity and applicability limits.
 - [Berggarten culinary sage](cultivars/sage-berggarten.md): Named culinary sage selection with Iowa extension habit and hardiness guidance.
 - [Bhagwa pomegranate](cultivars/bhagwa-pomegranate.md): Named Indian fruiting selection with a conditional fruit-set maturity interval.
 - [Blackcurrant Ben Sarek](cultivars/blackcurrant-ben-sarek.md): A compact named blackcurrant with source-specific descriptive traits.
@@ -568,6 +569,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Celina white lupin](cultivars/celina-white-lupin.md): Named white-lupin identity with supplier-use distinctions and batch-quality limitations.
 - [Celtuce: Summer 38](cultivars/celtuce-summer38.md): Preliminary Davis seasonal observations for a named stem-lettuce cultivar.
 - [Chia: Mexican White (Strictly Medicinal Seeds)](cultivars/chia-mexican-white.md): Supplier-defined white-seeded selection with scoped establishment directions.
+- [Chorus cabbage (コーラス)](cultivars/cabbage-chorus.md): Named Japanese cabbage material with source-specific maturity and applicability limits.
 - [Clove currant Crandall](cultivars/clove-currant-crandall.md): Named nursery selection with a Dutch row-layout branch and incomplete fruit-growing guidance.
 - [Convoy F1 savoy cabbage](cultivars/cabbage-convoy-f1.md): Breeder-identified savoy selection with seasonal positioning and unresolved local growing inputs.
 - [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
@@ -2709,6 +2711,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jackfruit Research Summary](sources/jackfruit-research.md): Synthesized botanical, tropical extension, Rhizopus artocarpi pathology, latex handling, and maturity-cues literature supporting Artocarpus heterophyllus cultivation and processing guidance.
 - [Japanese apricot cultivar and regional research](sources/apricot-japan-research.md): Original breeder evidence and Nagano advisory context for material selection.
 - [Japanese bucket-rice research sources](sources/japanese-bucket-rice-research.md): JA Group original Japanese guidance and unresolved kit/lifecycle inputs.
+- [Japanese cabbage cultivar evidence](sources/cabbage-japanese-cultivars-research.md): Ayakaze and historical Chorus descriptions, calendar inspection and transfer limits.
 - [Japanese cabbage harvest evidence](sources/cabbage-japan-harvest-research.md): Readiness, cutting and seasonal head habit from original Japanese sources.
 - [Japanese jute-mallow establishment research](sources/jute-mallow-japan-research.md): Supplier direct-sowing instructions and prefectural moisture guidance, with unresolved food-use differences.
 - [Japanese nameko log guidance: inspected evidence](sources/nameko-japanese-research.md): Kinokkusu source scope and unresolved differences from the North American supplier route.

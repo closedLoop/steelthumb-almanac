@@ -59,6 +59,8 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Takii’s bag-route comparison](../guides/cabbage-takii-bags.md) distinguishes named material, reused bags and a prefilled product. It retains missing cabbage-specific container inputs.
 
+Named Japanese material: [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus](../cultivars/cabbage-chorus.md), including supplier maturity bases and historical regional seasons.
+
 ## Remaining decisions
 
 RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.

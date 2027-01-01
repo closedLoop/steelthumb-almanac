@@ -40,3 +40,15 @@ Reader walk: identify intended cabbage and bag input history, distinguish materi
 Skill reflection: existing source-applicability, precursor lineage and complete-task rules adequately prevent merging reused medium with a precharged product. No skill amendment needed. Next inspect exact product and named cultivar documents, then operational inputs.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,076 concepts); canonical and standalone copied-bundle checks (3,077 documents, 9,886 claims, 18,973 local references each); four claim/body/anchor joins, manual Japanese passage/applicability review, navigation and source links, and `git diff --check`. Independent review, full specification conformance, field performance and global completeness remain untested.
+
+## Named Japanese cultivars — 2027-01-01
+
+Codex working-tree author review after `835c0fd`. Added [Ayakaze](../../../skills/steelthumb-almanac/references/cultivars/cabbage-ayakaze.md), [Chorus](../../../skills/steelthumb-almanac/references/cultivars/cabbage-chorus.md) and [source record](../../../skills/steelthumb-almanac/references/sources/cabbage-japanese-cultivars-research.md), nine descriptive claims and navigation/target updates. Read original catalog, dated release and summer 2008 article. Rendered original PDF page 10 after browser screenshot failure; visually checked calendar prose/graphic and spacing. Ayakaze calendar inspected without adopting exact dates.
+
+Each cultivar I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/2/3/4/4/4: 35 + 27.5 + 20 = 82.5. Source record 3/3/4/4/3/3/3/4/4/4: 35 + 31.25 + 20 = 86.25. Navigation O/N 4/4 only, 20 assessed points without normalized totals. Deductions: supplier lineage only, historical Chorus calendar, no current packet or complete nursery/nutrient/container inputs. Scoped cultivar profiles pass; complete cultivation routes remain partial. Previous claims not recertified.
+
+Reader walk: select exact material, distinguish transplant-to-harvest from sowing age, identify local seasonal category, confirm current packet and nursery protection, and retain unverified bag performance. A head-mass estimate is not a yield trial; plant spacing does not supply row width. Seasonal envelopes do not pair every start with every end. Early cool-region nursery protection is retained as a limitation.
+
+Skill reflection: existing rules for dates, source lineage, calendar graphics and measurement basis cover these additions. No amendment needed. Next inspect current packets, local nursery controls and bag-specific inputs.
+
+Validation PASS after correcting two cultivar relation targets to include `.md`: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,079 concepts); canonical and standalone copied-bundle checks (3,080 documents, 9,895 claims, 18,990 local references each); nine claim/body/anchor joins, manual Japanese source/calendar/units review and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.

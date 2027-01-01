@@ -82,6 +82,8 @@ The cabbage instructions transplant into a solar-treated bag and link to a secon
 <a id="prefilled-product"></a>
 The current Sonomanma Yasai Batake page describes a self-standing prefilled bag with adjusted medium and coated fertilizer already added.[^takii-prefilled-bag]
 
+The named selections now have separate [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus](../cultivars/cabbage-chorus.md) profiles. Their supplier descriptions do not close the bag setup gaps.
+
 ## Decisions still needed
 
 The reused-medium and precharged-product descriptions are distinct input conditions. Do not combine their fertilizer instructions without identifying the actual medium history and product analysis. The cabbage page’s organic compound fertilizer is unspecified, and its initial placement wording does not settle whether the quantity is total or per placement. No fertilizer dose is adopted here.[^takii-cabbage-bag]
