@@ -903,6 +903,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check a food thermometer in ice water](procedures/check-food-thermometer-ice-water.md): A household reference-point check with instrument-specific adjustment and retest boundaries.
 - [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
+- [Check lion’s mane fruiting temperature, humidity and airflow](procedures/check-lions-mane-fruiting-environment.md): Measure and investigate fruiting-space conditions without treating general extension ranges as a strain recipe.
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
 - [Check retinodes-labelled stock identity](procedures/check-retinodes-stock-identity.md): Document and resolve a nursery label before selecting species-specific growing guidance.
 - [Check suspected myrtle rust without moving plant material](procedures/check-suspected-myrtle-rust.md): Look for rust-associated signs and obtain regional diagnostic advice before handling suspect growth.
@@ -2912,6 +2913,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lima bean: inspected sources and regional limits](sources/lima-bean-research.md): Temperate and Hawaiian guidance, source inconsistencies and remaining research.
 - [Lime Research Bibliography and Source Gaps](sources/lime-research.md)
 - [Lingonberry research: acid evergreen beds, pollination gain, and two-flush harvests](sources/lingonberry-research.md): Inspected university extension, organic grower, and boreal pollination ecology sources covering Vaccinium vitis-idaea establishment, salt/N sensitivity, diagnostics, and cold benzoic-acid storage.
+- [Lion’s mane fruiting-environment evidence](sources/lions-mane-environment-research.md): NCAT species-level temperature and general fruiting-humidity guidance with measurement limits.
 - [Lion’s mane outdoor harvest research](sources/lions-mane-outdoor-harvest-research.md): Original site and harvest passages, unresolved forcing disagreement and transfer limits.
 - [Lion’s mane storage research](sources/lions-mane-storage-research.md): Species-scope tracing and separation of experimental equipment from storage advice.
 - [Lion’s mane totem research](sources/lions-mane-totem-research.md): Assembly-method separation, local adaptation limits and original inspection.

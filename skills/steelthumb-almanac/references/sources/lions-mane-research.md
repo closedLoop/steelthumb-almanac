@@ -39,7 +39,7 @@ The North Spore product page was also inspected as discovery context; its common
 
 ## Follow-up priorities
 
-Obtain current species/strain label and climatic targets; reconcile rehydration with the supplier; research block production, regional outdoor totems, commercial postharvest practice and local culinary use. The [crop](../crops/lions-mane.md) and [kit procedure](../procedures/fruit-lions-mane-kit.md) preserve those limits. No firsthand observations were supplied.
+The separate [environmental source record](lions-mane-environment-research.md) adds NCAT species-level temperature and general RH guidance. Obtain current species/strain label and compatible climatic targets; reconcile rehydration with the supplier; research block production, regional outdoor totems, commercial postharvest practice and local culinary use. The [crop](../crops/lions-mane.md) and [kit procedure](../procedures/fruit-lions-mane-kit.md) preserve those limits. No firsthand observations were supplied.
 
 
 [^cornell-hericium]: [Lion's Mane: A new candidate for profitable forest mushroom cultivation — Ken Mudge, Cornell, 2015-04-06](https://smallfarms.cornell.edu/2015/04/lions-mane/).

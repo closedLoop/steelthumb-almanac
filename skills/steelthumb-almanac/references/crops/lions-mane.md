@@ -40,7 +40,7 @@ This collection concerns cultivated edible fruiting bodies. The initial product 
 | Water | [At least twice daily; adjust for dryness](../procedures/fruit-lions-mane-kit.md#mist); [avoid direct soaking of mushrooms](../procedures/fruit-lions-mane-kit.md#spray-distance) |
 | Dry-air branch | [Ventilated tent until pinning](../procedures/fruit-lions-mane-kit.md#tent) |
 | Harvest | [Teeth ¼–½ inch, before yellowing; twist off](../procedures/fruit-lions-mane-kit.md#harvest) |
-| Temperature / RH / CO₂ | Numeric targets not established by this kit route; obtain strain-specific instructions before controlled-room scaling |
+| Temperature / RH / CO₂ | [NCAT-based environmental check](../procedures/check-lions-mane-fruiting-environment.md) supplies a species-level temperature and general RH reference; strain-specific settings and CO₂ remain open |
 | Time / yield | No promised day count or mass adopted; observe development |
 
 [Full kit task](../procedures/fruit-lions-mane-kit.md) · [Indoor block system](../systems/indoor-mushroom-fruiting-blocks.md) · [Sources and conflicts](../sources/lions-mane-research.md).

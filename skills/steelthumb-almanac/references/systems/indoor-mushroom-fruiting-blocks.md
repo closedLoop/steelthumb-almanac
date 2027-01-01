@@ -55,3 +55,5 @@ Before scaling, research strain-specific temperature/RH/CO₂ and light requirem
 ## Lion’s mane entry route
 
 The [lion’s mane kit task](../procedures/fruit-lions-mane-kit.md) adds species-specific tooth-stage harvest and moisture/airflow investigation. See the [crop scope](../crops/lions-mane.md) before applying settings across Hericium species.
+
+The [lion’s mane environmental check](../procedures/check-lions-mane-fruiting-environment.md) adds measured temperature/RH comparison and moisture–airflow investigation for identified H. erinaceus. It does not size a fruiting room or provide a complete ventilation recipe.
