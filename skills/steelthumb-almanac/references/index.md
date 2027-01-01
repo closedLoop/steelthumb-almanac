@@ -2361,6 +2361,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
+- [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
 - [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
@@ -3039,6 +3040,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swamp wirilda sources and research gaps](sources/swamp-wirilda-research.md): Current identity, processed-food description and qualified nursery/site evidence.
 - [Swedish parsnip research](sources/parsnip-sweden-research.md): Supplier-specific layouts, cultivar limits and explicitly adapted care links.
 - [Swedish protected raspberry research source](sources/raspberry-sweden-research.md): Historical SLU advisory on tunnels, greenhouse pots and climate observation.
+- [Swedish redcurrant planning evidence](sources/redcurrant-swedish-research.md): Original Swedish advisory and supplier passages with stock and pruning differences retained.
 - [Swedish salsify supplier evidence](sources/salsify-sweden-research.md): Named stock, original Swedish passages and explicit limits on regional transfer.
 - [Swedish scorzonera supplier evidence](sources/scorzonera-sweden-research.md): Original product description and sowing bullets with explicit transfer limits.
 - [Sweet cherry initial research](sources/sweet-cherry-research.md): RHS and UC originals with climate, planting and pruning distinctions.
