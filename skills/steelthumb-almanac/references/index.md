@@ -448,6 +448,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sichuan pepper](crops/sichuan-pepper.md): Chinese huajiao with separate red Dahongpao and green-selection branches.
 - [Skirret](crops/skirret.md): Perennial root vegetable with a partial UK crown and division route.
 - [Small green cardamom](crops/cardamom.md): Seed-spice crop with a Malabar-type field branch and explicit protected-fruiting limits.
+- [Small-flowered mallow](crops/small-flowered-mallow.md): Malva parviflora L. identity and a scoped Bangladesh pot-study route, with unresolved food preparation.
 - [Smooth loofah for food](crops/smooth-loofah.md): Immature-fruit Luffa aegyptiaca, separately scoped from ridge gourd and fiber production.
 - [Snake gourd for immature fruit](crops/snake-gourd.md): Culinary snake gourd with scoped Tamil Nadu and Singapore guidance.
 - [Snow pea](crops/snow-pea.md): Flat edible pea pods with UK ground and container routes and regional evidence limits.
@@ -2428,6 +2429,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sesame postharvest moisture: evidence and limits](guides/sesame-postharvest-evidence.md): Distinguish commercial cutting and storage targets from a complete household protocol.
 - [Shiitake log moisture: distinguish the mass bases](guides/shiitake-log-moisture-basis.md): Interpret disk moisture, estimated dry mass and baseline weight loss without mixing their denominators.
 - [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
+- [Small-flowered mallow: Rangpur pot-study boundaries](guides/small-mallow-rangpur-pots.md): Separate experimental settings, sampling, missing inputs and livestock evidence from a complete food-growing method.
 - [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
 - [Sorghum planning evidence from Wad Meskin](guides/sorghum-wad-meskin-context.md): Historical Sudan planting-calendar conflict and hand-weeding context.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
@@ -3051,6 +3053,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Skirret research sources](sources/skirret-research.md): Original horticultural guidance, grower propagation account and retained gaps.
 - [SLU Swedish currant cultivar evaluation, 2026](sources/currant-slu-2026-research.md): Inspected methods and Pink Champagne observations with dates and interpretation limits.
 - [Small cardamom: source scope and harvest terminology](sources/cardamom-research.md): Regional field evidence, named selection and protected-fruiting limits.
+- [Small-flowered mallow research sources](sources/small-mallow-research.md): Botanical homonym resolution, Bangladesh methods and separate Cyprus and veterinary evidence boundaries.
 - [Smooth-loofah food research sources](sources/smooth-loofah-research.md): Shared luffa growing evidence and a distinct immature-fruit harvest branch.
 - [Snake-gourd research sources](sources/snake-gourd-research.md): Original identity and regional cultivation sources, with unresolved routes retained.
 - [Snow pea research sources](sources/snow-pea-research.md): Inspected original regional guidance, disagreements and remaining route inputs.
