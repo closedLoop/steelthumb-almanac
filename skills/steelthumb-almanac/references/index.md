@@ -894,6 +894,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dry and refrigerate home-grown almonds](procedures/dry-and-refrigerate-almonds.md): Air-drying endpoint and cold storage for hulled sweet almonds.
 - [Dry and store saffron stigmas](procedures/dry-saffron.md): A monitored dehydrator route with separate ambient-air advice and quality limitations.
 - [Dry buckwheat grain and choose storage conditions](procedures/dry-buckwheat-grain.md): Monitor actual grain moisture and preserve differing regional storage recommendations.
+- [Dry hot-pepper pieces in a dehydrator](procedures/dry-hot-pepper-pieces.md): General extension guidance for preparation, crispness, packaging and moisture follow-up.
 - [Dry upland rice paddy and prepare for milling](procedures/dry-upland-rice-paddy.md): Nigerian paddy-drying reference with explicit moisture and mill-input gaps.
 - [Dual Harvest of Perishable Cashew Apples and Dry Inshell Nuts, plus Pest Diagnostics](procedures/harvest-cashew.md): Split harvest and orchard diagnostic procedure for Anacardium occidentale: daily on-tree cashew apple picking and immediate 0-5 C cold storage (~90% waste prevention), weekly dry-ground nut pickup, water-float maturity testing, drying inshell nuts to <=8-9% moisture, and Helopeltis/Plocaederus pest triage.
 - [Establish a climbing black-pepper vine in a pot](procedures/grow-black-pepper-vine-in-a-pot.md): Singapore-informed container route with unresolved mature geometry and feeding.

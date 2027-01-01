@@ -14,6 +14,10 @@ sources:
 - id: sakai-tsujita-2021
   title: Sakai City — Hiroyuki Tsujita interview (2021-10-22)
   resource: https://www.city.sakai.lg.jp/naka/miryoku/zukan/takanotsume_tsujitahiroyuki.html
+- id: shirasawa-takanotsume
+  title: Shirasawa et al. — Chromosome-scale genome assembly of a Japanese chili pepper
+    landrace (2022 online; DNA Research 30, 2023)
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9886071/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -50,6 +54,17 @@ steelthumb:
     - source_id: sakai-tsujita-2021
       relation: supports
       locator: 鷹の爪の収穫 and preceding photograph caption
+  - id: study-stock
+    kind: descriptive
+    statement: Shirasawa and colleagues used a Capsicum annuum Takanotsume line maintained
+      by self-pollination at Kindai University, Nara.
+    applicability:
+      conditions: Study material; this passage does not establish equivalence to Sakai
+        maintained stock.
+    evidence:
+    - source_id: shirasawa-takanotsume
+      relation: supports
+      locator: Section 2.1, Plant materials
 ---
 
 # Check Sakai Takanotsume stock and harvest scope
@@ -74,10 +89,17 @@ As an editorial identity check, compare the seed label, supplier description and
 
 The city describes individual picking; its photograph caption says to work from lower rows and pull sideways.[^sakai-tsujita-2021] This is a reported technique, not a full procedure: obtain a grower demonstration of maturity selection, detachment and handling before applying it. Neither a descriptive length nor the local month range is a readiness test. Do not replace the reported approach with a clustered supplier product’s whole-plant lifting method without evidence.
 
-Drying and keeping conditions remain separate research tasks. No process temperature, duration or endpoint is supplied by the cultural account. [Inspection and unresolved inputs](../sources/sakai-takanotsume-research.md).
+The [general hot-pepper dehydrator task](../procedures/dry-hot-pepper-pieces.md) supplies a separately sourced food-preservation route; it is not the maintainer’s documented commercial process. [Inspection and unresolved inputs](../sources/sakai-takanotsume-research.md).
 
 [^masumi-tsujita]: [Masumi Dialogue vol. 17 — Hiroyuki Tsujita interview](https://www.masumi.co.jp/dialogue/masumi-dialogue-vol-17/).
 
 [^sakata-takanotsume]: [Sakata — トウガラシ 鷹の爪, product 921772](https://www.sakataseed.co.jp/product/item/?code=921772).
 
 [^sakai-tsujita-2021]: [Sakai City — Hiroyuki Tsujita interview (2021-10-22)](https://www.city.sakai.lg.jp/naka/miryoku/zukan/takanotsume_tsujitahiroyuki.html).
+
+<a id="study-stock"></a>
+## Research stock is not automatically the regional stock
+
+Shirasawa and colleagues used a **Capsicum annuum Takanotsume** line maintained through self-pollination at **Kindai University, Nara**.[^shirasawa-takanotsume] The plant-material passage does not establish a Sakai seed-lot connection. Keep its species assignment scoped to the study material until a documented lineage joins the two. No genetic-ancestry or resistance conclusion is inferred for a gardener’s seed packet.
+
+[^shirasawa-takanotsume]: [Shirasawa et al. — Chromosome-scale genome assembly of a Japanese chili pepper landrace (2022 online; DNA Research 30, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9886071/).

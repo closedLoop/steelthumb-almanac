@@ -51,7 +51,7 @@ steelthumb:
 # Sakai Takanotsume pepper
 
 <a id="identity"></a>
-**堺鷹の爪** is the named regional hot pepper described by Osaka Prefecture: fruit about **3 cm long**, pointing upward, **one per node rather than clustered**.[^osaka-sakai-pepper] Preserve the Sakai name and seed provenance. This profile is a regional crop hub, not a claim that every product labeled Takanotsume is equivalent. Botanical species and authenticated accession linkage still require documentation for the actual stock.
+**堺鷹の爪** is the named regional hot pepper described by Osaka Prefecture: fruit about **3 cm long**, pointing upward, **one per node rather than clustered**.[^osaka-sakai-pepper] Preserve the Sakai name and seed provenance. This profile is a regional crop hub, not a claim that every product labeled Takanotsume is equivalent. Botanical species and authenticated accession linkage still require documentation for the actual stock; the [sequenced university line](../guides/sakai-takanotsume-stock.md#study-stock) is not automatically the regional stock.
 
 ## Quick reference
 
@@ -63,7 +63,7 @@ steelthumb:
 | Habit / support | Upright individual fruit above; mature height, branching and support method require stock-specific guidance. |
 | Harvest season | August–October prefectural summary; August–November city feature. See separate claims below. |
 | Picking | [Reported individual hand-harvest method](../guides/sakai-takanotsume-stock.md#picking); readiness and handling protocol remain incomplete. |
-| Food / drying | Spice purpose; drying temperature, endpoint, handling and storage need a validated method. |
+| Food / drying | [General hot-pepper pieces](../procedures/dry-hot-pepper-pieces.md): 140 °F (60 °C), crisp endpoint, cool before packaging; explicitly general evidence, not a Sakai trial. |
 | Ground / pot / bag | Complete routes unresolved; container volume and plant count unassessed. |
 | Greenhouse / hydroponic / aquaponic / aeroponic | Separate establishment and care evidence needed for each system. |
 | Microgreens / other climates | Unassessed; fruit use does not establish edible-seedling use. |
