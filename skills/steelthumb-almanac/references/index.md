@@ -2182,6 +2182,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pea eggplant: growing boundaries and next decisions](guides/pea-eggplant-growing-boundaries.md): Cultivation orientation without inventing a complete seed-to-food route.
 - [Peach care decisions in the UK](guides/peach-uk-care.md): Compact-tree container care, flowering support and a scoped failed-set investigation.
 - [Peanut in Hokkaido: seedling and tunnel alternative](guides/peanut-hokkaido.md): Short-season regional orientation without inventing a complete protected-system protocol.
+- [Plan a Polish redcurrant ground planting](guides/redcurrant-polish-ground-planning.md): Soil-test method, free-standing layout and distinct sensor and wetting depths.
 - [Plan an indoor paddy straw mushroom crop](guides/paddy-straw-mushroom-indoor-planning.md): Stage-specific reference conditions and unresolved controls for a warm-room crop.
 - [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
 - [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
@@ -2660,6 +2661,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pole snap bean: inspected sources](sources/pole-bean-research.md): Species and purpose boundaries, regional establishment alternatives and care limitations.
 - [Polish aronia establishment research](sources/aronia-polish-establishment-research.md): Hand-picked ground planting guidance from a dated Polish production manual.
 - [Polish aronia renewal-pruning research](sources/aronia-polish-pruning-research.md): Local allotment advice and limits of its transfer.
+- [Polish redcurrant ground research notes](sources/redcurrant-polish-ground-research.md): Source dates, inspection scope and limits of regional soil and irrigation guidance.
 - [Polish sour-cherry selection and pruning research](sources/sour-cherry-poland-research.md): Inspected INHORT producer-manual passages with stage-specific boundaries.
 - [Pomegranate Indian research sources](sources/pomegranate-india-research.md): ICAR nursery/season guidance and TNAU postharvest pruning with retained protocol gaps.
 - [Pomegranate research sources](sources/pomegranate-research.md): Inspected US regional growing, nursery planting and physical harvest guidance.

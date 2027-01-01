@@ -29,6 +29,8 @@ RHS identifies cultivated redcurrants as Ribes rubrum.[^rhs-red]
 
 This entry concerns identified cultivated redcurrant fruit, not wild-plant identification or dried grape currants. Keep the nursery cultivar and training-form label. [Blackcurrant](blackcurrant.md) has different task owners; whitecurrants remain a separate research entry even where a source discusses both colours.
 
+[Polish ground planning](../guides/redcurrant-polish-ground-planning.md) adds soil-test, free-standing layout and water-monitoring evidence; complete Polish husbandry remains unresolved.
+
 ## Quick reference
 
 | Decision | Owner and evidence boundary |
