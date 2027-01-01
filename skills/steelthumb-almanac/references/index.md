@@ -1936,6 +1936,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
+- [Prepare matched watercress nutrient stocks](procedures/prepare-watercress-nutrient-stocks.md): CTAHR’s named two-stock preparation, final-volume control and separate dilution handoff.
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Prepare nameko with grated daikon, Yamagata style](procedures/prepare-nameko-daikon.md): A regional cooked dish with separate general cold-handling guidance and explicit storage limits.
 - [Prepare oyster paddy-straw bags using North Goa guidance](procedures/prepare-oyster-paddy-straw-goa.md): Regional thermal preparation, wet-mass spawning inputs and incubation conditions; unresolved operational details retained.
@@ -3277,6 +3278,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Water Mimosa Research Notes and Source Assessment](sources/water-mimosa-research.md)
 - [Water-spinach research sources](sources/water-spinach-research.md): Nepal production, Pacific identity and current U.S. eligibility references, with failed-source leads kept separate.
 - [Watercress cover-layout evidence](sources/watercress-cover-layout.md): Original CTAHR panel geometry with net-pot density, floating-fit and nutrient-volume boundaries.
+- [Watercress nutrient-stock evidence](sources/watercress-nutrient-stocks-research.md): Original stock recipe, final-volume distinction and unresolved current-product substitution and tank dosing.
 - [Watercress: inspected sources and safety boundaries](sources/watercress-research.md): Home pot guidance, water-management differences and limits of educational hydroponic leads.
 - [Waterleaf: inspected sources](sources/waterleaf-research.md): Singapore garden sources, African PROTA production account and retained identity and route differences.
 - [Watermelon research sources](sources/watermelon-research.md): Original regional guidance and limits of the initial sweet-fruit collection.

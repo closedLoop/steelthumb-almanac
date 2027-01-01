@@ -79,3 +79,7 @@ The full PFR report was read at printed pages 1–6. Its community introduction 
 ## Cover-layout follow-up, 2026-12-31
 
 [Original panel-layout inspection](watercress-cover-layout.md) adds net-pot coordinates, floating clearance and fit checks. It separates net-pot density from seedlings per pot and nominal panel/tank sizes from actual dimensions. Nutrient and hygiene commissioning remain unresolved.
+
+## Nutrient-stock follow-up, 2027-01-01
+
+The [stock-method inspection](watercress-nutrient-stocks-research.md) now documents preparation and final-volume handling for the named VC-7 recipe. Current ingredient matching, root-solution dose/EC units and edible-production commissioning remain unresolved.

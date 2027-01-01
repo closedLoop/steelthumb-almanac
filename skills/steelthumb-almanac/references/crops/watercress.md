@@ -55,7 +55,7 @@ Use labeled culinary seed or nursery stock. This is distinct from [garden cress]
 | Leaf damage | [Whitefly and mite signs; inspect before changing care](../procedures/care-for-watercress-container.md#pests) |
 | Harvest | [Tender shoots and distinct cutting methods](../procedures/harvest-watercress.md) |
 | Food boundary | [Contaminated water and raw freshwater-plant risks](../procedures/harvest-watercress.md#raw-risk) |
-| Hydroponic | [Floating-cover route](../procedures/grow-watercress-floating-cover.md) and [panel layout](../procedures/lay-out-watercress-floating-cover.md); commissioning and food hygiene unresolved |
+| Hydroponic | [Floating-cover route](../procedures/grow-watercress-floating-cover.md), [panel layout](../procedures/lay-out-watercress-floating-cover.md) and [matched nutrient stocks](../procedures/prepare-watercress-nutrient-stocks.md); commissioning and food hygiene unresolved |
 | Aquaponic / aeroponic | No complete operating protocol established |
 
 [Establish](../procedures/establish-watercress-container.md) · [Care](../procedures/care-for-watercress-container.md) · [Harvest](../procedures/harvest-watercress.md) · [Sources](../sources/watercress-research.md).
