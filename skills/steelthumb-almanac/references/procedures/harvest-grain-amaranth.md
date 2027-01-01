@@ -116,3 +116,7 @@ Before storage, obtain an appropriate moisture measurement method, calibration a
 [^inia-kiwicha2022]: [Manual de manejo agronómico de kiwicha — Escalante Ortiz, Eugenio Leiva, Santa Cruz Padilla and Vásquez Orrillo, INIA, November 2022](https://repositorio.inia.gob.pe/server/api/core/bitstreams/3b953ff3-46cb-45b5-b3f9-f054ae28232b/content).
 
 [^ontario-amaranth]: [Specialty Cropportunities: Grain Amaranth — Ontario Ministry of Agriculture, Food and Rural Affairs, modified 17 October 2012](https://www.omafra.gov.on.ca/CropOp/en/field_grain/spec_grains/gama.html).
+
+## After producing edible cleaned grain
+
+[Boiling](boil-grain-amaranth.md) and [small-batch popping](pop-grain-amaranth.md) are separately sourced household methods. They do not close the drying/storage or food-suitability checks for harvested grain.

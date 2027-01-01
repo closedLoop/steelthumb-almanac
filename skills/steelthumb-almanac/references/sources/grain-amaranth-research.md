@@ -60,3 +60,7 @@ Read the original Njiru, Ghelle and Mutisya paper from Chuka University’s repo
 The abstract and results section describe seasons inconsistently; cultivar identification and initial soil analysis are insufficient for replication. Do not infer a recommended fertility treatment from numerical rankings. The inaccessible KALRO brochure is a different artifact and remains unread.
 
 Read Ontario’s full profile, including its October 2012 modification date and explicit limited-experience caveat. Adopted field season/geometry, soil, weed handling and frost-related mechanical harvest timing. No pesticide-registration, current availability, yield, physiology optimum or storage-moisture claim adopted. The unpublished 2011 project cited by the profile was not inspected.[^ontario-amaranth]
+
+## Cooking follow-up
+
+The original Arizona PDF’s cooking section has now been inspected separately; see [cooking source notes](grain-amaranth-cooking-research.md) and the linked boiling/popping tasks. This extends the earlier introduction-only inspection without revalidating other claims above.

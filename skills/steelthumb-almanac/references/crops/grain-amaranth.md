@@ -73,7 +73,7 @@ Keep species, cultivar and intended seed-food purpose on the planting record. Th
 | Early care | [Weed-free period](../procedures/sow-and-maintain-grain-amaranth.md#weeds); local soil, nutrients and water inputs need a plan |
 | Wilting | [Inspect roots and stem base](../procedures/sow-and-maintain-grain-amaranth.md#wilt); appearance alone does not identify a pathogen |
 | Harvest | [Readiness](../procedures/harvest-grain-amaranth.md#ready) and [manual cutting](../procedures/harvest-grain-amaranth.md#cut) from general kiwicha guidance |
-| Food / storage | [Separation](../procedures/harvest-grain-amaranth.md#thresh) is not a complete cooking or storage procedure |
+| Food / storage | [Boil edible grain](../procedures/boil-grain-amaranth.md) or [pop small batches](../procedures/pop-grain-amaranth.md); raw-harvest drying/storage remains separate |
 | Other systems | Container, greenhouse, hydroponic, aquaponic, aeroponic and microgreen routes unassessed |
 
 [Sow and maintain](../procedures/sow-and-maintain-grain-amaranth.md) · [Harvest grain](../procedures/harvest-grain-amaranth.md) · [Source notes](../sources/grain-amaranth-research.md).
@@ -96,3 +96,7 @@ See [the selection guide](../guides/choose-kenyan-amaranth.md) and [register evi
 ## Kenyan field and food context
 
 [Local selection and food-use accounts](../guides/kenyan-amaranth-cowpea-food-context.md) preserve named source and community-group credit without supplying a recipe or a universal performance ranking. [Check and cut mature heads](../procedures/check-and-cut-grain-amaranth-kenya.md) adds a separately scoped Juja/Thika leaflet task; cultivar identity and onward processing remain unresolved. [Source limitations](../sources/kenyan-amaranth-field-context.md).
+
+## Plain grain cooking
+
+[Boiling](../procedures/boil-grain-amaranth.md) and [popping](../procedures/pop-grain-amaranth.md) follow an Arizona Extension household method. [Cooling cooked leftovers](../procedures/cool-cooked-food-leftovers.md) uses separate general food-safety guidance. [Source notes](../sources/grain-amaranth-cooking-research.md) retain cultivar, raw-grain storage and process limitations.

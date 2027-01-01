@@ -693,6 +693,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Blanch and harvest myoga-take: Sapporo branch](procedures/harvest-myoga-take-sapporo.md): Light-excluded young-shoot production with a regional finishing stage and first-year restriction.
 - [Blanch mature endive heads](procedures/blanch-endive.md): Exclude light from dry mature leaves, monitor quality and harvest promptly.
 - [Boil culinary white puna yam](procedures/boil-white-puna-yam.md): A Nigerian preparation method for identified food-market white puna yam.
+- [Boil plain grain amaranth](procedures/boil-grain-amaranth.md): Volume-based water ratio, covered cooking and resting, with a separate leftovers cooling task.
 - [Boil taro corm pieces](procedures/boil-taro-corm-pieces.md): A Pacific Community preparation route for identified culinary Colocasia corms.
 - [Build a paddy straw mushroom bed: Odisha branch](procedures/build-paddy-straw-mushroom-bed-odisha.md): A regional straw-bundle sequence with supplement and thermal-control prerequisites.
 - [Care for a tea plant in a UK garden or pot](procedures/care-for-tea-uk.md): Temperate home care for established plants; container setup remains partial.
@@ -870,6 +871,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
+- [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
 - [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.
@@ -1781,6 +1783,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pollinate Pawpaw (Protogynous Brush Method) and Diagnose Canopy Pests](procedures/pollinate-pawpaw.md)
 - [Pollinate, Prune, and Troubleshoot Soursop](procedures/pollinate-soursop.md): Managing protogynous dichogamy with hand-pollination for symmetrical fruit set, canopy height control, and discriminating seed borers, anthracnose, mealybugs, and bronzing mites on Annona muricata.
 - [Pollinate, Prune, and Troubleshoot Sugar Apple](procedures/pollinate-sugar-apple.md): Managing Annona squamosa protogynous dichogamy with sunrise-11 AM hand-pollination, spring sap-rise pruning only, and seed-borer, scale, and drought-split diagnostics.
+- [Pop grain amaranth in small batches](procedures/pop-grain-amaranth.md): Dry-pan method with observed popping and explicit cookware, moisture and storage limits.
 - [Pot on naranjilla seedlings and plan acclimation](procedures/pot-on-naranjilla-seedlings.md): A disclosed general seedling-handling adaptation with lulo-specific outdoor eligibility.
 - [Pre-root arracacha in a Brazilian nursery bed](procedures/preroot-arracacha-nursery-brazil.md): Soil-nursery management and transplant selection from prepared offsets, with remaining setup inputs.
 - [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
@@ -2504,6 +2507,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden oyster mushroom (Pleurotus citrinopileatus) research sources and evidence notes](sources/golden-oyster-research.md): Source synthesis covering fungi biology, North American/European invasive spread, spore biosecurity, HEPA exhaust/PPE containment, and fragile harvest handling.
 - [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
 - [Gooseberry Research Sources](sources/gooseberry-research.md): Verified HTTP 200 primary taxonomic, state WPBR quarantine regulations, North American extension, Cornell Fruit Quarterly, UK RHS, and cold-storage references grounding Gooseberry.
+- [Grain amaranth cooking evidence](sources/grain-amaranth-cooking-research.md): Inspected Arizona boiling/popping directions and separate general cooling guidance with explicit transfer limits.
 - [Grain amaranth: inspected sources](sources/grain-amaranth-research.md): Peruvian cultivar and general kiwicha guidance, with a separate attributed food-use reference.
 - [Grain maize: inspected sources](sources/maize-grain-research.md): Initial source scope and unresolved regional, garden and processing decisions.
 - [Grain moisture instrument sources](sources/grain-moisture-instruments.md): Manufacturer manuals and limits of their applicability to crop-processing routes.

@@ -46,3 +46,7 @@ The [2025 register identity review](kenyan-amaranth-varieties-review.md) adds cu
 ## Kenyan harvest and food-context follow-up
 
 The [Juja/Thika cutting and Busia food-context review](kenyan-amaranth-harvest-context-review.md) adds a bounded harvest task and attributed local accounts. Named-material establishment and complete postharvest processing remain unresolved.
+
+## Plain cooking follow-up
+
+The [boiling, popping and cooling review](grain-amaranth-cooking-review.md) adds separately sourced household food tasks. It does not validate raw-harvest drying/storage or reproduce every regional dish.
