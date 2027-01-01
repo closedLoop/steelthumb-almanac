@@ -1,11 +1,8 @@
 ---
 type: Procedure
 title: Start a supplier-method lion’s mane pellet block
-description: Prepare and incubate a Field & Forest DIY block, retaining material and fruiting handoff
-  limits.
+description: Prepare, incubate and open a Field & Forest DIY block, retaining material and finishing limits.
 status: draft
-applies_to:
-- /crops/lions-mane.md
 sources:
 - id: fieldforest-lion-diy
   title: Field & Forest Products — How to Make Lion’s Mane Grow Blocks; undated instruction sheet
@@ -171,6 +168,51 @@ steelthumb:
     - source_id: fieldforest-lion-diy
       relation: supports
       locator: Note before How to Make your Own Blocks
+  - id: open
+    kind: recommendation
+    statement: After incubation, roll up excess bag, invert the block and cut a small X on each side.
+    applicability:
+      conditions: Field & Forest DIY lion’s mane pellet blocks after completed incubation; matching supplier
+        materials and culture, not its purchased ready-to-fruit product.
+    evidence:
+    - source_id: fieldforest-lion-diy
+      relation: supports
+      locator: Open the blocks
+  - id: fruit-temperature
+    kind: recommendation
+    statement: The DIY sheet specifies a fruiting temperature of 55–70°F.
+    applicability:
+      conditions: Field & Forest DIY lion’s mane pellet blocks after completed incubation; matching supplier
+        materials and culture, not its purchased ready-to-fruit product.
+    evidence:
+    - source_id: fieldforest-lion-diy
+      relation: supports
+      locator: At a Glance
+    quantity:
+      property: fruiting_temperature
+      unit: degF
+      basis: Supplier DIY fruiting range; distinct from incubation and purchased ready-to-fruit blocks.
+      min: 55
+      max: 70
+  - id: fruit-humidity
+    kind: recommendation
+    statement: The DIY sheet specifies 70–85% humidity for fruiting.
+    applicability:
+      conditions: Field & Forest DIY lion’s mane pellet blocks after completed incubation; matching supplier
+        materials and culture, not its purchased ready-to-fruit product.
+    evidence:
+    - source_id: fieldforest-lion-diy
+      relation: supports
+      locator: At a Glance
+    quantity:
+      property: fruiting_relative_humidity
+      unit: '%'
+      basis: Supplier DIY fruiting range; distinct from incubation and purchased ready-to-fruit blocks.
+      min: 70
+      max: 85
+  relations:
+  - predicate: applies_to
+    target: /crops/lions-mane.md
 ---
 
 # Start a supplier-method lion’s mane pellet block
@@ -209,8 +251,18 @@ Use any cleaning product according to its label. Record ingredient products, spa
 
 Do not diagnose contamination solely from sparse whiteness. Compare growth with the supplier’s reference and your temperature/preparation record; if growth stalls or unexpected patches develop, ask the supplier to assess the batch before opening it for fruiting. Record the subsequent assessment and growth rather than assuming success from elapsed time.
 
-This task ends at incubation. Obtain the matching supplier’s opening, humidity, harvest and recovery directions before the handoff. The [environment-checking task](check-lions-mane-fruiting-environment.md) offers monitoring guidance but its M9514 settings are a different strain branch. The [purchased-kit task](fruit-lions-mane-kit.md) is a different starting material, not an interchangeable finishing recipe.
+## Open for fruiting
+
+<a id="open"></a>After incubation, roll up excess bag, invert the block and cut a small X on each side.[^fieldforest-lion-diy]
+
+<a id="fruit-temperature"></a>The DIY sheet specifies a fruiting temperature of 55–70°F.[^fieldforest-lion-diy]
+
+<a id="fruit-humidity"></a>The DIY sheet specifies 70–85% humidity for fruiting.[^fieldforest-lion-diy]
+
+Use a thermometer and hygrometer to record the stage change. This task now reaches opening; the DIY sheet does not provide a full harvest/recovery method. The [same supplier’s purchased-block route](fruit-fieldforest-lions-mane-block.md) documents a different product and is not automatically a tested finishing method for this DIY mixture. Confirm the lot-specific handoff before transferring it. The [environment-checking task](check-lions-mane-fruiting-environment.md) provides measurement guidance, while its M9514 settings remain separately scoped.
 
 See [source review and timing conflict](../sources/lions-mane-diy-research.md). Yield, contamination rate, food handling and performance across climates remain untested here.
 
 [^fieldforest-lion-diy]: [Field & Forest Products — How to Make Lion’s Mane Grow Blocks; undated instruction sheet](https://fieldforest.net/how-to-make-lion-s-mane-grow-blocks/).
+
+[Crop profile](../crops/lions-mane.md) · [Indoor block system](../systems/indoor-mushroom-fruiting-blocks.md).

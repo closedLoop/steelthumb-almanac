@@ -56,4 +56,6 @@ The [He-2 substrate-study guide](../guides/lions-mane-he2-substrates.md) now dis
 
 [^cornell-hericium]: [Lion's Mane: A new candidate for profitable forest mushroom cultivation — Ken Mudge, Cornell, 2015-04-06](https://smallfarms.cornell.edu/2015/04/lions-mane/).
 
-The [supplier-method pellet-block starting task](../procedures/start-lions-mane-pellet-block.md) now covers preparation and incubation with matching materials. It does not resolve the He-2 recipe or supply a complete DIY fruiting and harvest route.
+The [supplier-method pellet-block starting task](../procedures/start-lions-mane-pellet-block.md) now covers preparation, incubation and opening with matching materials. It does not resolve the He-2 recipe or supply a complete DIY fruiting and harvest route.
+
+For purchased Field & Forest blocks, use the [product-specific fruiting and harvest task](../procedures/fruit-fieldforest-lions-mane-block.md); its opening pattern and environmental settings differ from the DIY method.

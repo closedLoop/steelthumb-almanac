@@ -1221,6 +1221,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Form raised nursery beds for finger millet](procedures/form-finger-millet-nursery-beds.md): TNAU nursery-bed geometry and inlet arrangement, separate from fertility and sowing.
 - [Freeze gooseberries without added sugar](procedures/freeze-gooseberry.md): Purpose-specific maturity and preparation, linked to a shared direct or tray freezing task.
 - [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Redcurrant-specific preparation followed by the shared direct or tray packing procedure.
+- [Fruit a Field & Forest lion’s mane block](procedures/fruit-fieldforest-lions-mane-block.md): Purchased-block opening, environmental care and harvest with a separate DIY handoff.
 - [Fruit a purchased shiitake block](procedures/fruit-purchased-shiitake-block.md): Field & Forest first-flush setup, dry-condition response and harvest handling.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
@@ -2101,7 +2102,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow white dry beans in Ontario ground rows](procedures/sow-white-dry-beans-ontario.md): Hand-sowing adaptation of the Ontario 53-cm row branch, with seed-quality and local-season prerequisites.
 - [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
 - [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
-- [Start a supplier-method lion’s mane pellet block](procedures/start-lions-mane-pellet-block.md): Prepare and incubate a Field & Forest DIY block, retaining material and fruiting handoff limits.
+- [Start a supplier-method lion’s mane pellet block](procedures/start-lions-mane-pellet-block.md): Prepare, incubate and open a Field & Forest DIY block, retaining material and finishing limits.
 - [Start and lift tiger nut: Quebec supplier route](procedures/start-and-lift-tiger-nut-quebec.md): Supplier establishment and physical harvest tasks; intervening care remains incomplete.
 - [Start Brussels sprouts for a Minnesota fall crop](procedures/start-brussels-sprouts-minnesota.md): Indoor sowing and transplanting with stage-specific instructions and fertility inputs.
 - [Start common sage from seed for transplanting](procedures/start-culinary-sage-seed.md): Supplier sowing, thinning and outdoor-spacing route with explicit nursery inputs.

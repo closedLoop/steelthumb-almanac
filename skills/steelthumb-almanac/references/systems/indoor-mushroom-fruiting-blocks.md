@@ -60,4 +60,6 @@ The [lion’s mane environmental check](../procedures/check-lions-mane-fruiting-
 
 The [He-2 substrate-study guide](../guides/lions-mane-he2-substrates.md) explains why a research mixture does not yet supply a complete block-production task, and identifies the missing material, container and process inputs.
 
-The [supplier-method pellet-block starting task](../procedures/start-lions-mane-pellet-block.md) now covers preparation and incubation with matching materials. It does not resolve the He-2 recipe or supply a complete DIY fruiting and harvest route.
+The [supplier-method pellet-block starting task](../procedures/start-lions-mane-pellet-block.md) now covers preparation, incubation and opening with matching materials. It does not resolve the He-2 recipe or supply a complete DIY fruiting and harvest route.
+
+For purchased Field & Forest blocks, use the [product-specific fruiting and harvest task](../procedures/fruit-fieldforest-lions-mane-block.md); its opening pattern and environmental settings differ from the DIY method.
