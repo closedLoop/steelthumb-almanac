@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-514 candidate names/purposes; 1 queued, 185 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+514 candidate names/purposes; 1 queued, 186 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -504,7 +504,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | --- | --- | --- | --- |
 | Oyster mushroom Pleurotus ostreatus | reviewed-route; inspected-cornell-and-supplier | [Page](../../../skills/steelthumb-almanac/references/crops/oyster-mushroom.md) | North Goa paddy-straw preparation added; resolve bag ventilation, moisture measurement, complete regional cropping/handling and strain identity. Field & Forest humidity conflict, UF/IFAS dose basis and kit taxonomy/reboot remain open. |
 | King oyster | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/king-oyster.md) | Expand empirical home-kitchen refrigeration wrapping trials beyond day 12 and benchmark biological efficiency distributions on non-autoclaved home-pasteurized straw at higher spawn rates. |
-| Pink oyster | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/pink-oyster.md) | Add cultivar-level cold-storage chilling injury vs 4 C spoilage data specifically for freshly picked P. djamor caps in ventilated vs film packaging. |
+| Pink oyster | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/pink-oyster.md) | Fresh-storage scope corrected: spawn cold sensitivity is not a harvested-food prohibition. Re-review remaining establishment, yield and respiratory claims; inspect original species/strain-specific storage trials and validated home preservation endpoints. No experiments or cultivar observations supplied. |
 | Golden oyster | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/golden-oyster.md) | Gather empirical time-temperature thermal kill curves for solarizing bagged spent blocks in cooler northern latitudes and species-specific refrigerated shatter-loss curves. |
 | Shiitake | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/shiitake.md) | Alabama reference-log weighing added; resolve wet-basis calibration, reset scheduling and local strains; add household cooking/storage and indoor block routes; assess regional climates. |
 | Lions mane | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/lions-mane.md) | Fresh cold handling added; validate species-specific storage duration and cooking/preservation. Resolve log/totem forcing, indoor rehydration, local incubation, wood/spawn budget and measured watering. Block production, regional food use and market handling remain open. |

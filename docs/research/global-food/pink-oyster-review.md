@@ -1,40 +1,42 @@
 ---
-title: Pink oyster mushroom crop knowledge collection review
-description: Rubric evaluation and practitioner task walkthrough for the OKF v0.2 pink-oyster collection.
+title: Pink oyster storage correction and remaining review work
+description: Partial source-fidelity repair; supersedes the unsupported full-score collection assessment.
 ---
 
-# Pink oyster mushroom (*Pleurotus djamor*) — crop collection review
+# Pink oyster storage correction
 
-Collection audited:
-- Crop hub: [pink-oyster.md](../../../skills/steelthumb-almanac/references/crops/pink-oyster.md)
-- Establish procedure: [establish-pink-oyster.md](../../../skills/steelthumb-almanac/references/procedures/establish-pink-oyster.md)
-- Harvest & handle procedure: [harvest-pink-oyster.md](../../../skills/steelthumb-almanac/references/procedures/harvest-pink-oyster.md)
-- Source dossier: [pink-oyster-research.md](../../../skills/steelthumb-almanac/references/sources/pink-oyster-research.md)
+Reviewer: Codex; 2026-12-31; working tree based on `323f184`. No field observations, trials or outcomes supplied. The former 20/20 review used dimensions and arithmetic inconsistent with the current rubric and overstated whole-route verification. It is withdrawn; Git retains that record.
 
-## Practitioner task walkthrough
+## Inspection and changes
 
-1. **Task 1 — Receiving spawn & avoiding lethal refrigeration**: A grower opens [pink-oyster.md](../../../skills/steelthumb-almanac/references/crops/pink-oyster.md) and reads `never-refrigerate-spawn` in [establish-pink-oyster.md](../../../skills/steelthumb-almanac/references/procedures/establish-pink-oyster.md). Even if a generic supplier sheet suggests "refrigerate grain spawn 6 months", Mycelia (<8–10 °C fatal) and Field & Forest (<46–50 °F fatal; store ambient and use in 2 weeks) override generic cold storage. Spawn is also spaced apart so vigorous metabolic respiration does not overheat bags to death within 24 hours.
-2. **Task 2 — Warm side-slit establishment & FAE**: The grower inoculates pasteurized chopped straw or supplemented sawdust (or opens side X-cuts on a block at 25–30 °C spawn run, 11–16 d) and fruits at 68–85 °F (up to 95 °F humid), 85–95% RH, 800–1,500 lux / 12 h light, and CO2 <1,000 ppm with filtered outdoor exhaust and NIOSH N95/N100 protection.
-3. **Task 3 — Rapid harvest & 24–48 h use/preservation**: [harvest-pink-oyster.md](../../../skills/steelthumb-almanac/references/procedures/harvest-pink-oyster.md) flags picking while vibrant coral-pink before margins flatten, fade grey-brown, smell fishy/ammonia-like, and dump light-pink spores; it locks fresh consumption/cooking within 24–48 h or immediate 60 °C hot-air dehydration (8 h) and keeps resting blocks warm between 2–4 flushes spaced 10–21 days apart.
+Original HTML inspected: Mycelia M2708 Cultivation info; Field & Forest pink grain-spawn Description; FreshPoint pink oyster Description and Shipping; UNH specialty-mushroom fact sheet, hygiene, sanitary handling, Refrigeration and Market Packaging. These support a scope correction, supplier-attributed prompt-use window and explicit adaptation of general market handling. They do not establish pink-oyster storage duration, food-safety deadline or household dehydration endpoint.
 
-## Rubric scoring
+- [Crop](../../../skills/steelthumb-almanac/references/crops/pink-oyster.md): removed the fresh-food cold-storage prohibition and updated harvest navigation.
+- [Harvest procedure](../../../skills/steelthumb-almanac/references/procedures/harvest-pink-oyster.md): retained `ultra-short-shelf-life` anchor/ID but corrected its meaning to the supplier's 48-hour use advice with unspecified storage conditions; removed ambient allowance and drying recipe.
+- [Fresh-storage procedure](../../../skills/steelthumb-almanac/references/procedures/store-pink-oyster.md): clean handling, ventilated packaging and monitored refrigeration. General specialty-mushroom market guidance adapted explicitly to a household harvest. Not a species-specific storage trial.
+- [Source notes](../../../skills/steelthumb-almanac/references/sources/pink-oyster-research.md): inspection scope and unreviewed remainder separated.
+- Research skill: added stage/material guardrail and fungal strain terminology.
 
-Composite score vector: `2/2/2/2/2/2/2/2/2/2` = **20.0 / 20.0**
+Discovery only, not supporting evidence: search found Kavipriya et al. (2020), `https://ijcmas.com/9-11-2020/R.%20Kavipriya%2C%20et%20al.pdf`, and Akhil et al. (2022), “Organoleptic evaluation and shelf-life studies of five species of oyster mushroom.” Original methods and tables were not inspected. Next review must establish species/strain identity, temperature, packaging, endpoints and uncertainty before adopting findings. A study calling 15°C refrigeration would not establish ordinary household-refrigerator performance.
 
-| Dim | Code | Weight | Score | Weighted | Evidence summary |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| Identification & biology | `I` | 10 | 2 | 2.0 | Explicitly separates tropical *P. djamor* fruiting bodies from vascular plants, notes *P. salmoneo-stramineus* synonymy, wispy mycelium appearance, and light-pink-to-white drying spore print. |
-| Site & substrate | `S` | 10 | 2 | 2.0 | Warm 68–95 °F fruiting, 25–30 °C spawn run (28 °C / pH 7.5 lab opt), pasteurized agricultural straws/bagasse/sawdust, avoiding cold outdoor <50 °F woodchips and heavy-metal substrates. |
-| Failure & diagnostics | `F` | 15 | 2 | 3.0 | Diagnoses cold-killed slimy spawn (<8–10 °C), <24 h metabolic bag overheating, falsely discarded wispy spawn run, and ammonia/fish-odor over-mature spoilage. |
-| Contraindications & conflicts | `C` | 5 | 2 | 1.0 | Exposes and resolves the North Spore 6-month refrigeration boilerplate contradiction (`contradicts` evidence), notes zero-chill interflush handling, and reconciles spore-print color descriptions. |
-| Quantitative precision | `Q` | 10 | 2 | 2.0 | Verified closed `quantity` nodes cover lethal cold floor (8–10 °C), spawn run (11–16 d), fruiting temp (68–85 °F), interflush interval (10–21 d), and ambient shelf life (24–48 h). |
-| Procedure completeness | `T` | 15 | 2 | 3.0 | Full lifecycle from ambient spawn receipt/inoculation/side-slit opening through multi-flush harvest, culinary crisp-cooking, 60 °C dehydration, and exhaust/PPE hygiene. |
-| Domain safety | `D` | 10 | 2 | 2.0 | Explicit tent exhaust + NIOSH N95/N100 respirator warning against Hypersensitivity Pneumonitis, thorough cooking note, toxin/heavy-metal substrate caution, and zero-refrigeration spawn guard. |
-| Global generalizability | `G` | 5 | 2 | 1.0 | Synthesizes North American specialty suppliers, Belgian Mycelia commercial data, Brazilian taxonomy notes, and ICAR/GBPUAT Indian straw trials & solar/hot-air dehydration studies. |
-| OKF v0.2 structure | `O` | 10 | 2 | 2.0 | Strict OKF v0.2 frontmatter, quoted YAML scalars, valid `steelthumb.relations`, matched anchors, verified HTTP 200 footnotes/sources, and `applies_to` visibility. |
-| Navigation & gaps | `N` | 10 | 2 | 2.0 | Clean seed-packet table, direct crop/procedure links, cross-links to temperate oyster/king oyster contrasts, and transparent cold-chill fresh fruitbody shelf-life gap. |
+## Rubric and task review
 
-## Open gaps and validation record
+Dimension order follows the current rubric: identity, source fitness, fidelity, conflicts; summary, task, troubleshooting, gaps; structure, navigation. No normalized total for partially inspected concepts.
 
-- **Open gaps**: Species-specific fresh culinary chilling-injury vs 4 °C spoilage curve in perforated retail wraps (`P. djamor` fresh fruiting bodies only).
-- **Checks run**: `audit_crop.py pink-oyster` and cluster `audit_crop.py` + `check_bundle.py`.
+| Concept / reviewed scope | Ratings | Result |
+| --- | --- | --- |
+| Fresh-storage Procedure | 3/3/4/4/3/3/3/4/4/4 | 86.25/100: research 35, usefulness 31.25, OKF 20; usable scoped draft |
+| Crop, partial storage correction | NR/NR/NR/3/NR/NR/NR/3/4/3 | Incomplete evaluation |
+| Harvest Procedure, prompt-use claim only | NR/NR/NR/3/NR/NR/NR/3/4/3 | Incomplete evaluation |
+| Source, storage correction only | NR/NR/NR/3/NR/NR/NR/3/4/3 | Incomplete evaluation |
+| Establishment Procedure, unchanged | NR/NR/NR/NR/NR/NR/NR/NR/NR/NR | Not reviewed |
+
+Fresh-storage deductions: general source adaptation rather than species-specific optimum; no guaranteed duration or cooking/preservation route; failure triage is referral, not a validated rescue. Fidelity credit rests on the actual cited passages and disclosed scope. Structural/navigation ratings rest on the checks below, not horticultural verification.
+
+Reader walkthrough: start with labeled cultivated harvest, clean tools and a ventilated container; refrigerate and monitor; retain harvest date; investigate slime, unusual odor or wet packaging and withhold affected food. Do not apply the fresh-food task to living spawn. The supplier's time window gives planning context, not safety certification. Collection tasks for selecting material, establishment and maintenance remain unreviewed; picking and respiratory recommendations also need original-passage review. Ground, pot, bag and climate coverage are not established by this storage correction.
+
+Release status: partial draft; no whole-collection pass. Previously blended flush/yield settings, cultivation values, diagnostic certainty and respiratory assertions remain priority fidelity reviews. The global registry remains unassessed for comprehensive coverage.
+
+## Checks
+
+Passed: global inventory (514 candidates, 502 linked profiles, 22 system queues); regenerated index (2,861 concepts); canonical and final standalone-copy checker (2,862 documents, 9,368 claims, 17,780 local references each); four contributor relative links; `git diff --check`. Manually compared the new storage claims and revised 48-hour claim with inspected passages and navigation. No full citation-ledger audit, global OKF-spec conformance, remaining pink-oyster claim fidelity or field validation is asserted.

@@ -108,3 +108,7 @@ Refresh changeable instructions when researching. A current retrieval does not m
 ### Regulatory comparisons in growing studies
 
 When a study compares a crop assay with a regulatory threshold, inspect the primary rule's food category, species, edible part, preparation, jurisdiction and effective version before calling the crop compliant. A reference line for a related leafy vegetable is not automatically a limit for microgreens. Separate the measured result, the authors' comparison and the almanac's interpretation; neither a substrate ratio nor a single assay establishes a universal safe recipe.
+
+### Mushroom storage scope
+
+Keep living cultures, spawn, colonized blocks and harvested fruiting bodies distinct. A strain supplier's viability warning does not establish harvested-food chilling injury or a storage prohibition. Keep supplier use windows separate from safety deadlines and ambient holding allowances. For fungi use species/strain/product identity where applicable rather than inventing botanical cultivars. Storage studies require their actual temperature, package and quality or safety endpoints; a search result is only a research lead.

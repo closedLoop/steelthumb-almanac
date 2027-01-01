@@ -362,7 +362,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Perilla for culinary seed and oil](crops/perilla-seed.md): Seed-purpose perilla with Korean guidance and separate Japanese regional evidence.
 - [Pigeon pea](crops/pigeon-pea.md): Cajanus cajan for shelled green seeds and dry grain, with Kenyan and Tamil Nadu branches.
 - [Pineapple (Ananas comosus)](crops/pineapple.md): Perennial bromeliad fruit crop propagated from cured vegetative crowns, slips, or suckers in sharp-drained acidic soil and harvested only after basal yellowing and eye flattening because sugar does not accumulate post-pick.
-- [Pink oyster mushroom (Pleurotus djamor)](crops/pink-oyster.md): Warm-tropical fungi fruiting bodies (not true plants) killed by standard refrigeration (<46-50 F), prized for rapid 7-14 day flushes and ultra-short 1-2 day fresh shelf life.
+- [Pink oyster mushroom (Pleurotus djamor)](crops/pink-oyster.md): Warm-growing cultivated pink oyster mushrooms; living spawn cold sensitivity is distinct from fresh food storage.
 - [Pioppino (Cyclocybe aegerita)](crops/pioppino.md)
 - [Pistachio](crops/pistachio.md): Deciduous dioecious tree nut (Pistacia vera) adapted to cool winters and long, hot, dry summers, requiring compatible male-female chill alignment, Verticillium-tolerant rootstocks, and rapid 24-hour hulling and drying to control aflatoxin.
 - [Pistacia atlantica for Cyprus resin use](crops/pistacia-atlantica-resin.md): Identity and processed-gum purpose, with nursery and home-harvest decisions still unresolved.
@@ -1258,7 +1258,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Prepare Rose Petals and Hips](procedures/harvest-rose-petals-and-hips.md): Pesticide-free morning petal harvest with bitter white heel trimming, orange-red hip picking, mechanical irritant hair and achene removal, and safe drying or straining.
 - [Harvest and prepare Surinam cherry](procedures/harvest-surinam-cherry.md): Abscission-stage harvesting, fruit-fly sanitation, seeding, chilling to reduce resinous flavor, and seed toxicity safeguards for Eugenia uniflora.
 - [Harvest and Prepare Sweet Cicely (Myrrhis odorata)](procedures/harvest-sweet-cicely.md): Pre-harvest hemlock lookalike check, foliage picking with umbel deadheading for continuous tender leaves, sweet green 12–25 mm spindle seed harvesting, and culinary anethole use.
-- [Harvest and preserve pink oyster mushrooms (Pleurotus djamor)](procedures/harvest-pink-oyster.md): Young pre-spore-drop picking, multi-flush yield expectation, 24-48 hour fresh handling limit, dehydration preservation, and respirator hygiene for fungi fruiting bodies rather than true plants.
+- [Harvest and preserve pink oyster mushrooms (Pleurotus djamor)](procedures/harvest-pink-oyster.md): Picking and follow-up for cultivated pink oysters; prompt fresh use, with refrigeration guidance linked and preservation unresolved.
 - [Harvest and Process Baobab Leaves, Dry Pods, and Seeds](procedures/harvest-baobab.md): Dual harvest balancing tender mineral-rich culinary leaves against fruiting retention, intact dry woody pod picking, postharvest loss prevention, and CPFA safety precautions for baobab seed oil (Adansonia digitata).
 - [Harvest and Process Cornelian Cherry (Color, Softness, and Sheet-Shake)](procedures/harvest-cornelian-cherry.md)
 - [Harvest and Process Guarana](procedures/harvest-guarana.md)
@@ -1844,6 +1844,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Refrigerate and prepare fresh lion’s mane](procedures/store-lions-mane.md): Breathable packaging, monitored cooling and cleaning; no guaranteed storage duration.
 - [Refrigerate dried English walnuts](procedures/refrigerate-dried-english-walnuts.md): Packaging and refrigerated quality storage after the drying endpoint.
 - [Refrigerate fresh green cobnuts](procedures/store-fresh-green-cobnuts.md): A fresh-product handling branch distinct from ripe-nut drying and long-term storage.
+- [Refrigerate freshly harvested pink oyster mushrooms](procedures/store-pink-oyster.md): Separate food storage from living spawn care; breathable packaging and monitored refrigeration without a promised shelf life.
 - [Remove peach bags and manage leaf cover in Nagano](procedures/unbag-kawanakajima-hakuto-peaches.md): Fruit-stage decisions and staged bag removal from the Nagano cultivar manual.
 - [Renew a young Masui Dauphine fig framework](procedures/renew-young-masui-dauphine-fig-framework.md): Separate annual fruiting-branch renewal from continuing permanent-arm extension.
 - [Renew USask dwarf sour-cherry shrubs by pruning](procedures/prune-usask-dwarf-sour-cherry-shrubs.md): Selectively replace old branches while retaining shrub structure.
@@ -2692,7 +2693,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pepino Research Notes and Source Registry](sources/pepino-research.md)
 - [Pigeon pea: inspected regional sources](sources/pigeon-pea-research.md): Kenyan spacing/nutrition differences, Tamil Nadu cultivar branches and incomplete postharvest evidence.
 - [Pineapple (Ananas comosus) Research Notes](sources/pineapple-research.md): Source catalog, taxonomic context, and evidence gaps for pineapple cultivation, propagule curing, soil pH/drainage, non-climacteric harvest indices, and water-mold diagnostics.
-- [Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes](sources/pink-oyster-research.md): Source synthesis covering tropical fungi biology, lethal <46-50 F cold-storage evidence, supplier boilerplate conflicts, rapid ambient spoilage, and respiratory PPE.
+- [Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes](sources/pink-oyster-research.md): Pink oyster sources with explicit separation of living culture care, harvested food storage and unresolved preservation evidence.
 - [Pioppino (Cyclocybe aegerita) Evidence & Cultivation Research Dossier](sources/pioppino-research.md)
 - [Pistachio Research Sources](sources/pistachio-research.md): Verified primary taxonomic, university extension, IPM, and aflatoxin food-safety sources supporting the pistachio OKF crop collection.
 - [Pistacia atlantica resin evidence](sources/pistacia-atlantica-resin-research.md): Taxonomic join, Cyprus processed-gum use and unresolved nursery and harvest evidence.
