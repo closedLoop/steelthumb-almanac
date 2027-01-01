@@ -30,3 +30,20 @@ Usable scoped drafts, with a partial regional guide. Containers, greenhouse, hyd
 Passed inventory checks: 451 candidate records, 246 linked profiles and 22 system queues. Canonical and standalone-copy bundle checks passed: 1,397 documents, 4,661 claims and 9,722 local references. Focused checks passed for six draft statuses, 14 exact claim/body statement matches, four principal quantity objects and six review links. `git diff --check` passed.
 
 These checks establish local structure and consistency, not full OKF/PROV conformance, independent source review, field efficacy or global completion. The broader goal remains active.
+
+## Usui follow-up — 2026-12-31
+
+Codex author review after `99daadb`: added [Usui cultivar](../../../skills/steelthumb-almanac/references/cultivars/pea-usui.md), [sowing/thinning procedure](../../../skills/steelthumb-almanac/references/procedures/sow-usui-peas.md), [source ledger](../../../skills/steelthumb-almanac/references/sources/usui-pea-research.md), six claims and crop/target navigation. Discovery mapping stays purpose-review; name recognition alone does not close Osaka coverage.
+
+Inspected original Osaka Museum, Wakayama Prefecture and Nichinou HTML. Compared all six claims with passages. Translations preserve immature-seed purpose, station versus plant spacing, depth, moisture condition and true-leaf stage. No source graphic geometry or numeric national calendar inferred. Source publication dates remain unknown; Osaka entry retains its municipal bulletin attribution. Search-only alternate suppliers were not used.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cultivar | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Sowing procedure | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Deductions: actual lot lineage, seasonal transfer and whole-route soil/support/winter inputs remain unresolved. The sowing task starts with prepared ground and ends at thinning; it does not claim a complete production route. Reader walk distinguishes stations from plants, follows conditional watering, records emergence and investigates missing versus decayed seed before resowing. Continuing through existing care is an explicit regional transfer. No actual outcomes, certified lineage or global coverage asserted. No blocker within the scoped draft task. Earlier claims were not recertified.
+
+Existing skill rules handle distinct source scopes, prerequisites and original-passage inspection; no amendment needed. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues); index generation (3,011 concepts); canonical and standalone copied-bundle checks (3,012 documents, 9,713 claims, 18,589 local references each); six claim/body/anchor/footnote joins; contributor review links; and `git diff --check`. Manual source-scope and navigation review completed for the additions. Full OKF/PROV conformance, independent review, field efficacy and global completeness remain untested.

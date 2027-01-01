@@ -39,7 +39,7 @@ Choose seed labeled for fresh shelling, retaining cultivar height, maturity desc
 | Poor pod set | [Heat/water investigation](../procedures/care-for-shelling-peas.md#flower-loss) |
 | Picking and shelling | [Filled tender seed, then cooling](../procedures/harvest-shelling-peas.md) |
 | Tamil Nadu | [Regional source and missing inputs](../guides/shelling-pea-tamil-nadu.md) |
-| Cultivar, maturity and yield | Obtain local seed-lot/trial evidence; no global estimate supplied |
+| Cultivar, maturity and yield | [Usui regional selection and supplier route](../cultivars/pea-usui.md); maturity and yield need local evidence |
 
 Containers, greenhouse forcing, hydroponics, aquaponics and aeroponics are unassessed here. A snap-pea container product does not establish a shelling-pea pot size or population. [Source catalog and gaps](../sources/shelling-pea-research.md).
 

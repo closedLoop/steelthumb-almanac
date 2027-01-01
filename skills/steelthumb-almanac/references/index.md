@@ -684,6 +684,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ulluco Puca Melloco](cultivars/ulluco-puca-melloco.md): Named Ecuadorian selection with historical identity and linked establishment guidance.
 - [Ulluco Quillu Melloco](cultivars/ulluco-quillu-melloco.md): Named Ecuadorian selection with historical identity and linked establishment guidance.
 - [Urdbean IPU 17-1](cultivars/urdbean-ipu-17-1.md): An institute-described regional urdbean selection for dal.
+- [Usui shelling pea](cultivars/pea-usui.md): Regional fresh-seed purpose with a separately scoped supplier establishment route.
 - [Vairo almond](cultivars/vairo-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
 - [Verde o Lisa achira ecotype](cultivars/achira-verde-o-lisa.md): Named Colombian starch-crop material with collection provenance and reproductive observations.
 - [Veronica F1 Romanesco](cultivars/romanesco-veronica.md): Named cauliflower selection with supplier season preference and head-readiness cue.
@@ -1964,6 +1965,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow and maintain safflower](procedures/sow-and-maintain-safflower.md): Separate Tamil Nadu and Utah field settings with an emergence investigation.
 - [Sow and maintain white fonio](procedures/sow-and-maintain-fonio.md): Rainfed field orientation with separate sowing options and local input gaps.
 - [Sow and plant celeriac](procedures/sow-and-plant-celeriac.md): Raise celeriac seedlings and transplant to a prepared outdoor bed.
+- [Sow and thin Usui peas](procedures/sow-usui-peas.md): Supplier-scoped ground establishment from prepared bed to thinned seedlings.
 - [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
 - [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
@@ -3002,6 +3004,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [USask dwarf sour-cherry research](sources/usask-dwarf-sour-cherry-research.md): Hybrid scope, original breeder descriptions and Juliet visual maturity evidence.
 - [USask own-root cherry establishment research](sources/usask-sour-cherry-establishment-research.md): Planting and early-care passages with material-specific depth and remaining inputs.
 - [USask sour-cherry shrub pruning: research](sources/usask-sour-cherry-pruning-research.md): Original pruning prose and visual layout inspected, with measurement limits.
+- [Usui pea: inspected sources](sources/usui-pea-research.md): Regional name and food-purpose evidence separated from commercial sowing instructions.
 - [Vanilla: source scope and reproductive stages](sources/vanilla-research.md): Florida growing evidence and Indian harvest guidance, with retained conflicts.
 - [Vietnamese coriander: inspected sources](sources/vietnamese-coriander-research.md): Identity, Singapore food use, regional propagation and partial care routes.
 - [Walking onion research sources](sources/walking-onion-research.md): Extension identity and propagation guidance with a grower harvest comparison.
