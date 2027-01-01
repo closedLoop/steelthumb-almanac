@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-550 candidate names/purposes; 222 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+551 candidate names/purposes; 223 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -533,6 +533,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Bunya pine | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/bunya-pine.md) | Original food-study mass bases and preparation limits inspected; complete state-specific composition, applicable food preparation/storage and managed harvest. Nursery environment, field care, reproduction and controlled systems remain open. |
 | Tahitian chestnut (Inocarpus fagifer) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tahitian-chestnut.md) | Resolve local selection-specific harvest readiness, collection/handling and preparation endpoints; complete physical planting and field water/nutrients; yield arithmetic conflict remains unresolved; controlled-system routes unassessed. |
 | Tava (Pometia pinnata) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tava.md) | Fruit-layout, early weed-control and sorting guidance added; yield remains an author estimate. Complete stock-specific nursery/field inputs, pruning, measured performance, physical harvest/storage and controlled-system routes. |
+| Dabai (Canarium odontophyllum) | researching; sarawak-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/dabai.md) | Resolve reproductive terminology and pollination design; complete nursery propagation/aftercare, local planting and maintenance, harvest and food handling; other climate/system routes unassessed. |
 
 ## cultivated-fungi
 

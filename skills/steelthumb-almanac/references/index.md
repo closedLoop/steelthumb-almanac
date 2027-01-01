@@ -169,6 +169,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cultivated oyster mushroom](crops/oyster-mushroom.md): Cultivated oyster mushroom with a supplier kit route and separate straw heat-treatment guidance.
 - [Cumin](crops/cumin.md): Seed-spice cumin with separate Canadian supplier, UK garden and Rajasthan field contexts.
 - [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
+- [Dabai](crops/dabai.md): Sarawak food-tree identity and planting-material decisions with unresolved production inputs.
 - [Daikon](crops/daikon.md): Long-rooted culinary radish with a named fall-harvest growing branch.
 - [Date Palm](crops/date-palm.md): Dioecious desert monocot fruit palm (Phoenix dactylifera L.) requiring clonal offshoot or tissue-culture propagation for known sex and cultivar identity, high summer heat, manual spathe pollination, bunch thinning/bagging against rain spoilage, and khalal/rutab/tamr stage-matched harvest.
 - [Davidson plums](crops/davidson-plum.md): A species-group navigation hub with a first cultivated Davidsonia jerseyana route.
@@ -2289,6 +2290,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Cyprus caper planting and harvest decisions](guides/capers-cyprus-field.md): Regional field layout and product-specific harvest cues, with nursery and processing gaps.
 - [Cyprus lemon-balm field planning](guides/lemon-balm-cyprus-field.md): Regional soil, season and row layout with links to distinct harvest products.
+- [Dabai planting-material decisions](guides/dabai-planting-material.md): Regional stock-selection and budding-readiness evidence without a complete propagation recipe.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Desert dogwood growing evidence](guides/desert-dogwood-growing.md): Seed swelling, supplier soil guidance and regeneration with clear task limits.
@@ -2689,6 +2691,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
 - [Cyprus lemon-balm field evidence](sources/lemon-balm-cyprus-research.md): Original Greek field and harvest guidance with measurement and regional limits.
 - [Cyprus sweet-marjoram field evidence](sources/marjoram-cyprus-research.md): Original Greek transplant and product-specific cutting guidance, kept separate from other regional routes.
+- [Dabai research boundaries](sources/dabai-research.md): Inspected institutional identity and regional propagation sources, conflicts and incomplete tasks.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
 - [Davidson plum research sources and gaps](sources/davidson-plum-research.md): Species distinctions, conflicting phenology and incomplete cultivation and food-handling evidence.
