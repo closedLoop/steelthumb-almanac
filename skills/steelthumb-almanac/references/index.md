@@ -526,6 +526,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Winged bean](crops/winged-bean.md): Young-pod winged bean with supplier establishment and Singapore/Florida context.
 - [Winter savory](crops/winter-savory.md): Satureja montana leaf crop with species-specific establishment and scoped shared care.
 - [Winter squash](crops/winter-squash.md): Mature-fruit squash routes, type-dependent curing and a scoped Cucurbita maxima leaf task.
+- [Wirewood — Acacia coriacea](crops/wirewood.md): Seed-crop research hub separating current subspecies from historical broad usage.
 - [Wood ear mushroom (Auricularia heimuer, A. cornea, A. auricula-judae)](crops/wood-ear.md)
 - [Wormwood (Artemisia absinthium)](crops/wormwood.md): Drought-adapted, lean-soil bitter Asteraceae perennial (Artemisia absinthium) requiring sharp drainage, spring cutback, cool shade drying, and strict thujone dosing and biliary/pregnancy exclusions.
 - [Yacon](crops/yacon.md): Smallanthus sonchifolius with initial maritime growing and Peruvian harvest guidance.
@@ -867,6 +868,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
 - [Check retinodes-labelled stock identity](procedures/check-retinodes-stock-identity.md): Document and resolve a nursery label before selecting species-specific growing guidance.
 - [Check suspected myrtle rust without moving plant material](procedures/check-suspected-myrtle-rust.md): Look for rust-associated signs and obtain regional diagnostic advice before handling suspect growth.
+- [Check wirewood planting material](procedures/check-wirewood-material.md): A documentation task linking provenance, current identity and intended use.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
 - [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
 - [Clean and boil culinary ulluco](procedures/boil-culinary-ulluco.md): Whole-tuber cooking with an observable texture endpoint.
@@ -2370,6 +2372,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [What Western Australian burdock trials establish](guides/burdock-western-australia-trials.md): Regional evidence for questioning soaking, bed-shape and spacing assumptions.
 - [Wild rocket soilless evidence: Foggia trial](guides/wild-rocket-soilless-evidence.md): Experimental system and salinity context, scoped yield comparisons and unresolved nutrient-formula mapping.
 - [Winged bean in Japan: Okinawa and Nara routes](guides/winged-bean-japan.md): Regional season and training guidance without conflating cultivar or climate.
+- [Wirewood taxonomy and propagation boundaries](guides/wirewood-evidence.md): Current names and the limits of older treatment and performance reports.
 - [Yardlong bean in Sri Lanka: regional production decisions](guides/yardlong-bean-sri-lanka.md): Local seasons and growth habits with unresolved multilingual irrigation and fertilizer timing.
 - [Young Japanese pear trees: framework and establishment care](guides/japanese-pear-young-tree-management.md): Saga trellis-orchard guidance for shoot selection, early crop restriction and separate young-tree water care.
 
@@ -2998,6 +3001,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Winged bean Japanese research sources](sources/winged-bean-japan-research.md): Original Japanese cultivar and regional evidence, including protected-crop failures.
 - [Winged bean research sources](sources/winged-bean-research.md): Inspected originals, contradictory timelines and separated food purposes.
 - [Winter-squash research sources](sources/winter-squash-research.md): Regional establishment and postharvest evidence with explicit type exceptions.
+- [Wirewood sources and research gaps](sources/wirewood-research.md): Original botanical and revegetation evidence with historical taxon limits.
 - [Wormwood Research Synthesis: Horticulture, Allelopathy, and Thujone Regulation](sources/wormwood-research.md): Comparative review of USDA, Cornell, RHS, and NC State cultivation profiles alongside EMA HMPC monographs, FDA 21 CFR 172.510, and phytochemical chemotype studies for Artemisia absinthium.
 - [Yacon: initial source review](sources/yacon-research.md): Inspected Peruvian manual and maritime grower guidance with unadopted claims and unresolved units.
 - [Yardlong bean: inspected sources and conflicts](sources/yardlong-bean-research.md): Regional alternatives, cultivar color and multilingual discrepancies remain visible.
