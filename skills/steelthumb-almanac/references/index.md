@@ -2346,6 +2346,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shiitake log moisture: distinguish the mass bases](guides/shiitake-log-moisture-basis.md): Interpret disk moisture, estimated dry mass and baseline weight loss without mixing their denominators.
 - [Shum establishment decisions](guides/shum-establishment.md): Leaf-purpose layout and moisture context without an invented nursery recipe.
 - [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
+- [Sorghum planning evidence from Wad Meskin](guides/sorghum-wad-meskin-context.md): Historical Sudan planting-calendar conflict and hand-weeding context.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
 - [Spider-plant seed: investigate delayed emergence](guides/spider-plant-seed-emergence.md): Separate seed-lot dormancy questions from a field-emergence estimate and unresolved laboratory treatments.
 - [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
@@ -2920,6 +2921,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Smooth-loofah food research sources](sources/smooth-loofah-research.md): Shared luffa growing evidence and a distinct immature-fruit harvest branch.
 - [Snake-gourd research sources](sources/snake-gourd-research.md): Original identity and regional cultivation sources, with unresolved routes retained.
 - [Snow pea research sources](sources/snow-pea-research.md): Inspected original regional guidance, disagreements and remaining route inputs.
+- [Sorghum at Wad Meskin: source inspection](sources/sorghum-wad-meskin-research.md): Inspection boundaries for a historical Sudan irrigation feasibility report.
 - [Sorrel: inspected sources](sources/sorrel-research.md): Identity, regional route choices and incomplete perennial/container inputs.
 - [Sour-cherry initial research](sources/sour-cherry-research.md): Minnesota and Iowa prose supporting an initial tree-form growing route.
 - [Soursop Research & Source Verification Ledger](sources/soursop-research.md): Verified HTTP 200 primary botanical, university extension, risk-assessment, and peer-reviewed clinical literature backing the Annona muricata OKF collection.

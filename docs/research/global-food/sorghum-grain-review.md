@@ -69,3 +69,21 @@ Retained full-paper author credit because the landing page omits two authors. St
 Task walk: use study candidates to ask local identity/suitability questions, choose a supported regional growing route, document actual management, distinguish establishment from later stress before causal attribution, and obtain local harvest/storage inputs. All three claim statements and anchors checked; no quantitative production setting imported. No blocker for the qualified interpretation guide. Global research remains active.
 
 Validation PASS: repository and standalone-copy structural checks (2711 documents, 8902 claims, 16519 local references), regenerated index (2710 concepts), inventory (497 candidates, 485 linked profiles, 22 system queues), and `git diff --check`. Full specification conformance, independent trial reproduction and worldwide coverage remain unproven.
+
+## Wad Meskin planning evidence — 2026-12-31
+
+Codex author review of working tree after `cccb2f0`. Added two concepts and two descriptive claims, with navigation edits in the crop and care task. The global objective remains incomplete.
+
+[Source inspection](../../../skills/steelthumb-almanac/references/sources/sorghum-wad-meskin-research.md) identifies the inspected original report passages. Both claims were compared with page 43 and the conflicting date on page 8. No table-derived settings adopted; extracted tables are not counted as visual review. Historical planning projections are not observed outcomes. No pesticide program or full Sudan planting procedure inferred. Other search results remain discovery leads.
+
+| Concept | Ratings: identity/source/fidelity/conflicts/summary/task/troubleshooting/gaps/structure/navigation | Weighted groups / total |
+| --- | --- | --- |
+| [Wad Meskin guide](../../../skills/steelthumb-almanac/references/guides/sorghum-wad-meskin-context.md) | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source inspection | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and care, navigation edits only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Deductions: historical applicability, unresolved current local instructions and calendar conflict limit source fitness and task completion. Obtain a locality/cultivar-specific planting and water plan. The guide supports comparison and referral rather than a full growing route. Reader walk covers material identity, pre-sowing decisions, weed identification and follow-up, referral for unexplained stand failure, and links to separately scoped harvest/drying gaps. Complete ground, container, greenhouse and water-based Sudan routes remain unfinished. No known blocker for these scoped drafts; no growing efficacy claimed.
+
+Skill reflection: existing requirements to inspect neighboring sections, preserve incompatible settings, distinguish planning from outcomes and expose missing starting events were sufficient. No skill change warranted by this addition.
+
+Validation PASS: regenerated inventory (540 candidates, 528 linked profiles, 22 system queues), index (2,997 concepts), canonical and standalone copied-bundle checks (2,998 documents, 9,680 claims, 18,505 local references each), two new claim-anchor/statement/footnote checks, two new review links and `git diff --check`. Manual review covered both supporting passages, claim scope, reader decisions and incoming links. Full specification conformance, current Sudan efficacy and global completeness remain untested.

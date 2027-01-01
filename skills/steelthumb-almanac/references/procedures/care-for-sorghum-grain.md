@@ -108,6 +108,8 @@ The Nigerian program is one regional option, not an organic microdosing recipe. 
 
 Editorial care sequence: inspect weeds and crop stage, identify grass seedlings before removing them, and use the selected mechanical method only at its supported stage. Recheck weed growth and stand damage afterwards. Monitor crop stage and soil moisture as flowering approaches; obtain a local water-delivery plan if rainfall fails rather than converting a whole-season water requirement into one irrigation.
 
+For Sudan, see the separately scoped [Wad Meskin hand-weeding account](../guides/sorghum-wad-meskin-context.md#hand-weeding); it does not replace the mechanical-stage guidance above.
+
 ## Investigate a failed growing point
 
 Compare a dead central shoot with whole-plant wilt and with simple missing emergence. Inspect affected and neighboring plants for shoot-base damage or insects, record stage and distribution and seek local diagnosis before choosing a treatment. The symptom above is a candidate explanation, not proof from appearance. Record the response recommended after diagnosis and compare later growth without claiming the dead shoot recovered.

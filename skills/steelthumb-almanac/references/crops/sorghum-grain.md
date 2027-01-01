@@ -46,6 +46,8 @@ This hub is for mature grain intended for food processing. [Sweet-stem syrup](sw
 
 [Sudanese cultivar trial evidence](../guides/sorghum-sudan-trial-evidence.md) adds historical irrigated/rainfed comparisons with management and reporting limits.
 
+[Wad Meskin planning evidence](../guides/sorghum-wad-meskin-context.md) preserves a historical calendar conflict and hand-weeding context.
+
 ## Quick reference
 
 | Decision | Owner |
