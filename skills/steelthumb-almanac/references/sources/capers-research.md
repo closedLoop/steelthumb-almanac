@@ -36,7 +36,7 @@ The two UC publications differ on field spacing; the selected seedling branch re
 
 RHS seed preparation differs from the UC soaking/refrigeration route. Neither has been assembled into a hybrid protocol. Complete a selected nursery route with seed provenance, temperature measurement, root handling and acclimation endpoints before authoring it. Named selections and taxonomic variation within the cultivated complex also need primary regional evidence.
 
-Food curing and storage require a dedicated process review. Original Mediterranean production sources, Cyprus-specific cultivation and preparation, named selections, productive container dimensions and controlled-system trials remain priorities. Hydroponics, aquaponics and aeroponics are unassessed. [Crop](../crops/capers.md).
+Food curing and storage require a dedicated process review. A later [Cyprus original-source inspection](capers-cyprus-research.md) adds regional planning and product distinctions. Stock-specific Mediterranean production, preparation, named selections, productive container dimensions and controlled-system trials remain priorities. Hydroponics, aquaponics and aeroponics are unassessed. [Crop](../crops/capers.md).
 
 
 [^rhs-caper]: [RHS — Capparis spinosa](https://www.rhs.org.uk/plants/92942/capparis-spinosa/details).

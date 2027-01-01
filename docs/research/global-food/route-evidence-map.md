@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-5 map records refer to 3 of 545 candidate names/purposes; 542 have no map record yet. These are mapping counts, not research-quality counts.
+6 map records refer to 4 of 545 candidate names/purposes; 541 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 
@@ -27,6 +27,22 @@ Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: nordic.
 - [care-for-dill](../../../skills/steelthumb-almanac/references/procedures/care-for-dill.md)
 - [dill](../../../skills/steelthumb-almanac/references/crops/dill.md)
 - [dill-research](../../../skills/steelthumb-almanac/references/sources/dill-research.md)
+
+### cyprus-caper-field-decisions
+
+Targets: capers. Mapped: 2027-01-01.
+
+Cyprus Department of Agriculture caper-complex guidance: seven reviewed statements covering field preference, calendar/layout and separate shoot, bud and fruit decisions. No named selection is established.
+
+**Not established:** Printed taxon wording, nursery identity/protocol, crop care, harvest recovery, physical shoot/fruit picking and curing remain unresolved. This partial planning branch is not full Cyprus or East Mediterranean suitability, and no climate class is inferred.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-mediterranean.
+
+[Scoped review](../../../docs/research/global-food/capers-cyprus-review.md). Snapshotted concept files:
+
+- [capers-cyprus-field](../../../skills/steelthumb-almanac/references/guides/capers-cyprus-field.md)
+- [capers-cyprus-research](../../../skills/steelthumb-almanac/references/sources/capers-cyprus-research.md)
+- [capers](../../../skills/steelthumb-almanac/references/crops/capers.md)
 
 ### lettuce-aeroponic-methods-readiness
 
@@ -109,7 +125,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 1 |
+| outdoor-ground-bed | 2 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -165,7 +181,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | nordic | 1 |
 | northeast-africa | 0 |
 | central-europe | 0 |
-| east-mediterranean | 0 |
+| east-mediterranean | 1 |
 | north-africa-maghreb | 0 |
 | west-africa-sahel | 0 |
 | west-africa-humid | 0 |

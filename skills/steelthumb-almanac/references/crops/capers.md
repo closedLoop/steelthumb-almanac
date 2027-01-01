@@ -47,6 +47,7 @@ Buy identified culinary nursery stock and retain the species, selection, propaga
 | Decision | Guidance |
 | --- | --- |
 | Starting route | Established nursery plant; seed propagation needs a separately selected protocol |
+| Cyprus | [Regional field and product-specific decisions](../guides/capers-cyprus-field.md); unnamed material, incomplete nursery/processing route |
 | Field | [California transplant care](../procedures/establish-capers-in-the-field.md) |
 | Space | [8–10 ft between plants and rows](../procedures/establish-capers-in-the-field.md#layout), one UC branch with alternatives retained |
 | Root handling | [Keep rootball intact and water after planting](../procedures/establish-capers-in-the-field.md#roots) |

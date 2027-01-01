@@ -2274,6 +2274,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Crandall currant: pollination evidence and plant choice](guides/crandall-pollination-evidence.md): Separate supplier expectations, open-orchard observations and experiments on other currants.
 - [Creek wattle growing evidence](guides/creek-wattle-growing.md): Landscape site guidance, seed dormancy and limited regeneration evidence.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
+- [Cyprus caper planting and harvest decisions](guides/capers-cyprus-field.md): Regional field layout and product-specific harvest cues, with nursery and processing gaps.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Desert dogwood growing evidence](guides/desert-dogwood-growing.md): Seed swelling, supplier soil guidance and regeneration with clear task limits.
@@ -2659,6 +2660,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Currant nursery-stock holding research](sources/currant-holding-research.md): Original Ontario passage inspection and limits of the shared holding task.
 - [Curry leaf research sources](sources/curry-leaf-research.md): Identity, Tamil Nadu language differences and protected-culture limits.
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
+- [Cyprus caper cultivation source](sources/capers-cyprus-research.md): Original Greek department guidance, translation decisions and unresolved stock/product inputs.
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.

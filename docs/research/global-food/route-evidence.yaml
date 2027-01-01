@@ -144,3 +144,28 @@ records:
     sha256: 60fe19546c4a5103441faa8530e5eb3278bc3e2aab084d70a6313d2e460e4b55
   - path: skills/steelthumb-almanac/references/crops/leaf-lettuce.md
     sha256: 1a4e9bb35fd255f10599e578f30307b1f6bbadfb80bb47eb42ab5e304b2de8ee
+- id: cyprus-caper-field-decisions
+  target_ids:
+  - capers
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - east-mediterranean
+  scope: 'Cyprus Department of Agriculture caper-complex guidance: seven reviewed statements covering
+    field preference, calendar/layout and separate shoot, bud and fruit decisions. No named selection
+    is established.'
+  limits: Printed taxon wording, nursery identity/protocol, crop care, harvest recovery, physical shoot/fruit
+    picking and curing remain unresolved. This partial planning branch is not full Cyprus or East Mediterranean
+    suitability, and no climate class is inferred.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/capers-cyprus-review.md
+    sha256: 5b350ad2da2d11f7f5ca465cfbd11ad5839da2a7a517005530d4a4bbcedb6329
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/capers-cyprus-field.md
+    sha256: 348831528a71901add29815476344dd3315a8b255060c65d95413c73b437ff52
+  - path: skills/steelthumb-almanac/references/sources/capers-cyprus-research.md
+    sha256: 59a6b7e5760298787b6b205c5ed5e6f956492f8689d6dd99587285b453d95238
+  - path: skills/steelthumb-almanac/references/crops/capers.md
+    sha256: 291b306589c32228ddc79af5a7f690b5e2f24033b8b698f01b954b2202468887
