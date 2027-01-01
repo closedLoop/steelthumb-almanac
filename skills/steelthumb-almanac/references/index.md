@@ -527,6 +527,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Celery Tango](cultivars/celery-tango.md): Named open-pollinated stalk celery with supplier seedling instructions and maturity basis.
 - [Celtuce: Summer 38](cultivars/celtuce-summer38.md): Preliminary Davis seasonal observations for a named stem-lettuce cultivar.
 - [Chia: Mexican White (Strictly Medicinal Seeds)](cultivars/chia-mexican-white.md): Supplier-defined white-seeded selection with scoped establishment directions.
+- [Clove currant Crandall](cultivars/clove-currant-crandall.md): Named nursery selection with a Dutch row-layout branch and incomplete fruit-growing guidance.
 - [Convoy F1 savoy cabbage](cultivars/cabbage-convoy-f1.md): Breeder-identified savoy selection with seasonal positioning and unresolved local growing inputs.
 - [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
 - [Dakota Black popcorn](cultivars/dakota-black-popcorn.md): Named supplier ground route with scoped maturity and container limits.
@@ -1542,6 +1543,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Investigate Ethiopian kale leaf damage](procedures/investigate-ethiopian-kale-leaf-damage.md): Distinguish lesion, mosaic and insect-feeding patterns before choosing a response.
 - [Investigate Jerusalem artichoke problems](procedures/investigate-jerusalem-artichoke.md): Distinguish observations from candidate causes in beds and grow bags.
 - [Investigate suspected rust on oregano](procedures/investigate-oregano-rust.md): Observe rust-like signs, obtain identification and choose a scoped response.
+- [Lay out a Crandall currant row](procedures/lay-out-crandall-currant.md): Mark a supplier-described layout before planting; transplant inputs must be obtained separately.
 - [Lift and prepare forcing-chicory roots](procedures/prepare-chicory-for-forcing.md): Select, trim and hold outdoor-grown roots for the RHS home forcing route.
 - [Lift and renew saffron corms](procedures/divide-saffron-corms.md): Recover sound dormant planting stock from an established saffron bed.
 - [Lift arracacha storage roots in the Brazilian field route](procedures/lift-arracacha-brazil.md): Manual harvest handling after a separately established readiness decision.
