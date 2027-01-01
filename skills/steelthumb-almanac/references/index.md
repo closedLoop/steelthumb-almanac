@@ -473,6 +473,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Summer savory](crops/summer-savory.md): Satureja hortensis leaf crop with species-specific establishment and scoped shared care.
 - [Sunflower shoots](crops/sunflower-shoots.md): Young annual-sunflower shoots harvested before the true-leaf stage.
 - [Surinam cherry](crops/surinam-cherry.md): Eugenia uniflora (pitanga), a ribbed tropical-subtropical Myrtaceae shrub-tree with dark-purple sweeter selections, resinous unripe fruit, seed toxicity, and regional invasiveness restrictions.
+- [Swamp wirilda — Acacia provincialis](crops/swamp-wirilda.md): Species-specific seed-crop research with nursery preparation and dry-site limits.
 - [Sweet basil](crops/sweet-basil.md): Scoped entry point for Ocimum basilicum guidance.
 - [Sweet cherry](crops/sweet-cherry.md): Fresh-fruit cherry with initial California establishment and UK care context.
 - [Sweet Cicely (Myrrhis odorata)](crops/sweet-cicely.md): Hardy deep-taprooted cool-shade Apiaceae perennial rich in sweet anise-scented anethole, propagated via fresh autumn or cold-stratified seed and strictly separated from deadly Conium maculatum hemlock lookalikes.
@@ -1846,6 +1847,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare refrigerated horseradish sauce](procedures/prepare-refrigerated-horseradish-sauce.md): NCHFP small-batch formulation with sterile jars, specified vinegar and refrigeration.
 - [Prepare semi-hardwood muntries cuttings](procedures/prepare-muntries-cuttings.md): Material selection and leaf removal for a separately planned propagation route.
 - [Prepare sterile empty jars for a recipe](procedures/prepare-sterile-empty-jars.md): Washing, boiling-water preparation and altitude adjustment, distinct from processing filled jars.
+- [Prepare swamp wirilda seed using TreeProject guidance](procedures/prepare-swamp-wirilda-seed.md): Species-specific soak ending with a readiness check before separately planned sowing.
 - [Process a small black-walnut harvest](procedures/process-black-walnuts-home-scale.md): Source-based home hulling, washing, air drying, cracking and freezer storage.
 - [Propagate and Establish Pandan](procedures/establish-pandan.md): Vegetative division of basal offsets and nodal stem cuttings, semi-shade moist-loam siting, container depth rules, and root-bound pest recovery for Pandanus amaryllifolius.
 - [Propagate and Establish Pepino Cuttings](procedures/establish-pepino.md)
@@ -2350,6 +2352,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Stevia regional evidence decisions](guides/stevia-regional-evidence.md): How Ontario observations change cold, pest, harvest and nutrient assumptions.
 - [Sumac fruiting and selection evidence](guides/sumac-fruiting-and-selection.md): Primary studies clarify pollinizer planning while leaving maturity and cultivar performance unresolved.
 - [Sunflower shoot hull-removal evidence](guides/sunflower-shoot-hull-evidence.md): A limited hydroponic study and the decisions it does not resolve.
+- [Swamp wirilda site and regeneration evidence](guides/swamp-wirilda-growing.md): Dry-site failures and regeneration boundaries for confirmed Acacia provincialis.
 - [Swedish oilseed flax: establishment evidence](guides/flax-sweden.md): Historical organic field settings and supplier seedbed guidance with local gaps.
 - [Swedish rutabaga establishment and harvest context](guides/rutabaga-sweden.md): Swedish garden and archived field guidance, with source-specific layouts and remaining local inputs.
 - [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
@@ -2941,6 +2944,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sumac primary studies and Iranian food context](sources/sumac-primary-studies.md): Inspected phenology, selection research and an Iranian cultural nomination, with unresolved data conflicts.
 - [Sunflower shoot research](sources/sunflower-shoots-research.md): Product-specific harvest and hull handling with bounded hydroponic evidence.
 - [Surinam cherry: inspected sources](sources/surinam-cherry-research.md): Synthesized botanical, extension, agroforestry, and Florida invasive-assessment evidence for Eugenia uniflora.
+- [Swamp wirilda sources and research gaps](sources/swamp-wirilda-research.md): Current identity, processed-food description and qualified nursery/site evidence.
 - [Swedish parsnip research](sources/parsnip-sweden-research.md): Supplier-specific layouts, cultivar limits and explicitly adapted care links.
 - [Swedish protected raspberry research source](sources/raspberry-sweden-research.md): Historical SLU advisory on tunnels, greenhouse pots and climate observation.
 - [Sweet cherry initial research](sources/sweet-cherry-research.md): RHS and UC originals with climate, planting and pruning distinctions.
