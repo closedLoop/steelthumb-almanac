@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-514 candidate names/purposes; 1 queued, 186 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 15 queued, 186 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -123,6 +123,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Capsicum frutescens peppers | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/capsicum-frutescens-peppers.md) | Verify regional bird-pepper stock and Sudanese/tropical calendars; complete nursery lot decisions, bed row spacing, mature Tabasco container capacity and greenhouse controls. Retain feeding-stage difference; assess soilless protocols and food preservation separately. |
 | Shiro-uri pickling melons | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/shiro-uri.md) | Obtain separate maintained-stock sowing and care instructions for Tamatsukuri Kuromon and Hattori; resolve harvest cues and picking action before any complete route. |
 | Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Resolve Sakai accession lineage and establishment/care/harvest readiness. General dehydrator method available; Sakai-specific quality and complete growing routes remain unassessed. |
+| Bush Tomato | queued; australian-native-food-discovery | — | Resolve the source food species and ripe/dried food part against lookalike and common-name ambiguity; inspect home establishment, harvest and preparation evidence; do not inherit tomato guidance. See australian-native-food-discovery-review.md. |
 
 ## root-and-allium
 
@@ -178,6 +179,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Konjac | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/konjac.md) | Locate household-scale Ca(OH)2 alkaline coagulation stoichiometry for fresh grated corm vs flour, dormant chilling-injury curves across 40-50 F (reconciling UW 42-50 F vs subtropical >=45-50 F), and corm-size NPK/spacing rates. |
 | Enset | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/enset.md) | Synthesize controlled hot-water thermal disinfestation thresholds for Pratylenchus goodeyi elimination across enset sucker sizes and quantitative soil pH boundary responses beyond fertile Nitisols. |
 | Suita kuwai | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/suita-kuwai.md) | Resolve product-specific feeding for one local container setup, current stock access, food keeping and seed-tuber storage; basic peeled-tuber cooking is now linked. |
+| Yam Daisy / Murnong | queued; australian-native-food-discovery | — | Resolve the historical Microseris lanceolata/scapigera naming against a current flora and nursery identity; retain community/source attribution; research cultivated-stock establishment, tuber harvest and preparation before a food route. See australian-native-food-discovery-review.md. |
 
 ## pulse-and-seed
 
@@ -365,6 +367,10 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Star anise | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/star-anise.md) | Collect grafted/clonal precocity vs. seedling fruiting comparisons, Zone 7-9 twig-vs-crown freeze data, and modern agroforestry age-class dry pod yields. |
 | Sweet cicely | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/sweet-cicely.md) | Inspect an open-access Myrrhis odorata morphophysiological dormancy kinetics study and expand the Apiaceae lookalike matrix with Anthriscus sylvestris and Aethusa cynapium. |
 | Monk fruit | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/monk-fruit.md) | Collect primary Guangxi/USDA field trellis spacing specs, clonal tuber division storage, morning-vs-afternoon pollination assays, and grower trials. |
+| Lemon Myrtle | queued; australian-native-food-discovery | — | Inspect the linked RIRDC fact sheet and independent horticultural guidance; resolve botanical identity, culinary leaf versus oil purpose, nursery stock, planting, leaf harvest and drying before publishing a home route. See australian-native-food-discovery-review.md. |
+| Anise Myrtle | queued; australian-native-food-discovery | — | Resolve species and leaf-purpose identity; inspect propagation, climate, mature size, harvest and culinary preparation evidence; do not inherit lemon-myrtle settings. See australian-native-food-discovery-review.md. |
+| Mountain Pepper | queued; australian-native-food-discovery | — | Resolve botanical identity and leaf versus fruit purpose; inspect planting material, pollination requirements, climate and harvest/processing evidence for each purpose. See australian-native-food-discovery-review.md. |
+| Wattle Seed | queued; australian-native-food-discovery | — | Resolve food-use species individually and distinguish propagation seed from food seed; research cultivation, seed harvest and species-specific preparation before any instruction. See australian-native-food-discovery-review.md. |
 
 ## fruit-and-nut
 
@@ -497,6 +503,14 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
 | Ziziphus spina-christi | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/christ-thorn-jujube.md) | Complete local nursery depth/medium/water/transplant protocol without merging experimental branches; recover 2020 climate study, named fruit stock/pollination and local harvest/processing. Assess mature containers and protected/soilless systems. |
 | Corylus maxima filbert | researching; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | [Page](../../../skills/steelthumb-almanac/references/crops/corylus-maxima.md) | Fresh green-cobnut refrigeration branch added with stock/endpoint limits. Verify Cypriot makroula identity and pollen compatibility, physical picking, measured fresh storage/drying, regional disease/space inputs and mature care. Containers/controlled systems and global transfer unassessed. |
+| Davidson Plum | queued; australian-native-food-discovery | — | Resolve species grouped under Davidson plum and local food purposes; inspect nursery identity, mature space, climate, fruit readiness and handling before choosing a home route. See australian-native-food-discovery-review.md. |
+| Riberry | queued; australian-native-food-discovery | — | Resolve botanical identity separately from broad lilly-pilly names; inspect planting material, space, care, fruit picking and processing evidence. See australian-native-food-discovery-review.md. |
+| Kakadu Plum | queued; australian-native-food-discovery | — | Resolve botanical identity and nursery-grown home feasibility separately from wild collection; research climate, establishment, fruit harvest and preparation using locally attributed sources. See australian-native-food-discovery-review.md. |
+| Muntries | queued; australian-native-food-discovery | — | Resolve botanical identity and nursery stock; inspect bed/container establishment, pollination, care, fruit readiness and handling in a specified regional setting. See australian-native-food-discovery-review.md. |
+| Lemon Aspen | queued; australian-native-food-discovery | — | Resolve species and fruit purpose; inspect mature-space and climate requirements, nursery establishment, harvest and food handling before recommending home cultivation. See australian-native-food-discovery-review.md. |
+| Desert Limes | queued; australian-native-food-discovery | — | Resolve species and hybrid/rootstock boundaries; inspect starting material, frost/heat context, planting, fruit readiness and handling; generic lime routes do not establish compatibility. See australian-native-food-discovery-review.md. |
+| Quandong | queued; australian-native-food-discovery | — | Resolve botanical and food-part identity; investigate host-plant requirements, nursery establishment, home-space feasibility and fruit harvest/processing without assuming an ordinary orchard route. See australian-native-food-discovery-review.md. |
+| Finger Limes | queued; australian-native-food-discovery | — | Resolve species, named selections and rootstock; inspect a regional container/bed route, fruit readiness and handling; do not inherit generic dwarf-citrus settings without support. See australian-native-food-discovery-review.md. |
 
 ## cultivated-fungi
 

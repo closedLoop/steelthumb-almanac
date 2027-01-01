@@ -202,3 +202,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Cyprus food-map reconciliation
 
 The [Cyprus discovery review](cyprus-discovery-review.md) records 18 research-owner joins from 17 plant-focused product entries in a government food map, plus explicit screening decisions for its remaining entries. Two missing candidates are queued; 15 existing-purpose reviews and one existing mapping preserve regional gaps. The [crosswalk](cyprus-discovery.csv) is administrative evidence, not a cultivation or processing protocol. Current totals belong to the generated registry; neither this selected map nor its reconciliation establishes complete Cyprus coverage.
+
+## Australian discovery increment, 2026-12-31
+
+The [Australian native-food discovery review](australian-native-food-discovery-review.md) and [source crosswalk](australian-native-food-discovery.csv) add fourteen queued candidates: thirteen AgriFutures project labels and a murnong identity group. The registry contains **528 candidates and 502 linked profiles** after this increment. Candidate counts are not species counts; no growing route or regional coverage closes. The review records the next lemon-myrtle research pilot and a skill update addressing commercial-inventory selection bias. Validate the crosswalk with `python scripts/check_regional_discovery.py docs/research/global-food/australian-native-food-discovery.csv`.
