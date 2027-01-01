@@ -352,3 +352,5 @@ Before planting, resolve nutrient inputs through soil assessment and local veget
 [^sakata-moroheiya]: [Sakata Seed — モロヘイヤ, product code 923083; date unspecified](https://www.sakataseed.co.jp/product/item/?code=923083).
 
 [^nara-moroheiya]: [Nara Prefecture — モロヘイヤづくりのポイント; page updated 2026-07-30](https://www.pref.nara.lg.jp/n120/16298.html).
+
+For a separately scoped regional branch, see [East New York Farms! market planning](../guides/jute-mallow-northeast-market.md) and [stem cutting above a node](harvest-jute-mallow-northeast.md). Collected stem length is not the South African retained cutting height; no combined harvest schedule is inferred.

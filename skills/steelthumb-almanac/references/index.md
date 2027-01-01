@@ -959,6 +959,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
 - [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.
+- [Cut jute greens for northeastern-US market bunches](procedures/harvest-jute-mallow-northeast.md): Node-relative stem cutting, with food-stage and unspecified cold-storage limits.
 - [Diagnose agretti stand failure, clip tender pine-needle shoots, and apply thermal/mineral safety](procedures/harvest-agretti.md): Separate dead aged seed from slow cold-soil germination and woody transplant stems, clip young stems cleanly above growth points before lignification, and respect sodin RIP cooking and soil-element bounds.
 - [Diagnose bine decline and harvest and dry hop cones](procedures/harvest-hops.md): Distinguish downy mildew spikes from Verticillium wilt and herbicide residue, pick cones when papery and lupulin-rich, dry safely, and exclude pets.
 - [Diagnose ice plant off-flavors, pick young tips, and manage oxalate and sodium](procedures/harvest-ice-plant-culinary.md): Separate bland zero-salt leaves from high-salinity fishy bitterness and ammonium-stunted crowns, harvest crisp young tips cleanly before bolting, and serve with sodium and soluble-oxalate awareness.
@@ -2473,6 +2474,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Japanese nameko logs and plug inoculation](guides/nameko-japanese-log-planning.md): Wood, seasonal planning and matched tool distinctions with missing depth and strain-range conflict retained.
+- [Plan northeastern-US jute greens for a South Asian market](guides/jute-mallow-northeast-market.md): East New York Farms! context, thinning and weeding, with seed and food-stage gaps retained.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
 - [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
@@ -2759,6 +2761,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dry-bean nutrient-testing evidence](sources/dry-bean-nutrient-testing-research.md): Ontario tissue guidance, laboratory handling and unresolved rate and irrigation decisions.
 - [Durian Research Summary](sources/durian-research.md): Synthesized taxonomic, tropical extension, Phytophthora palmivora pathology, nocturnal pollination ecology, harvest-route, and alcohol-interaction literature supporting Durio zibethinus cultivation guidance.
 - [Durum wheat: inspected sources](sources/durum-wheat-research.md): Regional scope and limits of initial sowing and grain-handling guidance.
+- [East New York Farms! jute evidence](sources/jute-mallow-northeast-research.md): Community-market attribution, regional stand and harvest guidance, and unadopted food-stage assumptions.
 - [East Sudan cucurbit research boundaries](sources/east-sudan-cucurbit-research.md): Inspected origins, conflicting food-use evidence and blocked cultivation decisions.
 - [Edamame: inspected regional sources](sources/edamame-research.md): Japanese source translation, illustrated planter guidance and Utah differences.
 - [Egusi melon: identity, production and Benin field study](sources/egusi-melon-research.md): Inspected originals and boundaries between Citrullus egusi and other seed crops.

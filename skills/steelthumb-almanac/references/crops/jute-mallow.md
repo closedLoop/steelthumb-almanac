@@ -49,6 +49,8 @@ The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012
 
 [Food-use stage boundaries](../guides/jute-mallow-food-stage-boundaries.md) distinguish ordinary leaf harvest from seedlings, seeds and pods and document Tokyo’s flowering-stop advice.
 
+[Northeastern-US South Asian market branch](../guides/jute-mallow-northeast-market.md) adds credited local-name context, thinning and early weed management; [node-relative stem cutting](../procedures/harvest-jute-mallow-northeast.md) retains food-stage and cooling gaps.
+
 ## Growing task and research boundaries
 
 [Establish, maintain, harvest and investigate](../procedures/grow-jute-mallow.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
