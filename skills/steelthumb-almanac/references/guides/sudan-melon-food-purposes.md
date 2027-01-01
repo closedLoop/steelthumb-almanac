@@ -124,6 +124,8 @@ An inspected Sudanow article labels Tibish as flexuosus, while the botanical rep
 
 A separate [snake-melon crop hub](../crops/snake-melon.md) now provides a named Armenian supplier branch; it is not evidence for Sudanese landrace performance.
 
+The [Tibish hub](../crops/tibish-salad-melon.md) now links named historical stock and flower observations; complete production inputs remain unresolved.
+
 ## A limited snake-melon ground branch
 
 <a id="snake-flat"></a>

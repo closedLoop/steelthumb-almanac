@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-545 candidate names/purposes; 1 queued, 217 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+545 candidate names/purposes; 218 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -126,7 +126,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Shiro-uri pickling melons | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/shiro-uri.md) | Obtain separate maintained-stock sowing and care instructions for Tamatsukuri Kuromon and Hattori; resolve harvest cues and picking action before any complete route. |
 | Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Resolve Sakai accession lineage and establishment/care/harvest readiness. General dehydrator method available; Sakai-specific quality and complete growing routes remain unassessed. |
 | Bush Tomato | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/australian-bush-tomato.md) | Resolve lot-specific nursery preparation and transfer, root-cutting methods and accessible handbook; continue irrigation, fruiting and food handling. See australian-bush-tomato-propagation-review.md; global systems coverage remains open. |
-| Tibish salad melon (Cucumis melo) | queued; sudan-cbd-2014-melons | — | Resolve maintained-stock identity versus flexuosus naming; complete local sowing/stand, care, immature picking and preparation. |
+| Tibish salad melon (Cucumis melo) | researching; sudan-cbd-2014-melons | [Page](../../../skills/steelthumb-almanac/references/crops/tibish-salad-melon.md) | Named 2006 Kordofan accessions and 2012 flower observations inspected. Resolve current maintained stock and flexuosus naming; obtain local sowing/stand, water/nutrients, pollination, immature picking and food handling. Complete home/protected/soilless routes remain unassessed. |
 | Snake melon (Cucumis melo Flexuosus Group) | researching; sudan-cbd-2014-melons | [Page](../../../skills/steelthumb-almanac/references/crops/snake-melon.md) | Named Armenian stock sowing/picking added; complete row/support and water/fertility, food handling and local diagnosis. Obtain Sudanese stock-specific routes and container/protected/soilless evidence; preserve harvest-size differences. |
 
 ## root-and-allium

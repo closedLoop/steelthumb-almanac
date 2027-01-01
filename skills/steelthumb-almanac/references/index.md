@@ -497,6 +497,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Teff for grain](crops/teff.md): Eragrostis tef food-grain reference with an A. L. White home-scale pilot and Ethiopian postharvest context.
 - [Tepary bean](crops/tepary-bean.md): Phaseolus acutifolius for dry seed, with Sonoran growing guidance and named lineage.
 - [Thai basil for culinary leaves](crops/thai-basil.md): Thai-basil identity and a named Siam Queen route linked to maintained basil tasks.
+- [Tibish salad melon](crops/tibish-salad-melon.md): Sudanese immature-fruit melon purpose, with named historical accessions and unresolved production inputs.
 - [Tiger nut (chufa)](crops/tiger-nut.md): Food tubers with separate Quebec, New Jersey, Valencian and Togolese evidence contexts.
 - [Tomatillo](crops/tomatillo.md): Husked culinary fruit with bed and container transplant routes.
 - [Tomato](crops/tomato.md): Species-level navigation for fruit types, seedlings and habit-specific training.
@@ -2323,6 +2324,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
+- [Interpret Tibish stock names and flowers](guides/tibish-stock-and-flowers.md): Named accession provenance and a flower-observation distinction, without a fruit-set or growing recipe.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
 - [Interpreting stevia hydroponic evidence](guides/stevia-hydroponic-evidence.md): Separate reported cultivation conditions from unresolved treatment and product claims.
 - [Interpreting Sudanese sorghum cultivar trials](guides/sorghum-sudan-trial-evidence.md): Interpreting Sudanese sorghum cultivar trials; interpretation and transfer limits.
@@ -3134,6 +3136,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Teff: inspected sources](sources/teff-research.md): Ethiopian postharvest authorship, named grain supplier and forage-to-grain establishment limits.
 - [Tepary bean: inspected sources and unresolved settings](sources/tepary-bean-research.md): Sonoran guidance, seed lineage, source conflicts and food-preparation leads.
 - [Thai basil: Siam Queen and shared basil evidence](sources/thai-basil-research.md): Original source inspections and deliberate reuse of maintained basil procedures.
+- [Tibish accession and flower research](sources/tibish-flower-research.md): Inspection record for the 2012 breeding paper and the operational decisions it does not resolve.
 - [Tiger nut: inspected sources](sources/tiger-nut-research.md): Original passages, regional distinctions and unresolved production inputs.
 - [Tomatillo research sources](sources/tomatillo-research.md): Regional transplant methods, pollination and cultivar-specific harvest.
 - [Tomato research expansion sources](sources/tomato-research.md): Species navigation, seedling stages and habit-specific support beyond the cherry route.
