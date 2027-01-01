@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-512 candidate names/purposes; 5 queued, 180 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+512 candidate names/purposes; 4 queued, 181 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -79,7 +79,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Shum African eggplant leaves | researching; WorldVeg African eggplant profile p. 230 | [Page](../../../skills/steelthumb-almanac/references/crops/shum-eggplant-leaves.md) | NARO seed leaflet retrieved; seed collection/cleaning and seed layout added separately. Leaf-crop nursery, maintenance/cooking and seed storage/purity still unresolved. |
 | Moringa stenopetala leaves | researching; World Agroforestry species profile and Redae et al. 2025 Kobo experiment | [Page](../../../skills/steelthumb-almanac/references/crops/moringa-stenopetala.md) | Resolve Kobo table/prose yield and test conflict plus water dose; complete regional propagation/care/harvest from independent species-specific evidence; container/controlled systems pending. |
 | Mitsuba | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/mitsuba.md) | Translate Tables 2-4 of Imazu & Oda (1964) for exact critical sowing/daylength dates and verify the compound behind NC State's repeated-handling contact dermatitis flag. |
-| Osaka kurona | queued; osaka-prefecture-2026 | — | Resolve botanical and maintained-stock identity before assigning a related brassica hub; research local establishment, harvest and food use. |
+| Osaka kurona | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-kurona.md) | Obtain current maintained-seed establishment/care and harvest instructions; formal accession, complete pot/protected/soilless routes and food preparation/storage remain unresolved. Historical excerpts are not adopted growing settings. |
 | Osaka shirona | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-shirona.md) | Specify soil-based irrigation and continued feeding, disease checks, container/protected setup and food keeping duration; flea-beetle candidate check and bed-netting prevention now linked. |
 | Takayama mana | queued; osaka-prefecture-2026 | — | Resolve maintained food-stock identity and leaf versus flowering-shoot purposes; inspect local sowing, harvest and preparation evidence. |
 

@@ -338,6 +338,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Olive](crops/olive.md)
 - [Orange / Sweet Orange (Citrus x sinensis)](crops/orange.md): Clonal subtropical citrus grown on budded rootstocks; requires HLB and Asian citrus psyllid biosecurity, well-drained aerobic root zones, and Brix-acid taste testing rather than rind color alone.
 - [Oregano — Origanum vulgare](crops/oregano.md): Culinary Origanum vulgare with a UK young-plant growing route.
+- [Osaka kurona](crops/osaka-kurona.md): Named Osaka leafy food crop with a preservation-society seed route; cultivation remains incomplete.
 - [Osaka shirona](crops/osaka-shirona.md): Named leafy-brassica crop with selection-specific seed guidance and partial soil tasks.
 - [Ostrich fern fiddleheads](crops/fiddlehead-ostrich-fern.md): Identified Matteuccia struthiopteris for spring shoots, with harvest and cooking tasks.
 - [Oyster leaf](crops/oyster-leaf.md): Cold-maritime Boraginaceae shingle perennial (Mertensia maritima) prized for young oyster-flavored blue foliage, sharply drained mineral scree culture, and strict Boraginaceae pyrrolizidine-alkaloid dietary caution.
@@ -2172,6 +2173,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
 - [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
+- [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
 - [Polish oilseed flax: separate establishment routes](guides/flax-poland.md): Organic institute and breeder methods with explicit seed-count and stand distinctions.
@@ -2604,6 +2606,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Orange research: Clonal rootstocks, HLB biosecurity, aerobic irrigation, and Brix-acid maturity](sources/orange-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS citrus rootstock/irrigation/Phytophthora/HLB bulletins, UC IPM & CCPP quarantine protocols, UGA B 804, Texas A&M citrus guidance, and Purdue Morton orange monograph.
 - [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
+- [Osaka kurona research notes](sources/osaka-kurona-research.md): Inspection scope, historical-source boundaries and next evidence for the named Osaka crop.
 - [Osaka shirona research notes](sources/osaka-shirona-research.md): Identity, product scope and original trial boundaries for a partial regional collection.
 - [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.
 - [Oyster leaf research: coastal shingle cultivation, salinity decline, and pyrrolizidine alkaloids](sources/oyster-leaf-research.md): Inspected horticultural, ecological, phytochemistry, and food-toxicology records covering Mertensia maritima dormancy stratification, 0 mM freshwater yield superiority, conservation decline, and 1,2-unsaturated PA limits.
