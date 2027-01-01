@@ -38,6 +38,14 @@ sources:
   title: K. Kampuss (2024) — Preliminary study of golden currant cultivar pollination, fertility and fruit
     set patterns; publisher abstract only
   resource: https://www.actahort.org/books/1388/1388_38.htm
+- id: arizona-cane-2013
+  title: Tom DeGomez and Robert E. Call (2013) — Backyard Cane Fruit Production at Elevations 4,000 to
+    6,000 Feet, AZ1585
+  resource: https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1585.pdf
+- id: van-arsdel-geils-2004
+  title: Eugene P. Van Arsdel and Brian W. Geils (2004) — The Ribes of Colorado and New Mexico and Their
+    Rust Fungi, FHTET 04-13
+  resource: https://research.fs.usda.gov/treesearch/download/66502.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -85,3 +93,13 @@ Read the original 2024 publisher abstract. The full-text link led to login, so d
 Reuse: the 2022 PDF prints CC BY 4.0, while its newer publisher landing page labels CC BY-NC-ND 3.0. That discrepancy remains unresolved. Only short original factual summaries are authored here; no article text, figure or PDF is bundled, and no broad source-reuse permission is asserted. The 2024 publisher retains its source rights.
 [^kampuss-sarkovska-2022]: [Kaspars Kampuss and Daina Šarkovska (2022) — Growth, Development and Yield of Golden Currant Depending on Cultivation System](https://sciendo.com/pdf/10.2478/prolas-2022-0082).
 [^kampuss-2024-abstract]: [K. Kampuss (2024) — Preliminary study of golden currant cultivar pollination, fertility and fruit set patterns; publisher abstract only](https://www.actahort.org/books/1388/1388_38.htm).
+
+## Rust-host conflict review, 2026-12-31
+
+Read Arizona AZ1585’s title/authorship, currant discussion and “Golden” entry (pp.1, 4–5, 9). Its historical host statement is preserved as a conflict in the [regional guide](../guides/golden-currant-contexts.md#arizona-host-conflict), not a current legal exemption or demonstrated cultivar resistance. General currant pollination and pruning instructions were not transferred.[^arizona-cane-2013]
+
+Read the Forest Service report’s original title and printed pp.6–7, 25 through the official Treesearch PDF after another endpoint failed. Adopted qualitative prose only; no table-derived numerical outcome or resistance ranking. Underlying inoculation studies remain uninspected. Local incidence and identified-stock resistance still need evidence.[^van-arsdel-geils-2004]
+
+[^arizona-cane-2013]: [Tom DeGomez and Robert E. Call (2013) — Backyard Cane Fruit Production at Elevations 4,000 to 6,000 Feet, AZ1585](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1585.pdf).
+
+[^van-arsdel-geils-2004]: [Eugene P. Van Arsdel and Brian W. Geils (2004) — The Ribes of Colorado and New Mexico and Their Rust Fungi, FHTET 04-13](https://research.fs.usda.gov/treesearch/download/66502.pdf).
