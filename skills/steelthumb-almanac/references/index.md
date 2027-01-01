@@ -560,6 +560,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 
 - [Adzuki Tamba Dainagon — Takii](cultivars/adzuki-tamba-dainagon.md): Supplier-specific seed character and grouped-plant layout.
 - [African Rose Japanese plum](cultivars/african-rose-japanese-plum.md): South African dessert cultivar with model-specific chilling and linked pollination evidence.
+- [AILA RED 2 teff](cultivars/teff-aila-red-2.md): Kenyan teff release TAR 2, with 2025 listed selection context and unresolved local production inputs.
 - [Ajwain Ajmer 93 (AA-93)](cultivars/ajwain-ajmer93.md): Early-maturing selection with conflicting institutional duration reports.
 - [Ajwain Gujarat 3](cultivars/ajwain-gujarat3.md): Named field selection with separately scoped sowing and flowering evidence.
 - [Aka Ōba Takana (赤大葉高菜)](cultivars/mustard-aka-oba-takana.md): Takii large-leaf mustard selection with a named transplant-stage and bed-layout branch.
@@ -635,6 +636,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [KAT Gold](cultivars/amaranth-kat-gold.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [Kawachi Issun fava bean](cultivars/fava-kawachi-issun.md): Osaka heritage-name context and separately scoped Utane seed-packet settings.
 - [Kawanakajima Hakuto peach](cultivars/kawanakajima-hakuto-peach.md): Japanese peach selection with a specific pollen-source requirement.
+- [KISTEFF B27-1 teff](cultivars/teff-kisteff-b27-1.md): Kenyan teff release TKB 27-1, with 2025 listed selection context and unresolved local production inputs.
 - [Kiwano Rund horned melon](cultivars/kiwano-rund.md): Supplier-defined selection whose skin color differs from orange-fruited descriptions.
 - [KK Livokoyi](cultivars/amaranth-kk-livokoyi.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [KK Mrambi](cultivars/amaranth-kk-mrambi.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
@@ -642,6 +644,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kohlrabi Rasko](cultivars/kohlrabi-rasko.md): Named supplier selection with separate outdoor and greenhouse layouts.
 - [Komatsuna Wakami — わかみ](cultivars/komatsuna-wakami.md): Named Sakata komatsuna selection; supplier claims and growing branches retain their scope.
 - [Kpinman (BenGbo-01) gboma](cultivars/gboma-kpinman.md): Named Benin gboma selection with regional descriptive traits and linked growing decisions.
+- [LUSIKE WHITE teff](cultivars/teff-lusike-white.md): Kenyan teff release TLW, with 2025 listed selection context and unresolved local production inputs.
 - [Marinada almond](cultivars/marinada-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
 - [Marski blackcurrant](cultivars/blackcurrant-marski.md): Marski blackcurrant; Finnish source context and evidence limits.
 - [Mashua Ken Aslet](cultivars/mashua-ken-aslet.md): Earlier-season grower observations with unresolved stock-health evidence.
@@ -2897,6 +2900,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [Kenyan SHEP cabbage evidence](sources/cabbage-kenya-research.md): Inspected 2019 nursery, establishment and harvest guidance with a fertilizer-basis conflict.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
+- [Kenyan teff variety-list evidence](sources/teff-kenya-varieties-research.md): Three named releases in the 2025 KEPHIS list, with measurement and availability limits.
 - [Khartoum Galia research source](sources/khartoum-galia-research.md): Arabic source attribution, historical scope and explicit translation of layout and maturity cues.
 - [King oyster: inspected sources, differences and research gaps](sources/king-oyster-research.md): Source-specific instructions and study boundaries, with unresolved claims and research leads distinguished.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.

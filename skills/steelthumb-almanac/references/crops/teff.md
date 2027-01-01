@@ -50,6 +50,7 @@ This collection concerns human-food grain, not hay, grazing or microgreen produc
 | --- | --- |
 | Establishment season | [Supplier spring route](../procedures/sow-teff-grain.md#season); [soil-temperature and frost context](../procedures/sow-teff-grain.md#warmth) |
 | Sowing depth | [Shallow placement ceiling](../procedures/sow-teff-grain.md#depth), transferred explicitly from forage establishment guidance |
+| Kenyan selections | [KISTEFF B27-1](../cultivars/teff-kisteff-b27-1.md), [AILA RED 2](../cultivars/teff-aila-red-2.md), [LUSIKE WHITE](../cultivars/teff-lusike-white.md): 2025 list scope, not complete production routes |
 | Ethiopian field evidence | [Quncho trial methods](../procedures/sow-teff-grain.md#adet-layout), separate from the supplier route; [maturity observation](../procedures/harvest-and-clean-teff-grain.md#adet-maturity) |
 | Small-plot layout | [A. L. White bunches and center spacing](../procedures/sow-teff-grain.md#layout) |
 | Establishment water | [Keep seedbed moist through emergence](../procedures/sow-teff-grain.md#moisture); grain-season amounts unresolved |
@@ -68,3 +69,5 @@ Current Ethiopian regional manuals and named cultivars are a priority; the older
 
 
 [^fao-teff]: [TEF: Post-harvest Operations — Alemayehu Refera, IARO/FAO, reviewed May 2001](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_TEF.pdf).
+
+Kenyan named-release selection now has [official-list evidence](../sources/teff-kenya-varieties-research.md). Local seed availability, trial methods and cultivar-specific management remain unresolved.

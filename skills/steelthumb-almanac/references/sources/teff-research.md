@@ -59,3 +59,7 @@ On 2027-01-01, retrieved the original article's Europe PMC full-text XML again a
 The earlier methods-only review remains historical. Its yield-table gap is now partly resolved, but this is not a statistical replication or a complete cultivar recommendation. Other table text was read for context; economic claims, causal explanations and national or multi-season extrapolations were not adopted. No standardized moisture basis, food-lot acceptance or storage endpoint is inferred. Raw experimental data were not obtained or reanalysed.
 
 The Ministry manual index was rediscovered, but web retrieval failed and direct retrieval timed out without content. No manual instructions were inspected or imported. Next obtain that regional manual and multi-season evidence, then resolve grain-specific inputs and measured drying/cleaning/storage. Preserve contributor credit and distinguish an authored trial from any future supplied garden outcome.
+
+## Kenyan selection extension, 2027-01-01
+
+The [2025 KEPHIS list inspection](teff-kenya-varieties-research.md) adds three named-release profiles. It does not replace the still-unread Ethiopian manual, Kenyan production trials or the missing grain-management inputs.
