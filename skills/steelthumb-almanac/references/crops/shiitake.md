@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Shiitake
-description: Cultivated shiitake with a scoped outdoor hardwood-log route.
+description: Cultivated shiitake with scoped hardwood-log and purchased-block fruiting routes.
 status: draft
 sources:
 - id: anses-shiitake
@@ -41,9 +41,10 @@ The initial route starts with purchased, labeled sawdust spawn and fresh oak log
 | Incubate | [8–18 months is a guidance range, not a deadline](../procedures/incubate-shiitake-logs.md#duration) |
 | Fruit | [Colonized logs and strain suitability before forcing](../procedures/force-shiitake-logs.md#strain) |
 | Harvest | [Cap stage, positive identity, twist or cut](../procedures/harvest-shiitake.md) |
+| Purchased block | [Supplier-specific first flush](../procedures/fruit-purchased-shiitake-block.md); this does not manufacture a block |
 | Food | [Thorough cooking required](../procedures/harvest-shiitake.md#cook) |
 
-[Source notes and disagreements](../sources/shiitake-research.md). Global strain selection, local wood alternatives, tropical/arid log management, indoor blocks, drying/storage and culinary time-temperature protocols remain research tasks. No global suitability, yield guarantee or observed garden outcome is asserted.
+[Source notes and disagreements](../sources/shiitake-research.md). Global strain selection, local wood alternatives, tropical/arid log management, block manufacture and repeat flushes, drying/storage and culinary time-temperature protocols remain research tasks. No global suitability, yield guarantee or observed garden outcome is asserted.
 
 
 [^anses-shiitake]: [Boels and Bloch — Poisoning from shiitake mushrooms: what’s new since 2017? Vigil’Anses 13 (2021), pp. 7–10](https://vigilanses.anses.fr/sites/default/files/VigilAnsesN13_March2021.pdf).

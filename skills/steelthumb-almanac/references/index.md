@@ -440,7 +440,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sesame](crops/sesame.md): Seed-purpose sesame with regional establishment and hand-recovery guidance.
 - [Shallot](crops/shallot.md): Bulb shallots with a UK spring-set route for ground and pots.
 - [Shelling pea](crops/shelling-pea.md): Fresh garden pea seeds with a Utah bed route and Tamil Nadu evidence boundaries.
-- [Shiitake](crops/shiitake.md): Cultivated shiitake with a scoped outdoor hardwood-log route.
+- [Shiitake](crops/shiitake.md): Cultivated shiitake with scoped hardwood-log and purchased-block fruiting routes.
 - [Shiro-uri pickling melons](crops/shiro-uri.md): Navigation for two distinct Osaka regional selections; cultivation routes remain incomplete.
 - [Shiso (green and red leaf types)](crops/shiso.md): Japanese culinary leaf shiso with a seedling-to-harvest pot route and qualified seed guidance.
 - [Shum African eggplant leaves (nakati)](crops/shum-eggplant-leaves.md): Leaf-purpose African eggplant with initial layout and harvest evidence.
@@ -1169,6 +1169,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
 - [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
 - [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Direct dry-pack preparation, container headspace, freezing and refrigerator thawing.
+- [Fruit a purchased shiitake block](procedures/fruit-purchased-shiitake-block.md): Field & Forest first-flush setup, dry-condition response and harvest handling.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit Field & Forest pink oyster blocks](procedures/establish-pink-oyster.md): Supplier-specific ready-to-fruit setup and monitoring; spawn production and substrate recipes remain separate research tasks.
@@ -2844,6 +2845,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prickly Pear Research Notes: Non-Climacteric Fruit vs. Vegetable Timing, Chilling Floors, and Knowledge Gaps](sources/prickly-pear-research.md): Source ledger for Opuntia ficus-indica fruit crops (tunas) synthesizing FAO/ICARDA 2017 Cactus Pear manual, UCANR, UA Campus Arboretum, UF/IFAS Gardening Solutions, NCSU, ICRAF, Tropical Forages, GRIN-Global, and PMC10096643.
 - [Productive-rootstock cherry pruning: research](sources/sweet-cherry-productive-rootstock-pruning-research.md): Inspection of PNW 592, with age, cut-type and seasonal limits.
 - [Proso millet: inspected sources](sources/proso-millet-research.md): Indian and Great Plains field guidance with historical food-use context.
+- [Purchased shiitake block evidence](sources/shiitake-block-research.md): Supplier-specific first fruiting and withheld repeat-flush treatment.
 - [Purslane: sources, regional alternatives and hydroponic limits](sources/purslane-research.md): Supplier, California, Pacific-atoll and Cyprus evidence with preserved conflicts.
 - [Pápalo research sources](sources/papalo-research.md): Species/product identity, inspected instructions and unresolved regional production.
 - [Quandong research sources and gaps](sources/quandong-research.md): Inspected horticultural sources, host-stage distinctions and incomplete growing routes.
