@@ -246,3 +246,7 @@ The [reproductive-evidence review](davidson-reproductive-review.md) adds one Gui
 ## Lemon aspen research increment, 2026-12-31
 
 The [lemon-aspen review](lemon-aspen-review.md) adds four concepts and eight claims for A. acidula identity, scoped cultivation, hand collection and comparison of historical cold-handling instructions. The registry now links **510 profiles across 528 candidates**. Propagation/establishment, white-aspen cultivation and complete food handling remain open; no global queue closes. The original quality sheet was visually checked, including its actual title and distinct freezing instruction.
+
+## Desert lime research increment, 2026-12-31
+
+The [desert-lime review](desert-lime-review.md) adds four concepts and six claims for species identity, grafted-stock questions, young-tree shelter and ripe-fruit collection. The registry now links **511 profiles across 528 candidates**. Rootstock-specific establishment, pruning and food handling remain open; no global coverage queue closes.

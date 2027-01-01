@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 7 queued, 191 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 6 queued, 192 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -508,7 +508,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Kakadu Plum | queued; australian-native-food-discovery | — | Resolve botanical identity and nursery-grown home feasibility separately from wild collection; research climate, establishment, fruit harvest and preparation using locally attributed sources. See australian-native-food-discovery-review.md. |
 | Muntries | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/muntries.md) | Cutting preparation and trial interpretation added; resolve full rooting/hardening, seed sowing inputs, nursery donor plan, planting/container care and physical harvest/storage. See muntries-propagation-review.md. |
 | Lemon Aspen | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/lemon-aspen.md) | Resolve nursery propagation/establishment and stock-specific ripeness; inspect current food-handling protocol to resolve freezing versus refrigeration interval, then white-aspen and regional/system routes. See lemon-aspen-review.md. |
-| Desert Limes | queued; australian-native-food-discovery | — | Resolve species and hybrid/rootstock boundaries; inspect starting material, frost/heat context, planting, fruit readiness and handling; generic lime routes do not establish compatibility. See australian-native-food-discovery-review.md. |
+| Desert Limes | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/desert-lime.md) | Inspect named scion/rootstock and cultivar evidence; obtain complete establishment/pruning inputs and postharvest processing. Regional/container/controlled-system routes remain open. See desert-lime-review.md. |
 | Quandong | queued; australian-native-food-discovery | — | Resolve botanical and food-part identity; investigate host-plant requirements, nursery establishment, home-space feasibility and fruit harvest/processing without assuming an ordinary orchard route. See australian-native-food-discovery-review.md. |
 | Finger Limes | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/finger-lime.md) | Resolve stock-specific planting, nutrient rate, rootstock/cultivar trials, first-bearing/pollination, container inputs and food handling/storage; retain distinct regional sources and unassessed water-based systems. See finger-lime-review.md. |
 

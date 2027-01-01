@@ -166,6 +166,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Date Palm](crops/date-palm.md): Dioecious desert monocot fruit palm (Phoenix dactylifera L.) requiring clonal offshoot or tissue-culture propagation for known sex and cultivar identity, high summer heat, manual spathe pollination, bunch thinning/bagging against rain spoilage, and khalal/rutab/tamr stage-matched harvest.
 - [Davidson plums](crops/davidson-plum.md): A species-group navigation hub with a first cultivated Davidsonia jerseyana route.
 - [Desert date](crops/desert-date.md): Balanites aegyptiaca fruit-purpose identity and dryland nursery, care and food boundaries.
+- [Desert lime](crops/desert-lime.md): Citrus glauca fruit identity, nursery grafting questions and ripe-fruit collection.
 - [Dill — leaves, krondill and seed](crops/dill.md): Culinary dill with separate leaf, Swedish flower-head and ripe-seed harvest purposes.
 - [Dragon Fruit (Pitaya): Selenicereus undatus, S. costaricensis, and S. megalanthus Cultivation, Supports, Nocturnal Pollination, and Harvest](crops/dragon-fruit.md): Evidence-backed cultivation overview for climbing epiphytic pitaya cacti covering cured cladode propagation, stout 5-6 ft concrete/wood umbrella posts, sharp drainage, nocturnal cross-pollination of self-incompatible lines, anthracnose/sunburn diagnostics, and non-climacteric harvest.
 - [Dry common bean](crops/dry-common-bean.md): Common beans for mature seed, including ground production, hand harvest and kidney-bean cooking boundaries.
@@ -1450,6 +1451,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest radish](procedures/harvest-radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
 - [Harvest red Sichuan pepper clusters](procedures/harvest-red-sichuan-pepper.md): Baoji Dahongpao stage selection and gentle collection before processing.
 - [Harvest redcurrant trusses](procedures/harvest-redcurrant.md): Physical picking action based on fruit readiness rather than a universal calendar.
+- [Harvest ripe desert limes](procedures/harvest-desert-lime.md): Supplier-scoped detachment cue and gentle collection from authenticated cultivated trees.
 - [Harvest ripe figs](procedures/harvest-figs.md): On-tree readiness and stalk-held picking of reachable ripe figs.
 - [Harvest ripe raspberries](procedures/harvest-raspberries.md): Recognize easy release and collect delicate berries without deep stacking.
 - [Harvest rocoto fruit](procedures/harvest-rocoto.md): Use accession-specific color development, careful cutting and shaded handling.
@@ -2156,6 +2158,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
+- [Desert lime nursery stock and care questions](guides/desert-lime-stock-and-care.md): Grafted-stock scope, young-tree shelter and investigation of missing fruit.
 - [Desert-date nursery evidence and food decisions](guides/desert-date-nursery-and-food.md): Ethiopian research settings and source-specific fruit descriptions without implied universal protocols.
 - [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
 - [Dry pea storage: evidence and unresolved endpoints](guides/dry-pea-storage.md): Distinguish harvest moisture, drying and storage monitoring without inventing shelf life.
@@ -2487,6 +2490,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
 - [Davidson plum research sources and gaps](sources/davidson-plum-research.md): Species distinctions, conflicting phenology and incomplete cultivation and food-handling evidence.
+- [Desert lime research sources and gaps](sources/desert-lime-research.md): Species and rootstock scope, inspected horticultural guidance and unresolved establishment.
 - [Desert-date research sources](sources/desert-date-research.md): Inspected taxonomy, regional synthesis and original germination methods with remaining evidence gaps.
 - [Dessert banana source research and evidence synthesis](sources/banana-dessert-research.md): Source dossier for Musa acuminata dessert bananas covering AA/AAA taxonomy vs AAB plantains, wind/temperature physiology, high-K/early-water bunch fixation, 3-sucker mat thinning, BBTV aphid-first roguing, Fusarium TR4 containment, and mature-green off-plant ripening.
 - [Dill: inspected sources and applicability](sources/dill-research.md): Swedish cultivar and culinary context alongside UK and Utah growing guidance.
