@@ -1923,6 +1923,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise clove seedlings from fresh seed](procedures/raise-clove-seedlings.md): Shaded nursery route, separate from culinary buds and field-stock age.
 - [Raise couve seedlings using Epagri nursery guidance](procedures/raise-couve-seedlings.md): A Brazilian regional adaptation of shared vegetable nursery instructions to seed-grown leaf couve.
 - [Raise endive and escarole transplants](procedures/raise-endive-transplants.md): A supplier flat-sown nursery route with explicit field-establishment gaps.
+- [Raise heading cabbage seedlings using JA Kyoto guidance](procedures/raise-cabbage-kyoto-nursery.md): Cell sowing and potting-on stages with locally specified nursery inputs.
 - [Raise kale seedlings using Kenyan SHEP nursery guidance](procedures/raise-kale-kenya-nursery.md): Outdoor nursery layout, emergence care and gradual hardening with local inputs still required.
 - [Raise napa cabbage in nursery pots: Japanese alternatives](procedures/raise-napa-cabbage-pots-japan.md): Separate Sakata and JA Kyoto nursery branches with staged thinning and transplant handling.
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
@@ -2100,6 +2101,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant endive soil blocks](procedures/transplant-endive-blocks.md): Supplier-specific planting depth, spacing and establishment care for Italian endive transplants.
 - [Transplant finger millet using the TNAU field method](procedures/transplant-finger-millet-tnau.md): A Tamil Nadu irrigated-field transplanting task, with nursery and water-management prerequisites.
 - [Transplant gboma: GBioS Benin branch](procedures/transplant-gboma-gbios.md): Regional transplant stage, layout and watering with explicit local handling inputs.
+- [Transplant heading cabbage using JA Kyoto guidance](procedures/transplant-cabbage-kyoto.md): Stage-based bed planting and early watering with regional limits.
 - [Transplant kale using Kenyan field guidance](procedures/transplant-kale-kenya.md): Local handling and nursery-depth placement combined with a separately sourced field layout.
 - [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
 - [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
@@ -2699,6 +2701,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [IRTA almond cultivar and pollination research](sources/irta-almond-research.md): Original breeder evidence and an unresolved overview discrepancy.
 - [Ishikawa Wase: inspected sources](sources/ishikawa-wase-research.md): Regional identity, selected diagram measurements and unresolved planting-depth basis.
 - [Ivy-gourd research sources](sources/ivy-gourd-research.md): Regional suitability, culinary stock and incomplete propagation evidence.
+- [JA Kyoto heading-cabbage evidence](sources/cabbage-kyoto-research.md): Translated task guidance and unresolved input details from the July 2023 article.
 - [Jaboticaba: inspected sources](sources/jaboticaba-research.md): Verified botanical, UF/IFAS Extension, UH-CTAHR postharvest, Singapore NParks, and peer-reviewed cultivar-volatile evidence for Plinia cauliflora and sibling jaboticabas.
 - [Jack bean and sword bean: inspected sources](sources/canavalia-research.md): Species/cultivar scope, conflicting food framing and incomplete cultivation routes.
 - [Jackfruit Research Summary](sources/jackfruit-research.md): Synthesized botanical, tropical extension, Rhizopus artocarpi pathology, latex handling, and maturity-cues literature supporting Artocarpus heterophyllus cultivation and processing guidance.
