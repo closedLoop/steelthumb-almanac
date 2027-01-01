@@ -21,6 +21,14 @@ sources:
   title: AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008);
     compiled by S. Chikobvu, edited by F. Gamu and S. Mangena
   resource: https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf
+- id: iimr-gap-2025
+  title: Gangaiah B and C Tara Satyavathi — Good Agricultural Practices Manual for Sustainable Millets
+    Production in India (December 2025), ICAR-IIMR
+  resource: https://www.millets.res.in/pub/2026/GAP-English.pdf
+- id: iimr-finger-folder
+  title: ICAR-IIMR — Finger Millet, Extension Folder 6; Ganapathy KN, Sangappa, Swarna Ronanki and
+    Vilas A. Tonapi; date unspecified
+  resource: https://millets.res.in/technologies/brochures/Finger_Millet_Brochure.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -64,3 +72,9 @@ Read AGRITEX's original finger-millet planting prose on printed page 41 and its 
 Opened K2 Zimbabwe's original product page and inspected its title and description. Three claims in the [Zuva entry](../cultivars/finger-millet-zuva.md) retain supplier attribution and distinguish flowering from maturity. No trial environment or timing origin is supplied; no current stock, planting-depth resolution or measured performance is asserted. Numerical yield, panicle mass and seed-weight claims were not adopted. Original factual summaries only, with no product image reproduced.
 
 Also opened ICAR-IIMR's [Finger Millet Extension Folder 6](https://millets.res.in/technologies/brochures/Finger_Millet_Brochure.pdf), compiled by Ganapathy KN, Sangappa, Swarna Ronanki and Vilas A. Tonapi. Its Indian production context does not resolve the Zimbabwe seed-lot depth conflict. No new claim derives from it in this update, and no cultivar-table visual audit was performed. Search snippets from other manuals remain discovery leads, not inspected evidence.
+
+## Indian direct-sown extension — 2026-12-31
+
+Browser retrieval of the GAP manual failed; direct download succeeded. Read original title/copyright pages and printed pp. 60, 62, 65–66. Authors B Gangaiah and C Tara Satyavathi; publisher ICAR-IIMR; December 2025, ISBN 978-93-94673-53-3. The 2026 URL is not its publication date. Four concise prose claims extend planting/care. No table outcome, cultivar list, nutrient rate, chemical instruction or performance ranking adopted. Tables were not visually audited.
+
+The additional seed-depth claim comes from the original Extension Folder 6, PDF page 2. Its row-spacing text is not adopted or silently corrected; the newer manual supplies row geometry. The [task owner](../procedures/plant-finger-millet.md#india-layout) identifies this editorial combination. No source establishes it as a tested plot protocol or resolves African depth differences. Direct-seeding and nursery/transplant inputs remain distinct. Original summaries only; no source PDF or figure bundled.

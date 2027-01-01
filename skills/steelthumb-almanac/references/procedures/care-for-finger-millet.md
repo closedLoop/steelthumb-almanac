@@ -13,6 +13,10 @@ sources:
 - id: lfsp-small-grains
   title: LFSP Zimbabwe — Production Guide for Small Grains; publication date unspecified
   resource: https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf
+- id: iimr-gap-2025
+  title: Gangaiah B and C Tara Satyavathi — Good Agricultural Practices Manual for Sustainable Millets
+    Production in India (December 2025), ICAR-IIMR
+  resource: https://www.millets.res.in/pub/2026/GAP-English.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -88,6 +92,32 @@ steelthumb:
       unit: cm
       value: 10
       basis: Individual retained plants; timing begins at germination, not sowing.
+  - id: india-weed
+    kind: recommendation
+    statement: 'Hand-weed or hoe twice: start 20–25 days after sowing, then repeat 15 days later.'
+    applicability:
+      conditions: Indian direct-sown finger millet grain route; local cultivar and season required, not
+        an African depth-conflict resolution.
+    evidence:
+    - source_id: iimr-gap-2025
+      relation: supports
+      locator: Printed p. 65, Weed management
+    quantity:
+      property: first_manual_weeding_time
+      unit: day
+      min: 20
+      max: 25
+      basis: After sowing; second round 15 days after first.
+  - id: india-water
+    kind: recommendation
+    statement: During long dry spells, prioritize supplemental irrigation at tillering and flowering.
+    applicability:
+      conditions: Indian direct-sown finger millet grain route; local cultivar and season required, not
+        an African depth-conflict resolution.
+    evidence:
+    - source_id: iimr-gap-2025
+      relation: supports
+      locator: Printed pp. 65–66, Water management and moisture conservation
   relations:
   - predicate: applies_to
     target: /crops/finger-millet.md
@@ -112,6 +142,18 @@ Avoid field work during rain or heavy dew; wash tools after use in blast-affecte
 <a id="diseased-thresh"></a>
 Do not thresh or winnow diseased finger millet plants in the field.[^hope-finger]
 
+## Indian direct-sown care
+
+Use this with the [Indian drill branch](plant-finger-millet.md#india-layout); preserve its sowing date and actual growth stage.
+
+<a id="india-weed"></a>
+Hand-weed or hoe twice: start 20–25 days after sowing, then repeat 15 days later.[^iimr-gap-2025]
+
+<a id="india-water"></a>
+During long dry spells, prioritize supplemental irrigation at tillering and flowering.[^iimr-gap-2025]
+
+Check soil moisture and water availability before irrigation. The source's stage priorities do not supply a local application volume or frequency; resolve those from soil, weather and equipment. Record weeds and surviving crop before and after hoeing, and avoid confusing a sowing-based schedule with the Uganda emergence-based schedule. This remains regional guidance, not a tested combination with the East African blast protocol below.
+
 ## Zimbabwe thinning branch
 
 <a id="zimbabwe-thin"></a>
@@ -132,3 +174,5 @@ Water management is still a gap: rain-onset sowing does not specify an irrigatio
 [^hope-finger]: [Mgonja et al. 2013 — Integrated Blast and Weed Management and Microdosing in Finger Millet](https://oar.icrisat.org/7607/1/A-HOPE-Project.pdf).
 
 [^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf), printed p. 13.
+
+[^iimr-gap-2025]: [Gangaiah B and C Tara Satyavathi (December 2025) — Good Agricultural Practices Manual for Sustainable Millets Production in India](https://www.millets.res.in/pub/2026/GAP-English.pdf), ICAR-IIMR, printed pp. 65–66.

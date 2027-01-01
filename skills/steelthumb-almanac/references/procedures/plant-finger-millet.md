@@ -1,7 +1,7 @@
 ---
 type: Procedure
 title: Plant finger millet in rows
-description: Separate Ugandan and Zimbabwe grain-establishment accounts with unresolved seed-rate and depth evidence.
+description: Separate Ugandan, Zimbabwe and Indian grain-establishment accounts with explicit method and evidence limits.
 status: draft
 sources:
 - id: nasarri-finger
@@ -14,6 +14,14 @@ sources:
   title: AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008);
     compiled by S. Chikobvu, edited by F. Gamu and S. Mangena
   resource: https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf
+- id: iimr-gap-2025
+  title: Gangaiah B and C Tara Satyavathi — Good Agricultural Practices Manual for Sustainable Millets
+    Production in India (December 2025), ICAR-IIMR
+  resource: https://www.millets.res.in/pub/2026/GAP-English.pdf
+- id: iimr-finger-folder
+  title: ICAR-IIMR — Finger Millet, Extension Folder 6; Ganapathy KN, Sangappa, Swarna Ronanki and
+    Vilas A. Tonapi; date unspecified
+  resource: https://millets.res.in/technologies/brochures/Finger_Millet_Brochure.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -125,6 +133,53 @@ steelthumb:
     - source_id: agritex-2008
       relation: supports
       locator: Printed p. 41 (PDF page 41), Finger Millet — Planting Time/Depth And Method
+  - id: india-layout
+    kind: recommendation
+    statement: ICAR-IIMR gives drill rows 22.5–30 cm apart, thinning to 7.5–10 cm between plants.
+    applicability:
+      conditions: Indian direct-sown finger millet grain route; local cultivar and season required, not
+        an African depth-conflict resolution.
+    evidence:
+    - source_id: iimr-gap-2025
+      relation: supports
+      locator: Printed p. 62, Seed rate and sowing / planting
+    quantity:
+      property: row_spacing
+      unit: cm
+      min: 22.5
+      max: 30
+      basis: Drill rows; final in-row spacing is separately 7.5–10 cm.
+  - id: india-rate
+    kind: recommendation
+    statement: Use 10 kg/ha for drill sowing.
+    applicability:
+      conditions: Indian direct-sown finger millet grain route; local cultivar and season required, not
+        an African depth-conflict resolution.
+    evidence:
+    - source_id: iimr-gap-2025
+      relation: supports
+      locator: Printed p. 62, Seed rate and sowing / planting
+    quantity:
+      property: drill_seed_rate
+      unit: kg/ha
+      value: 10
+      basis: Mass of seed per field area; not nursery seed rate.
+  - id: india-depth
+    kind: recommendation
+    statement: The ICAR-IIMR leaflet specifies seed placement 2–3 cm deep.
+    applicability:
+      conditions: Indian direct-sown finger millet grain route; local cultivar and season required, not
+        an African depth-conflict resolution.
+    evidence:
+    - source_id: iimr-finger-folder
+      relation: supports
+      locator: PDF page 2, Spacing paragraph
+    quantity:
+      property: sowing_depth
+      unit: cm
+      min: 2
+      max: 3
+      basis: Seed placement below soil surface; not transplant setting depth.
   relations:
   - predicate: applies_to
     target: /crops/finger-millet.md
@@ -148,6 +203,21 @@ Its Seed rate section gives 5–10 kg/ha.[^nasarri-finger]
 
 <a id="seed-rate-paragraph"></a>
 Its sowing paragraph instead gives 1 kg/acre.[^nasarri-finger]
+
+## Indian direct-drill branch
+
+Use labeled Eleusine coracana grain seed, a locally selected season and cultivar, prepared fine seedbed, and a soil-based nutrient plan. This branch combines the 2025 manual's drill layout/rate with the separate extension leaflet's seed depth. That combination is editorial, not a reported trial, and does not settle the Zimbabwe covering conflict.
+
+<a id="india-layout"></a>
+ICAR-IIMR gives drill rows 22.5–30 cm apart, thinning to 7.5–10 cm between plants.[^iimr-gap-2025]
+
+<a id="india-rate"></a>
+Use 10 kg/ha for drill sowing.[^iimr-gap-2025]
+
+<a id="india-depth"></a>
+The ICAR-IIMR leaflet specifies seed placement 2–3 cm deep.[^iimr-finger-folder]
+
+Editorial small-plot implementation: measure the planted area and seed mass, mark rows, set and check the drill's placement, cover, and record sowing conditions. Hand placement at this scale is an untested adaptation; retain the specified seed mass and row layout rather than substituting a handful measure. Inspect emergence at several row positions, record actual seed depth and moisture where it fails, and thin the established stand to this branch's final spacing. The manual does not specify a thinning date here; use actual stand development and local advice instead of borrowing the Zimbabwe calendar. Follow the [Indian care branch](care-for-finger-millet.md#india-weed). Nursery and transplant operations are outside this direct-sown task.
 
 ## Zimbabwe row-method evidence
 
@@ -180,3 +250,6 @@ Sow the agreed seed quantity along marked rows, cover, label cultivar/lot/date a
 
 [^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf), printed pp. 9, 12–13.
 [^agritex-2008]: [AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008)](https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf), compiled by S. Chikobvu, edited by F. Gamu and S. Mangena.
+
+[^iimr-gap-2025]: [Gangaiah B and C Tara Satyavathi (December 2025) — Good Agricultural Practices Manual for Sustainable Millets Production in India](https://www.millets.res.in/pub/2026/GAP-English.pdf), ICAR-IIMR, printed p. 62.
+[^iimr-finger-folder]: [ICAR-IIMR — Finger Millet, Extension Folder 6](https://millets.res.in/technologies/brochures/Finger_Millet_Brochure.pdf), compiled by Ganapathy KN, Sangappa, Swarna Ronanki and Vilas A. Tonapi; date unspecified.
