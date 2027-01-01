@@ -2372,6 +2372,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
 - [Tiger nut: interpreting the New Jersey hoop-house trial](guides/tiger-nut-hoop-house-evidence.md): Protected pot evidence with unresolved nursery feeding and environmental transfer.
 - [Tiger nut: Valencian production context](guides/tiger-nut-valencia-production.md): Regional soil, ridge and season settings, with commercial operations kept distinct from home practice.
+- [Tondabayashi ebiimo: stock and shaping context](guides/ebiimo-tondabayashi.md): Regional taro material, earthing-up purpose and unresolved production inputs.
 - [Turkish hazelnut postharvest handling](guides/hazelnut-harman-handling-turkey.md): Handling protections and unresolved measurement requirements between cluster picking and storage.
 - [Turkish sumac field-production evidence](guides/sumac-turkish-field-evidence.md): Regional field guidance and remaining decisions before planting or harvesting a spice crop.
 - [Turmeric regional and postharvest decisions](guides/turmeric-production-boundaries.md): Regional calendars, fresh versus dried purpose and remaining system gaps.
@@ -2989,6 +2990,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tiger nut: inspected sources](sources/tiger-nut-research.md): Original passages, regional distinctions and unresolved production inputs.
 - [Tomatillo research sources](sources/tomatillo-research.md): Regional transplant methods, pollination and cultivar-specific harvest.
 - [Tomato research expansion sources](sources/tomato-research.md): Species navigation, seedling stages and habit-specific support beyond the cherry route.
+- [Tondabayashi ebiimo: inspected sources](sources/ebiimo-research.md): Regional specification evidence and a missing operational manual.
 - [Tropical Guava (Psidium guajava) Research Notes](sources/guava-research.md): Source catalog, taxonomic context, and evidence gaps for Psidium guajava pruning on current-season terminal wood, fruit fly bagging, harvest classes, and caution management.
 - [True cinnamon: regional evidence and bark-harvest boundaries](sources/cinnamon-research.md): Identity, field establishment and peeling with explicit regional differences.
 - [Truffle Host Systems (Tuber spp.) Research & Orchard-Risk Dossier](sources/truffle-host-systems-research.md)

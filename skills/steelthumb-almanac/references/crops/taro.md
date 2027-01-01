@@ -73,6 +73,8 @@ Use labeled food-crop planting stock and retain its cultivar and source. Common 
 
 [Cyprus kolokasi context](../guides/kolokasi-cyprus.md) · [Cyprus cormel planting](../procedures/plant-kolokasi-cyprus.md). These do not inherit Hawaiʻi huli settings.
 
+[Tondabayashi ebiimo stock and shaping context](../guides/ebiimo-tondabayashi.md) separates regional material and technique from these other routes.
+
 [Source history and limitations](../sources/taro-research.md). Cultivar, local season, leaf-versus-corm allocation, global cultural uses and climate routes need expansion. No generalized yield or uninspected named-cultivar superiority is asserted.
 
 

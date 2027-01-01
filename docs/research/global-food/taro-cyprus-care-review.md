@@ -28,3 +28,7 @@ No amendment needed. Existing requirements already separate source purpose, hist
 ## Checks
 
 Inventory passed: 512 candidates, 500 linked profiles, 22 system queues. Index passed: 2843 concepts across seven types. Checkout and standalone-copy checks passed: 2844 documents, 9314 claims, 17681 local references. Contributor links and `git diff --check` passed. Manual review covered six claim passages, operation dimensions, conditional water decisions, source-purpose differences and navigation. Field outcomes, full specification conformance and global completeness remain unproven.
+
+## Separate Osaka follow-up
+
+The [Tondabayashi ebiimo review](ebiimo-review.md) covers regional stock/shaping context separately; it does not extend or recertify the Cyprus procedure.
