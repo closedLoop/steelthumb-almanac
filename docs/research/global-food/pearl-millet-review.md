@@ -35,3 +35,15 @@ The structural and consistency checks below are separate from the source/task re
 - `git diff --check`: **PASS**.
 
 The comprehensive global objective remains active. These changes are uncommitted; no publication or field verification occurred.
+
+## Zimbabwe establishment extension — 2026-12-31
+
+Previous goal turn was progress: 1a94ae7 added a culinary draft for another crop and was pushed. Starting worktree clean. Codex reviewed author-uploaded original Zimbabwe manual text, credits and sections 4.0/4.5.0. Four new claims, their locators, quantitative bases, body anchors and crop link were compared with the inspected prose. Source copyright and upload date are retained separately. South African brochure retrieval failed; no claims from its search excerpt. No table/figure outcome adopted, and no table visual review claimed.
+
+Scope: partial Zimbabwe soil-grown grain establishment branch in the existing planting owner. Reader must identify grain material, confirm local cultivar and covering depth, select the applicable layout, mark stations, sow, inspect emergence/moisture and thin. Seed count, retained plants and station spacing are distinct. Basin/ripper dimensions do not resolve burial depth. Dry/low-fertility alternatives need local selection. Other regional care/harvest procedures remain explicitly separate, not a tested combined Zimbabwe protocol.
+
+Scoped extension I/S/F/C/Q/T/D/G/O/N: **3/3/4/4/3/2/3/4/4/4 = 82.5/100** (research 35, usefulness 27.5, structure/navigation 20 subject to validation below). Deductions: cultivar/site specificity, unreviewed underlying trial evidence, and missing covering depth/local inputs. Troubleshooting compares failed with successful positions; it does not supply an unsupported reseeding date. No release blocker for the disclosed partial branch. Older claims, cultivar tables, other regional systems and whole-crop completion are not re-audited by this score.
+
+Next work: obtain local seed-lot establishment instructions, resolve dry-site layout choice, inspect named cultivar evidence and measured food processing. Global coverage remains unassessed; no field reports or verification events invented. Existing skill rules for regional branches, source inspection and quantity basis were sufficient; no skill change needed.
+
+Final checks PASS: repository and standalone-copy bundle validation (2743 documents, 9037 claims, 17032 local references), index generation (2742 concepts, seven types), registry integrity (499 candidates, 487 linked profiles, 22 system queues), and `git diff --check`. Manual new-claim/body/card and quantity-basis inspection completed. Full specification conformance, field performance, food-storage suitability and comprehensive global coverage remain unverified.

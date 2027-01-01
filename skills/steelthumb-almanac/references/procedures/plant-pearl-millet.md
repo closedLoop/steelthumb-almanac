@@ -10,6 +10,9 @@ sources:
 - id: uga-pearl
   title: UGA Extension B1216 — Pearl Millet for Grain, reviewed April 9, 2024
   resource: https://fieldreport.caes.uga.edu/publications/B1216/pearl-millet-for-grain/
+- id: dube-zimbabwe-2023
+  title: Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom — Pearl millet production guide in Zimbabwe (2023)
+  resource: https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -80,6 +83,62 @@ steelthumb:
       min: 0.5
       max: 0.75
       basis: Georgia route, not a conversion of Indian depth.
+  - id: zimbabwe-rain
+    kind: recommendation
+    statement: Plant after effective rains have moistened the soil.
+    applicability:
+      conditions: Zimbabwe soil-grown pearl millet; standard layout branch, excluding the manual’s low-fertility/dry-condition
+        spacing alternatives. Named cultivar and seed-covering depth require local confirmation.
+    evidence:
+    - source_id: dube-zimbabwe-2023
+      relation: supports
+      locator: Printed p. 5, section 4.0 Cultural practices
+  - id: zimbabwe-layout
+    kind: recommendation
+    statement: The standard Zimbabwe layout uses 75 cm rows and 20 cm between stations.
+    applicability:
+      conditions: Zimbabwe soil-grown pearl millet; standard layout branch, excluding the manual’s low-fertility/dry-condition
+        spacing alternatives. Named cultivar and seed-covering depth require local confirmation.
+    evidence:
+    - source_id: dube-zimbabwe-2023
+      relation: supports
+      locator: Printed p. 5, section 4.0 Cultural practices
+    quantity:
+      property: station_spacing
+      unit: cm
+      value: 20
+      basis: Within rows; distinct from final individual-plant spacing. Row separation is 75 cm.
+  - id: zimbabwe-seed
+    kind: recommendation
+    statement: Sow five to eight good-quality seeds per station.
+    applicability:
+      conditions: Zimbabwe soil-grown pearl millet; standard layout branch, excluding the manual’s low-fertility/dry-condition
+        spacing alternatives. Named cultivar and seed-covering depth require local confirmation.
+    evidence:
+    - source_id: dube-zimbabwe-2023
+      relation: supports
+      locator: Printed p. 5, section 4.0 Cultural practices
+    quantity:
+      property: seeds_per_station
+      unit: seed
+      min: 5
+      max: 8
+      basis: Initial sowing count per hill, before thinning.
+  - id: zimbabwe-thin
+    kind: recommendation
+    statement: Thin to two plants per station after adequate moisture supply.
+    applicability:
+      conditions: Zimbabwe soil-grown pearl millet; standard layout branch, excluding the manual’s low-fertility/dry-condition
+        spacing alternatives. Named cultivar and seed-covering depth require local confirmation.
+    evidence:
+    - source_id: dube-zimbabwe-2023
+      relation: supports
+      locator: Printed p. 6, section 4.5.0 Thinning
+    quantity:
+      property: retained_plants_per_station
+      unit: plant
+      value: 2
+      basis: After thinning; not seeds initially sown.
   relations:
   - predicate: applies_to
     target: /crops/pearl-millet.md
@@ -104,6 +163,24 @@ UGA recommends a firm, weed-free seedbed and avoiding waterlogged sites.[^uga-pe
 <a id="georgia-depth"></a>
 Georgia guidance uses ½–¾ inch sowing depth, with soil firmed over seed.[^uga-pearl]
 
+## Zimbabwe planting-station branch
+
+Use identified grain seed and obtain local cultivar, seed-covering depth and nutrient directions before sowing. This branch supplies station layout and stand adjustment; it is not yet a complete local establishment prescription. Do not substitute the Indian or Georgia depth without regional evidence.
+
+<a id="zimbabwe-rain"></a>
+Plant after effective rains have moistened the soil.[^dube-zimbabwe-2023]
+
+<a id="zimbabwe-layout"></a>
+The standard Zimbabwe layout uses 75 cm rows and 20 cm between stations.[^dube-zimbabwe-2023]
+
+<a id="zimbabwe-seed"></a>
+Sow five to eight good-quality seeds per station.[^dube-zimbabwe-2023]
+
+<a id="zimbabwe-thin"></a>
+Thin to two plants per station after adequate moisture supply.[^dube-zimbabwe-2023]
+
+Editorial sequence: mark the rows and stations, confirm the unresolved covering depth, sow, record emergence, then check moisture before thinning. Record retained plants at each station, rather than treating stations as individual plants. If emergence is uneven, compare depth and moisture at failed positions with successful ones before resowing. The source gives wider alternatives for dry, low-fertility conditions; this standard branch does not select among them. Its basin/ripper dimensions are not seed-covering depths. The existing care and harvest pages remain separately attributed regional guidance, not validation of this combined Zimbabwe route.
+
 ## Work sequence and applicability
 
 For the documented Indian branch, first confirm that the site's regional classification and rainfall match the selected layout. Arid-zone spacing is a separate unresolved branch here. Do not infer African season or spacing from an Indian monsoon calendar. Choose one regional depth; the Georgia setting above is a retained difference, not an interchangeable alternative within the Indian recipe.
@@ -117,3 +194,5 @@ Record sowing date, rainfall or watering, emergence distribution and final stand
 
 [^icar-pearl]: [ICAR-AICRP on Pearl Millet — Technologies](https://www.aicpmip.res.in/technologies.html).
 [^uga-pearl]: [UGA Extension B1216 — Pearl Millet for Grain, reviewed April 9, 2024](https://fieldreport.caes.uga.edu/publications/B1216/pearl-millet-for-grain/).
+
+[^dube-zimbabwe-2023]: [Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom (2023) — Pearl millet production guide in Zimbabwe](https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE), Lupane State University; DOI 10.13140/RG.2.2.12680.29440. Author-uploaded full text.

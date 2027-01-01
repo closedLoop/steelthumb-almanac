@@ -346,7 +346,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pea shoots](crops/pea-shoots.md): Edible Pisum sativum shoots with distinct tray and repeated field-tip harvest routes.
 - [Peach](crops/peach.md): Peach fruit with Georgia ground establishment and separately scoped UK care and harvest guidance.
 - [Peanut (groundnut)](crops/peanut.md): Food peanut with Utah and Japanese soil-grown routes and named boiled-peanut cultivar context.
-- [Pearl millet](crops/pearl-millet.md): Food-grain crop with scoped Indian field guidance and explicit regional and processing gaps.
+- [Pearl millet](crops/pearl-millet.md): Food-grain crop with separately scoped Indian, Georgian and partial Zimbabwe establishment guidance.
 - [Pecan (Carya illinoinensis)](crops/pecan.md)
 - [Pepino](crops/pepino.md)
 - [Perilla for culinary seed and oil](crops/perilla-seed.md): Seed-purpose perilla with Korean guidance and separate Japanese regional evidence.

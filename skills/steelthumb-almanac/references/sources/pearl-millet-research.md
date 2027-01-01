@@ -16,6 +16,9 @@ sources:
 - id: uga-pearl
   title: UGA Extension B1216 — Pearl Millet for Grain, reviewed April 9, 2024
   resource: https://fieldreport.caes.uga.edu/publications/B1216/pearl-millet-for-grain/
+- id: dube-zimbabwe-2023
+  title: Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom — Pearl millet production guide in Zimbabwe (2023)
+  resource: https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -41,3 +44,11 @@ African research is unfinished: the northeastern Nigeria ICRISAT handbook's repo
 [^icar-pearl]: [ICAR-AICRP on Pearl Millet — Technologies](https://www.aicpmip.res.in/technologies.html).
 [^icrisat-pearl]: [Khairwal et al. 2007 — Pearl millet crop management and seed production manual](https://oar.icrisat.org/4060/1/158_07_Pearl_Millet_Manual.pdf).
 [^uga-pearl]: [UGA Extension B1216 — Pearl Millet for Grain, reviewed April 9, 2024](https://fieldreport.caes.uga.edu/publications/B1216/pearl-millet-for-grain/).
+
+## Zimbabwe establishment follow-up — 2026-12-31
+
+Inspected the author-uploaded original text on ResearchGate: credits, copyright, sections 4.0 and 4.5.0. Authors: Dube Mandlenkosi, Nyoni Nokuquala, Bhebhe Sandiso, Sibanda Boat, Maphosa Mcebisi and Bombom Alexander; Lupane State University, 2023. Maphosa uploaded it on April 26, 2023. DOI 10.13140/RG.2.2.12680.29440. Four brief claims extend the [planting owner](../procedures/plant-pearl-millet.md#zimbabwe-rain).[^dube-zimbabwe-2023]
+
+No cultivar-table performance, figure outcome, chemical treatment, fertilizer dose or germination guarantee adopted. Tables were not visually audited. The partial branch retains missing depth and local inputs; planting-station dimensions do not define seed burial. Southern-hemisphere calendar dates are not exported globally. The South African government brochure failed browser retrieval and supplies no claim here. Original summaries only; the manual retains university copyright and no full text or illustration is bundled. No field outcome or independent trial verification is asserted.
+
+[^dube-zimbabwe-2023]: [Dube et al. (2023) — Pearl millet production guide in Zimbabwe](https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE).
