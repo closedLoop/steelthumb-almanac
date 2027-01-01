@@ -114,7 +114,7 @@ Editorial work sequence: remove obvious coarse debris, spread the batch, monitor
 
 Use clean, rodent-proof drying and storage vessels.[^pnw-buck] Record moisture readings and storage conditions and recheck for moisture change and deterioration; no fixed shelf life is promised. Exact fan capacity, layer thickness, drying duration and a household dehulling method remain equipment/local inputs or research gaps. This procedure does not validate a sealed-container strategy in every climate.
 
-[Harvest](harvest-buckwheat.md) · [Food-processing distinction](../guides/buckwheat-grain-and-regions.md#processing) · [Crop](../crops/buckwheat.md).
+[Harvest](harvest-buckwheat.md) · [Mill flour](mill-buckwheat-flour.md) · [Food-processing distinction](../guides/buckwheat-grain-and-regions.md#processing) · [Crop](../crops/buckwheat.md).
 
 
 [^pnw-buck]: [Breslauer, O’Dea, Bramwell and Murphy — Buckwheat Production West of the Cascades, PNW732 (2023)](https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-4763-sku-PNW732.pdf).

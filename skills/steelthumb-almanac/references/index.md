@@ -1726,6 +1726,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Manage water and weeds in Tamil Nadu SRI rice](procedures/tend-tamil-nadu-sri-rice.md): Stage-dependent irrigation and physical weeding, without imported nutrient doses.
 - [Manual Spathe Pollination and Bunch Thinning in Date Palm](procedures/pollinate-date-palm.md): Pollination and fruit-load management procedure for dioecious date palm (Phoenix dactylifera): male pollen collection/drying/cold storage, cultivar stigma receptivity timing, strand or dried-pollen application, metaxenia maturity adjustment, and post-set bunch thinning.
 - [Measure a pearl millet portion with a PM-650](procedures/measure-pearl-millet-pm650.md): Manufacturer-specific moisture measurement with separate lot-sampling and storage boundaries.
+- [Mill and sift common buckwheat for flour](procedures/mill-buckwheat-flour.md): A documented hand-mill flour method with equipment checks and a raw-flour cooking handoff.
 - [Monitor Brule Zones, Harvest with Trained Dogs, and Handle Fresh Truffles](procedures/harvest-truffle-host-systems.md)
 - [Net sweet cherries against birds](procedures/net-sweet-cherries-against-birds.md): Install and maintain supported netting over reachable fruit.
 - [Net, harvest, diagnose, and preserve saskatoon](procedures/harvest-saskatoon.md): Protect ripening clusters with bird netting, pick cool dry morning pomes at dark purple-blue, distinguish Entomosporium, Microsphaeropsis, juniper rust, fire blight, witches broom, brown rot, and pear sawfly, and preserve safely.

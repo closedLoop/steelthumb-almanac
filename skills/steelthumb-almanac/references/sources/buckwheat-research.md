@@ -17,6 +17,12 @@ sources:
 - id: poland-buck
   title: Teresa Giel, Śląski Ośrodek Doradztwa Rolniczego — Uprawa gryki
   resource: https://www.gov.pl/attachment/542a2edf-e6a6-4aa7-b0ca-1416f8a46a4d
+- id: bonsall-buckwheat
+  title: Will Bonsall — Buckwheat; The Maine Organic Farmer & Gardener, Winter 2014–2015
+  resource: https://www.mofga.org/resources/gardening/buckwheat-2/
+- id: fda-raw-flour
+  title: US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts
+  resource: https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -40,3 +46,15 @@ This inspection does not establish every linked study’s results, current culti
 [^mu-buck]: [Rob Myers, University of Missouri Extension — Growing Buckwheat for Grain or Cover Crop Use, G4163](https://extension.missouri.edu/publications/g4163).
 [^pnw-buck]: [Breslauer, O’Dea, Bramwell and Murphy — Buckwheat Production West of the Cascades, PNW732 (2023)](https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-4763-sku-PNW732.pdf).
 [^poland-buck]: [Teresa Giel, Śląski Ośrodek Doradztwa Rolniczego — Uprawa gryki](https://www.gov.pl/attachment/542a2edf-e6a6-4aa7-b0ca-1416f8a46a4d).
+
+## Home flour extension, inspected 2027-01-01
+
+Read the original MOFGA article by Will Bonsall, labeled Winter 2014–2015, including its byline and author context in Industry, Maine. The web reader failed, but the original publisher HTML downloaded successfully and its substantive article text was read. The [flour task](../procedures/mill-buckwheat-flour.md) adopts only the hand-mill, burr adjustment, sifting, optional second pass and small-batch passages under Grow the Right Variety. This is published firsthand experience, not an Almanac FieldReport or comparative equipment test. No images or original prose are reproduced.[^bonsall-buckwheat]
+
+The article supplies no precise burr gap or screen mesh. Its commercial groat discussion does not establish a home dehulling method, and its flour method is not transferred to Tartary buckwheat. Its pollination, nutrition, regional calendar and soba-composition assertions are not adopted; the earlier pollination guidance remains separately sourced. No modern equipment availability or product endorsement is inferred.
+
+Read FDA’s original opening advice, Flour Facts and resource section. The retained claim concerns avoiding uncooked flour/dough/batter; it is general flour guidance, not a buckwheat-specific treatment validation. FDA explains that grinding raw grain does not eliminate bacteria. Cooking settings and flour storage remain separate work.[^fda-raw-flour]
+
+[^bonsall-buckwheat]: [Will Bonsall — Buckwheat; The Maine Organic Farmer & Gardener, Winter 2014–2015](https://www.mofga.org/resources/gardening/buckwheat-2/).
+
+[^fda-raw-flour]: [US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts](https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts).

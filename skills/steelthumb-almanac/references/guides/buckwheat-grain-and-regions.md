@@ -64,7 +64,7 @@ Grading and dehulling equipment is needed for whole groats; milling whole seed a
 
 ## Plan the processing chain before the plot
 
-Choosing edible groats means more than collecting dark seed. The [harvest procedure](../procedures/harvest-buckwheat.md) owns cutting and threshing; [drying](../procedures/dry-buckwheat-grain.md) owns monitored moisture. Arrange the selected food-processing operation before expanding acreage. No kitchen-blender dehulling method or food yield conversion is invented here.
+Choosing edible groats means more than collecting dark seed. The [harvest procedure](../procedures/harvest-buckwheat.md) owns cutting and threshing; [drying](../procedures/dry-buckwheat-grain.md) owns monitored moisture. Arrange the selected food-processing operation before expanding acreage. For flour, use the [documented hand-mill and sifting task](../procedures/mill-buckwheat-flour.md), with equipment-specific inputs still required. No kitchen-blender dehulling method or food yield conversion is established here.
 
 The [Ontario establishment route](../procedures/plant-buckwheat.md) and the Polish depth/calendar alternative describe field conditions. Hand sowing measured rows and combining those with PNW small-harvest operations are disclosed adaptations. Their source institutions did not test this combined route. Ontario’s profile explicitly says no Ontario variety performance trials were used; its historical cultivar-registration list is not treated as a current seed recommendation.
 
