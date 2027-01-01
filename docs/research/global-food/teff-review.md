@@ -42,3 +42,7 @@ Attempted the Ministry production manual and KALRO Marsabit study through the br
 Card navigation now distinguishes the regional trial from the named home-plot route. This expands applicability evidence without closing the water/nutrient or storage gaps; rubric ratings above remain unchanged. Compared all four new statements and quantity bases against the actual methods prose. The maturity percentage describes plants in a plot, not seed moisture. Tested density bounds are not a recommendation. No PDF tables or figures supplied the additions.
 
 Follow-up checks passed: repository and standalone bundle **623 documents, 2093 claims, 4631 local references**; registry **446 candidates, 113 linked profiles, 22 system queues**; four new statements match their readable bodies; three quantity bases and new card links manually checked; `git diff --check` passed. Full conformance and field performance remain untested.
+
+## Plain cooking follow-up, 2026-12-31
+
+See [whole-teff cooking review](teff-cooking-review.md) for separate stovetop texture branches, inspected source differences and current checks. This does not revalidate the earlier growing collection or establish harvested-grain storage.

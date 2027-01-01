@@ -57,13 +57,14 @@ This collection concerns human-food grain, not hay, grazing or microgreen produc
 | Harvest | [Dry seed rubs free](../procedures/harvest-and-clean-teff-grain.md#ripe); [physical cutting](../procedures/harvest-and-clean-teff-grain.md#cut) |
 | Clean grain | [Rub, screen and winnow](../procedures/harvest-and-clean-teff-grain.md#clean); equipment and storage endpoint still need evidence |
 | Maturity / yield | No universal day count, household area-to-food yield or guaranteed grain quantity established |
+| Plain food preparation | [Stovetop grain or cereal](../procedures/cook-whole-teff.md); [method differences](../sources/teff-cooking-research.md) |
 | Other systems | Pot/bag dimensions, greenhouse grain setting, hydroponic/aquaponic/aeroponic production and microgreens remain unestablished |
 
 [Sow and maintain](../procedures/sow-teff-grain.md) · [Harvest and clean](../procedures/harvest-and-clean-teff-grain.md) · [Sources and conflicts](../sources/teff-research.md).
 
 ## Global coverage still needed
 
-Current Ethiopian regional manuals and named cultivars are a priority; the older Ethiopian account preserves local authorship and food context but does not replace modern agronomy. Eritrean, Kenyan and other regional crop/food sources, climate-specific season length, food composition, household processing and controlled-system methods need further research. Injera is a documented use here, not a validated fermentation recipe. No garden outcomes have been supplied.
+Current Ethiopian regional manuals and named cultivars are a priority; the older Ethiopian account preserves local authorship and food context but does not replace modern agronomy. Eritrean, Kenyan and other regional crop/food sources, climate-specific season length, food composition, grain drying/storage, regional household processing and controlled-system methods need further research. Plain stovetop cooking now has a separate scoped route. Injera is a documented use here, not a validated fermentation recipe. No garden outcomes have been supplied.
 
 
 [^fao-teff]: [TEF: Post-harvest Operations — Alemayehu Refera, IARO/FAO, reviewed May 2001](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_TEF.pdf).

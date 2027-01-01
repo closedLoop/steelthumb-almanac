@@ -871,6 +871,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
+- [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
@@ -2891,6 +2892,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [White Guinea yam research](sources/white-yam-research.md): IITA identity, production-purpose boundaries and trial care/harvest sources.
 - [White Sapote Research Bibliography and Source Gaps](sources/white-sapote-research.md): Verified botanical, extension, postharvest, phytosanitary, and toxicological bibliography and research gaps for Casimiroa edulis (white sapote, Rutaceae).
 - [Whitecurrant: inspected evidence and shared task scope](sources/whitecurrant-research.md): RHS crop and cultivar evidence, general-shrub adaptation, and bounded reuse of shared procedures.
+- [Whole-teff cooking evidence](sources/teff-cooking-research.md): Source-specific texture methods, shared OSU lineage and unresolved storage and regional-food questions.
 - [Wild rocket research sources](sources/wild-rocket-research.md): Lifecycle labels, garden versus dense-cutting layouts and retained system gaps.
 - [Wine cap: inspected sources](sources/wine-cap-research.md): Source passages, product scope and unresolved differences for outdoor wine cap beds.
 - [Winged bean Japanese research sources](sources/winged-bean-japan-research.md): Original Japanese cultivar and regional evidence, including protected-crop failures.

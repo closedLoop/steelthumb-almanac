@@ -46,3 +46,8 @@ The home pilot is an explicit cross-source adaptation. Ethiopian regional seed, 
 Read the original article's methods, sections 2.1–2.5, using [Europe PMC full-text XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8020411/fullTextXML). The authors' institutional context is Ethiopian; the trial concerns Quncho in one Adet season. Only methods prose supports the added claims.[^adet-teff]
 
 No yield table, economic calculation, cultivar release date or superiority conclusion is adopted. The abstract's yield-unit presentation warrants checking the underlying table before any yield use. Experimental nutrient inputs and drying duration do not become general recommendations. Grain-season irrigation, storage moisture measurement and multi-site applicability remain unresolved.
+
+
+## Plain cooking follow-up
+
+[Whole-teff cooking evidence](teff-cooking-research.md) documents separate basic-grain and cereal methods. These do not close harvested-grain drying/storage or regional fermentation gaps. Earlier growing claims were not re-reviewed in that addition.

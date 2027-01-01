@@ -103,7 +103,7 @@ Compare grain remaining with the chaff and grain lost beyond the collection area
 
 ## Drying and food-use boundary
 
-The older compendium explicitly lacks a teff-specific moisture determination at harvest; its comparison with other cereals is not a teff storage target. Supplier visual readiness does not establish a measured shelf-stable endpoint. Drying conditions, representative moisture testing, calibrated equipment, packaging and storage life need their own evidence. Milling, injera fermentation, cooking, seed-saving isolation and germination testing are outside this completed handling scope.
+The older compendium explicitly lacks a teff-specific moisture determination at harvest; its comparison with other cereals is not a teff storage target. Supplier visual readiness does not establish a measured shelf-stable endpoint. Drying conditions, representative moisture testing, calibrated equipment, packaging and storage life need their own evidence. For a lot already established as edible whole grain, [plain stovetop cooking](cook-whole-teff.md) is available separately. It does not resolve the drying/storage endpoint. Milling, injera fermentation, seed-saving isolation and germination testing remain outside this handling scope.
 
 No yield, storage success or food safety outcome is asserted. [Source scope](../sources/teff-research.md) retains the historical and supplier contexts.
 
