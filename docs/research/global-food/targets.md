@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-545 candidate names/purposes; 4 queued, 213 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+545 candidate names/purposes; 3 queued, 214 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -127,7 +127,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Resolve Sakai accession lineage and establishment/care/harvest readiness. General dehydrator method available; Sakai-specific quality and complete growing routes remain unassessed. |
 | Bush Tomato | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/australian-bush-tomato.md) | Resolve lot-specific nursery preparation and transfer, root-cutting methods and accessible handbook; continue irrigation, fruiting and food handling. See australian-bush-tomato-propagation-review.md; global systems coverage remains open. |
 | Tibish salad melon (Cucumis melo) | queued; sudan-cbd-2014-melons | — | Resolve maintained-stock identity versus flexuosus naming; complete local sowing/stand, care, immature picking and preparation. |
-| Snake melon (Cucumis melo Flexuosus Group) | queued; sudan-cbd-2014-melons | — | Obtain named regional stock and full hole spacing/depth/stand, water and harvest protocol; separate from snake gourd, Tibish and sweet-fruit melons. |
+| Snake melon (Cucumis melo Flexuosus Group) | researching; sudan-cbd-2014-melons | [Page](../../../skills/steelthumb-almanac/references/crops/snake-melon.md) | Named Armenian stock sowing/picking added; complete row/support and water/fertility, food handling and local diagnosis. Obtain Sudanese stock-specific routes and container/protected/soilless evidence; preserve harvest-size differences. |
 
 ## root-and-allium
 

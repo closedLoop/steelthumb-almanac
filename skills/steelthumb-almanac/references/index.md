@@ -451,6 +451,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Small-flowered mallow](crops/small-flowered-mallow.md): Malva parviflora L. identity and a scoped Bangladesh pot-study route, with unresolved food preparation.
 - [Smooth loofah for food](crops/smooth-loofah.md): Immature-fruit Luffa aegyptiaca, separately scoped from ridge gourd and fiber production.
 - [Snake gourd for immature fruit](crops/snake-gourd.md): Culinary snake gourd with scoped Tamil Nadu and Singapore guidance.
+- [Snake melon](crops/snake-melon.md): Cucumis melo Flexuosus purpose with a named Armenian cucumber sowing and picking branch.
 - [Snow pea](crops/snow-pea.md): Flat edible pea pods with UK ground and container routes and regional evidence limits.
 - [Sour cherry](crops/sour-cherry.md): Tree-form tart cherries with initial Minnesota establishment and Iowa harvest guidance.
 - [Soursop](crops/soursop.md): Strictly warm tropical evergreen Annona fruit crop (Annona muricata L.) grown for creamy subacid fibrous pulp; requires freeze-free humid lowland conditions, hand pollination where nitidulid beetles are scarce, and strict separation of toxic seeds and herbal extracts.
@@ -1709,6 +1710,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
 - [Pack rutabagas for household root-cellar storage](procedures/pack-rutabaga-root-cellar.md): OSU sawdust packing with traced Missouri storage targets and an explicit humidity alternative.
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
+- [Pick Armenian snake melon](procedures/pick-armenian-snake-melon.md): Named-stock immature harvest cue, stem cutting and qualified fruit-shape investigation.
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
 - [Pick cultivated Davidsonia jerseyana fruit](procedures/pick-davidson-jerseyana-fruit.md): A community-garden ripeness and picking route with botanical handling limits.
@@ -2016,6 +2018,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow and plant celeriac](procedures/sow-and-plant-celeriac.md): Raise celeriac seedlings and transplant to a prepared outdoor bed.
 - [Sow and thin Kanjime Goromaru spinach](procedures/establish-spinach-goromaru.md): Named-stock outdoor establishment with source-specific season, depth and thinning stages.
 - [Sow and thin Usui peas](procedures/sow-usui-peas.md): Supplier-scoped ground establishment from prepared bed to thinned seedlings.
+- [Sow Armenian snake melon outdoors](procedures/sow-armenian-snake-melon.md): Supplier direct-sowing depth, timing and thinning with explicit row-layout and care gaps.
 - [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
 - [Sow cabbage transplants for the Canadian prairies](procedures/sow-cabbage-prairies.md): Indoor sowing and emergence using USask crop guidance and its linked watering instructions.
@@ -3058,6 +3061,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Small cardamom: source scope and harvest terminology](sources/cardamom-research.md): Regional field evidence, named selection and protected-fruiting limits.
 - [Small-flowered mallow research sources](sources/small-mallow-research.md): Botanical homonym resolution, Bangladesh methods and separate Cyprus and veterinary evidence boundaries.
 - [Smooth-loofah food research sources](sources/smooth-loofah-research.md): Shared luffa growing evidence and a distinct immature-fruit harvest branch.
+- [Snake melon research sources](sources/snake-melon-research.md): Supplier identity and operating details kept separate from broad cucumber advice and Sudanese landraces.
 - [Snake-gourd research sources](sources/snake-gourd-research.md): Original identity and regional cultivation sources, with unresolved routes retained.
 - [Snow pea research sources](sources/snow-pea-research.md): Inspected original regional guidance, disagreements and remaining route inputs.
 - [Sorghum at Wad Meskin: source inspection](sources/sorghum-wad-meskin-research.md): Inspection boundaries for a historical Sudan irrigation feasibility report.

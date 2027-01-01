@@ -122,6 +122,8 @@ Ask the seed provider for the botanical name, local name, accession or maintaine
 
 An inspected Sudanow article labels Tibish as flexuosus, while the botanical report distinguishes them. Resolve the actual seed lot with regional botanical and grower evidence before transferring instructions. [Source reconciliation](../sources/sudan-melon-purpose-research.md) preserves the disagreement. These accounts document food use; they do not authenticate wild plants, every vernacular-name match or every edible part.
 
+A separate [snake-melon crop hub](../crops/snake-melon.md) now provides a named Armenian supplier branch; it is not evidence for Sudanese landrace performance.
+
 ## A limited snake-melon ground branch
 
 <a id="snake-flat"></a>
