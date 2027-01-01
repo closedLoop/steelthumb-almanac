@@ -41,6 +41,7 @@ Finnish selections [Mikael](../cultivars/blackcurrant-mikael.md) and [Marski](..
 | Decision | Owner |
 | --- | --- |
 | Material | Labeled healthy nursery bush; [Ben Sarek profile](../cultivars/blackcurrant-ben-sarek.md) describes one compact choice |
+| White-pine proximity | [Ontario distance, cultivar exception and resistance limits](../guides/blackcurrant-white-pine-site.md) |
 | Site and season | [Dormant-season planting, suitable ground](../procedures/plant-blackcurrant.md) |
 | Ground depth / spacing | [UK depth and layout](../procedures/plant-blackcurrant.md#depth); standards excluded |
 | Container | [Minimum width/depth and medium](../procedures/plant-blackcurrant.md#pot); long-term and cold-winter limits retained |

@@ -2036,6 +2036,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Bele layout in Fiji school gardens](guides/aibika-fiji-layout.md): A visually checked crop-table reference with planting-method limits retained.
 - [Bele leaves in two Team Fiji recipes](guides/aibika-fiji-culinary-uses.md): Credited culinary examples and preparation gaps for harvested edible-leaf hibiscus.
 - [Belgian endive: Pennsylvania forcing evidence](guides/chicory-forcing-pennsylvania-evidence.md): Reported recirculating-water forcing, unsuccessful interventions and root-quality limitations.
+- [Blackcurrant site selection near white pines](guides/blackcurrant-white-pine-site.md): Ontario separation advice, cultivar exceptions and resistance limits.
 - [Blackcurrant: interpreting Swedish trial evidence](guides/blackcurrant-swedish-trial-evidence.md): Northern-site injury evidence and limits on transferring a high-density field trial to home gardens.
 - [Borage food-use evidence](guides/borage-food-use-evidence.md): Distinguish reported flower use, intrinsic alkaloids and unresolved serving evidence.
 - [Brazilian couve: crop and growing context](guides/couve-brazil.md): Brazilian leaf-couve terminology, culinary context and historical establishment guidance.
@@ -2324,6 +2325,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Black-walnut flowering reference](sources/black-walnut-flowering-research.md): Inspected definitions and regional limits for pollen-source decisions.
 - [Black-walnut initial research](sources/black-walnut-research.md): Missouri nut-orchard guidance with explicit postharvest limits.
 - [Blackberry Research Sources](sources/blackberry-research.md): Verified primary taxonomic, extension cultivation, pruning, pathology diagnostics, and postharvest cold-chain references supporting Blackberry OKF concepts.
+- [Blackcurrant rust research notes](sources/blackcurrant-rust-research.md): Inspection scope and unresolved Ontario site and resistance interpretation.
 - [Blackcurrant: inspected sources and regional differences](sources/blackcurrant-research.md): UK ordinary-bush/container guidance, Ontario renewal and diagnostic limits.
 - [Blueberry research: northern, UK container, and warm-winter routes](sources/blueberry-research.md): Inspected extension and horticultural guidance across Vaccinium cultivar groups, acidic pH targets, container care, pruning, and fresh harvest.
 - [Borage: inspected sources](sources/borage-research.md): Original gardening directions and food-use qualifications; flower-specific study remains a lead.

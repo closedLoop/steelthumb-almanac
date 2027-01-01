@@ -99,6 +99,8 @@ steelthumb:
 
 # Plant a blackcurrant bush
 
+For Ontario sites near pines, first resolve the [white-pine site and cultivar question](../guides/blackcurrant-white-pine-site.md).
+
 Choose a labeled bush such as [Ben Sarek](../cultivars/blackcurrant-ben-sarek.md), with local site and plant-health advice. The supported form is a multi-stemmed bush; standard-trained plants have different depth, staking and pruning decisions and are outside this procedure.
 
 ## UK ground and container branch
