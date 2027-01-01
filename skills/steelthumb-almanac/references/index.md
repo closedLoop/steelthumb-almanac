@@ -220,6 +220,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Globe artichoke](crops/globe-artichoke.md): Flower-bud crop with separate first-year Imperial Star and perennial establishment purposes.
 - [Goji berry](crops/goji-berry.md): Solanaceous Lycium barbarum L. and L. chinense Mill. shrubs requiring sharp drainage in neutral-to-alkaline soil to prevent Phytophthora and Fusarium root rots, Solanaceae mildew/gall-mite checks, gentle non-bruising harvest, and low-heat tray drying.
 - [Golden oyster mushroom (Pleurotus citrinopileatus)](crops/golden-oyster.md): Warm-summer fungi fruiting bodies (not true plants) forming fragile bright-yellow clusters with heavy spore loads, requiring indoor spore containment and strict non-composting disposal in North America and Europe due to confirmed invasive hardwood spread.
+- [Golden wattle for seed](crops/golden-wattle.md): Acacia pycnantha identity, regional sowing and seed-crop limitations.
 - [Good King Henry](crops/good-king-henry.md): Perennial leaves and young shoots, with UK supplier guidance and Nordic grower evidence.
 - [Gooseberry (Ribes uva-crispa and Ribes hirtellum)](crops/gooseberry.md): Cultivation hub for European (Ribes uva-crispa), American (Ribes hirtellum), and hybrid gooseberries: WPBR regional permit and buffer rules, open-goblet versus spur-cordon pruning, American powdery mildew triage, sawfly scouting, and green culinary versus ripe dessert picking.
 - [Grain amaranth](crops/grain-amaranth.md): Mature-seed amaranth group with an initial Peruvian kiwicha cultivar route.
@@ -1952,6 +1953,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
 - [Sow gai lan for leaves or flowering shoots](procedures/sow-gai-lan.md): Choose a harvest purpose before selecting the ground or baby-leaf container route.
 - [Sow garden cress for leaf picking](procedures/sow-garden-cress.md): Named seed depth and spacing, with local season and nutrient decisions explicit.
+- [Sow golden wattle seed](procedures/sow-golden-wattle.md): Regional seed preparation and sowing, ending before transplant establishment.
 - [Sow grain lentils](procedures/sow-lentil.md): Select seed and establish a scoped spring field-style grain crop.
 - [Sow heading radicchio](procedures/sow-radicchio.md): UK direct-sowing route with partial container geometry.
 - [Sow kohlrabi outdoors](procedures/sow-kohlrabi.md): Establish ordinary-size kohlrabi in prepared ground or a large container.
@@ -2199,6 +2201,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden currant flowering, fruit set and harvest evidence](guides/golden-currant-fruit-set.md): Latvian cultivar research informs investigation of poor fruit set without prescribing a western-stock pollinizer.
 - [Golden currant: harvest cues and pruning purpose](guides/golden-currant-harvest-pruning.md): Separate Alberta ripeness advice and Utah flowering-shrub pruning from a complete fruit-production protocol.
 - [Golden currant: identity and regional boundaries](guides/golden-currant-contexts.md): Keep western landscape guidance, California ornamental advice and fruit-crop requirements distinct.
+- [Golden wattle site and production evidence](guides/golden-wattle-care.md): Temperate site guidance, seedling frost limits and unresolved seed-crop performance.
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
 - [Grewia tenax nursery evidence and fruit decisions](guides/grewia-tenax-nursery-and-fruit.md): Separate a historical nursery experiment, browsing protection and reported pulp use.
@@ -2573,6 +2576,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Globe artichoke research sources](sources/globe-artichoke-research.md): Annual/perennial distinctions, inspected source scope and unresolved container inputs.
 - [Goji berry research: neutral-alkaline drainage, Solanaceae pathogens, gall mites, and non-bruising harvest](sources/goji-berry-research.md): Inspected extension guides, quarantine risk assessments, phytopathology reports, postharvest bruising/drying trials, and clinical warfarin pharmacology for Lycium barbarum and L. chinense.
 - [Golden oyster mushroom (Pleurotus citrinopileatus) research sources and evidence notes](sources/golden-oyster-research.md): Source synthesis covering fungi biology, North American/European invasive spread, spore biosecurity, HEPA exhaust/PPE containment, and fragile harvest handling.
+- [Golden wattle sources and gaps](sources/golden-wattle-research.md): Regional sowing, age-sensitive frost guidance and historical food-crop evidence.
 - [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
 - [Gooseberry Research Sources](sources/gooseberry-research.md): Verified HTTP 200 primary taxonomic, state WPBR quarantine regulations, North American extension, Cornell Fruit Quarterly, UK RHS, and cold-storage references grounding Gooseberry.
 - [Grain amaranth cooking evidence](sources/grain-amaranth-cooking-research.md): Inspected Arizona boiling/popping directions and separate general cooling guidance with explicit transfer limits.
