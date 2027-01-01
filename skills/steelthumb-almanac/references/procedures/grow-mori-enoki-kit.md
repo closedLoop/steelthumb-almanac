@@ -194,7 +194,7 @@ Cook enoki thoroughly; this advice is not a way to salvage recalled or potential
 
 Use clean cutting tools and retain actual harvest date/mass in the grow record. The source also permits pulling from the lower stem; the cut option is selected here. Harvest cues do not identify an unknown mushroom. Obtain reliable identification for unexpected fruit bodies.
 
-A brief rinse or placement on hot food is not documented here as an adequate cooking process. Select an appropriate cooking method for the dish; exact thermal validation, storage and preservation are not established by the kit leaflet. No current recall status or current product availability is asserted.
+A brief rinse or placement on hot food is not documented here as an adequate cooking process. Use the separate [fresh-enoki handling and cooking task](handle-cook-fresh-enoki.md) for source-specific boiling and temperature/time instructions. The kit leaflet itself does not establish thermal validation, storage or preservation. No current recall status or current product availability is asserted.
 
 For later flushes, follow the matching delivered instructions. The supplier web page removes casing and re-scrapes the block, while this leaflet continues moisture care; neither becomes a silent amendment to the other. [Inspected sources and version limits](../sources/enoki-research.md).
 

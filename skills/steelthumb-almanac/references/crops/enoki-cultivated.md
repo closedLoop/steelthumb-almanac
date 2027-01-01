@@ -40,7 +40,7 @@ Scope: cultivated fruit bodies from labeled enoki stock. This entry is not a key
 | Surface preparation | [Existing-pin branch](../procedures/grow-mori-enoki-kit.md#scrape), [water and drain](../procedures/grow-mori-enoki-kit.md#soak), [supplied casing](../procedures/grow-mori-enoki-kit.md#case) |
 | Care | [Outer bag](../procedures/grow-mori-enoki-kit.md#outer), [observe casing moisture](../procedures/grow-mori-enoki-kit.md#mist) |
 | Harvest | [Opening-cap cue and cut close to block](../procedures/grow-mori-enoki-kit.md#harvest) |
-| Food use | [Cook thoroughly](../procedures/grow-mori-enoki-kit.md#cook); not a validated preservation process |
+| Food use | [Trim, separate and cook fresh enoki](../procedures/handle-cook-fresh-enoki.md); regional boiling/temperature instructions, with finished-dish storage unresolved. |
 
 [Full kit task](../procedures/grow-mori-enoki-kit.md) · [Indoor block overview](../systems/indoor-mushroom-fruiting-blocks.md) · [Source differences](../sources/enoki-research.md).
 

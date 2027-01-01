@@ -1275,6 +1275,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hand-pollinate peaches with fresh donor pollen in Japan](procedures/hand-pollinate-peaches-japan.md): Direct donor-flower transfer and two bloom-stage passes for pollen-deficient peaches.
 - [Handle and prepare harvested Osaka shirona](procedures/prepare-osaka-shirona.md): Freshness selection, refrigerated holding arrangement and cooked-greens preparation.
 - [Handle cabbage seedlings during field transplanting](procedures/handle-cabbage-transplants-africa.md): Lift, retain root moisture, place upright and settle cabbage using separately credited African guidance.
+- [Handle, trim and cook fresh enoki](procedures/handle-cook-fresh-enoki.md): Source-specific preparation and boiling guidance, with recall, cross-contamination and cold-storage decisions.
 - [Harden cabbage seedlings using Kenyan SHEP guidance](procedures/harden-cabbage-kenya.md): A nursery-to-field transition task with source timing and unresolved local controls.
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
@@ -2655,6 +2656,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Emmer: inspected sources](sources/emmer-research.md): German field guidance, Vermont trial evidence and Ethiopian household emmer-processing context.
 - [Endive research sources](sources/endive-research.md): Inspected identity, UK outdoor guidance and supplier alternatives.
 - [English-walnut initial research](sources/english-walnut-research.md): UK and Utah source scope and retained disagreements.
+- [Enoki food-handling sources](sources/enoki-food-research.md): Australian/New Zealand, Canadian and Japanese source scopes for fresh cultivated enoki.
 - [Enset Research Summary](sources/enset-research.md): Synthesized botanical, Ethiopian macropropagation, Xanthomonas wilt epidemiology, Pratylenchus goodeyi nematode pathology, kocho/bulla fermentation, and nutritional literature supporting Ensete ventricosum guidance.
 - [Epazote: source scope and food-purpose boundary](sources/epazote-research.md): Inspected growing guidance, differing layouts and incomplete container/processing decisions.
 - [Ethiopian kale research sources](sources/ethiopian-kale-research.md): African leaf-crop and Swedish supplier evidence with oilseed and nutrition boundaries.
