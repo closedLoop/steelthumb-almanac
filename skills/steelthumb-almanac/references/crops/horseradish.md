@@ -54,7 +54,9 @@ Retain the planting-stock identity. This collection uses purchased root pieces; 
 | Moisture / feeding | [Container care](../procedures/grow-horseradish-containers-uk.md#water); product dose required |
 | Harvest / regrowth | [Light first harvest and retained roots](../procedures/harvest-horseradish-containers.md) |
 | Failure checks | [Dry compost versus unexplained decline](../procedures/grow-horseradish-containers-uk.md#investigate) |
-| Other systems | Ground production, fabric containment, greenhouse and soilless routes need separate protocols |
+| Polish beds | [Stock, layout and early care](../procedures/plant-horseradish-polish-beds.md); depth reference and seasonal inputs remain unresolved |
+| Polish uses | [Named farm and harvest purposes](../guides/polish-horseradish-purposes.md), separate from a preservation recipe |
+| Other systems | Complete ground production, fabric containment, greenhouse and soilless routes need further protocols |
 
 [Source comparison](../sources/horseradish-research.md). The container route is not a claim of global suitability or a guarantee against escaping roots. Food preparation, storage, yield and cultivar selection remain open.
 

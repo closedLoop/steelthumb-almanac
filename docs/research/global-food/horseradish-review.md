@@ -26,3 +26,7 @@ The 86.25 rows score research 35/40, usefulness 31.25/40 and structure/navigatio
 ## Validation
 
 Repository and standalone-copy checks pass: **1188 documents, 3949 claims, 8368 local references**. Registry integrity passes: **451 candidates, 214 linked profiles, 22 system queues**. All eleven new claim statements match their readable bodies; review links resolve. `git diff --check` passes. Structural results cannot establish full OKF/PROV conformance, independent source review or field outcomes.
+
+## Polish regional follow-up, 2026-12-31
+
+See [Polish horseradish review](polish-horseradish-review.md) for scoped bed planting, named farm harvest purposes, source lineage and retained gaps. Earlier UK/Minnesota collection claims were not re-reviewed.

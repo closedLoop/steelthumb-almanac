@@ -1689,6 +1689,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant and establish a medlar tree](procedures/plant-medlar.md): UK ground planting and early care with general tree-depth guidance clearly identified.
 - [Plant and Grow Konjac in Shaded Humus-Rich Soils and Broad Containers](procedures/establish-konjac.md)
 - [Plant and harvest couve using IAC field guidance](procedures/grow-couve-sao-paulo.md): A São Paulo-oriented route starting with rooted transplants and retaining local soil and irrigation inputs.
+- [Plant and tend horseradish in Polish beds](procedures/plant-horseradish-polish-beds.md): Scoped MODR stock and planting layout, early weed care and unresolved water/depth details.
 - [Plant and tend myoga in a planter](procedures/plant-myoga-planter.md): JA Atsugi rhizome placement and moisture care with nutrient and geometry inputs retained.
 - [Plant annual sunflowers](procedures/plant-sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
 - [Plant arugula (salad rocket)](procedures/plant-arugula.md): Annual salad rocket for repeated leaf picking; UK ground route and partial container setup. Wild rocket requires a separate profile.
@@ -2094,6 +2095,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
 - [Choose a peach training system before combining instructions](guides/peach-training-system-decisions.md): Separates standard-spacing open-centre establishment from UGA perpendicular-V planning.
 - [Choose a Pistacia atlantica seed-treatment route](guides/pistacia-atlantica-seed-routes.md): Compare supplier seed states and pretreatments before selecting an establishment protocol.
+- [Choose a Polish horseradish production purpose](guides/polish-horseradish-purposes.md): Named farm context and distinct food-processing versus propagation harvest windows.
 - [Choose a Suita kuwai container setup](guides/suita-kuwai-container-choice.md): Keep local container specifications and supplied-material contexts together.
 - [Choose a tomato growing route](guides/tomato-growing-routes.md): Habit, container and protected-crop decisions with explicit unfinished production routes.
 - [Choose a water-spinach sowing branch](guides/water-spinach-sowing-branches.md): Separate product and field-guide layouts instead of mixing depths and plant populations.
@@ -2719,6 +2721,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pole snap bean: inspected sources](sources/pole-bean-research.md): Species and purpose boundaries, regional establishment alternatives and care limitations.
 - [Polish aronia establishment research](sources/aronia-polish-establishment-research.md): Hand-picked ground planting guidance from a dated Polish production manual.
 - [Polish aronia renewal-pruning research](sources/aronia-polish-pruning-research.md): Local allotment advice and limits of its transfer.
+- [Polish horseradish evidence](sources/polish-horseradish-research.md): Related farm and advisory accounts with preserved planting differences, unit issues and food-use limits.
 - [Polish redcurrant ground research notes](sources/redcurrant-polish-ground-research.md): Source dates, inspection scope and limits of regional soil and irrigation guidance.
 - [Polish sour-cherry selection and pruning research](sources/sour-cherry-poland-research.md): Inspected INHORT producer-manual passages with stage-specific boundaries.
 - [Pomegranate Indian research sources](sources/pomegranate-india-research.md): ICAR nursery/season guidance and TNAU postharvest pruning with retained protocol gaps.

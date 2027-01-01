@@ -29,3 +29,8 @@ Regional differences remain explicit: Minnesota's ground production and RHS's re
 
 [^rhs-horseradish]: [RHS Advice Team — How to Grow Horseradish](https://www.rhs.org.uk/herbs/horseradish/grow-your-own).
 [^umn-horseradish]: [University of Minnesota Extension — Growing horseradish in home gardens, reviewed 2024](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-horseradish).
+
+
+## Polish regional follow-up
+
+[Polish evidence comparison](polish-horseradish-research.md) adds a scoped bed-establishment route and named farm’s harvest purposes. It preserves source lineage and conflicting geometry. Earlier UK/Minnesota claims were not re-reviewed.
