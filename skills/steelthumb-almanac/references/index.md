@@ -1443,7 +1443,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest garlic chives and allow recovery](procedures/harvest-garlic-chives.md): Named Green Road cutting route with separate regional and supplier limits.
 - [Harvest gboma leafy shoots](procedures/harvest-gboma-leafy-shoots.md): Initial shoot-picking task for established cultivated leaf-purpose gboma.
 - [Harvest globe artichoke buds](procedures/harvest-globe-artichoke.md): Readiness and physical cutting for an established flower-bud production route.
-- [Harvest Gooseberry](procedures/harvest-gooseberry.md): Dual-stage gooseberry harvest (hard green May-June culinary thinning vs sweet soft July-August dessert berries), green-mature cold-storage ripening physiology, 31-32 F cold chain, and kitchen/spine prep.
 - [Harvest green allspice berries](procedures/harvest-green-allspice-berries.md): Stage selection and small-batch collection before measured processing.
 - [Harvest green or dry chickpeas](procedures/harvest-chickpea.md): Separate fresh green-pod picking from mature-seed recovery.
 - [Harvest green pigeon peas for shelling](procedures/harvest-green-pigeon-peas.md): Hand-picked green pods and shelled seeds, with complete cooking and storage still unresolved.
@@ -1710,6 +1709,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
 - [Pack rutabagas for household root-cellar storage](procedures/pack-rutabaga-root-cellar.md): OSU sawdust packing with traced Missouri storage targets and an explicit humidity alternative.
+- [Pick and handle gooseberries](procedures/harvest-gooseberry.md): Regional cooking-stage harvest, ripe cues and household hygiene without an unsupported storage deadline.
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Armenian snake melon](procedures/pick-armenian-snake-melon.md): Named-stock immature harvest cue, stem cutting and qualified fruit-shape investigation.
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
@@ -1919,6 +1919,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Propagate, Shade, and Establish Mangosteen (Garcinia mangostana)](procedures/establish-mangosteen.md)
 - [Protect accessible apricot blossom from overnight frost](procedures/protect-apricot-blossom-uk.md): A temporary UK covering task with daytime pollen access restored.
 - [Protect nectarine blossom: UK route](procedures/protect-nectarine-blossom-uk.md): Temporary overnight covering of accessible flowers during forecast frost.
+- [Prune a gooseberry bush or single cordon](procedures/prune-gooseberry.md): Separate UK bush methods, Ontario shoot renewal and RHS single-cordon stages, with bounded mildew checks.
 - [Prune a pomegranate after harvest in the TNAU routine](procedures/prune-pomegranate-after-harvest-tamil-nadu.md): Scoped annual bearing-tree pruning with the removed shoot fraction explicit.
 - [Prune an established acid-cherry fan: UK branch](procedures/prune-established-acid-cherry-fan-uk.md): Replace fruited wood while retaining suitable young shoots.
 - [Prune an established apple tree in winter](procedures/prune-established-apple.md): A simple UK routine for accessible established bush and standard trees, with cut placement and overpruning checks.
@@ -1930,7 +1931,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prune and Train Hybrid Caneberries](procedures/prune-and-train-hybrid-caneberries.md): Biennial cane training and pruning for trailing hybrid caneberries: multi-wire heights, fan or row-floor primocane separation, weave-looping, late-winter cold timing, and post-harvest floricane removal.
 - [Prune blackcurrants by age and regional method](procedures/prune-blackcurrant.md): Separate initial cutting from annual renewal of mature bushes.
 - [Prune Fuzzy Kiwi (Actinidia deliciosa and Actinidia chinensis)](procedures/prune-fuzzy-kiwi.md)
-- [Prune Gooseberry](procedures/prune-gooseberry.md): Open-goblet renewal bush pruning (9-12 canes across 1/2/3-year wood vs RHS 10-15 cm leg goblet), upward-bud heading on drooping shoots, twice-yearly 5-leaf cordon/spur pruning, and mildew shoot-tip sanitation.
 - [Prune Hardy Kiwi (Actinidia arguta) Winter and Summer Canopy](procedures/prune-hardy-kiwi.md)
 - [Prune Jostaberry](procedures/prune-jostaberry.md): Annual dormant renewal pruning for Ribes x nidigrolaria: preserving short fruiting spurs on 2- and 3-year wood (unlike blackcurrant), balancing 9 to 12 upright canes across 1/2/3-year cohorts, removing >=4-year canes, and avoiding blind heading cuts.
 - [Prune Mulberry Safely and Diagnose Popcorn Disease vs. Sap Bleed](procedures/prune-mulberry.md)
@@ -2314,6 +2314,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
+- [Interpret gooseberry storage and affected-fruit evidence](guides/gooseberry-storage-evidence.md): Historical cultivar observations, commercial-quality context and limits of mildew-specific food advice.
 - [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
 - [Interpret muntries cutting and seed propagation evidence](guides/muntries-propagation-evidence.md): Separate trial branches, rooting endpoints and seed denominators before choosing a nursery protocol.
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.

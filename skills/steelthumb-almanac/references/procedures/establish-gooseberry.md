@@ -175,7 +175,7 @@ This is an additional source-specific layout, not a conversion of the UK dimensi
 
 Editorial check: record cultivar, stock form, source branch, planting date, previous soil mark and finished level. Check whether water drains and whether roots/rootball remain moist before attributing poor establishment to nutrient deficiency. For persistent standing water or continued wilt despite moist soil, obtain nursery or local diagnostic advice; record later new growth or losses separately from the intended intervention. The UK drainage instruction is the supported response here, not proof of the cause of every wilted plant.
 
-Ground establishment is supported within these branches; seed propagation, grafted-standard depth exceptions, exposed bags, forcing and recirculating systems are not established. For the later tasks, see [pruning](prune-gooseberry.md) and [harvest](harvest-gooseberry.md); their older combined regional claims still need a separate passage audit. [Source inspection and scope](../sources/gooseberry-research.md).
+Ground establishment is supported within these branches; seed propagation, grafted-standard depth exceptions, exposed bags, forcing and recirculating systems are not established. For the later tasks, see [pruning](prune-gooseberry.md) and [harvest](harvest-gooseberry.md); use their separately scoped regional and training-form branches; household preservation and extended storage remain unfinished. [Source inspection and scope](../sources/gooseberry-research.md).
 
 [^omafra_22_033]: [OMAFRA (Publication 22-033) — Growing Currants and Gooseberries for Home Gardens](https://files.ontario.ca/omafra-growing-currants-and-gooseberries-for-home-gardens-22-033-en-2023-03-23.pdf).
 

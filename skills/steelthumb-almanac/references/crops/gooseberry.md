@@ -46,7 +46,10 @@ Keep the cultivar label and training form. This hub covers nursery fruit bushes 
 | UK pot | [At least 40 cm wide and deep](../procedures/establish-gooseberry.md#uk-pot); rootball fit, feed and winter plan still needed |
 | Water / drainage | [UK ground and pot checks](../procedures/establish-gooseberry.md#uk-water); no fixed dose inferred |
 | Dormant stock delay | [Ontario temporary holding](../procedures/hold-dormant-currant-gooseberry-stock.md) |
-| Pruning and harvest | Existing [pruning](../procedures/prune-gooseberry.md) and [harvest](../procedures/harvest-gooseberry.md) documents require further source audit before their combined regional instructions can be treated as a reviewed full route |
+| Prune | [UK bush alternatives, Ontario renewal and single-cordon stages](../procedures/prune-gooseberry.md); choose the existing architecture |
+| Pick | [Cultivar color, softer fruit and easy separation](../procedures/harvest-gooseberry.md#ripe-cues); [UK cooking-stage alternative](../procedures/harvest-gooseberry.md#uk-culinary-pick) |
+| Food handling | [Household refrigeration and washing](../procedures/harvest-gooseberry.md#refrigerate); [extended-storage evidence limits](../guides/gooseberry-storage-evidence.md) |
+| Mildew check | [Patch color and distorted tips](../procedures/prune-gooseberry.md#mildew-check); diagnosis and [scoped removal](../procedures/prune-gooseberry.md#mildew-response) |
 | Light, mature habit, establishment interval | Obtain cultivar- and site-specific nursery guidance; the establishment review does not establish these values |
 
 ## Research still needed

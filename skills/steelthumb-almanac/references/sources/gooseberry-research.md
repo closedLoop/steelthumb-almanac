@@ -35,7 +35,8 @@ sources:
   title: 'UMass Extension New England Small Fruit Management Guide — Currants & Gooseberries: Diseases'
   resource: https://www.umass.edu/agriculture-food-environment/fruit/ne-small-fruit-management-guide/currants-gooseberries/pest-management/diseases
 - id: cornell_fq06
-  title: Cornell Fruit Quarterly (2006) — Commercial Gooseberry Production in New York
+  title: Steven A. McKay — Developing Gooseberries for Commercial Specialty Markets, New York Fruit Quarterly
+    14(3), 2006, pp. 17–19
   resource: https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/0/7265/files/2016/12/GooseberriesFQ06-16yk9at.pdf
 - id: cornell_wpbr
   title: Cornell Berries IPM — White Pine Blister Rust
@@ -72,7 +73,8 @@ sources:
     9, Berries and Small Fruits'
   resource: https://extension.wsu.edu/pnw-gardeners-handbook/chapter-9-berries-and-small-fruits/
 - id: umaine_4135
-  title: 'University of Maine Extension (Bulletin #4135) — Storage Conditions: Fruits & Vegetables'
+  title: 'Karen L. B. Gast — Storage Conditions: Fruits and Vegetables, Maine Bulletin 4135, Kansas State
+    reprint marked 9/01'
   resource: https://extension.umaine.edu/publications/wp-content/uploads/sites/52/2015/04/4135.pdf
 - id: ri-current
   title: Rhode Island Department of State — active rule 250-RICR-40-10-2, effective 4 January 2022
@@ -83,6 +85,12 @@ sources:
 - id: maine-2026
   title: Maine Forest Service — Forest and Shade Tree Conditions, 22 May 2026
   resource: https://content.govdelivery.com/accounts/MEDACF/bulletins/4188319
+- id: rhs-red-prune
+  title: 'RHS Advice Team — Redcurrants and whitecurrants: pruning and training'
+  resource: https://www.rhs.org.uk/fruit/redcurrants/redcurrant-pruning-and-training
+- id: fda-produce
+  title: FDA — Selecting and Serving Produce Safely
+  resource: https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -106,7 +114,7 @@ No figures, tables, photographs or long translated passages copied. Original fac
 
 ## Open source work
 
-Reinspect the full pruning and harvest collections, including cultivar identities, architecture-specific cuts, mildew biology, storage conditions and food-use statements. Verify regional propagation protocols before restoring cutting/layering instructions. For fertilizer advice, obtain the local laboratory's test-method interpretation and actual product, rather than transfer ppm thresholds across laboratories. Resolve cold-container care and controlled systems separately. Cultivar trial tables and nutrition data remain outside this revision.
+The pruning and harvest continuation below replaces the earlier composite claims. Continue cultivar-specific testing, food-storage methods and regional propagation research. Verify regional propagation protocols before restoring cutting/layering instructions. For fertilizer advice, obtain the local laboratory's test-method interpretation and actual product, rather than transfer ppm thresholds across laboratories. Resolve cold-container care and controlled systems separately. Cultivar trial tables and nutrition data remain outside this revision.
 
 [^grin_uva_crispa]: [USDA ARS GRIN-Global — Ribes uva-crispa L. (European gooseberry)](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=31874).
 
@@ -157,3 +165,19 @@ Reinspect the full pruning and harvest collections, including cultivar identitie
 [^maine-current]: [Maine Forest Service — Quarantine Information](https://www3.maine.gov/dacf/mfs/forest_health/quarantine_information.html).
 
 [^maine-2026]: [Maine Forest Service — Forest and Shade Tree Conditions, 22 May 2026](https://content.govdelivery.com/accounts/MEDACF/bulletins/4188319).
+
+## Pruning and harvest continuation, 2027-01-01
+
+Read original RHS gooseberry pruning and mildew HTML and the explicitly referred redcurrant single-cordon sections. Branch-renewal and bush spur methods remain separate. Cordon leaf-stage, regrowth and final-height cuts are retained by season. RHS prints “10–15m (4–6in)” for the short bush stem in both pruning pages; no corrected metric value is asserted here. Disease control permits shredding/composting and immediate tip removal; neither blanket off-site destruction nor waiting until winter is substituted.[^rhs_gooseberry_prune][^rhs-red-prune][^rhs_gooseberry_mildew]
+
+Read OMAFRA pp. 3–4 for dormant renewal and low branches; UMN gooseberry readiness; RHS grow-page Harvesting; FDA Store Properly, Separate for Safety and Prepare Safely. Regional dates are not a fixed maturity clock. A refrigerator threshold is general household guidance, not a crop storage trial.[^omafra_22_033][^umn_ribes][^rhs_gooseberry_grow][^fda-produce]
+
+Read McKay's three-page 2006 article, including p. 17 opening, p. 18 cordon continuation and p. 19 Firbob entry/acknowledgments. No storage methods or safety endpoint supplied. The actual title and named author replace the earlier generic title. No figure or cultivar table copied.[^cornell_fq06]
+
+Maine PDF text was readable, including table introduction, contents and Kansas State reprint credit/date. Screenshot calls returned no usable image; direct downloads (plain and query URL) returned HTTP 403. The original Kansas State MF978 URL returned 404. No rendered-table verification claimed; numerical table storage settings are withheld. The earlier shorthand equating 31–32°F with 0°C was also inaccurate: only 32°F equals 0°C. USDA FSIS mold-page access failed; no search snippet was promoted to source evidence.[^umaine_4135]
+
+The previous nutrition table, yield expectations, three-pass timing and cultivar-specific thorn claims are not recertified or copied into the repaired tasks. Recover their primary context before authoring separate reusable claims. No safety conclusion follows from rubbing off a suspected fungus.
+
+[^rhs-red-prune]: [RHS Advice Team — Redcurrants and whitecurrants: pruning and training](https://www.rhs.org.uk/fruit/redcurrants/redcurrant-pruning-and-training).
+
+[^fda-produce]: [FDA — Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
