@@ -1,64 +1,59 @@
 ---
 type: Source
-title: 'Acerola: inspected sources'
-description: Synthesized botanical, extension, postharvest, and root-knot nematology sources for Malpighia emarginata (Barbados cherry).
+title: 'Acerola: identity and establishment evidence'
+description: Inspected taxonomy, propagation boundaries and Brazilian transplant passages, with unresolved long-term
+  cultivation decisions.
 status: draft
 tags:
 - source-catalog
 - acerola
 - malpighiaceae
 sources:
-- id: grin-emarginata
-  title: 'USDA-ARS GRIN-Global — Taxon: Malpighia emarginata DC.'
-  resource: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=404858
-- id: morton-acerola
-  title: 'Julia F. Morton — Barbados Cherry (Malpighia punicifolia / emarginata), Fruits of Warm Climates, 1987'
-  resource: https://hort.purdue.edu/newcrop/morton/barbados_cherry.html
-- id: uf-fp390
-  title: 'Edward F. Gilman, Ryan W. Klein, and Gail Hansen — Malpighia glabra: Barbados Cherry, UF/IFAS Extension FPS-390 (rev. October 2023)'
-  resource: https://ask.ifas.ufl.edu/publication/FP390/pdf
-- id: nparks-glabra
-  title: 'Singapore NParks Flora & Fauna Web — Malpighia glabra L.'
-  resource: https://www.nparks.gov.sg/florafaunaweb/flora/5/3/5385
-- id: icraf-glabra
-  title: 'C. Orwa et al. — Agroforestree Database 4.0: Malpighia glabra L. (World Agroforestry, 2009)'
-  resource: https://apps.worldagroforestry.org/treedb/AFTPDFS/Malpighia_glabra.PDF
-- id: ctahr-fn36
-  title: 'Ken Love, Nancy Chen, and Robert Paull — Quick Harvest and Postharvest Tips for Better Quality and Longer Postharvest Life, UH-CTAHR F_N-36, July 2014'
-  resource: https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-36.pdf
+- id: powo-emarginata
+  title: Royal Botanic Gardens, Kew — Malpighia emarginata DC., Plants of the World Online
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323670-2
+- id: powo-glabra
+  title: Royal Botanic Gardens, Kew — Malpighia glabra L., Plants of the World Online
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557048-1
+- id: anderson-malpighia
+  title: 'W. R. Anderson, C. Anderson and C. C. Davis — Malpighiaceae: Malpighia (2006–), Uses and key'
+  resource: https://malpighiaceae.org/malpigh/MalpClade/Malpighia/Malp1.html
 - id: ctahr-fn49
-  title: 'Ken Love, Robert E. Paull, Alyssa Cho, and Andrea Kawabata — Tropical Fruit Tree Propagation Guide, UH-CTAHR F_N-49, July 2017'
+  title: Ken Love, Robert E. Paull, Alyssa Cho and Andrea Kawabata — Tropical Fruit Tree Propagation Guide, F_N-49
+    (July 2017)
   resource: https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-49.pdf
-- id: pmc-9902769
-  title: 'Meloidogyne enterolobii risk to agriculture, its present status and future prospective for management, PMC (2023)'
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9902769/
+- id: embrapa-doc253
+  title: Ana Lúcia Borges (technical editor) and coauthors — Boas práticas agrícolas para produção orgânica de acerola,
+    Documentos 253 (June 2022)
+  resource: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144495/1/Documento253-AnaLucia-2022-AINFO-1-1.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
 ---
 
-# Acerola: inspected sources
+# Acerola: identity and establishment evidence
 
-Applies to [acerola](../crops/acerola.md). The original catalog recorded inspection of eight sources on 2026-11-14. The current [harvest evidence review](acerola-harvest-research.md) re-inspects only Morton’s relevant passages and UH-CTAHR F_N-36 p. 1. Other source summaries below remain pending passage-level reassessment; accessibility alone does not confirm their claims.
+Inspected 2027-01-01 for the [crop hub](../crops/acerola.md), [identity guide](../guides/acerola-identity-and-propagation.md) and [ground-transplant task](../procedures/establish-acerola.md). Harvest evidence remains in its [own source record](acerola-harvest-research.md).
 
-- **USDA-ARS GRIN-Global (`Malpighia emarginata`)**: confirms *Malpighia emarginata* DC. as the accepted species for cultivated Barbados cherry / acerola while tracing historic synonyms (*M. glabra*, *M. punicifolia*) across agronomic texts.[^grin-emarginata]
-- **Morton, *Fruits of Warm Climates* (1987)**: primary cultivation monograph covering `'Florida Sweet'` vs. `'B-15'`/`'B-17'`, frost limits (-1.1 °C young / -2.2 °C mature), **soil pH >=5.5 liming to 6.5 (>=20 cm deep)**, 60-day misted cutting protocol and resistant-rootstock grafting rationale, bee pollination vs. wind failure, 22-day bloom-to-harvest speed, orange-red vs. full-red harvest, no-water-tank handling, -12.2 °C freezing, **Meloidogyne incognita var. acrita / Radopholus similis**, **glove/long-sleeve protection against irritating shoot hairs**, and MIT/INCAP vitamin C assays.[^morton-acerola]
-- **UF/IFAS Extension FPS-390 (rev. Oct 2023)**: supplies landscape siting (Zones 9B–11, well-drained **nematode-free** non-saline soil, 3–6 ft spacing, layering/cuttings) and lists nematodes/stinkbugs/scales.[^uf-fp390]
-- **Singapore NParks Flora & Fauna Web**: confirms shrub/tree habit to 6 m, bee pollination, and seed/grafting/air-layering methods.[^nparks-glabra]
-- **World Agroforestry Database 4.0 (2009)**: verifies `(4 + 2) × 3 m` double-row and 3–4 m orchard spacing, `'Florida Sweet'` & `'B-15'` fruit metrics, drought tolerance vs. waterlogging sensitivity, and root-knot nematode impact.[^icraf-glabra]
-- **UH-CTAHR F_N-36 (2014) & F_N-49 (2017)**: use the [harvest source record](acerola-harvest-research.md) for F_N-36’s inspected scope and storage limits.[^ctahr-fn36] F_N-49 propagation guidance remains pending reassessment.[^ctahr-fn49]
-- **PMC9902769 (2023)**: confirms *Malpighia emarginata* in Table 2 as a documented host of virulent *Meloidogyne enterolobii* root-knot nematodes.[^pmc-9902769]
+## Inspected scope and lineage
 
-## Open evidence gaps
+- **Kew POWO:** accepted-name and synonym records distinguish *M. emarginata* from *M. glabra*. These are taxonomic records, not verification of a sold plant.[^powo-emarginata][^powo-glabra]
+- **Anderson, Anderson and Davis:** read the Malpighia Uses discussion and species key, plus website authorship/credits. The key supports an identity referral check; it does not authenticate all historical specimens or identify every fruiting species.[^anderson-malpighia]
+- **Love and coauthors, F_N-49 (2017):** read and visually inspected printed p. 3, Cuttings. General advice and a list of applicable fruits are not a complete acerola protocol. Table 1 p. 4 was read as extracted text, not adopted as crop-specific method evidence.[^ctahr-fn49]
+- **Borges (technical editor) and coauthors, Documentos 253 (2022):** read pp. 45–52; visually inspected pp. 46, 49 and 50, including the collar photograph. Publication details and introductory scope were checked. The transplant task adapts this Brazilian organic-production reference; cited predecessor experiments were not inspected independently.[^embrapa-doc253]
 
-1. **Commercial nematode-resistant rootstocks**: while Morton recommends grafting onto nematode-resistant rootstocks where available and PMC9902769 notes *M. enterolobii* susceptibility, named commercial rootstock clones (such as Brazilian `BRS` screens) were not in the inspected open sources.
-2. **Container yield & chill limits**: pot size benchmarks and overwintering minimums under glass remain unquantified.
+## Boundaries and next research
 
-[^grin-emarginata]: [USDA-ARS GRIN-Global — Taxon: Malpighia emarginata DC.](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=404858).
-[^morton-acerola]: [Julia F. Morton — Barbados Cherry (Malpighia punicifolia / emarginata), Fruits of Warm Climates, 1987](https://hort.purdue.edu/newcrop/morton/barbados_cherry.html).
-[^uf-fp390]: [Edward F. Gilman, Ryan W. Klein, and Gail Hansen — Malpighia glabra: Barbados Cherry, UF/IFAS Extension FPS-390 (rev. October 2023)](https://ask.ifas.ufl.edu/publication/FP390/pdf).
-[^nparks-glabra]: [Singapore NParks Flora & Fauna Web — Malpighia glabra L.](https://www.nparks.gov.sg/florafaunaweb/flora/5/3/5385).
-[^icraf-glabra]: [C. Orwa et al. — Agroforestree Database 4.0: Malpighia glabra L. (World Agroforestry, 2009)](https://apps.worldagroforestry.org/treedb/AFTPDFS/Malpighia_glabra.PDF).
-[^ctahr-fn36]: [Ken Love, Nancy Chen, and Robert Paull — Quick Harvest and Postharvest Tips for Better Quality and Longer Postharvest Life, UH-CTAHR F_N-36, July 2014](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-36.pdf).
-[^ctahr-fn49]: [Ken Love, Robert E. Paull, Alyssa Cho, and Andrea Kawabata — Tropical Fruit Tree Propagation Guide, UH-CTAHR F_N-49, July 2017](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-49.pdf).
-[^pmc-9902769]: [Meloidogyne enterolobii risk to agriculture, its present status and future prospective for management, PMC (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9902769/).
+Do not use older horticultural names as automatic synonyms. Resolve the identity of any plant or study material before transferring its performance claims. Nursery confirmation and a botanical determination may be needed when morphology and labels conflict.
+
+A full propagation task still needs a matched parent-stock protocol. A field site needs local layout, drainage, soil-test interpretation and amendment quantities before transplantation; consult the source's soil/nutrition sections with local agronomic advice. Those sections were not converted into a fertilizer recipe in this review. Rootstock resistance, compatibility of pollinating cultivars, ongoing irrigation and pruning, and regional winter survival remain open. Ground hole and water dimensions cannot be reused for pots or soilless equipment.
+
+The older mixed-source cultivation summary is superseded by these explicitly inspected boundaries. Unassessed numerical and diagnostic claims are not maintained as instructions. A later source using similar wording does not establish independent replication. No field outcomes, organic certification or universal climate suitability are claimed.
+
+Only original summaries and factual references are included. No source photographs, diagrams or long text extracts are redistributed; source rights remain with their owners. Malpighiaceae authorship follows the site's [requested citation](https://malpighiaceae.org/malpigh/Intro/NotesCred.html).
+
+[^powo-emarginata]: [Royal Botanic Gardens, Kew — Malpighia emarginata DC., Plants of the World Online](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323670-2).
+[^powo-glabra]: [Royal Botanic Gardens, Kew — Malpighia glabra L., Plants of the World Online](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557048-1).
+[^anderson-malpighia]: [W. R. Anderson, C. Anderson and C. C. Davis — Malpighiaceae: Malpighia (2006–), Uses and key](https://malpighiaceae.org/malpigh/MalpClade/Malpighia/Malp1.html).
+[^ctahr-fn49]: [Ken Love, Robert E. Paull, Alyssa Cho and Andrea Kawabata — Tropical Fruit Tree Propagation Guide, F_N-49 (July 2017)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-49.pdf).
+[^embrapa-doc253]: [Ana Lúcia Borges (technical editor) and coauthors — Boas práticas agrícolas para produção orgânica de acerola, Documentos 253 (June 2022)](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144495/1/Documento253-AnaLucia-2022-AINFO-1-1.pdf).

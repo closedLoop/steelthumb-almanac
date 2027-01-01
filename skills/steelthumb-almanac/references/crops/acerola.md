@@ -1,7 +1,8 @@
 ---
 type: Crop
 title: Acerola
-description: 'Malpighia emarginata (Barbados cherry), an ultra-high-vitamin-C tropical shrub-tree propagated by rooted cuttings or grafts, acutely sensitive to root-knot nematodes and bearing fine irritating hairs on young shoots.'
+description: 'Cultivated Malpighia emarginata: identity checks, Brazilian ground transplanting and Hawaii field-harvest
+  guidance, with local growing gaps.'
 status: draft
 tags:
 - crop
@@ -12,125 +13,62 @@ tags:
 - tropical
 - subtropical
 sources:
-- id: grin-emarginata
-  title: 'USDA-ARS GRIN-Global — Taxon: Malpighia emarginata DC.'
-  resource: https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=404858
-- id: morton-acerola
-  title: 'Julia F. Morton — Barbados Cherry (Malpighia punicifolia / emarginata), Fruits of Warm Climates, 1987'
-  resource: https://hort.purdue.edu/newcrop/morton/barbados_cherry.html
-- id: uf-fp390
-  title: 'Edward F. Gilman, Ryan W. Klein, and Gail Hansen — Malpighia glabra: Barbados Cherry, UF/IFAS Extension FPS-390 (rev. October 2023)'
-  resource: https://ask.ifas.ufl.edu/publication/FP390/pdf
-- id: icraf-glabra
-  title: 'C. Orwa et al. — Agroforestree Database 4.0: Malpighia glabra L. (World Agroforestry, 2009)'
-  resource: https://apps.worldagroforestry.org/treedb/AFTPDFS/Malpighia_glabra.PDF
-- id: ctahr-fn36
-  title: 'Ken Love, Nancy Chen, and Robert Paull — Quick Harvest and Postharvest Tips for Better Quality and Longer Postharvest Life, UH-CTAHR F_N-36, July 2014'
-  resource: https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-36.pdf
-- id: pmc-9902769
-  title: 'Meloidogyne enterolobii risk to agriculture, its present status and future prospective for management, PMC (2023)'
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC9902769/
+- id: powo-emarginata
+  title: Royal Botanic Gardens, Kew — Malpighia emarginata DC., Plants of the World Online
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323670-2
+- id: anderson-malpighia
+  title: 'W. R. Anderson, C. Anderson and C. C. Davis — Malpighiaceae: Malpighia (2006–), Uses and key'
+  resource: https://malpighiaceae.org/malpigh/MalpClade/Malpighia/Malp1.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
   claims:
-  - id: identity-emarginata
+  - id: cultivated-acerola-identity
     kind: descriptive
-    statement: 'Acerola (Barbados or West Indian cherry) is accepted taxonomically as Malpighia emarginata DC. (Malpighiaceae), though older horticultural and extension works frequently treat cultivated clones under M. glabra or M. punicifolia.'
+    statement: Malpighia emarginata DC. is an accepted species and the cultivated fruit commonly called acerola
+      or Barbados cherry.
     applicability:
-      conditions: 'True botanical name vs. legacy extension/database synonyms across Florida, Puerto Rico, and Southeast Asia.'
+      conditions: Cultivated fruit crop; common names do not authenticate a nursery plant.
     evidence:
-    - source_id: grin-emarginata
+    - source_id: powo-emarginata
       relation: supports
-      locator: Nomenclature and References
-    - source_id: icraf-glabra
+      locator: Accepted name
+    - source_id: anderson-malpighia
       relation: supports
-      locator: Botanic Description, p. 1
-    - source_id: ctahr-fn36
-      relation: supports
-      locator: Acerola (Malpighia emarginata), p. 1
-  - id: sweet-vs-tart-clones
-    kind: recommendation
-    statement: 'Select named vegetatively propagated clones matched to purpose—such as semi-sweet, thick-skinned ''Florida Sweet'' for fresh eating or Puerto Rican ''B-15'' (outyielding ''B-17'') for high-ascorbic-acid juice/processing—rather than uneven, low-germination seedlings.'
-    applicability:
-      conditions: 'Seed germination runs 5–50% and segregates heavily for tartness; rooted cuttings or grafts bear within 1–4 years.'
-    evidence:
-    - source_id: morton-acerola
-      relation: supports
-      locator: Varieties and Propagation
-    - source_id: icraf-glabra
-      relation: supports
-      locator: Botanic Description and Biology, p. 1
-  - id: nematode-root-sensitivity
-    kind: recommendation
-    statement: 'Plant only in clean, nematode-free soil or containers and graft onto resistant rootstocks where available, because acerola suffers severe stunting and decline from root-knot (Meloidogyne incognita, M. enterolobii) and burrowing (Radopholus similis) nematodes, especially in acid sands.'
-    applicability:
-      conditions: 'Primary soil-borne limiting factor across sandy tropical and subtropical plantings.'
-    evidence:
-    - source_id: morton-acerola
-      relation: supports
-      locator: Propagation and Pests and Diseases
-    - source_id: uf-fp390
-      relation: supports
-      locator: Use and Management and Pests and Diseases, p. 3
-    - source_id: pmc-9902769
-      relation: supports
-      locator: Table 2 host list
-  - id: stinging-leaf-hairs
-    kind: recommendation
-    statement: 'Wear protective gloves and long sleeves when pruning or harvesting acerola to prevent skin irritation from the minute white silky hairs coating young leaves and petioles.'
-    applicability:
-      conditions: 'Manual handling of shoots, foliage, and densely branching fruit spurs.'
-    evidence:
-    - source_id: morton-acerola
-      relation: supports
-      locator: Description and Harmful Effects
+      locator: Uses, first paragraph
 ---
 
 # Acerola
 
 <a id="identity-emarginata"></a>
-**Acerola** (*Malpighia emarginata* DC., Malpighiaceae; commonly called **Barbados cherry** or **West Indian cherry**, and historically published under *M. glabra* or *M. punicifolia*) is a densely branched evergreen tropical shrub or small tree to 3–6 m native from Mexico and the Caribbean through northern South America.[^grin-emarginata][^morton-acerola][^icraf-glabra] Unlike the true temperate *Prunus* cherry or Myrtaceae [Surinam cherry](surinam-cherry.md), acerola bears 5 fringed pink flowers followed in just 22–28 days by bright-red, glossy, faintly 3-lobed fruits renowned for extraordinary ascorbic acid content (roughly **1,420–4,676 mg/100 g**, declining as fruits turn fully ripe and varying steeply by clone and climate).[^morton-acerola][^icraf-glabra]
-
-## Clonal selection, nematode vulnerability, and soil pH
-
-<a id="sweet-vs-tart-clones"></a>
-Because seed germination is erratic (5–50%) and seedlings segregate widely toward tiny sour fruits, reliable orchards use vegetative clones—such as upright, thick-skinned, apple-like semi-sweet **`'Florida Sweet'`** for fresh table use, or tart, ultra-productive high-vitamin-C Puerto Rican **`'B-15'`** (surpassing `'B-17'` in multi-year yield trials).[^morton-acerola][^icraf-glabra] Rooted leafy stem cuttings or grafts bear first fruit in 1 year and reach full cropping in years 3–4.[^morton-acerola][^icraf-glabra]
-
-<a id="nematode-root-sensitivity"></a>
-**Root-knot nematode alert:** Acerola's #1 field limitation is extreme susceptibility to root-knot nematodes (*Meloidogyne incognita var. acrita*, and virulent guava root-knot nematode *M. enterolobii*) as well as burrowing nematode (*Radopholus similis*), especially in sandy acidic soils.[^morton-acerola][^uf-fp390][^pmc-9902769] Establish plants only in clean, nematode-free soil or containers, use resistant rootstocks where commercially available, mulch deeply, and maintain steady soil moisture.[^morton-acerola][^uf-fp390] Mature trees tolerate brief dips to -2.2 °C (28 °F) whereas young plants die below -1.1 °C (30 °F).[^morton-acerola]
-
-## Stinging leaf hairs, fragile pick, and seed safety
-
-<a id="stinging-leaf-hairs"></a>
-**Wear gloves and long sleeves:** Young shoots and petioles bear fine, white silky hairs that irritate bare skin during pruning and inside-canopy picking.[^morton-acerola]
-
-<a id="orange-red-vs-full-red-harvest"></a>
-Use the [harvest and field-packing procedure](../procedures/harvest-acerola.md): the Hawaii almost-red picking cue and Morton’s earlier processing stage remain distinct. Packing and immediate cooling are maintained there; no general storage lifetime is established.
-
-<a id="whole-fruit-seed-caution"></a>
-See [stone separation](../procedures/harvest-acerola.md#morton-remove-stones) for subsequent preparation. A complete food-processing route remains unresolved.
-
-The Hawaii harvest entry names its crop *Malpighia emarginata*.[^ctahr-fn36] Harvest guidance has a [separate evidence scope](../sources/acerola-harvest-research.md). The remaining cultivation and taxonomy guidance has not been reassessed in that review.
+<a id="cultivated-acerola-identity"></a>
+This profile covers cultivated **Malpighia emarginata** DC., commonly called acerola or Barbados cherry.[^powo-emarginata][^anderson-malpighia] Check [plant identity and propagation evidence](../guides/acerola-identity-and-propagation.md) before applying these routes to stock labeled *M. glabra*. The names are not interchangeable taxonomic synonyms.
 
 ## Quick reference
 
-| Decision | Initial guidance |
+| Decision | Supported guidance and next check |
 | --- | --- |
-| Material and selection | Choose rooted cuttings or grafted clones (**`'Florida Sweet'`** semi-sweet fresh vs. **`'B-15'`** tart high-vitamin-C); verify [nematode-free stock or resistant rootstocks](../procedures/establish-acerola.md#rootstock-and-cuttings) |
-| Site, soil, and pH | Full sun to light shade; **USDA Zones 9B–11**; deep well-drained soil (**pH >= 5.5, ideally raised to 6.5** by working lime >=20 cm on acid ground); [no coastal salt tolerance](../procedures/establish-acerola.md#soil-ph-liming) |
-| Planting and pollination | Space **3–4 m** square (or 1.5–1.8 m screens / `(4+2) × 3 m` double rows); [maintain bee activity for good fruit set](../procedures/establish-acerola.md#spacing-and-bees) |
-| Pruning, water, and feeding | Water regularly during establishment (older shrubs drought-hardy yet bloom after rains); fertilize balanced NPK+Mg after main crop with [Cu/Zn/Mn foliar sprays on limestone](../procedures/establish-acerola.md#feeding-and-pruning) |
-| Diagnostics / investigate | Canopy decline/yellowing with root galls = [root-knot (`Meloidogyne`) or burrowing nematodes](../procedures/establish-acerola.md#diagnostics-nematodes-flies); deformed fruit/maggots = [Caribbean fruit fly or stinkbugs](../procedures/establish-acerola.md#diagnostics-nematodes-flies); leaf spots = *Cercospora bunchosiae* |
-| Harvest and postharvest | [Almost-red picking; at most two layers; immediate field cooling](../procedures/harvest-acerola.md). The historical three-hour transfer limit is not a cooling delay. |
-| Handling and preparation | [Protect against irritating hairs and separate stones](../procedures/harvest-acerola.md); washing, storage temperature and validated preservation remain separate work. |
-| Sources and gaps | Florida, Hawaii, Puerto Rico, GRIN, and PMC nematology sources; named nematode-resistant commercial rootstock availability and indoor pot yield curves remain open — see [sources](../sources/acerola-research.md) |
+| Planting material | Known cultivar and documented nursery origin; see [identity checks](../guides/acerola-identity-and-propagation.md). Fruit-purpose and local performance still need selection evidence. |
+| Establishment | [Brazilian ground transplant task](../procedures/establish-acerola.md): nursery plants 25–40 cm high, acclimated to direct sun. Obtain local soil, spacing and amendment plans first. |
+| Planting season | [Warm-season ground route](../procedures/establish-acerola.md#brazil-planting-weather); this is not a global calendar or cold-tolerance limit. |
+| Depth and initial water | [Collar position](../procedures/establish-acerola.md#brazil-collar-position) and [10–20 L initial water per plant](../procedures/establish-acerola.md#brazil-initial-water); not pot or daily irrigation rates. |
+| Ongoing care | Site-specific irrigation, nutrient doses, pruning and compatible pollination plan remain open; ask the nursery/local extension service for a plan tied to the cultivar and soil. |
+| Harvest | [Almost-red picking, shallow packs and immediate field cooling](../procedures/harvest-acerola.md); storage and preservation remain separate work. |
+| Investigate | First distinguish [identity mismatch](../guides/acerola-identity-and-propagation.md#leaf-pattern-check) and [planting-depth/compaction problems](../procedures/establish-acerola.md#diagnostics-nematodes-flies). Neither check diagnoses nematode species. |
+| Containers and controlled systems | Container geometry, overwintering, greenhouse, hydroponic, aquaponic and aeroponic methods remain unestablished. Ground instructions do not supply their settings. |
 
-[Establishment & care procedure](../procedures/establish-acerola.md) · [Harvest & field-packing procedure](../procedures/harvest-acerola.md) · [Sources & synthesis](../sources/acerola-research.md).
+<a id="sweet-vs-tart-clones"></a>
+<a id="nematode-root-sensitivity"></a>
+## Material and root health
 
-[^grin-emarginata]: [USDA-ARS GRIN-Global — Taxon: Malpighia emarginata DC.](https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=404858).
-[^morton-acerola]: [Julia F. Morton — Barbados Cherry (Malpighia punicifolia / emarginata), Fruits of Warm Climates, 1987](https://hort.purdue.edu/newcrop/morton/barbados_cherry.html).
-[^uf-fp390]: [Edward F. Gilman, Ryan W. Klein, and Gail Hansen — Malpighia glabra: Barbados Cherry, UF/IFAS Extension FPS-390 (rev. October 2023)](https://ask.ifas.ufl.edu/publication/FP390/pdf).
-[^icraf-glabra]: [C. Orwa et al. — Agroforestree Database 4.0: Malpighia glabra L. (World Agroforestry, 2009)](https://apps.worldagroforestry.org/treedb/AFTPDFS/Malpighia_glabra.PDF).
-[^ctahr-fn36]: [Ken Love, Nancy Chen, and Robert Paull — Quick Harvest and Postharvest Tips for Better Quality and Longer Postharvest Life, UH-CTAHR F_N-36, July 2014](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-36.pdf).
-[^pmc-9902769]: [Meloidogyne enterolobii risk to agriculture, its present status and future prospective for management, PMC (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9902769/).
+Confirm cultivar, propagation method and rootstock identity with the nursery. A claim of nematode resistance needs evidence for the actual rootstock and nematode, not the crop name. The [source catalog](../sources/acerola-research.md) identifies remaining selection and root-health work.
+
+<a id="stinging-leaf-hairs"></a>
+<a id="orange-red-vs-full-red-harvest"></a>
+<a id="whole-fruit-seed-caution"></a>
+## Handling and food use
+
+The [harvest task](../procedures/harvest-acerola.md) owns picker protection, fruit-stage choices, packing and stone separation. Those instructions do not validate washing, storage or a preservation process.
+
+[^powo-emarginata]: [Royal Botanic Gardens, Kew — Malpighia emarginata DC., Plants of the World Online](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323670-2).
+[^anderson-malpighia]: [W. R. Anderson, C. Anderson and C. C. Davis — Malpighiaceae: Malpighia (2006–), Uses and key](https://malpighiaceae.org/malpigh/MalpClade/Malpighia/Malp1.html).

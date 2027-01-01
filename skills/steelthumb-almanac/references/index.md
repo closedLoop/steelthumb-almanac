@@ -13,7 +13,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 ## Crops
 
 - [Acai](crops/acai.md): Multi-stemmed clustering Amazonian palm (Euterpe oleracea) adapted to tidally flooded varzea swamps via pneumatophores, lenticels, and root aerenchyma, yet widely grown in irrigated upland terra firme orchards with selective clump thinning (3-4 adult stems/clump); produces ultra-perishable anthocyanin-rich purple drupes requiring <24-hour cold-chain pulping and mandatory thermal blanching/sanitization to eliminate Trypanosoma cruzi oral Chagas risk.
-- [Acerola](crops/acerola.md): Malpighia emarginata (Barbados cherry), an ultra-high-vitamin-C tropical shrub-tree propagated by rooted cuttings or grafts, acutely sensitive to root-knot nematodes and bearing fine irritating hairs on young shoots.
+- [Acerola](crops/acerola.md): Cultivated Malpighia emarginata: identity checks, Brazilian ground transplanting and Hawaii field-harvest guidance, with local growing gaps.
 - [Achira](crops/achira.md): Cultivated starch-producing canna with initial Huila field guidance and explicit processing gaps.
 - [Adzuki bean (azuki)](crops/adzuki-bean.md): Japanese grain-growing routes with cultivar and seasonal distinctions.
 - [African eggplant: Solanum aethiopicum](crops/african-eggplant.md): Identity and establishment-research hub for distinct fruit and leaf crop groups.
@@ -1030,7 +1030,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish and Contain Sweet Woodruff in Woodland Shade](procedures/establish-sweet-woodruff.md): Siting Galium odoratum under deciduous and black-walnut shade, humus soil prep, spring division vs fresh seed propagation, summer moisture care, and active rhizome containment.
 - [Establish and Containerize Kumquat (Citrus japonica)](procedures/establish-kumquat.md)
 - [Establish and Hand-Pollinate Monk Fruit Vines](procedures/establish-monk-fruit.md): Hydroprimed 40 C seed establishment, humid pH ~5.5 acidic bed preparation, trellis support for dioecious climbers, and daily paintbrush hand pollination at full anthesis.
-- [Establish and maintain acerola](procedures/establish-acerola.md): Clonal cutting/grafting propagation, pH 5.5–6.5 liming, nematode exclusion, bee pollination, nutrition, and pest diagnostics for Malpighia emarginata.
 - [Establish and Maintain American Persimmon (Diospyros virginiana)](procedures/establish-persimmon-american.md)
 - [Establish and Maintain Bergamot Orange Trees](procedures/establish-bergamot-orange.md): Grafted rootstock selection, Calabria-style or container planting, bud-union hygiene, split feeding, and overwintering care for bergamot orange.
 - [Establish and maintain bilimbi](procedures/establish-bilimbi.md): Seed soaking and storage, regional propagation disagreements (seed/air-layering vs. grafting), full-sun ultra-tropical siting, and shade/cold diagnostics for Averrhoa bilimbi.
@@ -2203,6 +2202,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant heading cabbage using JA Kyoto guidance](procedures/transplant-cabbage-kyoto.md): Stage-based bed planting and early watering with regional limits.
 - [Transplant kale using Kenyan field guidance](procedures/transplant-kale-kenya.md): Local handling and nursery-depth placement combined with a separately sourced field layout.
 - [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
+- [Transplant nursery-grown acerola into prepared ground](procedures/establish-acerola.md): Brazilian field-transplant steps for acclimated nursery plants, with local spacing, soil preparation and long-term care as explicit prerequisites.
 - [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
 - [Transplant tea in a Myanmar field](procedures/transplant-tea-myanmar.md): Regional nursery-stock readiness, contour layout and post-planting checks.
 - [Transplant water chestnut in the Hubei field route](procedures/transplant-water-chestnut-hubei.md): Select nursery tillers, prepare final field layout and transition to established-field care.
@@ -2244,6 +2244,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 
 ## Guides
 
+- [Acerola identity and propagation evidence](guides/acerola-identity-and-propagation.md): Distinguish cultivated acerola from similarly labeled Malpighia and check what a propagation source actually establishes.
 - [Adzuki establishment: Kyoto, Ontario and the Columbia Basin](guides/adzuki-regional-establishment.md): Compare regional calendars, cultivar identities and stand targets before sowing.
 - [Aeroponic lettuce: what the published systems establish](guides/aeroponic-lettuce-evidence.md): Compare actual research methods and identify the missing inputs before choosing a home-growing protocol.
 - [African eggplant establishment evidence](guides/african-eggplant-establishment-evidence.md): Interpret a Tanzanian transplant study without turning experimental inputs into universal advice.
@@ -2607,7 +2608,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 
 - [Acai Research Sources](sources/acai-research.md): Verified HTTP 200 taxonomy, Embrapa Amazonian upland and floodplain cultivation guides, SciELO varzea ecology and thermal blanching protocols, and peer-reviewed Chagas disease, anthocyanin stability, and Euterpe conservation studies.
 - [Acerola harvest: inspected evidence and limits](sources/acerola-harvest-research.md): Passage-level harvest and field-packing evidence, with unresolved temperature, processing and storage decisions.
-- [Acerola: inspected sources](sources/acerola-research.md): Synthesized botanical, extension, postharvest, and root-knot nematology sources for Malpighia emarginata (Barbados cherry).
+- [Acerola: identity and establishment evidence](sources/acerola-research.md): Inspected taxonomy, propagation boundaries and Brazilian transplant passages, with unresolved long-term cultivation decisions.
 - [Achira: initial source review](sources/achira-research.md): Colombian field manual and Kew name reconciliation, with processing and regional gaps.
 - [Adzuki bean: inspected sources](sources/adzuki-bean-research.md): Japanese cultivar, home-growing and seasonal evidence with explicit limits.
 - [Aeroponic systems: source inspection and transfer limits](sources/aeroponic-systems-research.md): Primary lettuce methods and CIP equipment guidance; incomplete recipes remain unresolved.

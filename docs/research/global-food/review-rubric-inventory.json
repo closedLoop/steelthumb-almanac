@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "d376fc85bd6b3bb6237d2684f49e6f188b8679a6c7e7ba699e12cc33f4157c3f",
+  "registry_sha256": "259f933a6405d5753df0be5312d35b2beebfc4f696d66a3749feb1170accf60f",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -22,36 +22,31 @@
       "findings": []
     },
     {
-      "path": "docs/research/global-food/acerola-harvest-repair-review.md",
-      "sha256": "906392e6bee8f69150f0ad1ce6aac61edfa37719dbfe9db7f1e998ffe0e539cf",
+      "path": "docs/research/global-food/acerola-establishment-repair-review.md",
+      "sha256": "b8e33c7be516afc944004432f9db051643021a8a7d1ae3fb7c4e490bc57d89c0",
       "target_ids": [
         "acerola"
       ],
       "records": [
         {
-          "line": 30,
-          "notation": "4/4/4/4/3/3/3/4/4/4",
+          "line": 29,
+          "notation": "4/4/4/4/3/2/3/4/4/4",
           "kind": "raw-range"
         },
         {
-          "line": 31,
+          "line": 30,
           "notation": "4/4/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         },
         {
+          "line": 31,
+          "notation": "4/4/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
           "line": 32,
-          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
-          "kind": "partial-raw"
-        },
-        {
-          "line": 33,
-          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
-          "kind": "partial-raw"
-        },
-        {
-          "line": 34,
-          "notation": "NR/NR/NR/NR/NR/NR/NR/NR/NR/NR",
-          "kind": "partial-raw"
+          "notation": "4/4/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
         }
       ],
       "findings": []
