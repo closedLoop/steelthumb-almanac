@@ -89,3 +89,7 @@ Read actual publisher PDF, Boletim Técnico IAC 214 (2015), authors Trani and co
 ## Acre follow-up
 
 [The separately inspected Rio Branco thesis](couve-acre-research.md) extends shoot-nursery evidence on 2027-01-01. Its material and phases remain separate from IAC and Epagri; earlier source claims were not re-audited. Cutting execution and nursery operating inputs remain incomplete.
+
+## IAC repeat-harvest follow-up
+
+Re-inspected 2027-01-01: publisher-hosted original opened and downloaded; read section 5 on printed pp. 26–27 and visually checked p. 26. Added two claims to the [field task](../procedures/grow-couve-sao-paulo.md#repeat-harvest): repeat-picking interval and axillary-shoot removal. No physical shoot-detachment demonstration or retained-canopy count is supplied. The earlier six field claims were not re-scored. Packing, holding-water practice, yields and food-use assertions were not adopted.

@@ -24,3 +24,7 @@ The author calls the material manteiga without identifying a uniquely matched cl
 Next seek the original nursery operating record or a demonstrable extension protocol covering cutting removal, leaf preparation, insertion, watering, nutrients and readiness. A reported method is not an independently repeated household result. No field report or personal growing observation was created. Original factual summaries are MIT; the thesis text, images and layout retain their rights and are not redistributed.
 
 [^moura-couve2018]: [Kelceane de Souza Azevedo Moura — Crescimento e produtividade da couve de folhas em sistema slab com diferentes substratos; UFAC doctoral thesis, 2018](https://www2.ufac.br/ppga/menu/dissertacoes/teses/2018/kelceane-moura.pdf).
+
+## Support and harvest-measurement follow-up
+
+Inspected 2027-01-01: a fresh web-open failed, so continued from the previously downloaded university PDF. Read printed pp. 43–46 and visually checked pp. 43, 44 and 46. The [production/measurement guide](../guides/couve-acre-harvest-measures.md) adds five descriptive claims. No photographed hardware dimension, yield result, nutrient formula or crop-protection treatment was adopted. The support photograph was context only; section 3.4.6 leaves the commercial-size measurement axis unspecified. Assessment dates and cumulative fresh mass are retained as research definitions, not optimized harvesting advice. The earlier nursery review remains limited to its original seven claims.

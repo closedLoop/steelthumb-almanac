@@ -54,3 +54,5 @@ Greenhouse, hydroponic, aquaponic, aeroponic and microgreen production need sepa
 ## Rio Branco vegetative nursery
 
 [Experimental shoot selection, rooting environment and transplant transition](../guides/couve-acre-shoot-nursery.md) add an Acre branch. Cutting placement, nursery water/feed and practical readiness assessment remain unresolved; this does not complete protected or nutrient-solution production.
+
+[Repeat picking and side-shoot management](../procedures/grow-couve-sao-paulo.md#repeat-harvest) extend the IAC field route. [Rio Branco support and harvest definitions](../guides/couve-acre-harvest-measures.md) remain a separate experimental reference, with cumulative mass and assessment dates distinguished from household yield expectations.

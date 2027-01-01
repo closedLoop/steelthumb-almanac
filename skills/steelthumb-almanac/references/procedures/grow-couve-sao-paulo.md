@@ -92,6 +92,34 @@ steelthumb:
     - source_id: iac-couve-2015
       relation: supports
       locator: Printed page 27, section 5
+  - id: repeat-harvest
+    kind: descriptive
+    statement: IAC describes picking developed market-size leaves from the same plant every 7–10 days.
+    quantity:
+      property: repeat_leaf_harvest_interval
+      min: 7
+      max: 10
+      unit: day
+      basis: Repeat picking on an established plant under IAC guidance; retain the separate market-size
+        criterion, not a guarantee of readiness.
+    applicability:
+      conditions: IAC 2015 Brazilian commercial couve-de-folha guidance, chiefly São Paulo; already-rooted,
+        locally appropriate transplants in soil.
+    evidence:
+    - source_id: iac-couve-2015
+      relation: supports
+      locator: Printed p. 26, section 5
+  - id: axillary-shoots
+    kind: recommendation
+    statement: During harvest, remove the side shoots arising in leaf axils; IAC notes that these may
+      be used to produce transplants.
+    applicability:
+      conditions: IAC 2015 Brazilian commercial couve-de-folha guidance, chiefly São Paulo; already-rooted,
+        locally appropriate transplants in soil.
+    evidence:
+    - source_id: iac-couve-2015
+      relation: supports
+      locator: Printed p. 26, section 5
   relations:
   - predicate: applies_to
     target: /crops/collard.md
@@ -132,6 +160,20 @@ Select well-developed leaves meeting the intended market size; IAC gives 20–30
 Pull leaf stalks downward to detach them at their junction with the main stem.[^iac-couve-2015]
 
 The calendar estimate is a planning aid, not a requirement to strip a poorly established plant. Observe leaf development and plant recovery between pickings; this procedure does not guarantee a fixed yield or growing-season length. The US [younger-leaf texture guidance](harvest-collards.md#readiness) has a different picking emphasis and is not silently substituted for this market-leaf target.
+
+## Repeat picking and side shoots
+
+<a id="repeat-harvest"></a>
+IAC describes picking developed market-size leaves from the same plant every 7–10 days.[^iac-couve-2015]
+
+<a id="axillary-shoots"></a>
+During harvest, remove the side shoots arising in leaf axils; IAC notes that these may be used to produce transplants.[^iac-couve-2015]
+
+Treat the interval as source-specific planning guidance alongside actual leaf development. Record each picking separately; do not strip an underdeveloped plant merely to meet the calendar. The source does not specify a minimum retained leaf count or a maximum number of leaves per picking.
+
+The leaf-stalk removal action above is not a demonstrated method for detaching propagation shoots. Obtain a practical shoot-removal and rooting method before collecting planting material. The [IAC nursery reference](../guides/couve-brazil.md#shoot-container) and [Rio Branco experimental nursery](../guides/couve-acre-shoot-nursery.md) retain different methods and unresolved inputs.
+
+Editorial follow-up: if repeated picking leaves little new harvestable growth, compare the retained canopy, recent harvest record and water/root condition before increasing picking or fertilizer. Seek local assessment of stalled or damaged plants and record subsequent recovery; this is an investigation sequence, not proof that one cause or remedy has been identified.
 
 Record cultivar, transplant date, irrigation changes, harvest stage and recovery. Market washing, sanitation, packaging and cold-chain operation need separate guidance; no storage process is created here.
 

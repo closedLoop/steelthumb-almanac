@@ -158,3 +158,5 @@ Editorial investigation: if shoots wilt or collapse, compare rooting-stage recor
 The [seed-grown nursery](../procedures/raise-couve-seedlings.md) remains a different propagation branch. Cutting technique, sanitation, irrigation, feeding and regional transfer still need evidence before this experimental reference becomes an executable nursery task. [Inspection scope and next sources](../sources/couve-acre-research.md).
 
 [^moura-couve2018]: [Kelceane de Souza Azevedo Moura — Crescimento e produtividade da couve de folhas em sistema slab com diferentes substratos; UFAC doctoral thesis, 2018](https://www2.ufac.br/ppga/menu/dissertacoes/teses/2018/kelceane-moura.pdf).
+
+[Support and harvest measurements after transplanting](couve-acre-harvest-measures.md) have a separate study-method reference. This does not close the nursery's operating gaps or turn the experimental evaluation calendar into a harvest recommendation.
