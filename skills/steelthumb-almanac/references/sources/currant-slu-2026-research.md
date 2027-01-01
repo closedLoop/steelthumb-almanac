@@ -8,6 +8,9 @@ sources:
   title: Kimmo Rumpunen, Ann-Kristin Isaksson and Robert Johansson — Säkra val av frukt- och bärsorter
     för odling i Sverige (SLU report 2026:2)
   resource: https://research.slu.se/ws/portalfiles/portal/19075769/fulltext.pdf
+- id: fin-variety-2026-1
+  title: Finnish Food Authority — Finnish Plant Variety Journal 2026:1 (9 April 2026)
+  resource: https://www.ruokavirasto.fi/globalassets/kasvit/lajikkeet-ja-alkuperaiskasvit/kasvilajikelautakunta_tiedote_2026_1.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -24,3 +27,7 @@ The [Pink Champagne profile](../cultivars/redcurrant-pink-champagne.md) owns the
 The report credits Kimmo Rumpunen, Ann-Kristin Isaksson and Robert Johansson, SLU report 2026:2, Alnarp, ISBN 978-91-8046-957-9. Its text is marked CC BY-NC-ND 4.0 and photographs have separate credit. This bundled document contains independently written factual summaries under the project license; it does not redistribute or relicense the report, photographs or translated passages. No home-garden outcome is asserted.
 
 [^slu-fruit-2026]: [Kimmo Rumpunen, Ann-Kristin Isaksson and Robert Johansson — Säkra val av frukt- och bärsorter för odling i Sverige (SLU report 2026:2)](https://research.slu.se/ws/portalfiles/portal/19075769/fulltext.pdf).
+
+Whitecurrant follow-up, 2027-01-01: inspected and rendered appendix p. 52 and compared it with p. 28. [Lepaan Valkea](../cultivars/whitecurrant-lepaan-valkea.md) and [Piikkiön Helmi](../cultivars/whitecurrant-piikkion-helmi.md) own the added observations. Separately read the Finnish journal's imprint and p. 13, rendering its denomination table to check names. That record resolves spelling, not trial performance or current propagation permissions.[^fin-variety-2026-1]
+
+[^fin-variety-2026-1]: [Finnish Food Authority — Finnish Plant Variety Journal 2026:1 (9 April 2026)](https://www.ruokavirasto.fi/globalassets/kasvit/lajikkeet-ja-alkuperaiskasvit/kasvilajikelautakunta_tiedote_2026_1.pdf).

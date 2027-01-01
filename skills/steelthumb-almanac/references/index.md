@@ -700,6 +700,8 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Viswasree nutmeg](cultivars/viswasree-nutmeg.md): Named Indian clonal selection with unresolved published yield discrepancies.
 - [Westerveld medlar](cultivars/westerveld-medlar.md): Named supplier material with Quince A labeling and an explicit scion-rooting planting intent.
 - [Whitecurrant Blanka](cultivars/whitecurrant-blanka.md): Named pale-fruited selection with source-described relative season.
+- [Whitecurrant — Lepaan Valkea](cultivars/whitecurrant-lepaan-valkea.md): Finnish denomination identity and Swedish regional trial observations with unresolved duration differences.
+- [Whitecurrant — Piikkiön Helmi](cultivars/whitecurrant-piikkion-helmi.md): Finnish denomination identity and Swedish regional trial observations with unresolved duration differences.
 - [WhiteGold sweet cherry](cultivars/whitegold-sweet-cherry.md): Named self-fertile selection with a scoped pollen-donor recommendation.
 - [Wilhelmsburger rutabaga](cultivars/rutabaga-wilhelmsburger.md): Swedish supplier-listed rutabaga with a named sowing layout and qualified maturity estimate.
 - [Windsor fava bean](cultivars/fava-windsor.md): Supplier-scoped Windsor identity, habit and distinct spring/fall maturity clocks.

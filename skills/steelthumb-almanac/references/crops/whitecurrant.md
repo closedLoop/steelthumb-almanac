@@ -34,6 +34,7 @@ This practical crop entry retains pale-fruit harvest decisions separately from [
 | Decision | Owner |
 | --- | --- |
 | Material | Labeled nursery bush; [Blanka](../cultivars/whitecurrant-blanka.md) is one documented selection, not a universal recommendation |
+| Regional cultivar evidence | [Lepaan Valkea](../cultivars/whitecurrant-lepaan-valkea.md) and [Piikkiön Helmi](../cultivars/whitecurrant-piikkion-helmi.md): Finnish names and Swedish site observations; local husbandry unresolved |
 | Plant | [Dormant UK season and site](../procedures/plant-whitecurrant.md#season); stock-specific depth needs the nursery instructions |
 | Layout | [Conflicting RHS bush ranges](../procedures/plant-whitecurrant.md#spacing) |
 | Container | [Width and medium](../procedures/plant-whitecurrant.md#pot); depth and overwintering unresolved |
