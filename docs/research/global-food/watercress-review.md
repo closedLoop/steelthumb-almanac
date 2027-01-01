@@ -51,3 +51,7 @@ Ratings use I/S/F/C/Q/T/D/G/O/N. Reassessed the changed entities and their new d
 No release blocker is concealed for this explicitly partial draft. It would not pass as a complete commercial edible-water-system protocol. Checklist steps are editorial implementation, not tested outcomes. New typed relation was corrected to the existing list-of-predicate/target representation after the first checker run rejected it.
 
 Validation: repository and standalone-copy structural checks **PASS: 602 documents, 2006 claims, 4483 local references**. All eight statements in the modified Crop and new Procedure match their bodies (seven new plus existing identity). Registry check **PASS: 446 candidates, 108 linked profiles, 22 system queues**. Full OKF conformance, independent review and field efficacy remain untested. Global goal remains incomplete.
+
+## Floating-cover layout follow-up, 2026-12-31
+
+See [cover-layout review](watercress-cover-layout-review.md) for source coordinates, net-pot density, floating clearance and actual hardware fit checks. The overall hydroponic route remains partial pending nutrient, climate and hygiene commissioning.

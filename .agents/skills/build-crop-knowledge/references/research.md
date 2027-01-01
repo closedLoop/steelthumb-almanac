@@ -91,6 +91,8 @@ A number can be accurately copied but answer the wrong question. Distinguish int
 
 Check dimensional consistency before converting layout into density. For one plant per position on an ideal rectangular grid, plants per hectare = 10,000 / (row distance in metres × within-row distance in metres). State exclusions such as headlands and paths; do not assume this formula applies to staggered layouts, multi-plant hills or gross land area. Preserve both layout dimensions instead of compressing them into one distance range. Arithmetic agreement does not prove an agronomic optimum.
 
+For controlled systems, distinguish nominal tank/panel dimensions from measured interior dimensions and actual fill volume. Preserve the counted object: a net pot, plug, cluster or hill can contain several seedlings. A total cover-dimension reduction is not automatically a per-edge clearance. When adapting published hole coordinates, check pot-rim support, edge/joint allowances and actual floating or suspended fit; a correct coordinate count does not commission the nutrient or food-hygiene system.
+
 If the source itself is inconsistent, retain the discrepancy, identify any calculation as editorial and seek clarification or better evidence. Do not silently repair its recommendation. When correcting existing material, inspect the owning claim, quantity basis, readable instructions, crop card and source summary together. Preserve useful incoming anchors, explain any changed meaning, and state which surrounding claims remain unreviewed.
 
 ## Starting points

@@ -74,3 +74,8 @@ The full PFR report was read at printed pages 1–6. Its community introduction 
 [^ctahr-watercress-vc7]: [B. A. Kratky — Growing Direct-Seeded Watercress by Two Non-Circulating Hydroponic Methods, CTAHR VC-7, June 2015](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/VC-7.pdf).
 
 [^pfr-watercress-full]: [Eason, Searle and Trolove — Growing food-safe watercress in Aotearoa, June 2020, PFR SPTS 19609](https://nzfssrc.org.nz/assets/Project-Reports/19609-Jocelyn-Eason-Growing-food-safe-watercress-Rpt-FINAL_v3.pdf).
+
+
+## Cover-layout follow-up, 2026-12-31
+
+[Original panel-layout inspection](watercress-cover-layout.md) adds net-pot coordinates, floating clearance and fit checks. It separates net-pot density from seedlings per pot and nominal panel/tank sizes from actual dimensions. Nutrient and hygiene commissioning remain unresolved.

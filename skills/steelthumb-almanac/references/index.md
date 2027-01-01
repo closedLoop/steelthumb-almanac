@@ -1596,6 +1596,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Investigate Jerusalem artichoke problems](procedures/investigate-jerusalem-artichoke.md): Distinguish observations from candidate causes in beds and grow bags.
 - [Investigate suspected rust on oregano](procedures/investigate-oregano-rust.md): Observe rust-like signs, obtain identification and choose a scoped response.
 - [Lay out a Crandall currant row](procedures/lay-out-crandall-currant.md): Mark a supplier-described layout before planting; transplant inputs must be obtained separately.
+- [Lay out a watercress floating cover](procedures/lay-out-watercress-floating-cover.md): Nominal-panel net-pot coordinates, floating clearance and actual-pot fit checks.
 - [Lift and hold ground-grown horseradish roots](procedures/lift-horseradish-roots.md): Minnesota hand digging and trimming, with separately scoped intact-root refrigeration and Iowa storage conditions.
 - [Lift and prepare forcing-chicory roots](procedures/prepare-chicory-for-forcing.md): Select, trim and hold outdoor-grown roots for the RHS home forcing route.
 - [Lift and renew saffron corms](procedures/divide-saffron-corms.md): Recover sound dormant planting stock from an established saffron bed.
@@ -2892,6 +2893,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Water Caltrop Research Notes and Source Assessment](sources/water-caltrop-research.md)
 - [Water Mimosa Research Notes and Source Assessment](sources/water-mimosa-research.md)
 - [Water-spinach research sources](sources/water-spinach-research.md): Nepal production, Pacific identity and current U.S. eligibility references, with failed-source leads kept separate.
+- [Watercress cover-layout evidence](sources/watercress-cover-layout.md): Original CTAHR panel geometry with net-pot density, floating-fit and nutrient-volume boundaries.
 - [Watercress: inspected sources and safety boundaries](sources/watercress-research.md): Home pot guidance, water-management differences and limits of educational hydroponic leads.
 - [Waterleaf: inspected sources](sources/waterleaf-research.md): Singapore garden sources, African PROTA production account and retained identity and route differences.
 - [Watermelon research sources](sources/watermelon-research.md): Original regional guidance and limits of the initial sweet-fruit collection.

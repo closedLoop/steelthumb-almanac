@@ -115,7 +115,7 @@ This draft selects the floating-cover branch and a single harvest followed by re
 
 Before starting, obtain labeled Nasturtium officinale seed, suitable tank/cover/net-pot materials, a complete hydroponic nutrient product with usable dilution instructions, pH measurement equipment and a documented water supply. Resolve actual material suitability with suppliers; a generic construction-material name does not certify the purchased product for this use. The nutrient product must provide mixing and correction directions for the actual source water. No EC target is supplied here: the source prints abbreviated conductivity units, and their measurement basis needs clarification before importing a meter setting.
 
-Choose and document a net-pot layout before cutting the cover. Exact hole coordinates and small-tank scaling are still research inputs; this page supplies no optimum stocking density. Ensure the cover can move vertically without catching. This is an editorial commissioning check, not a tested tank design. Confirm structural support for the filled tank before filling it.
+Use the [nominal-panel layout and floating-fit checks](lay-out-watercress-floating-cover.md) before cutting the cover. Exact source coordinates are now documented; adaptation to a smaller tank and an optimum stocking density remain unestablished. Ensure the cover can move vertically without catching. This is an editorial commissioning check, not a tested tank design. Confirm structural support for the filled tank before filling it.
 
 ## Supported steps
 
