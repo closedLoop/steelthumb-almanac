@@ -1375,6 +1375,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest bulb onion](procedures/harvest-bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
 - [Harvest bunching onions by purpose](procedures/harvest-bunching-onions.md): Separate whole-plant lifting from repeated leaf harvest.
 - [Harvest bush bean](procedures/harvest-bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Harvest cabbage heads in a prairie garden](procedures/harvest-cabbage-prairies.md): Size, firmness and cutting endpoints from USask gardening guidance.
 - [Harvest cabbage microgreens: crimson-stem maturity, damping-off screen, and dry chill](procedures/harvest-cabbage-microgreens.md): Pre-harvest damping-off collar & mold check, anthocyanin color and crisp cotyledon-to-first-true-leaf harvest timing (10–15 d), clean above-substrate cutting, and dry refrigerated storage for red cabbage microgreens.
 - [Harvest cacao pods](procedures/harvest-cacao-pods.md): Cultivar-aware ripeness and physical removal that preserves flowering tissue.
 - [Harvest calendula petals](procedures/harvest-calendula-petals.md): Select open unfaded flowers and separate petals for immediate culinary use.
@@ -1997,6 +1998,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow and thin Usui peas](procedures/sow-usui-peas.md): Supplier-scoped ground establishment from prepared bed to thinned seedlings.
 - [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
+- [Sow cabbage transplants for the Canadian prairies](procedures/sow-cabbage-prairies.md): Indoor sowing and emergence using USask crop guidance and its linked watering instructions.
 - [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
 - [Sow clove currant in an autumn seedbed](procedures/sow-clove-currant.md): A source-scoped seed placement task with winter suitability and later nursery management left explicit.
 - [Sow Coojong using the ABCeeds method](procedures/sow-coojong.md): Supplier seed preparation through individual potting, with regional and food-use limits.
@@ -2104,6 +2106,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant and care for arracacha in Brazilian field beds](procedures/transplant-care-arracacha-brazil.md): Initial pre-rooted transplant route with placement, moisture and ridge-care distinctions.
 - [Transplant basil](procedures/transplant-basil.md): Pot and acclimate basil using a scoped RHS container route.
 - [Transplant bulb fennel to a bed](procedures/transplant-bulb-fennel.md): Italian supplier layout with disclosed RHS hardening and planting-depth instructions.
+- [Transplant cabbage into a prairie garden](procedures/transplant-cabbage-prairies.md): Crop-specific planting conditions, covered plugs and row layout with general handling support.
 - [Transplant endive soil blocks](procedures/transplant-endive-blocks.md): Supplier-specific planting depth, spacing and establishment care for Italian endive transplants.
 - [Transplant finger millet using the TNAU field method](procedures/transplant-finger-millet-tnau.md): A Tamil Nadu irrigated-field transplanting task, with nursery and water-management prerequisites.
 - [Transplant gboma: GBioS Benin branch](procedures/transplant-gboma-gbios.md): Regional transplant stage, layout and watering with explicit local handling inputs.
@@ -2905,6 +2908,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomegranate Turkish research source](sources/pomegranate-turkey-research.md): Alata’s 2022 original brochure, with growing and harvest passages inspected.
 - [Pomelo Research Synthesis](sources/pomelo-research.md): Curated taxonomic, reproductive self-incompatibility, tropical and subtropical cultivation, granulation-rootstock exclusion, postharvest curing, and furanocoumarin safety references for pomelo (Citrus maxima).
 - [Popcorn: inspected sources](sources/popcorn-research.md): Upper Midwest guidance with separate planting and drying contexts.
+- [Prairie cabbage source comparison](sources/cabbage-prairie-research.md): USask route scope, direct-sowing disagreement and linked nursery differences.
 - [Prickly Pear Research Notes: Non-Climacteric Fruit vs. Vegetable Timing, Chilling Floors, and Knowledge Gaps](sources/prickly-pear-research.md): Source ledger for Opuntia ficus-indica fruit crops (tunas) synthesizing FAO/ICARDA 2017 Cactus Pear manual, UCANR, UA Campus Arboretum, UF/IFAS Gardening Solutions, NCSU, ICRAF, Tropical Forages, GRIN-Global, and PMC10096643.
 - [Productive-rootstock cherry pruning: research](sources/sweet-cherry-productive-rootstock-pruning-research.md): Inspection of PNW 592, with age, cut-type and seasonal limits.
 - [Proso millet: inspected sources](sources/proso-millet-research.md): Indian and Great Plains field guidance with historical food-use context.

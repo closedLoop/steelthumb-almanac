@@ -67,6 +67,10 @@ Named Japanese material: [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus]
 
 [Field transplant handling](../procedures/handle-cabbage-transplants-africa.md) adds root-moisture and upright-placement instructions from separately credited African sources; exact local depth and nutrition remain prerequisites.
 
+## Canadian prairie tasks
+
+[Sow transplants](../procedures/sow-cabbage-prairies.md), [plant outdoors](../procedures/transplant-cabbage-prairies.md) and [harvest](../procedures/harvest-cabbage-prairies.md) retain USask’s regional scope. [Source comparison](../sources/cabbage-prairie-research.md) records direct-sowing and nursery differences; Ontario and far-north coverage remain separate work.
+
 ## Remaining decisions
 
 RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.
