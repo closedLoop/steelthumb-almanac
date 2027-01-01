@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-546 candidate names/purposes; 218 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+548 candidate names/purposes; 220 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -529,6 +529,8 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Quandong | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/quandong.md) | Inspect original host/cultivar trials and coherent propagation/establishment protocols; resolve local pollination and food handling. Regional/container/controlled-system routes remain open. See quandong-review.md. |
 | Finger Limes | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/finger-lime.md) | Resolve stock-specific planting, nutrient rate, rootstock/cultivar trials, first-bearing/pollination, container inputs and food handling/storage; retain distinct regional sources and unassessed water-based systems. See finger-lime-review.md. |
 | Midyim berry (midgen) | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/midyim-berry.md) | Complete named-stock nursery establishment and maintenance, plant-health diagnostics and food storage; historical site and Melbourne collection guidance are partial. Container/protected/water-based routes remain open. |
+| Illawarra plum (plum pine) | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/illawarra-plum.md) | Obtain sex-confirmed nursery stock, complete local establishment/care and physical harvest/storage; stock-sex and edible-receptacle distinctions are supported. Controlled-system routes remain open. |
+| Bunya pine | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/bunya-pine.md) | Resolve local mature-space/access and cone-management suitability, then complete nursery, care, reproduction, managed harvest and food-processing evidence. All full production routes remain open. |
 
 ## cultivated-fungi
 

@@ -83,6 +83,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Bulb fennel (Florence fennel)](crops/bulb-fennel.md): Swollen leaf-base fennel with an initial UK direct-sown outdoor route.
 - [Bulb onion](crops/bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
 - [Bunching onion](crops/bunching-onion.md): Allium fistulosum for green shanks and leaves, with distinct harvest purposes.
+- [Bunya pine](crops/bunya-pine.md): Edible-seed identity with large-space screening; cultivation and food-processing routes remain open.
 - [Bush bean](crops/bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
 - [Button, cremini, and portobello mushroom (Agaricus bisporus)](crops/button-cremini-portobello.md)
 - [Cabbage microgreens](crops/cabbage-microgreens.md): Botanical group, slightly denser sow rate, bright blue-enriched lighting for anthocyanin purple-crimson stem color, damping-off airflow control, and raw food-safety profile for red and purple Brassica oleracea var. capitata microgreens.
@@ -258,6 +259,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hybrid Caneberries (Boysenberry, Loganberry, Tayberry, Marionberry)](crops/hybrid-caneberries.md): Cultivation hub for trailing biennial Rubus caneberries (Boysenberry, Loganberry, Tayberry, and trailing blackberry Marionberry): interspecific parentage versus trailing blackberry lineage, cold-hardiness limits, fan/wire separation of floricanes and primocanes, and receptacle-in picking.
 - [Hyssop: Crop Profile](crops/hyssop.md): Hyssopus officinalis Mediterranean woody calcareous subshrub distinct from Agastache foeniculum, requiring sharp drainage over wet clay, spring pruning, early-bloom trimming, and pinocamphone seizure precautions.
 - [Ice plant culinary](crops/ice-plant-culinary.md): Frost-tender Aizoaceae annual culinary succulent (Mesembryanthemum crystallinum) featuring glistening epidermal water-and-salt bladder cells, clearly separated from invasive perennial highway iceplant (Carpobrotus edulis).
+- [Illawarra plum](crops/illawarra-plum.md): Conifer food-crop identity and site screening, with stock-sex and edible-part boundaries.
 - [Indian long pepper](crops/long-pepper.md): Piper longum spice spikes with regional bed guidance and reproductive gaps.
 - [Ivy gourd for young culinary fruit](crops/ivy-gourd.md): Coccinia grandis with local suitability boundaries and a rooted-cutting route.
 - [Jaboticaba](crops/jaboticaba.md): Plinia cauliflora and cultivated Plinia spp., slow evergreen cauliflorous Myrtaceae fruit trees requiring acidic moist soil (pH 5–6), steady dry-season irrigation, and immediate cold handling against 1–3 day postharvest fermentation.
@@ -2326,6 +2328,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hazelnut pollination and empty nuts](guides/hazelnut-pollination-and-empty-nuts.md): Separate pollen compatibility from later kernel-development failure.
 - [Hazelnut resistance evidence from New Jersey](guides/hazelnut-resistance-trial-new-jersey.md): Interpret regional disease trials before transferring cultivar recommendations.
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
+- [Illawarra plum: stock sex and edible part](guides/illawarra-plum-food-and-pollination.md): Selection and investigation questions without inferring a complete production or seed-food route.
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret gooseberry storage and affected-fruit evidence](guides/gooseberry-storage-evidence.md): Historical cultivar observations, commercial-quality context and limits of mildew-specific food advice.
@@ -2590,6 +2593,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Buckwheat: inspected sources](sources/buckwheat-research.md): Regional production, harvest and moisture disagreements with source lineage.
 - [Bulb fennel research sources](sources/bulb-fennel-research.md): Inspected UK and Utah prose, regional differences and retained route gaps.
 - [Bunching onion research sources](sources/bunching-onion-research.md): Species identity, named supplier reference and separate harvest methods.
+- [Bunya pine research boundaries](sources/bunya-pine-research.md): Landscape and edible-seed evidence without claiming a complete home food-production route.
 - [Cabbage microgreens: research sources and evidence gaps](sources/cabbage-microgreens-research.md): Source registry and evidence ledger for Brassica oleracea var. capitata red and purple cabbage microgreens across taxonomy, sow-density trials, LED anthocyanin lighting, damping-off pathology, and raw produce food safety.
 - [Cacao farming-systems research](sources/cacao-systems-research.md): Inspection scope and limitations of the 2022 global synthesis.
 - [Cacao research](sources/cacao-research.md): Original horticultural source inspection and retained taxonomic, numerical and scope differences.
@@ -2782,6 +2786,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hybrid Caneberries Research Sources](sources/hybrid-caneberries-research.md): Verified HTTP 200 primary botanical, USDA-ARS breeding, university extension, UK RHS, IPM, and postharvest cold-chain references grounding Hybrid Caneberries.
 - [Hyssop Source Notes and Evidence Summary](sources/hyssop-research.md): Verified ITIS taxonomy, US/UK horticulture extension guides, agronomic yield literature, and pinocamphone epilepsy toxicology records for Hyssopus officinalis.
 - [Ice plant culinary research: sensory optima, nitrate-oxalate trade-offs, and Carpobrotus separation](sources/ice-plant-culinary-research.md): Inspected peer-reviewed hydroponic sensory trials, glasshouse mineral/oxalate studies, taxonomic records, and California invasive-weed profiles distinguishing culinary Mesembryanthemum crystallinum from Carpobrotus edulis.
+- [Illawarra plum research boundaries](sources/illawarra-plum-research.md): Original pages inspected, botanical wording differences and outstanding growing decisions.
 - [Indian long pepper: evidence scope and reproductive gaps](sources/long-pepper-research.md): Botanical identity and regional production evidence for Piper longum.
 - [Indoor culinary herb research](sources/indoor-culinary-herbs-research.md): Scope and limitations of shared indoor maintenance guidance.
 - [Indoor microgreens: inspected sources](sources/indoor-microgreens-research.md): Source scope and conflicting feeding/harvest-stage guidance for indoor microgreen trays.
