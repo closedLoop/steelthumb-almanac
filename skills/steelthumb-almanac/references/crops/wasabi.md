@@ -68,7 +68,7 @@ Start with a labeled rooted plant. This collection does not assign a cultivar to
 | Leaf harvest | [Older outer leaves, retain inner growth](../procedures/harvest-wasabi-stems-and-leaves.md#leaves) |
 | Stem harvest | [Firm enlarged stem, lift whole plant](../procedures/harvest-wasabi-stems-and-leaves.md#stem-harvest) |
 | Renew | [Retain rooted side shoots](../procedures/harvest-wasabi-stems-and-leaves.md#renewal) |
-| Germination / field spacing | Seed route, cultivar-specific maturity and multi-plant spacing need separate evidence |
+| Germination / field spacing | [Tochigi field spacing](../procedures/transplant-wasabi-tochigi-soil.md#plant-spacing) is a separate branch; seed germination and cultivar-specific maturity remain open |
 
 [Grow and investigate](../procedures/grow-wasabi-in-shaded-soil.md) · [Harvest and renew](../procedures/harvest-wasabi-stems-and-leaves.md) · [Tatamiishi system](../systems/wasabi-tatamiishi-beds.md) · [Source review](../sources/wasabi-research.md).
 
@@ -77,3 +77,5 @@ Home-pot guidance does not supply a recirculating hydroponic, aquaponic or aerop
 
 [^pnw-wasabi]: [Miles and Daniels — Growing Wasabi in the Pacific Northwest, PNW605, July 2019](https://s3.wp.wsu.edu/uploads/sites/2709/2021/06/PNW605.pdf).
 [^shizuoka-wasabi]: [Shizuoka Food Information Center — 伊豆の本わさび, February 27, 2025](https://fujinokuni.shokunomiyako-shizuoka.pref.shizuoka.jp/culture/article/2649).
+
+A separate [Tochigi shaded-soil transplant task](../procedures/transplant-wasabi-tochigi-soil.md) supplies a seed-raised-stock and spacing branch. Its [cover guide](../guides/wasabi-tochigi-cover-decisions.md) preserves the low-tunnel tradeoff and relative-light meaning; this does not complete global field production.

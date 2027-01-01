@@ -43,3 +43,5 @@ Priorities: named cultivar and regional trials, bed spacing, product nutrition, 
 [^twc-grow]: [The Wasabi Company — Grow Your Own Wasabi](https://www.thewasabicompany.co.uk/pages/grow-your-own).
 [^twc-faq]: [The Wasabi Company — Frequently Asked Questions](https://www.thewasabicompany.co.uk/pages/faqs).
 [^shizuoka-wasabi]: [Shizuoka Food Information Center — 伊豆の本わさび, February 27, 2025](https://fujinokuni.shokunomiyako-shizuoka.pref.shizuoka.jp/culture/article/2649).
+
+Follow-up: [Tochigi forest-soil evidence](wasabi-tochigi-research.md) adds an inspected Japanese planting and cover branch. Original soil, cultivar, controlled-system and storage gaps above remain unless specifically addressed there.

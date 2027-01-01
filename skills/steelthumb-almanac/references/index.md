@@ -2209,6 +2209,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
 - [Transplant nursery-grown acerola into prepared ground](procedures/establish-acerola.md): Brazilian field-transplant steps for acclimated nursery plants, with local spacing, soil preparation and long-term care as explicit prerequisites.
 - [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
+- [Transplant seed-raised wasabi into prepared shaded soil](procedures/transplant-wasabi-tochigi-soil.md): A historical Tochigi field planting task with explicit stock and site prerequisites.
 - [Transplant tea in a Myanmar field](procedures/transplant-tea-myanmar.md): Regional nursery-stock readiness, contour layout and post-planting checks.
 - [Transplant water chestnut in the Hubei field route](procedures/transplant-water-chestnut-hubei.md): Select nursery tillers, prepare final field layout and transition to established-field care.
 - [Treat and inoculate prepared paddy-straw mushroom compost](procedures/treat-paddy-straw-mushroom-compost.md): Historical indoor thermal-treatment sequence with operational prerequisites retained.
@@ -2598,6 +2599,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Usui pea winter and support decisions](guides/usui-pea-winter-support.md): Supplier evidence for seasonal choice, winter stage and support, with local protection limits.
 - [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
 - [Walnut pollen and rootstock choices in Oregon](guides/walnut-pollination-and-rootstocks-oregon.md): Separate flowering overlap from graft-rootstock suitability.
+- [Wasabi: Tochigi shade and insect-cover decisions](guides/wasabi-tochigi-cover-decisions.md): Interpret relative light and the low-tunnel tradeoff before selecting a cover.
 - [Water chestnut: choose nursery season and day length](guides/water-chestnut-season-and-daylength.md): Stage-specific interpretation of historical Australian temperature and light guidance.
 - [Water chestnut: planting-stock and nutrition decisions](guides/water-chestnut-stock-and-nutrition.md): Avoid overinterpreting trade names, trial rankings and unresolved historical nutrient calculations.
 - [Water chestnut: Vietnam container and seasonal evidence](guides/water-chestnut-vietnam-container-evidence.md): What a Can Tho container experiment supports, and why its settings and yields need careful transfer.
@@ -3341,6 +3343,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Vietnamese coriander: inspected sources](sources/vietnamese-coriander-research.md): Identity, Singapore food use, regional propagation and partial care routes.
 - [Walking onion research sources](sources/walking-onion-research.md): Extension identity and propagation guidance with a grower harvest comparison.
 - [Wasabi: species, home growing and water-system evidence](sources/wasabi-research.md): Inspected primary publisher guidance with scope and numerical exclusions.
+- [Wasabi: Tochigi forest-soil evidence](sources/wasabi-tochigi-research.md): Original Japanese manual inspection, translation choices and limits of transplant/cover guidance.
 - [Water Bamboo (Zizania latifolia) Research Notes and Source Assessment](sources/water-bamboo-zizania-latifolia-research.md)
 - [Water Caltrop Research Notes and Source Assessment](sources/water-caltrop-research.md)
 - [Water Mimosa Research Notes and Source Assessment](sources/water-mimosa-research.md)

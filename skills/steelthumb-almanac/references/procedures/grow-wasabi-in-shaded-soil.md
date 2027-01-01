@@ -127,3 +127,5 @@ Do not interpret nearby-stream ecology as permission to leave a soil pot submerg
 
 [^twc-grow]: [The Wasabi Company — Grow Your Own Wasabi](https://www.thewasabicompany.co.uk/pages/grow-your-own).
 [^pnw-wasabi]: [Miles and Daniels — Growing Wasabi in the Pacific Northwest, PNW605, July 2019](https://s3.wp.wsu.edu/uploads/sites/2709/2021/06/PNW605.pdf).
+
+For a separate Japanese field branch, use [seed-raised-stock transplantation](transplant-wasabi-tochigi-soil.md). Its stock preference and spacing do not replace this supplier pot route.

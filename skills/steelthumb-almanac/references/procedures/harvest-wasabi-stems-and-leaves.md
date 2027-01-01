@@ -86,3 +86,5 @@ The guide uses freshly grated stem as a condiment; detailed washing, preparation
 
 [^twc-faq]: [The Wasabi Company — Frequently Asked Questions](https://www.thewasabicompany.co.uk/pages/faqs).
 [^twc-grow]: [The Wasabi Company — Grow Your Own Wasabi](https://www.thewasabicompany.co.uk/pages/grow-your-own).
+
+The [Tochigi field route](transplant-wasabi-tochigi-soil.md) explicitly chooses seed-raised plants. Do not apply the rooted-side-shoot renewal branch to that route without separate evidence.
