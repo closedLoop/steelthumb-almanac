@@ -1,0 +1,47 @@
+---
+type: Source
+title: Shiro-uri research notes
+description: Inspected regional sources, shared publication lineage and unresolved
+  growing routes.
+status: draft
+sources:
+- id: osaka-shiro-uri
+  title: Osaka Prefecture — なにわの伝統野菜 (2026-06-26)
+  resource: https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/dentou.html
+- id: yamamoto-hattori
+  title: Yoko Yamamoto — 服部越瓜 (2019 republication of January 2018 article)
+  resource: https://www.jeinou.com/technology/2019/05/23/091000.html
+- id: tamatsukuri-shrine
+  title: Tamatsukuri Inari Shrine — 玉造黒門越（白）瓜
+  resource: https://www.inari.or.jp/kuromon
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+  claims: []
+---
+
+# Shiro-uri research notes
+
+Original HTML sources inspected 2026-12-31. Original English paraphrases; no illustrations, full recipes or historical texts copied. No supplied field report or Almanac verification event exists.
+
+| Source | Inspection and lineage | Limits |
+| --- | --- | --- |
+| Osaka Prefecture[^osaka-shiro-uri] | Both named crop entries, page updated 2026-06-26. | Regional descriptions; no complete propagation protocol. |
+| Yoko Yamamoto[^yamamoto-hattori] | Entire article, published online 2019-05-23; credited to Osaka's northern agricultural extension office. | Republication of January 2018 *Technology and Extension*, not a new independent trial. |
+| Tamatsukuri Inari Shrine[^tamatsukuri-shrine] | Original history page. | Page publication date unresolved; linked historical originals were not inspected. |
+
+[Crop navigation](../crops/shiro-uri.md), [Tamatsukuri selection](../cultivars/tamatsukuri-kuromon-shiro-uri.md), [Hattori selection](../cultivars/hattori-shiro-uri.md) and [planning checks](../guides/hattori-shiro-uri-planning.md) own seven claims. Every adopted statement was checked against its named original passage.
+
+## Scope and next evidence
+
+The two named selections remain separate. Fruit descriptions are not universal readiness thresholds. Source agreement on regional naming does not authenticate a present accession. Ask maintainers for current seed access, lot provenance and stock-specific establishment instructions.
+
+The extension account supplies production concerns but no complete diagnostic or harvest procedure. The guide labels its observation/referral sequence editorially; no successful intervention is asserted. Recover maintained-stock instructions for sowing depth, spacing, germination, light, drainage, water, feed and support, then obtain an observable harvest demonstration and picking action. No complete ground, container, bag, protected or water-based route passes yet. Other climates and microgreens remain unassessed.
+
+Culinary history is not a tested preservation process. No storage duration, fermentation endpoint, seed-isolation distance or pest treatment is inferred. Search-only leads and failed downloads are recorded outside this bundle in the contributor review.
+
+[^osaka-shiro-uri]: [Osaka Prefecture — なにわの伝統野菜 (2026-06-26)](https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/dentou.html).
+
+[^yamamoto-hattori]: [Yoko Yamamoto — 服部越瓜 (2019 republication of January 2018 article)](https://www.jeinou.com/technology/2019/05/23/091000.html).
+
+[^tamatsukuri-shrine]: [Tamatsukuri Inari Shrine — 玉造黒門越（白）瓜](https://www.inari.or.jp/kuromon).

@@ -415,6 +415,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shallot](crops/shallot.md): Bulb shallots with a UK spring-set route for ground and pots.
 - [Shelling pea](crops/shelling-pea.md): Fresh garden pea seeds with a Utah bed route and Tamil Nadu evidence boundaries.
 - [Shiitake](crops/shiitake.md): Cultivated shiitake with a scoped outdoor hardwood-log route.
+- [Shiro-uri pickling melons](crops/shiro-uri.md): Navigation for two distinct Osaka regional selections; cultivation routes remain incomplete.
 - [Shiso (green and red leaf types)](crops/shiso.md): Japanese culinary leaf shiso with a seedling-to-harvest pot route and qualified seed guidance.
 - [Shum African eggplant leaves (nakati)](crops/shum-eggplant-leaves.md): Leaf-purpose African eggplant with initial layout and harvest evidence.
 - [Sichuan pepper](crops/sichuan-pepper.md): Chinese huajiao with separate red Dahongpao and green-selection branches.
@@ -570,6 +571,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Guelph Millennium asparagus](cultivars/asparagus-guelph-millennium.md): Named Canadian hybrid identity with cold-climate breeding context and a supplier nursery reference.
 - [Guiti 3 (桂蹄3号) water chestnut](cultivars/water-chestnut-guiti3.md): Named Chinese water chestnut cultivar identified in Hubei regional guidance.
 - [Hacıhaliloğlu apricot](cultivars/hacihaliloglu-apricot.md): Malatya drying-purpose cultivar, distinguished from its documented seed-rootstock role.
+- [Hattori shiro-uri](cultivars/hattori-shiro-uri.md): Tsukawaki regional selection with a reported local sowing and shipping calendar.
 - [Hickman black walnut](cultivars/hickman-black-walnut.md): Nut-purpose breeder selection with explicit flowering and performance limits.
 - [Honey Beat Japanese plum](cultivars/honey-beat-japanese-plum.md): Japanese breeder guidance on pollen requirements and ripening damage.
 - [Iliana pomegranate](cultivars/iliana-pomegranate.md): A named IVIA hybrid with an early-maturity observation from the Castellón trial.
@@ -636,6 +638,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Suvarna turmeric](cultivars/turmeric-suvarna.md): Named Indian turmeric selection with scoped duration and unresolved quality figures.
 - [Sword bean SBS 1](cultivars/sword-bean-sbs-1.md): TNAU’s named bushy sword-bean selection and regional field settings.
 - [Tabasco pepper — Everwilde](cultivars/tabasco-everwilde.md): Named Capsicum frutescens supplier selection without assumed regional equivalence.
+- [Tamatsukuri Kuromon shiro-uri](cultivars/tamatsukuri-kuromon-shiro-uri.md): Named Osaka selection with source-specific appearance and revival context.
 - [Tarraco almond](cultivars/tarraco-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
 - [Tepary bean Serawi](cultivars/tepary-bean-serawi.md): Mayo/Yoreme seed lineage with an explicit distinction between variety and accession.
 - [Tiny Shushu napa cabbage](cultivars/napa-tiny-shushu.md): Named mini napa with system-specific transplant stages and field layout.
@@ -2176,6 +2179,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
 - [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
+- [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
@@ -2725,6 +2729,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shallot research sources](sources/shallot-research.md): UK set route, Utah comparison and excluded uncertain material.
 - [Shelling pea research sources](sources/shelling-pea-research.md): Original regional sources and limits of the initial fresh-seed collection.
 - [Shiitake research sources](sources/shiitake-research.md): Inspected log-cultivation guidance, wax disagreement and food-use boundary.
+- [Shiro-uri research notes](sources/shiro-uri-research.md): Inspected regional sources, shared publication lineage and unresolved growing routes.
 - [Shiso: inspected Japanese guidance](sources/shiso-research.md): Japanese-language sources, translated claim scope and unresolved seed-temperature disagreement.
 - [Shum leaf-crop research sources](sources/shum-research.md): Inspected source scope and distinction between leafy harvest and seed production.
 - [Sichuan pepper: species and regional harvest branches](sources/sichuan-pepper-research.md): Inspected Chinese germplasm identities and forestry production guidance.
