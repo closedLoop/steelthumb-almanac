@@ -35,7 +35,7 @@ Harvest richly coloured, firm, juicy redcurrants by cutting whole fruit trusses;
 
 Suggested record: note cultivar, readiness, picking date and any damaged fruit. Fruit that is not yet at the readiness cue stays for a later check; missing or damaged clusters need investigation through the [care procedure](care-for-redcurrant.md). No harvest mass or days-to-maturity is promised.
 
-This task ends at harvested trusses. Washing, chilled storage, preservation and nutrient claims need separate food-handling evidence. [Crop navigation](../crops/redcurrant.md).
+This task ends at harvested trusses. For washed fruit and unsweetened freezer storage, continue to [freeze redcurrants](freeze-redcurrant.md). Fresh chilled shelf life, shelf-stable preservation and nutrient claims remain separate research topics. [Crop navigation](../crops/redcurrant.md).
 
 
 [^rhs-red]: [RHS Advice Team — How to grow redcurrants](https://www.rhs.org.uk/fruit/redcurrants/grow-your-own).

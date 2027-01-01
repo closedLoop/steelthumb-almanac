@@ -40,11 +40,12 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 | Water / nutrition | [Ground versus container care](../procedures/care-for-redcurrant.md) |
 | Pruning | [Choose a regional bush-training method](../procedures/prune-redcurrant.md); avoid combining cuts |
 | Harvest | [Fruit readiness and whole-truss cutting](../procedures/harvest-redcurrant.md#cut) |
+| Freezing | [Unsweetened direct pack and cold-chain requirements](../procedures/freeze-redcurrant.md) |
 | Leaf loss | [Inspect larvae before selecting a response](../procedures/care-for-redcurrant.md#sawfly) |
 
 [Plant](../procedures/plant-redcurrant.md) → [care](../procedures/care-for-redcurrant.md) → [prune](../procedures/prune-redcurrant.md) → [harvest](../procedures/harvest-redcurrant.md) · [Sources](../sources/redcurrant-research.md).
 
-A nursery's regional cultivar recommendation is still needed. This collection establishes no universal chilling requirement, mature yield, first-bearing date, nutritional composition, preservation method, greenhouse forcing programme or recirculating-system settings. Container renewal, full Nordic/Polish adaptation and warm-climate fruiting remain research work, not implied by a ground route.
+A nursery's regional cultivar recommendation is still needed. This collection establishes no universal chilling requirement, mature yield, first-bearing date, nutritional composition, shelf-stable preservation method, greenhouse forcing programme or recirculating-system settings. Container renewal, full Nordic/Polish adaptation and warm-climate fruiting remain research work, not implied by a ground route.
 
 
 [^rhs-red]: [RHS Advice Team — How to grow redcurrants](https://www.rhs.org.uk/fruit/redcurrants/grow-your-own).

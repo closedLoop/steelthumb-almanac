@@ -1116,6 +1116,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Force and harvest chicory chicons](procedures/force-chicory-chicons.md): Dark pot forcing of prepared roots using the RHS home-garden branch.
 - [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
 - [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
+- [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Direct dry-pack preparation, container headspace, freezing and refrigerator thawing.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit, Harvest, and Pack Chestnut Mushroom (Pholiota adiposa)](procedures/harvest-chestnut-mushroom-cultivated-pholiota.md)
@@ -2680,6 +2681,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry high-tunnel research source](sources/raspberry-tunnel-research.md): Inspected regional advisory and boundaries on protected-crop transfer.
 - [Raspberry research sources](sources/raspberry-research.md): Inspected RHS, Minnesota and Maryland guidance with bearing-type and regional limits.
 - [Raspberry Shortcake research sources](sources/raspberry-shortcake-research.md): Supplier identity and care passages for a named compact raspberry.
+- [Redcurrant freezing research notes](sources/redcurrant-freezing-research.md): Original-source inspection, red-fruit scope and limits of dry-pack preservation guidance.
 - [Redcurrant: sources and route differences](sources/redcurrant-research.md): Inspected regional guidance, bush-training alternatives and unresolved pot setup.
 - [Refractometer research sources](sources/refractometer-research.md): Inspected instrument manuals and boundaries of application to crop measurements.
 - [Regional medlar research sources](sources/medlar-regional-research.md): WSU and MSU inspection scope, older recommendations and source lineage.
