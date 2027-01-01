@@ -35,6 +35,7 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 
 | Decision | Owner and evidence boundary |
 | --- | --- |
+| Cultivar evidence | [Pink Champagne: two Swedish trial sites](../cultivars/redcurrant-pink-champagne.md); reported dates are not a household forecast |
 | Stock / site | [Dormant nursery plants, regional site assessment](../procedures/plant-redcurrant.md#site) |
 | Swedish planning | [Stock-specific establishment cuts and regional pruning alternatives](../guides/redcurrant-swedish-planning.md); depth and complete local care unresolved |
 | Polish establishment | [Bare-root household planting and initial cut](../procedures/plant-redcurrant-polish-ground.md); local layout and soil decisions retained |

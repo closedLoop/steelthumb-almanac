@@ -662,6 +662,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raritan hazelnut](cultivars/raritan-hazelnut.md): Rutgers nut-purpose selection with regional habit, bloom and tolerance evidence.
 - [Raspberry Shortcake (NR7)](cultivars/raspberry-shortcake.md): Named compact raspberry with supplier-specific container and cane-retention guidance.
 - [Red Express cabbage](cultivars/cabbage-red-express.md): OSC’s small-garden red cabbage description and cultivar-specific spacing.
+- [Redcurrant — Pink Champagne](cultivars/redcurrant-pink-champagne.md): Swedish trial-site observations and a retained difference between narrative and tabulated harvest duration.
 - [Roselle Thai Red](cultivars/roselle-thai-red.md): Named roselle selection with supplier-scoped seasonal and nursery evidence.
 - [Runner bean Moonlight](cultivars/runner-bean-moonlight.md): Named runner/French hybrid; supplier pollination claims remain attributed.
 - [Sakata early Osaka shirona](cultivars/sakata-early-osaka-shirona.md): Supplier-specific seed temperature and spacing for the early named selection.
@@ -3005,6 +3006,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shum leaf-crop research sources](sources/shum-research.md): Inspected source scope and distinction between leafy harvest and seed production.
 - [Sichuan pepper: species and regional harvest branches](sources/sichuan-pepper-research.md): Inspected Chinese germplasm identities and forestry production guidance.
 - [Skirret research sources](sources/skirret-research.md): Original horticultural guidance, grower propagation account and retained gaps.
+- [SLU Swedish currant cultivar evaluation, 2026](sources/currant-slu-2026-research.md): Inspected methods and Pink Champagne observations with dates and interpretation limits.
 - [Small cardamom: source scope and harvest terminology](sources/cardamom-research.md): Regional field evidence, named selection and protected-fruiting limits.
 - [Smooth-loofah food research sources](sources/smooth-loofah-research.md): Shared luffa growing evidence and a distinct immature-fruit harvest branch.
 - [Snake-gourd research sources](sources/snake-gourd-research.md): Original identity and regional cultivation sources, with unresolved routes retained.

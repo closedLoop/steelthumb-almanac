@@ -86,6 +86,8 @@ steelthumb:
 
 Use this guide with a local nursery when selecting an identified [redcurrant](../crops/redcurrant.md), planting form and maintenance plan. It summarizes two Swedish sources; it does not combine them into a tested recipe. Retain the cultivar, nursery stock type and location with your plan.
 
+[Pink Champagne](../cultivars/redcurrant-pink-champagne.md) adds separate regional trial observations; it does not validate the planting/pruning alternatives below.
+
 ## Choose a source and stock type
 
 <a id="season-layout"></a>
