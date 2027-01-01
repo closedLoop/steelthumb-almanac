@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-8 map records refer to 6 of 557 candidate names/purposes; 551 have no map record yet. These are mapping counts, not research-quality counts.
+13 map records refer to 10 of 557 candidate names/purposes; 547 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 
@@ -77,6 +77,45 @@ Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-med
 - [lemon-balm-cyprus-research](../../../skills/steelthumb-almanac/references/sources/lemon-balm-cyprus-research.md)
 - [harvest-lemon-balm](../../../skills/steelthumb-almanac/references/procedures/harvest-lemon-balm.md)
 - [lemon-balm](../../../skills/steelthumb-almanac/references/crops/lemon-balm.md)
+
+### fonio-whitened-grain-cleaning
+
+Targets: fonio. Mapped: 2027-01-01.
+
+Seven reviewed physical-cleaning statements for already hulled and whitened culinary grain: floating-debris removal, heavier-grit separation and drainage. The basin adaptation is explicit; upstream processing and steaming are separate dependencies.
+
+**Not established:** This postharvest task establishes no cultivation system, climate or region-specific suitability, so those axes remain empty. It does not supply dehulling, disinfection, suspect-lot recovery, wet holding or storage drying; operator inspection is not measured food-safety certification.
+
+Contexts: systems: not assigned; climates: not assigned; regions: not assigned.
+
+[Scoped review](../../../docs/research/global-food/fonio-cleaning-review.md). Snapshotted concept files:
+
+- [wash-and-degrit-fonio](../../../skills/steelthumb-almanac/references/procedures/wash-and-degrit-fonio.md)
+- [fonio-cleaning-research](../../../skills/steelthumb-almanac/references/sources/fonio-cleaning-research.md)
+- [harvest-and-process-fonio](../../../skills/steelthumb-almanac/references/procedures/harvest-and-process-fonio.md)
+- [steam-fonio](../../../skills/steelthumb-almanac/references/procedures/steam-fonio.md)
+- [fonio](../../../skills/steelthumb-almanac/references/crops/fonio.md)
+- [fonio-research](../../../skills/steelthumb-almanac/references/sources/fonio-research.md)
+
+### goumi-japanese-cultivar-pruning
+
+Targets: goumi. Mapped: 2027-01-01.
+
+Japanese Bikkuri-gumi/Gigantea mapping, conflicting nursery self-fruitfulness statements and deciduous branch-selection pruning: seven reviewed claims. General ground planning and harvest are dependencies, not newly certified Japanese production instructions.
+
+**Not established:** Actual nursery-stock equivalence, compatible pollen donor and bloom overlap, root placement, establishment water/nutrition and food handling remain unresolved. No climate class, whole-Japan suitability, container forcing or evergreen hedge method is implied.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: japan.
+
+[Scoped review](../../../docs/research/global-food/goumi-japanese-review.md). Snapshotted concept files:
+
+- [goumi-bikkuri-gumi](../../../skills/steelthumb-almanac/references/cultivars/goumi-bikkuri-gumi.md)
+- [prune-goumi-japanese-deciduous](../../../skills/steelthumb-almanac/references/procedures/prune-goumi-japanese-deciduous.md)
+- [goumi-japanese-research](../../../skills/steelthumb-almanac/references/sources/goumi-japanese-research.md)
+- [goumi](../../../skills/steelthumb-almanac/references/crops/goumi.md)
+- [goumi-ground-planning](../../../skills/steelthumb-almanac/references/guides/goumi-ground-planning.md)
+- [harvest-goumi](../../../skills/steelthumb-almanac/references/procedures/harvest-goumi.md)
+- [goumi-research](../../../skills/steelthumb-almanac/references/sources/goumi-research.md)
 
 ### lettuce-aeroponic-methods-readiness
 
@@ -151,6 +190,63 @@ Contexts: systems: indoor-controlled-light, microgreen-substrate-tray; climates:
 - [indoor-microgreen-trays](../../../skills/steelthumb-almanac/references/systems/indoor-microgreen-trays.md)
 - [microgreen-water-and-handling](../../../skills/steelthumb-almanac/references/guides/microgreen-water-and-handling.md)
 
+### teff-dessie-turkiye-trial
+
+Targets: teff. Mapped: 2027-01-01.
+
+Dessie sowing-date study at Soke-Aydin, western Turkiye, 2015–2016: eight reviewed identity, establishment and result claims, including failed second grain harvest. Sowing and harvest pages are separately scoped dependencies.
+
+**Not established:** Trial settings are not home-production optima. Irrigation scheduling, local cultivar/seed availability, maturity and calibrated drying/storage methods remain unresolved. East Mediterranean locates the western Turkiye trial, not region-wide suitability; no climate subtype is inferred.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-mediterranean.
+
+[Scoped review](../../../docs/research/global-food/teff-dessie-review.md). Snapshotted concept files:
+
+- [teff-dessie](../../../skills/steelthumb-almanac/references/cultivars/teff-dessie.md)
+- [teff-dessie-research](../../../skills/steelthumb-almanac/references/sources/teff-dessie-research.md)
+- [teff](../../../skills/steelthumb-almanac/references/crops/teff.md)
+- [sow-teff-grain](../../../skills/steelthumb-almanac/references/procedures/sow-teff-grain.md)
+- [harvest-and-clean-teff-grain](../../../skills/steelthumb-almanac/references/procedures/harvest-and-clean-teff-grain.md)
+
+### teff-kenya-trial-interpretation
+
+Targets: teff. Mapped: 2027-01-01.
+
+Kenyan national performance-trial manual interpretation: eight reviewed statements on plot inputs, flowering observation and post-threshing sample count. The later manual is not established as the evaluation method behind earlier releases.
+
+**Not established:** No observed trial result, complete Kenyan production method, climate class, calibrated moisture test or storage approval is supplied. Existing cultivar-list and Ethiopian/home-pilot pages are comparison dependencies, not results certified by this review.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-africa.
+
+[Scoped review](../../../docs/research/global-food/teff-kenya-methods-review.md). Snapshotted concept files:
+
+- [teff-kenya-trial-methods](../../../skills/steelthumb-almanac/references/guides/teff-kenya-trial-methods.md)
+- [teff-kenya-npt-research](../../../skills/steelthumb-almanac/references/sources/teff-kenya-npt-research.md)
+- [teff-kenya-varieties-research](../../../skills/steelthumb-almanac/references/sources/teff-kenya-varieties-research.md)
+- [teff](../../../skills/steelthumb-almanac/references/crops/teff.md)
+- [sow-teff-grain](../../../skills/steelthumb-almanac/references/procedures/sow-teff-grain.md)
+- [harvest-and-clean-teff-grain](../../../skills/steelthumb-almanac/references/procedures/harvest-and-clean-teff-grain.md)
+- [teff-adet-results](../../../skills/steelthumb-almanac/references/guides/teff-adet-results.md)
+
+### watercress-matched-stock-initial-fill
+
+Targets: watercress. Mapped: 2027-01-01.
+
+CTAHR VC-7 named-stock preparation and initial fresh-water tank dilution. The linked review extends the earlier eight stock-handling claims with two volume-dose claims; float setup and food-use boundaries remain separate dependencies.
+
+**Not established:** Current ingredient equivalence, source-water suitability, EC-unit interpretation, material fit and food-production commissioning remain unresolved. No refill dose, protected-house climate specification or geographic suitability is inferred from the publisher location.
+
+Contexts: systems: hydroponic-noncirculating; climates: not assigned; regions: not assigned.
+
+[Scoped review](../../../docs/research/global-food/watercress-initial-dose-review.md). Snapshotted concept files:
+
+- [prepare-watercress-nutrient-stocks](../../../skills/steelthumb-almanac/references/procedures/prepare-watercress-nutrient-stocks.md)
+- [watercress-nutrient-stocks-research](../../../skills/steelthumb-almanac/references/sources/watercress-nutrient-stocks-research.md)
+- [grow-watercress-floating-cover](../../../skills/steelthumb-almanac/references/procedures/grow-watercress-floating-cover.md)
+- [harvest-watercress](../../../skills/steelthumb-almanac/references/procedures/harvest-watercress.md)
+- [watercress](../../../skills/steelthumb-almanac/references/crops/watercress.md)
+- [watercress-research](../../../skills/steelthumb-almanac/references/sources/watercress-research.md)
+
 ## Mapping gaps by axis
 
 Counts show records tagged with each context. Zero means no map record, not no evidence or unsuitable cultivation. Multiple tags do not prove every combination.
@@ -159,7 +255,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 4 |
+| outdoor-ground-bed | 7 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -169,7 +265,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | hydroponic-nutrient-film | 0 |
 | hydroponic-deep-water | 1 |
 | hydroponic-substrate-drip | 0 |
-| hydroponic-noncirculating | 0 |
+| hydroponic-noncirculating | 1 |
 | aquaponic-media-bed | 1 |
 | aquaponic-raft | 0 |
 | aquaponic-nutrient-film | 0 |
@@ -209,13 +305,13 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | Context | Map records |
 | --- | ---: |
 | california-pacific | 0 |
-| japan | 0 |
-| east-africa | 0 |
+| japan | 1 |
+| east-africa | 1 |
 | canada | 0 |
 | nordic | 1 |
 | northeast-africa | 0 |
 | central-europe | 0 |
-| east-mediterranean | 2 |
+| east-mediterranean | 3 |
 | north-africa-maghreb | 0 |
 | west-africa-sahel | 0 |
 | west-africa-humid | 0 |

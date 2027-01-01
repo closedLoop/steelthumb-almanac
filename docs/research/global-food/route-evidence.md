@@ -38,3 +38,7 @@ python -m unittest discover -s scripts -p 'test_route_evidence_map.py'
 The report counts records associated with individual axes. Multiple tags do not imply support for every Cartesian combination. A Swedish calendar cannot establish a whole Nordic cultural or climate range; controlled lighting does not inherit outdoor conditions. The map includes no completeness percentage or suitability label. Completing all map rows would still not complete the global almanac.
 
 Next backfill one reviewed route at a time, preserving named material, season/system, task boundary, inspected evidence and unresolved decisions. Use missing mappings to locate reviews, then use the reviews to choose research gaps. Continue regional discovery beyond the current candidates and keep partial, conflicting, unsuitable and unassessed findings explicit in their substantive reviews. Only a separate requirement-by-requirement global audit could establish the requested comprehensive coverage.
+
+## Recorded backfill reviews
+
+- [Staples, Japanese goumi and watercress](route-backfill-staples-goumi-watercress.md): five manually scoped additions, including a postharvest task with unassigned cultivation axes.

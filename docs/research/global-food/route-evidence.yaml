@@ -223,3 +223,157 @@ records:
     sha256: ab1aed40808e95e6dbdc922fcf1a0b075dcce547c4c812b3d9a9384edd7c5e7f
   - path: skills/steelthumb-almanac/references/procedures/plant-bambara-groundnut.md
     sha256: 9334135faacd907e1b2a3b188aa748d082faa33043cdc8612306bc33ddfbe5e0
+- id: goumi-japanese-cultivar-pruning
+  target_ids:
+  - goumi
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - japan
+  scope: 'Japanese Bikkuri-gumi/Gigantea mapping, conflicting nursery self-fruitfulness statements and
+    deciduous branch-selection pruning: seven reviewed claims. General ground planning and harvest are
+    dependencies, not newly certified Japanese production instructions.'
+  limits: Actual nursery-stock equivalence, compatible pollen donor and bloom overlap, root placement,
+    establishment water/nutrition and food handling remain unresolved. No climate class, whole-Japan suitability,
+    container forcing or evergreen hedge method is implied.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/goumi-japanese-review.md
+    sha256: 980201f52a6b8292d7c76d9ce3335c7275e71e73257bba382c5e5433dc84a6ab
+  concepts:
+  - path: skills/steelthumb-almanac/references/cultivars/goumi-bikkuri-gumi.md
+    sha256: 5420d5c5f604c5c069bd4fea069c4dd27e113d6d9d0d0db9ae28248fbdfd696e
+  - path: skills/steelthumb-almanac/references/procedures/prune-goumi-japanese-deciduous.md
+    sha256: 39a6d8f6decaefa2d5d1cd88cc9603d8211aa0a54d296c782924f17da6b748bf
+  - path: skills/steelthumb-almanac/references/sources/goumi-japanese-research.md
+    sha256: 751764129315bd031ecbb12184cac7fda3537930a6e4448de1e224f2db5f2156
+  - path: skills/steelthumb-almanac/references/crops/goumi.md
+    sha256: 5385707eca729f88c978cf9dc2c37b7f99e523197404434fa0833fa68a1402ed
+  - path: skills/steelthumb-almanac/references/guides/goumi-ground-planning.md
+    sha256: 3486eb91f0490c14f3f4367449adfe3a201d09545eb6db2a13b27ae6e969969d
+  - path: skills/steelthumb-almanac/references/procedures/harvest-goumi.md
+    sha256: 7d01a554bf22bc043d136c44ee84cf733f40fa4956330f0f4b9b13c3faff3417
+  - path: skills/steelthumb-almanac/references/sources/goumi-research.md
+    sha256: a757171c1100e451db270c5a6356563261e9cdab9707217ef3104179690c25cd
+- id: teff-dessie-turkiye-trial
+  target_ids:
+  - teff
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - east-mediterranean
+  scope: 'Dessie sowing-date study at Soke-Aydin, western Turkiye, 2015–2016: eight reviewed identity,
+    establishment and result claims, including failed second grain harvest. Sowing and harvest pages are
+    separately scoped dependencies.'
+  limits: Trial settings are not home-production optima. Irrigation scheduling, local cultivar/seed availability,
+    maturity and calibrated drying/storage methods remain unresolved. East Mediterranean locates the western
+    Turkiye trial, not region-wide suitability; no climate subtype is inferred.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/teff-dessie-review.md
+    sha256: 367faa14525ba81946545572bb562131221fcfb02e3be789132e057b6d9ce220
+  concepts:
+  - path: skills/steelthumb-almanac/references/cultivars/teff-dessie.md
+    sha256: 51547e490c1edd75f56573bd6c89529e7b9f7ade6c1651607a8ebe8357d8ab3f
+  - path: skills/steelthumb-almanac/references/sources/teff-dessie-research.md
+    sha256: e609babe4382862cb895da8f8e41dc913540d94b0d569d4f7f8d4183e5850b2a
+  - path: skills/steelthumb-almanac/references/crops/teff.md
+    sha256: 89d9620ac822ceedc9164e29c3712e10dba7624509da8edda898b3e06975010c
+  - path: skills/steelthumb-almanac/references/procedures/sow-teff-grain.md
+    sha256: 36f146054cadfc9379a4945309709e3ff2b71b19397d558cc16348a0ca6d615f
+  - path: skills/steelthumb-almanac/references/procedures/harvest-and-clean-teff-grain.md
+    sha256: fa8e188a1af30a29f0c2a084e6e9d06074228fc0c14ce6d8f51fb6685f934aa1
+- id: teff-kenya-trial-interpretation
+  target_ids:
+  - teff
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - east-africa
+  scope: 'Kenyan national performance-trial manual interpretation: eight reviewed statements on plot inputs,
+    flowering observation and post-threshing sample count. The later manual is not established as the
+    evaluation method behind earlier releases.'
+  limits: No observed trial result, complete Kenyan production method, climate class, calibrated moisture
+    test or storage approval is supplied. Existing cultivar-list and Ethiopian/home-pilot pages are comparison
+    dependencies, not results certified by this review.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/teff-kenya-methods-review.md
+    sha256: 0280ab5c31e0a7f2ea59a3c03f2600a9f5250fe7b2650afb060bee45be92f6ec
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/teff-kenya-trial-methods.md
+    sha256: fe3475a13307b7cdaa4ffe89ab852b81e0cb3eaa8f93b40bfff03f92813a949d
+  - path: skills/steelthumb-almanac/references/sources/teff-kenya-npt-research.md
+    sha256: 4b976c8d5f470353ee6d115571fefb90627c7985534f782065480d041ecfa103
+  - path: skills/steelthumb-almanac/references/sources/teff-kenya-varieties-research.md
+    sha256: f2c4b86a23c9b4410dfec17ed7f552834826980d8dd9cd9e270639d887078f18
+  - path: skills/steelthumb-almanac/references/crops/teff.md
+    sha256: 89d9620ac822ceedc9164e29c3712e10dba7624509da8edda898b3e06975010c
+  - path: skills/steelthumb-almanac/references/procedures/sow-teff-grain.md
+    sha256: 36f146054cadfc9379a4945309709e3ff2b71b19397d558cc16348a0ca6d615f
+  - path: skills/steelthumb-almanac/references/procedures/harvest-and-clean-teff-grain.md
+    sha256: fa8e188a1af30a29f0c2a084e6e9d06074228fc0c14ce6d8f51fb6685f934aa1
+  - path: skills/steelthumb-almanac/references/guides/teff-adet-results.md
+    sha256: ce94e351b1853fd9f5b793e9e86df93c7880e8d1e75ee27b48bd95fed8cc1392
+- id: watercress-matched-stock-initial-fill
+  target_ids:
+  - watercress
+  systems:
+  - hydroponic-noncirculating
+  climates: []
+  regions: []
+  scope: CTAHR VC-7 named-stock preparation and initial fresh-water tank dilution. The linked review extends
+    the earlier eight stock-handling claims with two volume-dose claims; float setup and food-use boundaries
+    remain separate dependencies.
+  limits: Current ingredient equivalence, source-water suitability, EC-unit interpretation, material fit
+    and food-production commissioning remain unresolved. No refill dose, protected-house climate specification
+    or geographic suitability is inferred from the publisher location.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/watercress-initial-dose-review.md
+    sha256: 5d7b1a1d400c6e98af7f43ea3f5fa6abe85465e94ec803cffe8ea4a7af193d6d
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/prepare-watercress-nutrient-stocks.md
+    sha256: 8e445c4b4a129285d7a4eeab4e0e46b998f59a2f47d3a5435f1fd9a88594110d
+  - path: skills/steelthumb-almanac/references/sources/watercress-nutrient-stocks-research.md
+    sha256: a3af7fe43e214a48bbc6da59c7b7db019f5f3eb54dccc655f43ef1594f9aba1f
+  - path: skills/steelthumb-almanac/references/procedures/grow-watercress-floating-cover.md
+    sha256: 99670c8d4ce02f16b8843125a404b6c846896780cae991fe23f3526b50f86012
+  - path: skills/steelthumb-almanac/references/procedures/harvest-watercress.md
+    sha256: 0178d51f902aa41268c215bf4b5c6a52744360be73bf9ed386c226988c4a7eac
+  - path: skills/steelthumb-almanac/references/crops/watercress.md
+    sha256: c16019e78e9309f2ab975a375cb918e8a5aa64ea1fd8cde7346124352e92d5bc
+  - path: skills/steelthumb-almanac/references/sources/watercress-research.md
+    sha256: 62991110996448217fad88baa0516ac061883d445b622cb09f22f7de1dd380da
+- id: fonio-whitened-grain-cleaning
+  target_ids:
+  - fonio
+  systems: []
+  climates: []
+  regions: []
+  scope: 'Seven reviewed physical-cleaning statements for already hulled and whitened culinary grain:
+    floating-debris removal, heavier-grit separation and drainage. The basin adaptation is explicit; upstream
+    processing and steaming are separate dependencies.'
+  limits: This postharvest task establishes no cultivation system, climate or region-specific suitability,
+    so those axes remain empty. It does not supply dehulling, disinfection, suspect-lot recovery, wet
+    holding or storage drying; operator inspection is not measured food-safety certification.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/fonio-cleaning-review.md
+    sha256: 0813fbca56447521dc3e7a93b0593fce78130b1f58549867579f06ab3b0571a9
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/wash-and-degrit-fonio.md
+    sha256: 87a0701f0c3b3dd8fafde430cdf363e91b3dadab56f87dd15db07b1a7bca5daa
+  - path: skills/steelthumb-almanac/references/sources/fonio-cleaning-research.md
+    sha256: e34839126dfe08a453740b4fe3c47179a310fbdc2030b5d5cc58dece30620683
+  - path: skills/steelthumb-almanac/references/procedures/harvest-and-process-fonio.md
+    sha256: 85e1f1704c18abdfb2dc2388dab4cb1a18cc99f48db4cbf2cabf053738b6c098
+  - path: skills/steelthumb-almanac/references/procedures/steam-fonio.md
+    sha256: 4b2c249f0ce544018e0b59c7999974a4218e12aff6c157322cda2d770f0ad749
+  - path: skills/steelthumb-almanac/references/crops/fonio.md
+    sha256: e4ccbd889adef1f2b2b5ab3c6714deabbac4c62a481156ff94b6981fd649504d
+  - path: skills/steelthumb-almanac/references/sources/fonio-research.md
+    sha256: ff6e9e9e04a7350f553aa6ad2cef76b34ada5c3972e35590f1000435d63b31a7
