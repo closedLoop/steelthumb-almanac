@@ -73,7 +73,7 @@ steelthumb:
 | Decision | Supported guidance or next check |
 | --- | --- |
 | Starting material | Identified nursery stock; [cutting preparation](../procedures/prepare-muntries-cuttings.md) is now supported, but resolve clone identity and the [complete rooting route](../guides/muntries-propagation-evidence.md). |
-| Planting season / depth / spacing | Obtain regional nursery instructions; a spreading habit or trellis height is not a planting interval. |
+| Planting season / depth / spacing | [Ground-planting task](../procedures/plant-muntries-ground.md) supplies root-ball-relative dimensions; local season, spacing and root-handling decisions remain unresolved. |
 | Site | <a id="site"></a>Supplier guidance allows sun/dappled shade and sandy soil.[^tucker-muntries] This is not a comparative fruit-yield trial under shade. |
 | Water / nutrition | <a id="moisture"></a>Maintain moisture at flowering/fruiting and minimise root disturbance.[^tucker-muntries] Water volume, drying threshold and fertiliser inputs remain unresolved. |
 | Support | [Low trellis task](../procedures/train-muntries-trellis.md); established plants only. |
@@ -84,7 +84,7 @@ steelthumb:
 | Greenhouse / water-based systems | A research greenhouse is not a home production protocol. Hydroponics, aquaponics and aeroponics unassessed. |
 | Failure | [Poor fruit set](../guides/muntries-pollination.md#investigate); [crowded support](../procedures/train-muntries-trellis.md#follow-up). |
 
-[Sources and open decisions](../sources/muntries-research.md) retain regional, cultivar and attribution limits. This is a partial draft; complete establishment, harvest and food handling are not yet supported end to end.
+[Sources and open decisions](../sources/muntries-research.md) retain regional, cultivar and attribution limits. This is a partial draft; the ground-planting sequence requires local inputs, and complete establishment, harvest and food handling are not yet supported end to end.
 
 [^kew-muntries]: [Kew — Kunzea pomifera F.Muell., Plants of the World Online](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:597216-1).
 [^tucker-muntries]: [Tucker Bush — Muntries, Kunzea pomifera, undated supplier page](https://tuckerbush.com.au/muntries-kunzea-pomifera/).

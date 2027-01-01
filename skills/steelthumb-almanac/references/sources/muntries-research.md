@@ -19,6 +19,9 @@ sources:
   title: Andrew Fielke — Our Wild Foods to the World, Australian Plants online, March
     2002; reproduced 1997 seminar paper
   resource: https://anpsa.org.au/APOL25/mar02-5.html
+- id: bunnings-muntries
+  title: Bunnings Australia — How to grow muntries; author and revision date unspecified
+  resource: https://www.bunnings.com.au/diy-advice/garden/planting-and-growing/how-to-grow-muntries
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -39,7 +42,7 @@ The report's abstract/methods use differing genotype counts and its aggregate fr
 
 ## Next evidence
 
-Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. Obtain actual planting depth, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply any of those values.
+Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. The ground-planting follow-up below supplies root-ball-relative hole dimensions. Resolve stock-specific root handling, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply those inputs.
 
 Physical fruit picking, washing, storage, freezing and preservation require separate evidence. Container volume and mix are unresolved. No complete greenhouse, hydroponic, aquaponic or aeroponic route is established. Consult named local cultural sources before incorporating community knowledge; a vendor history paragraph does not stand for all Traditional Owners.
 
@@ -51,3 +54,11 @@ Original summaries and links only: no source photographs, tables or substantial 
 [^tucker-muntries]: [Tucker Bush — Muntries, Kunzea pomifera, undated supplier page](https://tuckerbush.com.au/muntries-kunzea-pomifera/).
 [^page-muntries2004]: [Tony Page — Muntries: The domestication and improvement of Kunzea pomifera, RIRDC publication 03/127, January 2004; JCU repository copy](https://researchonline.jcu.edu.au/29025/1/29025_Page_etal_2004.pdf).
 [^fielke-muntries]: [Andrew Fielke — Our Wild Foods to the World, Australian Plants online, March 2002; reproduced 1997 seminar paper](https://anpsa.org.au/APOL25/mar02-5.html).
+
+## Ground-planting follow-up
+
+On 2027-01-01, read Bunnings' identity/appearance, growing/care, watering/feeding, harvest, disease, propagation and safety-tip sections.[^bunnings-muntries] Reopened Tucker Bush's full crop text and relevant care/FAQ paragraphs.[^tucker-muntries] The [ground-planting procedure](../procedures/plant-muntries-ground.md) owns four new claims, preserving the root-handling boundary rather than silently merging directions. Neither page supplies a named-clone planting comparison or a soil-specific irrigation/nutrient plan.
+
+The retailer's pH label does not consistently describe its numerical range; no pH recommendation was imported. Promotional nutrition, generalized disease assurances, harvest waiting language after fertilizer, propagation settings and on-plant storage durations were not adopted. The inspection establishes those exclusions, not their correctness. Retailer image credit to Tucker Bush is not proof that their guidance is independent research. Original source images and passages were not copied.
+
+[^bunnings-muntries]: [Bunnings Australia — How to grow muntries; author and revision date unspecified](https://www.bunnings.com.au/diy-advice/garden/planting-and-growing/how-to-grow-muntries).

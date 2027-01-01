@@ -1859,6 +1859,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant myoga rhizomes in a bed](procedures/plant-myoga-bed.md): Saga planting-stock and bed dimensions with explicitly combined Oita site and moisture guidance.
 - [Plant nagaimo above prepared pipe receivers](procedures/plant-nagaimo-pipe-bed.md): Place identified nagaimo planting stock in a mapped buried-pipe bed and arrange emergence support.
 - [Plant naranjilla in ground and check establishment](procedures/plant-naranjilla-in-ground.md): A field-transplanting task with explicit material, climate, nutrient and drainage prerequisites.
+- [Plant nursery-grown muntries in the ground](procedures/plant-muntries-ground.md): Root-ball-based planting sequence with an explicit nursery-handling decision and local establishment inputs.
 - [Plant nursery-grown sumac](procedures/plant-nursery-sumac.md): A disclosed general shrub-planting adaptation for small container-grown Rhus coriaria.
 - [Plant okra in warm soil or protected pots](procedures/plant-okra.md): Two distinct entry routes: outdoor direct seed and young plants for protected pots.
 - [Plant own-root USask dwarf sour cherries](procedures/plant-own-root-usask-sour-cherries.md): Place container-grown hybrid shrubs using the breeder-program planting branch.
