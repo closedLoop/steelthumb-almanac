@@ -52,6 +52,10 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Plant](../procedures/plant-swiss-chard.md) · [Care and investigate](../procedures/care-for-swiss-chard.md) · [Harvest](../procedures/harvest-swiss-chard.md) · [Grow-bag setup](../systems/outdoor-grow-bags.md).
 
+## South African seasonal evidence
+
+[Historical regional sowing windows](../guides/swiss-chard-south-africa-seasons.md) distinguish frost-free, very cold and other South African areas. Local classification and a complete establishment/harvest route remain open. [Source and access limits](../sources/swiss-chard-south-africa-research.md).
+
 ## Remaining decisions
 
 The [RHS heat-bolting claim](../procedures/care-for-swiss-chard.md#heat-bolting) and [NC State’s contrary statement](../procedures/care-for-swiss-chard.md#heat-disagreement) disagree. That causal disagreement is unresolved: record cultivar, age, overwintering and conditions instead of diagnosing a flower stem from heat alone. The response here is tied to an observed stalk.

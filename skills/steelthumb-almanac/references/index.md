@@ -2382,6 +2382,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sorghum in Sudanese spate-irrigated settings](guides/sorghum-sudan-spate-context.md): Sorghum in Sudanese spate-irrigated settings with evidence boundaries and next decisions.
 - [Sorghum planning evidence from Wad Meskin](guides/sorghum-wad-meskin-context.md): Historical Sudan planting-calendar conflict and hand-weeding context.
 - [Sour-cherry site and care: Minnesota branch](guides/sour-cherry-care-minnesota.md): Initial moisture and failure checks for nursery trees.
+- [South African Swiss chard sowing seasons](guides/swiss-chard-south-africa-seasons.md): Historical regional sowing windows with unresolved local climate classification.
 - [Spider-plant seed: investigate delayed emergence](guides/spider-plant-seed-emergence.md): Separate seed-lot dormancy questions from a field-emergence estimate and unresolved laboratory treatments.
 - [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
 - [Stevia recirculating trial: methods and limits](guides/stevia-recirculating-trial.md): Taiwan study conditions and the decisions still needed for a reproducible growing route.
@@ -2979,6 +2980,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sour-cherry initial research](sources/sour-cherry-research.md): Minnesota and Iowa prose supporting an initial tree-form growing route.
 - [Soursop Research & Source Verification Ledger](sources/soursop-research.md): Verified HTTP 200 primary botanical, university extension, risk-assessment, and peer-reviewed clinical literature backing the Annona muricata OKF collection.
 - [South African nectarine material research](sources/nectarine-south-africa-research.md): Original ARC-NE-2 descriptors and uninspected regional production leads.
+- [South African Swiss chard evidence](sources/swiss-chard-south-africa-research.md): Inspection of the 2008 national brochure and limits of regional sowing guidance.
 - [South Sudan cowpea harvest research](sources/cowpea-south-sudan-research.md): Recovered original methods, site-specific results and unresolved removal basis.
 - [Southern Alberta dry-bean irrigation evidence](sources/dry-bean-alberta-irrigation-research.md): Regional water thresholds, measurement arithmetic and limits of transfer.
 - [Spanish almond rootstock trial research](sources/almond-rootstock-research.md): Original experimental methods and cultivar-specific results.
