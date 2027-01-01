@@ -45,7 +45,7 @@ steelthumb:
 | Decision | Evidence or next action |
 | --- | --- |
 | Planting material / fruiting type | [Material-selection guide](../guides/dabai-planting-material.md); obtain donor and nursery records. |
-| Propagation | [Patch budding through initial union inspection](../procedures/patch-bud-dabai.md) is documented; seed propagation, bud-break management and full aftercare remain incomplete. |
+| Propagation | [Patch budding through initial union inspection](../procedures/patch-bud-dabai.md) and [seed-study interpretation](../guides/dabai-seed-study.md) are documented; executable sowing, bud-break management and full aftercare remain incomplete. |
 | Layout / planting / nutrition / water | [Regional site and layout evidence](../guides/dabai-field-harvest-evidence.md) is available; physical planting, irrigation and soil-specific nutrients remain unresolved. |
 | Pollination | Source terminology differs; confirm actual flowering behaviour and pollination requirements before fixing the layout. |
 | Harvest / food | [Scoped fruit-stage observations](../guides/dabai-field-harvest-evidence.md#observe-fruit-stage) are documented; collection, preparation endpoints and storage need further evidence. |

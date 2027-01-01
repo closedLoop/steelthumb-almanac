@@ -30,6 +30,10 @@ sources:
   title: Department of Agriculture Sarawak — ARC List of Publications, Pearlycia Brooke;
     entries for 2009–2017
   resource: https://doa.sarawak.gov.my/web/subpage/webpage_view/262
+- id: masarip-dabai2020
+  title: Aziela Masarip, Fui Ying Tsan and Darius El Pebrian (2020) — Germination
+    of Canarium odontophyllum Seeds as Affected by Desiccation, Borneo Akademika 4(2):22–29
+  resource: https://ir.uitm.edu.my/id/eprint/35341/1/35341.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,3 +78,13 @@ Read the department's researcher publication list.[^sarawak-brooke-publications]
 The university repository propagation-project page was unavailable during this refresh. Its search abstract remains only a lead; no pruning or laboratory instructions are taken from it.
 
 [^sarawak-brooke-publications]: [Department of Agriculture Sarawak — ARC List of Publications, Pearlycia Brooke; entries for 2009–2017](https://doa.sarawak.gov.my/web/subpage/webpage_view/262).
+
+## Seed-study inspection
+
+On 2027-01-01, retrieved the original Masarip, Tsan and El Pebrian paper's title/abstract, introduction and methods through the beginning of §2.4.[^masarip-dabai2020] Inspected §2.1–2.3 in full. The [seed-study guide](../guides/dabai-seed-study.md) owns four descriptive claims. Later results/discussion, numerical tables and illustrations were not inspected in this pass; subsequent web reads failed. No treatment efficacy, statistical comparison, moisture threshold or long-term storage conclusion is adopted. The report's page header establishes July 2020 and pages 22–29; bibliography snippets with different pagination are not substituted.
+
+The collection-temperature sentence has an unusual day/night ordering; no temperature target is inferred. Likewise, experimental soaking, analytical oven drying and bead regeneration are not home food or nursery instructions. A difference between elapsed time since harvest and laboratory holding remains visible.
+
+The UNIMAS budding-project page failed through the web reader. A direct request remained pending without returning content and was deliberately stopped; no downloaded report or restricted full text was accessed. Its abstract remains a research lead. Bud-break management is still unresolved; no rootstock-pruning instruction is supplied from that lead.
+
+[^masarip-dabai2020]: [Aziela Masarip, Fui Ying Tsan and Darius El Pebrian (2020) — Germination of Canarium odontophyllum Seeds as Affected by Desiccation, Borneo Akademika 4(2):22–29](https://ir.uitm.edu.my/id/eprint/35341/1/35341.pdf).

@@ -2293,6 +2293,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cyprus lemon-balm field planning](guides/lemon-balm-cyprus-field.md): Regional soil, season and row layout with links to distinct harvest products.
 - [Dabai field layout and fruit-stage evidence](guides/dabai-field-harvest-evidence.md): Regional site/layout guidance and a narrowly scoped maturation study with unresolved harvest handling.
 - [Dabai planting-material decisions](guides/dabai-planting-material.md): Regional stock-selection and budding-readiness evidence without a complete propagation recipe.
+- [Dabai seed-study material and timing](guides/dabai-seed-study.md): Interpreting seed identity, preparation and time origins before transferring experimental evidence.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Desert dogwood growing evidence](guides/desert-dogwood-growing.md): Seed swelling, supplier soil guidance and regeneration with clear task limits.
