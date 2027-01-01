@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 3 queued, 195 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+537 candidate names/purposes; 11 queued, 196 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -370,7 +370,16 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Lemon Myrtle | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/lemon-myrtle.md) | Recover actual RIRDC 14-117 artifact; resolve propagation disagreement, nursery-specific first harvest/recovery, spacing and container inputs, drying/storage and regional/controlled-system evidence. See lemon-myrtle-review.md. |
 | Anise Myrtle | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/anise-myrtle.md) | Resolve culinary nursery selection, complete propagation/establishment and harvest-removal limits; inspect drying/storage endpoints and regional/system routes. See anise-myrtle-review.md. |
 | Mountain Pepper | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/mountain-pepper.md) | Resolve sexed nursery stock and flowering overlap; inspect complete establishment, separate leaf/berry picking and storage, then regional and protected/soilless evidence. See mountain-pepper-review.md. |
-| Wattle Seed | queued; australian-native-food-discovery | — | Resolve food-use species individually and distinguish propagation seed from food seed; research cultivation, seed harvest and species-specific preparation before any instruction. See australian-native-food-discovery-review.md. |
+| Wattle Seed | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/elegant-wattle.md) | Acacia victoriae pilot added; obtain complete nursery, seed harvest and species-specific food handling. Nine additional species queued separately. Regional/system coverage remains open. See wattleseed-review.md. |
+| Acacia murrayana wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia pycnantha wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia retinodes wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia rivalis wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia saligna wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia microbotrya wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia jennerae wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia coriacea wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia colei wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 
 ## fruit-and-nut
 

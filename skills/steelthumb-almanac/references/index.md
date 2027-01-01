@@ -183,6 +183,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Egusi-itoo — Melothria sphaerocarpa](crops/egusi-itoo.md): Climbing seed-food crop historically called Cucumeropsis mannii.
 - [Einkorn for food grain](crops/einkorn.md): Hulled wheat with an initial German field-production branch.
 - [Elderberry](crops/elderberry.md): American (Sambucus canadensis) and European black (S. nigra) elderberry cultivation, 1st/2nd-year vs. primocane coppice pruning, stem/unripe-berry cyanogenic hazards, and thermal/low-acid processing safety.
+- [Elegant wattle for wattleseed](crops/elegant-wattle.md): Acacia victoriae seed-crop identity and source-qualified establishment guidance.
 - [Emmer for food grain](crops/emmer.md): Hulled food wheat with German field guidance, a Vermont trial and Ethiopian household context.
 - [Endive and escarole](crops/endive.md): Curly and broad-leaved Cichorium endivia for mature heads, with optional blanching.
 - [English or Persian walnut](crops/english-walnut.md): Juglans regia with initial UK establishment and separately scoped Utah care and harvest evidence.
@@ -1903,6 +1904,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
 - [Select botanically identified murnong stock](procedures/select-murnong-stock.md): Resolve nursery labels before applying species-specific tuber guidance.
 - [Select Cucurbita maxima leaves for harvest](procedures/select-maxima-leaves.md): Leaf-position selection on identified food plants, with unresolved repeat-harvest limits.
+- [Select elegant-wattle planting material](procedures/select-elegant-wattle-material.md): Document species, provenance and propagation purpose before establishing a food-seed crop.
 - [Select mountain pepper stock for leaves or berries](procedures/select-mountain-pepper-stock.md): A nursery selection task that separates crop purpose from reproductive requirements.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
 - [Separate and clean dried cumin seed](procedures/clean-and-dry-cumin-seed.md): Manual seed separation and batch handling; drying endpoint and storage validation remain unresolved.
@@ -2170,6 +2172,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
 - [Dry pea storage: evidence and unresolved endpoints](guides/dry-pea-storage.md): Distinguish harvest moisture, drying and storage monitoring without inventing shelf life.
 - [Early care of USask dwarf sour cherries](guides/usask-sour-cherry-early-care.md): Manage moisture and competing vegetation after own-root shrub planting.
+- [Elegant wattle establishment evidence](guides/elegant-wattle-establishment.md): Regional site guidance and separation of seed propagation from edible-seed production.
 - [Endive and escarole in Italy](guides/endive-italy.md): Regional transplant windows linked to a supplier-specific soil-block procedure.
 - [Endive in German home gardens](guides/endive-germany.md): Season and seedling-stage guidance from a German seed supplier, with remaining transplant decisions.
 - [English-walnut care and cropping decisions](guides/english-walnut-care-and-cropping.md): Keep regional care inputs separate and investigate a poor crop by stage.
@@ -2951,6 +2954,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Watercress: inspected sources and safety boundaries](sources/watercress-research.md): Home pot guidance, water-management differences and limits of educational hydroponic leads.
 - [Waterleaf: inspected sources](sources/waterleaf-research.md): Singapore garden sources, African PROTA production account and retained identity and route differences.
 - [Watermelon research sources](sources/watermelon-research.md): Original regional guidance and limits of the initial sweet-fruit collection.
+- [Wattleseed research sources and gaps](sources/wattleseed-research.md): Elegant-wattle pilot, other species candidates and unresolved cultivation and processing.
 - [Wax-gourd research sources](sources/wax-gourd-research.md): Identity, named seed guidance and regional evidence boundaries.
 - [Western golden currant: research sources](sources/golden-currant-research.md): Inspected landscape and identity references with explicit fruit-production and taxonomy gaps.
 - [White fonio: inspected sources](sources/fonio-research.md): Cultivated identity and scoped West African agronomy with postharvest gaps.
