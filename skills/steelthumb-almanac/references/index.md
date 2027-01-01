@@ -141,6 +141,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Corylus maxima filbert](crops/corylus-maxima.md): Nut-purpose filbert with an initial shared RHS UK planting task and unresolved regional stock identity.
 - [Cowpea — kunde / southern pea](crops/cowpea.md): Food cowpea with separate East African leaf, Kenyan grain and Maryland seed-production branches.
 - [Cranberry (Vaccinium macrocarpon)](crops/cranberry.md): Evergreen trailing Ericaceae bog vine grown in strongly acidic coarse sand or upland moisture-retentive beds; separates upland dry-rake fresh production from commercial wet-flood processing.
+- [Creek wattle — Acacia rivalis](crops/creek-wattle.md): Seed-crop candidate with species-specific collection and limited cultivation evidence.
 - [Cucamelon / Mexican sour gherkin](crops/cucamelon.md): Melothria scabra with crop-specific nursery and fresh-fruit harvest guidance.
 - [Cucumber](crops/cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
 - [Cucumis prophetarum](crops/cucumis-prophetarum.md): Accepted identity and unresolved cultivation and food preparation.
@@ -874,6 +875,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect Acacia colei var. ileocarpa pods](procedures/collect-colei-ileocarpa-pods.md): A variety-specific collection task ending before seed processing and food preparation.
 - [Collect and clean nakati seed](procedures/collect-nakati-seed.md): Mature-fruit seed collection and initial drying, with storage and purity limits.
 - [Collect and dry home-orchard hazelnuts](procedures/collect-and-dry-hazelnuts.md): Oregon home-orchard collection and drying with a kernel-based endpoint.
+- [Collect and separate creek wattle propagation seed](procedures/collect-creek-wattle-seed.md): Maturity and separation steps for documented cultivated Acacia rivalis, ending before storage or sowing.
 - [Collect and thresh mature moth bean](procedures/harvest-moth-bean.md): Supported physical collection with unresolved home drying and storage endpoints.
 - [Collect and thresh perilla seed](procedures/harvest-perilla-seed.md): Maturity, shedding reduction and a disclosed hand-scale collection sequence.
 - [Collect anise seed-spice harvest](procedures/harvest-anise.md): Keep differing maturity cues explicit and collect mature heads.
@@ -2176,6 +2178,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Corn shoots: substrate-tray evidence](guides/corn-shoots-production.md): Blanching, substrate and cutting guidance with unresolved soak and food-handling decisions.
 - [Crandall currant: conflicting pruning guidance](guides/crandall-pruning-evidence.md): Compare two supplier prescriptions before selecting a fruit-pruning system.
 - [Crandall currant: pollination evidence and plant choice](guides/crandall-pollination-evidence.md): Separate supplier expectations, open-orchard observations and experiments on other currants.
+- [Creek wattle growing evidence](guides/creek-wattle-growing.md): Landscape site guidance, seed dormancy and limited regeneration evidence.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
@@ -2504,6 +2507,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cowpea leaf-harvest trial research](sources/cowpea-harvest-trials-research.md): Original evidence access, statistical interpretation and unresolved transfer inputs.
 - [Cowpea: inspected regional guidance](sources/cowpea-research.md): Source passages, harvest-purpose distinctions and unresolved transfer decisions.
 - [Cranberry research: acidic sand-peat bogs, upland beds, and dry vs. wet harvest](sources/cranberry-research.md): Inspected North American university extension and grower publications covering Vaccinium macrocarpon site acidification, sanding/pruning, diagnostics, and fresh vs. processing harvest.
+- [Creek wattle sources and research gaps](sources/creek-wattle-research.md): Botanical, landscape, seed-bank and historical woody-crop evidence with food boundaries.
 - [Cucamelon research sources](sources/cucamelon-research.md): Species-specific seed guidance and retained retailer/template conflicts.
 - [Culantro: inspected sources](sources/culantro-research.md): Puerto Rican production references, Florida home guidance and unresolved system inputs.
 - [Culinary bottle-gourd research sources](sources/bottle-gourd-research.md): Food-stage boundaries and regional production evidence.
