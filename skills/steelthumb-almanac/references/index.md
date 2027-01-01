@@ -2222,6 +2222,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Buckwheat microgreens: interpret storage study scope](guides/buckwheat-microgreen-storage-evidence.md): Separate species, packaging experiments and observation periods before applying storage evidence.
 - [Buckwheat: grain, processing and regional choices](guides/buckwheat-grain-and-regions.md): Connect Ontario and Polish production evidence to the separate harvest and food-processing tasks.
 - [Bulb fennel in Italy](guides/bulb-fennel-italy.md): Italian supplier planting windows, water and harvest references with regional limits.
+- [Bunya food research: keep preparation and mass basis together](guides/bunya-food-study-basis.md): Interpretation of mixed-basis composition evidence without inventing a generic serving profile or home cooking validation.
 - [Bunya germination: separate underground development from shoot emergence](guides/bunya-germination-stages.md): A historical sowing account and original abstract clarify observation stages without supplying a complete nursery protocol.
 - [Cacao regional production systems](guides/cacao-regional-production-systems.md): Attributed regional examples that guide further cultivation and processing research.
 - [Care checks for cultivated Davidsonia jerseyana](guides/davidson-jerseyana-care.md): Stage-specific shelter and moisture guidance with a young-tree leaf-burn investigation.
@@ -2594,6 +2595,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Buckwheat: inspected sources](sources/buckwheat-research.md): Regional production, harvest and moisture disagreements with source lineage.
 - [Bulb fennel research sources](sources/bulb-fennel-research.md): Inspected UK and Utah prose, regional differences and retained route gaps.
 - [Bunching onion research sources](sources/bunching-onion-research.md): Species identity, named supplier reference and separate harvest methods.
+- [Bunya food-study evidence boundaries](sources/bunya-food-study-research.md): Original cooking-method and composition-table inspection with explicit limits on household transfer.
 - [Bunya germination evidence boundaries](sources/bunya-germination-research.md): Named historical grower guidance and abstract-only morphological evidence with nursery inputs left open.
 - [Bunya pine research boundaries](sources/bunya-pine-research.md): Landscape and edible-seed evidence without claiming a complete home food-production route.
 - [Cabbage microgreens: research sources and evidence gaps](sources/cabbage-microgreens-research.md): Source registry and evidence ledger for Brassica oleracea var. capitata red and purple cabbage microgreens across taxonomy, sow-density trials, LED anthocyanin lighting, damping-off pathology, and raw produce food safety.

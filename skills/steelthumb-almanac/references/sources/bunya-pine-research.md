@@ -37,3 +37,5 @@ No real growing attempt was supplied, and no FieldReport was created. Original w
 [^act-bunya]: [ACT Government — Araucaria bidwillii, Plant Species for Urban Landscape Projects in Canberra; undated one-page fact sheet](https://www.cityservices.act.gov.au/__data/assets/pdf_file/0008/1502981/Araucaria-bidwillii.pdf).
 
 A subsequent [germination review](bunya-germination-research.md) adds developmental-stage interpretation and an attributed sowing account. It does not complete nursery or field establishment.
+
+The [food-study review](bunya-food-study-research.md) subsequently inspected original experimental preparation and composition evidence. It preserves mass-basis differences without claiming household processing or storage validation.
