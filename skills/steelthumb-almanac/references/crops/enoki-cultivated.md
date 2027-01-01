@@ -34,6 +34,7 @@ Scope: cultivated fruit bodies from labeled enoki stock. This entry is not a key
 
 | Decision | Supported kit route |
 | --- | --- |
+| Bottle-production context | [Nakano stage controls and source differences](../guides/enoki-nakano-bottle-stages.md); descriptive overview, not a complete manufacturing route. |
 | Start | [Match kit and retain inner bag](../procedures/grow-mori-enoki-kit.md#open) |
 | Conditions | [10–18°C and cool-night requirement](../procedures/grow-mori-enoki-kit.md#temperature) |
 | Surface preparation | [Existing-pin branch](../procedures/grow-mori-enoki-kit.md#scrape), [water and drain](../procedures/grow-mori-enoki-kit.md#soak), [supplied casing](../procedures/grow-mori-enoki-kit.md#case) |

@@ -2268,6 +2268,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Endive and escarole in Italy](guides/endive-italy.md): Regional transplant windows linked to a supplier-specific soil-block procedure.
 - [Endive in German home gardens](guides/endive-germany.md): Season and seedling-stage guidance from a German seed supplier, with remaining transplant decisions.
 - [English-walnut care and cropping decisions](guides/english-walnut-care-and-cropping.md): Keep regional care inputs separate and investigate a poor crop by stage.
+- [Enoki bottle production: Nakano stage distinctions](guides/enoki-nakano-bottle-stages.md): Commercial stage controls and unresolved source differences, kept separate from home-kit directions.
 - [European plum selection and care decisions](guides/european-plum-care-and-selection.md): Distinguish cultivar compatibility, regional site advice and fruit loss.
 - [Fava beans: regional evidence and purpose](guides/fava-regional-evidence.md): Choose the crop purpose and preserve regional and historical limits.
 - [Feldsalat in Bavarian autumn gardens](guides/mache-bavaria.md): Regional sowing and planting windows with explicit protected-crop gaps.
@@ -2868,6 +2869,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Myoga research sources](sources/myoga-research.md): Japanese planter and bud-harvest references with translated scope and source differences.
 - [Mâche research sources](sources/mache-research.md): Inspected supplier routes, differences and system coverage limits.
 - [Nagano peach bag-removal research](sources/peach-colour-research.md): Inspected colour-management manual with diagram, timing and transfer limits.
+- [Nakano enoki production sources and discrepancies](sources/enoki-nakano-research.md): Visually inspected regional production diagram compared with the educe stage overview.
 - [Nameko block cultivation: inspected Kinokkusu evidence](sources/nameko-block-research.md): Fruiting sequence and explicit boundaries around substrate production and yield.
 - [Nameko food preparation and storage evidence](sources/nameko-food-research.md): Yamagata recipe and visually inspected quality-storage leaflet, with general FDA handling kept separate.
 - [Nameko research sources](sources/nameko-research.md): Supplier identity and original outdoor-log instruction inspection with contradictions retained.
