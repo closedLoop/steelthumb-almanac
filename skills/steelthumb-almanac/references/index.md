@@ -45,6 +45,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Asian Persimmon](crops/persimmon-asian.md)
 - [Asparagus](crops/asparagus.md): Perennial spear crop with Minnesota crown establishment and staged harvest guidance.
 - [Atemoya (Annona x atemoya Mabb.): Hybrid Subtropical Growing Profile](crops/atemoya.md): Inter-specific cherimoya x sugar apple hybrid combining cool-subtropical flavor with wider warm-subtropical adaptability, requiring cultivar-specific pollination and pruning, carpel-gap harvest before splitting, and toxic-seed exclusion.
+- [Australian bush tomato](crops/australian-bush-tomato.md): Solanum centrale fruit identity and dry-climate cultivation with separate ripeness and processing gates.
 - [Australian finger lime](crops/finger-lime.md): Fruit-crop identity, nursery-stock decisions and a scoped ripe-fruit picking procedure.
 - [Avocado (Persea americana)](crops/avocado.md): Subtropical and tropical Lauraceae tree with Mexican, Guatemalan, and West Indian races; requires synchronous Type A/B dichogamy management, Phytophthora-free mounded drainage with gypsum, mature dry-matter/oil harvesting for off-tree ripening, and strict persin containment around birds, livestock, and pets.
 - [Bael](crops/bael.md)
@@ -1654,6 +1655,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
 - [Pick lemon myrtle leaves for culinary use](procedures/pick-lemon-myrtle-leaves.md): Supplier-scoped picking from established culinary stock; drying and storage are unresolved.
+- [Pick mature dried Australian bush tomato](procedures/pick-australian-bush-tomato.md): Physical collection from authenticated Solanum centrale, excluding green fruit and leaving food processing separate.
 - [Pick mustard greens](procedures/harvest-mustard-greens.md): Outer-leaf harvesting with a flowering endpoint for the initial Utah route.
 - [Pick oregano shoots](procedures/harvest-oregano.md): Fresh picking with a distinct Greek oregano leaf-retention branch.
 - [Pick ripe coffee cherries](procedures/pick-coffee-cherries.md): A fresh-cherry collection task before separately controlled processing.
@@ -2101,6 +2103,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Assess direct sowing versus transplanting in Maine rice](guides/lowland-rice-maine-establishment.md): A failed-establishment-aware reading of the Wild Folk Farm trial.
 - [Assess lupin grain before food use](guides/lupin-food-assessment.md): Separate low-alkaloid breeding, harvested-batch testing, processing and allergy considerations.
 - [Assess the DeBay passive hydroponic chayote method](guides/chayote-passive-hydroponic-assessment.md): A credited cool-season grower account with explicit barriers to a reproducible nutrient and refill procedure.
+- [Australian bush tomato care evidence](guides/australian-bush-tomato-care.md): Drainage, frost exposure and conditional irrigation without importing ordinary-tomato settings.
 - [Basil growing conditions](guides/basil-growing-conditions.md): Choose an outdoor site or container route and distinguish lamp settings from sun exposure.
 - [Basil use and storage options](guides/basil-storage.md): A sourced dehydrator route for basil leaves; other preservation methods remain separate.
 - [Bele layout in Fiji school gardens](guides/aibika-fiji-layout.md): A visually checked crop-table reference with planting-method limits retained.
@@ -2397,6 +2400,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Asian Persimmon Research Notes](sources/persimmon-asian-research.md)
 - [Asparagus research sources](sources/asparagus-research.md): Inspected Minnesota and UK guidance, retained differences and container limits.
 - [Atemoya (Annona x atemoya Mabb.): Primary Source Verification and Research Notes](sources/atemoya-research.md): Verified botanical, UF/IFAS extension, Queensland DPI interstock, postharvest ethylene/cracking, and phytochemistry references informing the Atemoya OKF collection.
+- [Australian bush tomato research sources and gaps](sources/australian-bush-tomato-research.md): Species and maturity boundaries, historical production uncertainties and inaccessible handbook methods.
 - [Avocado research: Ecogeographical races, Type A/B dichogamy, Phytophthora mounding, dry-matter maturity, and persin safety](sources/avocado-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS CIR1034 and CREC Florida bulletins, UC Riverside flowering/dry-matter protocols, UC IPM & UCCE root-rot and planting guides, Purdue Morton monograph, Merck Veterinary Manual, and ASPCA toxicosis guidance.
 - [Bael Research Notes and Source Registry](sources/bael-research.md)
 - [Bambara groundnut: inspected sources and unresolved routes](sources/bambara-groundnut-research.md): Identity, African context, source-specific methods and incomplete agronomy.

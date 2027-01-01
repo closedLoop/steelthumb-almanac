@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-537 candidate names/purposes; 11 queued, 196 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+537 candidate names/purposes; 10 queued, 197 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -123,7 +123,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Capsicum frutescens peppers | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/capsicum-frutescens-peppers.md) | Verify regional bird-pepper stock and Sudanese/tropical calendars; complete nursery lot decisions, bed row spacing, mature Tabasco container capacity and greenhouse controls. Retain feeding-stage difference; assess soilless protocols and food preservation separately. |
 | Shiro-uri pickling melons | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/shiro-uri.md) | Obtain separate maintained-stock sowing and care instructions for Tamatsukuri Kuromon and Hattori; resolve harvest cues and picking action before any complete route. |
 | Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Resolve Sakai accession lineage and establishment/care/harvest readiness. General dehydrator method available; Sakai-specific quality and complete growing routes remain unassessed. |
-| Bush Tomato | queued; australian-native-food-discovery | — | Resolve the source food species and ripe/dried food part against lookalike and common-name ambiguity; inspect home establishment, harvest and preparation evidence; do not inherit tomato guidance. See australian-native-food-discovery-review.md. |
+| Bush Tomato | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/australian-bush-tomato.md) | Obtain accessible handbook and primary nursery/fruiting methods; resolve irrigation, pollination, final drying and food handling. Regional/container/controlled-system coverage remains open. See australian-bush-tomato-review.md. |
 
 ## root-and-allium
 
