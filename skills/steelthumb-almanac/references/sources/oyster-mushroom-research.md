@@ -28,6 +28,9 @@ sources:
 - id: fieldforest-straw
   title: How to Grow Oyster Mushrooms on Straw — Field & Forest Products
   resource: https://fieldforest.net/how-to-grow-oyster-mushrooms-on-straw/
+- id: north-goa-oyster-2019
+  title: Oyster Mushroom Cultivation — ICAR North Goa, Extension Folder 23/2019
+  resource: https://cms.kvk7.in/assets/uploads/1718873503.Oyster%20Mushroom%20Cultivation.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,3 +77,11 @@ Read original webpage prose, checked by direct HTML retrieval; publication date 
 Fruiting humidity conflicts internally: the overview says ≤75%, while the detailed section says 85–90%. Neither becomes a setting here. Seek supplier clarification before adopting that care route. The beginner dose selection is explicitly editorial; other sources' denominators remain unresolved.
 
 [^fieldforest-straw]: [Field & Forest Products](https://fieldforest.net/how-to-grow-oyster-mushrooms-on-straw/).
+
+## North Goa regional extension — 2026-12-31
+
+Inspected both original PDF pages as rendered images and text, including credits. Prepared/edited by H. R. C. Prabhu and A. R. Desai; published by Eaknath B. Chakurkar, ICAR-CCARI; folder 23/2019.[^north-goa-oyster-2019]
+
+The [regional preparation page](../procedures/prepare-oyster-paddy-straw-goa.md) adopts only the specified thermal/preparation inputs. Chemical treatment, nutritional assertions, food drying and shelf-life statements are not imported. No trial methods or independent replication were inspected. Full cropping and food-handling coverage remains open; this artifact does not establish a named strain's performance.
+
+[^north-goa-oyster-2019]: [Oyster Mushroom Cultivation — ICAR North Goa](https://cms.kvk7.in/assets/uploads/1718873503.Oyster%20Mushroom%20Cultivation.pdf).
