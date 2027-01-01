@@ -2030,6 +2030,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow and maintain safflower](procedures/sow-and-maintain-safflower.md): Separate Tamil Nadu and Utah field settings with an emergence investigation.
 - [Sow and maintain white fonio](procedures/sow-and-maintain-fonio.md): Rainfed field orientation with separate sowing options and local input gaps.
 - [Sow and plant celeriac](procedures/sow-and-plant-celeriac.md): Raise celeriac seedlings and transplant to a prepared outdoor bed.
+- [Sow and raise Illawarra plum seedlings](procedures/raise-illawarra-plum-seedlings.md): Supplier sowing and tube-transfer cues with explicit environmental and seasonal limits.
 - [Sow and thin Kanjime Goromaru spinach](procedures/establish-spinach-goromaru.md): Named-stock outdoor establishment with source-specific season, depth and thinning stages.
 - [Sow and thin Usui peas](procedures/sow-usui-peas.md): Supplier-scoped ground establishment from prepared bed to thinned seedlings.
 - [Sow Armenian snake melon outdoors](procedures/sow-armenian-snake-melon.md): Supplier direct-sowing depth, timing and thinning with explicit row-layout and care gaps.
@@ -2790,6 +2791,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hybrid Caneberries Research Sources](sources/hybrid-caneberries-research.md): Verified HTTP 200 primary botanical, USDA-ARS breeding, university extension, UK RHS, IPM, and postharvest cold-chain references grounding Hybrid Caneberries.
 - [Hyssop Source Notes and Evidence Summary](sources/hyssop-research.md): Verified ITIS taxonomy, US/UK horticulture extension guides, agronomic yield literature, and pinocamphone epilepsy toxicology records for Hyssopus officinalis.
 - [Ice plant culinary research: sensory optima, nitrate-oxalate trade-offs, and Carpobrotus separation](sources/ice-plant-culinary-research.md): Inspected peer-reviewed hydroponic sensory trials, glasshouse mineral/oxalate studies, taxonomic records, and California invasive-weed profiles distinguishing culinary Mesembryanthemum crystallinum from Carpobrotus edulis.
+- [Illawarra plum nursery evidence](sources/illawarra-plum-nursery-research.md): Two supplier originals with a calendar disagreement and incomplete operational controls.
 - [Illawarra plum research boundaries](sources/illawarra-plum-research.md): Original pages inspected, botanical wording differences and outstanding growing decisions.
 - [Indian long pepper: evidence scope and reproductive gaps](sources/long-pepper-research.md): Botanical identity and regional production evidence for Piper longum.
 - [Indoor culinary herb research](sources/indoor-culinary-herbs-research.md): Scope and limitations of shared indoor maintenance guidance.

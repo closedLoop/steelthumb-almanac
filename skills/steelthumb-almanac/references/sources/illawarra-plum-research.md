@@ -36,3 +36,5 @@ Container, greenhouse, hydroponic, aquaponic and aeroponic production remain una
 
 [^aps-plum-pine]: [Australian Plants Society NSW — Podocarpus elatus, 24 July 2023](https://resources.austplants.com.au/plant/podocarpus-elatus/).
 [^sown-plum-pine]: [Save Our Waterways Now — Podocarpus elatus (PODOCARPACEAE) Brown Pine, Plum Pine; revision date unspecified](https://sown.com.au/podocarpus-elatus-podocarpaceae-brown-pine-plum-pine/).
+
+Subsequent [nursery research](illawarra-plum-nursery-research.md) adds separately attributed supplier sowing and tube-transfer guidance. Full operating controls and final field establishment remain unresolved.

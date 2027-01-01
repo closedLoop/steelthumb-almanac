@@ -44,7 +44,7 @@ steelthumb:
 | Decision | Supported scope or next action |
 | --- | --- |
 | Planting material | Use the [stock-sex decision guide](../guides/illawarra-plum-food-and-pollination.md) before selecting plants for food production. |
-| Season / depth / spacing | Obtain local nursery instructions for the supplied stock and available space; no complete establishment method is supported yet. |
+| Season / depth / spacing | [Seed sowing and nursery transfer](../procedures/raise-illawarra-plum-seedlings.md) now have supplier guidance; resolve the seasonal difference, container/environment inputs and final planting layout. |
 | Light / soil | <a id="site"></a>Its garden guidance allows full sun or part shade and favours rich, moist, well-drained soil.[^aps-plum-pine] |
 | Water / nutrition / pruning | Local quantities, root-zone checks and pruning limits remain unresolved. |
 | Pollination / missing crop | [Separate stock sex, pollen availability and observed reproductive stage](../guides/illawarra-plum-food-and-pollination.md#investigate). |
