@@ -56,7 +56,7 @@ The edible purpose here is mature grain for later processing. This does not esta
 | Pollination | [Flowering and bee activity](../procedures/care-for-buckwheat.md#pollination) |
 | Readiness / cut | [Partial seed maturity, then harvest](../procedures/harvest-buckwheat.md); no universal maturity-day promise |
 | Stored grain | [Drying and moisture disagreement](../procedures/dry-buckwheat-grain.md); a drying plan is a prerequisite |
-| Food processing | [Hand-mill flour task](../procedures/mill-buckwheat-flour.md); [whole-groat processing remains separate](../guides/buckwheat-grain-and-regions.md#processing) |
+| Food processing | [Hand-mill flour task](../procedures/mill-buckwheat-flour.md) and [USU mixed-flour pancakes](../procedures/cook-buckwheat-pancakes.md); [whole-groat processing remains separate](../guides/buckwheat-grain-and-regions.md#processing) |
 
 [Plant](../procedures/plant-buckwheat.md) · [Care](../procedures/care-for-buckwheat.md) · [Harvest](../procedures/harvest-buckwheat.md) · [Regional guide](../guides/buckwheat-grain-and-regions.md) · [Sources](../sources/buckwheat-research.md).
 

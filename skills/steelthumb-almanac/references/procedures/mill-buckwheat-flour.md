@@ -10,6 +10,10 @@ sources:
 - id: fda-raw-flour
   title: US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts
   resource: https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts
+- id: usu-buckwheat
+  title: Utah State University Extension, Food Sense — Cooking Buckwheat / Begging for Buckwheat; undated
+    three-page handout
+  resource: https://extension.usu.edu/fscreate/files/handout_buckwheat.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -75,6 +79,16 @@ steelthumb:
     - source_id: fda-raw-flour
       relation: supports
       locator: Opening advice; Flour Facts
+  - id: cold-storage
+    kind: recommendation
+    statement: USU favors refrigerating or freezing buckwheat flour over pantry storage.
+    applicability:
+      conditions: General buckwheat flour quality guidance; no tested keeping interval for this home-milled
+        product.
+    evidence:
+    - source_id: usu-buckwheat
+      relation: supports
+      locator: PDF page 3, storage note below pancakes
   relations:
   - predicate: applies_to
     target: /crops/buckwheat.md
@@ -106,14 +120,18 @@ Keep the sifted flour and retained coarse material separate. If coarse hull piec
 
 <a id="small-batch"></a>Bonsall favors small batches because the flour retaining germ and bran is perishable.[^bonsall-buckwheat]
 
-Label the grain lot and milling date. Match the quantity to an intended cooked recipe; storage packaging, conditions and keeping time still require a suitable food-storage source. Do not substitute the unground grain's moisture endpoint for a flour shelf-life guarantee.
+<a id="cold-storage"></a>USU favors refrigerating or freezing buckwheat flour over pantry storage.[^usu-buckwheat]
+
+Label the grain lot and milling date. Match the quantity to an intended cooked recipe; packaging and a measured keeping interval for this home-milled flour remain unresolved. The handout’s keeping interval concerns purchased products and is not assigned to this batch. Do not substitute the unground grain's moisture endpoint for a flour shelf-life guarantee.
 
 <a id="raw"></a>FDA advises against eating or tasting uncooked flour, dough or batter.[^fda-raw-flour]
 
-Check texture visually rather than tasting raw flour. Use an appropriate cooked preparation and its instructions; this page supplies no validated home flour heat-treatment shortcut or noodle recipe. Follow the mill's cleaning instructions after use and record the equipment, fraction handling and result if contributing a real report. No supplied garden or kitchen outcome is asserted.
+Check texture visually rather than tasting raw flour. The [USU pancake task](cook-buckwheat-pancakes.md) supplies one mixed-flour preparation. Use its instructions; this page supplies no validated home flour heat-treatment shortcut or noodle recipe. Follow the mill's cleaning instructions after use and record the equipment, fraction handling and result if contributing a real report. No supplied garden or kitchen outcome is asserted.
 
 [Crop hub](../crops/buckwheat.md) · [Inspected sources](../sources/buckwheat-research.md).
 
 [^bonsall-buckwheat]: [Will Bonsall — Buckwheat; The Maine Organic Farmer & Gardener, Winter 2014–2015](https://www.mofga.org/resources/gardening/buckwheat-2/).
 
 [^fda-raw-flour]: [US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts](https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts).
+
+[^usu-buckwheat]: [Utah State University Extension, Food Sense — Cooking Buckwheat / Begging for Buckwheat; undated three-page handout](https://extension.usu.edu/fscreate/files/handout_buckwheat.pdf).

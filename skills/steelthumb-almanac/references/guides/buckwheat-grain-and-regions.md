@@ -15,6 +15,10 @@ sources:
 - id: pnw-buck
   title: Breslauer, O’Dea, Bramwell and Murphy — Buckwheat Production West of the Cascades, PNW732 (2023)
   resource: https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-4763-sku-PNW732.pdf
+- id: maff-nagano-soba
+  title: Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture
+    Rural Culture Association
+  resource: https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -49,6 +53,26 @@ steelthumb:
     - source_id: pnw-buck
       relation: supports
       locator: Processing and Marketing Opportunities, page 17
+  - id: nagano
+    kind: descriptive
+    statement: MAFF identifies teuchi soba as a regional cuisine throughout Nagano Prefecture.
+    applicability:
+      conditions: MAFF regional food account; not an exhaustive description of Japanese soba or a cultivation
+        calendar.
+    evidence:
+    - source_id: maff-nagano-soba
+      relation: supports
+      locator: Main lore areas; History/origin/related events
+  - id: ina
+    kind: descriptive
+    statement: MAFF describes Ina’s Takato-soba with daikon juice and grilled miso in the dipping sauce.
+    applicability:
+      conditions: MAFF regional food account; not an exhaustive description of Japanese soba or a cultivation
+        calendar.
+    evidence:
+    - source_id: maff-nagano-soba
+      relation: supports
+      locator: How to eat
 ---
 
 # Buckwheat: grain, processing and regional choices
@@ -80,3 +104,13 @@ Identify region-suited named material and current guidance for Sweden, Japan, Na
 [^poland-buck]: [Teresa Giel, Śląski Ośrodek Doradztwa Rolniczego — Uprawa gryki](https://www.gov.pl/attachment/542a2edf-e6a6-4aa7-b0ca-1416f8a46a4d).
 [^mu-buck]: [Rob Myers, University of Missouri Extension — Growing Buckwheat for Grain or Cover Crop Use, G4163](https://extension.missouri.edu/publications/g4163).
 [^pnw-buck]: [Breslauer, O’Dea, Bramwell and Murphy — Buckwheat Production West of the Cascades, PNW732 (2023)](https://wpcdn.web.wsu.edu/wp-ecommerce/uploads/sites/2/product-4763-sku-PNW732.pdf).
+
+## Attributed Nagano food context
+
+<a id="nagano"></a>MAFF identifies teuchi soba as a regional cuisine throughout Nagano Prefecture.[^maff-nagano-soba]
+
+<a id="ina"></a>MAFF describes Ina’s Takato-soba with daikon juice and grilled miso in the dipping sauce.[^maff-nagano-soba]
+
+MAFF credits its recipe provider as the Nagano Prefecture Rural Culture Association. The page explicitly allows regional and household variation. These accounts do not establish one universal soba flour blend or a home noodle-making protocol. Its English boiling instruction needs clarification against the Japanese original before operational use. For a currently documented flour preparation, follow the separate [USU pancake task](../procedures/cook-buckwheat-pancakes.md); it is not presented as Nagano cuisine.
+
+[^maff-nagano-soba]: [Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture Rural Culture Association](https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html).

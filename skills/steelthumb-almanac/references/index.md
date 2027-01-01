@@ -938,6 +938,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect, Chill, Evaporate, and Hot-Pack Sugar Maple Sap into Syrup](procedures/harvest-sugar-maple.md): Freeze-thaw daily sap pickup, cold storage <=38 F, two-stage filtration, lead-free boiling to 66-67% Brix (7.1-7.25 F rise), hot-pack at 185 F, and bud-swell spile removal.
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
+- [Cook buckwheat and whole-wheat pancakes](procedures/cook-buckwheat-pancakes.md): USU Food Sense flour recipe, with measured ingredients and a cooked-food handoff.
 - [Cook dehulled pearl millet as rice](procedures/cook-pearl-millet-grain.md): Explicit adaptation of FAO millet cooking, supported by pearl-millet food-use guidance.
 - [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.

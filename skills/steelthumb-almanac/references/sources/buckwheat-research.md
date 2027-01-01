@@ -23,6 +23,14 @@ sources:
 - id: fda-raw-flour
   title: US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts
   resource: https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts
+- id: usu-buckwheat
+  title: Utah State University Extension, Food Sense — Cooking Buckwheat / Begging for Buckwheat; undated
+    three-page handout
+  resource: https://extension.usu.edu/fscreate/files/handout_buckwheat.pdf
+- id: maff-nagano-soba
+  title: Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture
+    Rural Culture Association
+  resource: https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -58,3 +66,13 @@ Read FDA’s original opening advice, Flour Facts and resource section. The reta
 [^bonsall-buckwheat]: [Will Bonsall — Buckwheat; The Maine Organic Farmer & Gardener, Winter 2014–2015](https://www.mofga.org/resources/gardening/buckwheat-2/).
 
 [^fda-raw-flour]: [US Food and Drug Administration — Flour Is a Raw Food and Other Safety Facts](https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts).
+
+## Cooking, flour storage and regional food extension, inspected 2027-01-01
+
+Read the original three-page USU Food Sense handout, including the groat methods, recipes and storage note. Visually checked PDF page 3 to distinguish the pancake ingredients from the adjacent chicken recipe and to verify fractions, units and institutional credit. No named author or publication date was found in the inspected handout. The pancake task retains the formula and method; the milling task adds the flour cold-storage preference. The purchased-product keeping interval is not transferred to home-milled flour. No nutrition, therapeutic, groat shelf-life or freezing-performance claim is adopted.[^usu-buckwheat]
+
+Read MAFF’s original English Teuchi soba page, including Nagano attribution, eating customs, ingredients, instructions and recipe-provider credit. Only prefectural context and the Ina dipping-sauce account are adopted. The English boiling passage is unclear, and the Japanese original has not yet been inspected. No harvest calendar, agricultural climate claim, flour blend or full soba recipe is imported. No source pictures or expressive recipe prose are copied.[^maff-nagano-soba]
+
+[^usu-buckwheat]: [Utah State University Extension, Food Sense — Cooking Buckwheat / Begging for Buckwheat; undated three-page handout](https://extension.usu.edu/fscreate/files/handout_buckwheat.pdf).
+
+[^maff-nagano-soba]: [Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture Rural Culture Association](https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html).
