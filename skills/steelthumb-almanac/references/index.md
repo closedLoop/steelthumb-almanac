@@ -365,6 +365,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pink oyster mushroom (Pleurotus djamor)](crops/pink-oyster.md): Warm-tropical fungi fruiting bodies (not true plants) killed by standard refrigeration (<46-50 F), prized for rapid 7-14 day flushes and ultra-short 1-2 day fresh shelf life.
 - [Pioppino (Cyclocybe aegerita)](crops/pioppino.md)
 - [Pistachio](crops/pistachio.md): Deciduous dioecious tree nut (Pistacia vera) adapted to cool winters and long, hot, dry summers, requiring compatible male-female chill alignment, Verticillium-tolerant rootstocks, and rapid 24-hour hulling and drying to control aflatoxin.
+- [Pistacia atlantica for Cyprus resin use](crops/pistacia-atlantica-resin.md): Identity and processed-gum purpose, with nursery and home-harvest decisions still unresolved.
 - [Plantain](crops/plantain.md): Starchy cooking Musaceae hybrid (Musa × paradisiaca L., AAB French and Horn/False Horn groups), distinguished from sweet dessert bananas by resistant cooking starch across green-to-blackened culinary stages, higher density plantings, severe banana weevil and Black Sigatoka vulnerability, clean corm paring or hot-water treatment, and heavy potassium feeding.
 - [Pointed gourd](crops/pointed-gourd.md): Trichosanthes dioica with planting-material and protected-cultivation evidence boundaries.
 - [Pole snap bean](crops/pole-bean.md): Climbing common beans for tender pods, with separate UK and California establishment routes.
@@ -2685,6 +2686,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes](sources/pink-oyster-research.md): Source synthesis covering tropical fungi biology, lethal <46-50 F cold-storage evidence, supplier boilerplate conflicts, rapid ambient spoilage, and respiratory PPE.
 - [Pioppino (Cyclocybe aegerita) Evidence & Cultivation Research Dossier](sources/pioppino-research.md)
 - [Pistachio Research Sources](sources/pistachio-research.md): Verified primary taxonomic, university extension, IPM, and aflatoxin food-safety sources supporting the pistachio OKF crop collection.
+- [Pistacia atlantica resin evidence](sources/pistacia-atlantica-resin-research.md): Taxonomic join, Cyprus processed-gum use and unresolved nursery and harvest evidence.
 - [Plantain source research and evidence synthesis](sources/plantain-research.md): Source dossier for Musa × paradisiaca (AAB cooking plantains) covering French vs Horn classification, clean corm paring and hot-water treatment, intensive spacing and potassium demand, banana weevil IPM, Black Sigatoka deleafing, and stage-separated green-to-blackened culinary processing.
 - [Pointed-gourd research sources](sources/pointed-gourd-research.md): Original regional reports and limits on propagation and protected-culture transfer.
 - [Pole snap bean: inspected sources](sources/pole-bean-research.md): Species and purpose boundaries, regional establishment alternatives and care limitations.

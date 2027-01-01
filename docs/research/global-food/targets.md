@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-514 candidate names/purposes; 2 queued, 184 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+514 candidate names/purposes; 1 queued, 185 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -566,5 +566,5 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Mushroom plant Rungia | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/mushroom-plant-rungia.md) | Document glasshouse PPFD/fertigation EC curves, controlled postharvest cold-chain decay trials beyond 2-3 days, and landrace/germplasm variation outside Papua New Guinea. |
 | Culinary seaweeds controlled culture | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/culinary-seaweeds-controlled-culture.md) | Track harmonized EU/US raw-seaweed Cd and iAs MLs, establish tolerable daily intake guidance for Palmaria kainic acid, and benchmark kWh/kg DW CAPEX parity between closed-loop recirculated tanks and drip greenhouses. |
 | Sugar maple | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/sugar-maple.md) | Incorporate backyard landscape vs forest sugarbush tap-yield and sap-Brix field reports across marginal southern zones. |
-| Pistacia atlantica resin-purpose candidate | queued; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | — | Resolve source taxon Pistacia atlantica subsp. Cypricola and resin identity, current provenance and food-use scope; assess lawful planting stock, home-growing feasibility, sustainable harvest and processing before any chewing/food recommendation. Do not inherit Pistacia vera nut guidance. |
+| Pistacia atlantica resin-purpose candidate | researching; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | [Page](../../../skills/steelthumb-almanac/references/crops/pistacia-atlantica-resin.md) | Identity joined to accepted P. atlantica; processed chewing-gum scope documented. Obtain visually inspectable Cyprus nursery protocol 63 (2017), reconcile prompt seed use with collection/sowing seasons, then research local stock, establishment, sustainable resin harvest and tested processing. No complete growing-to-food route. |
 
