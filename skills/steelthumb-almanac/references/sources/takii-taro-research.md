@@ -27,3 +27,7 @@ Fertilizer quantities use uncalibrated handfuls and spoons without a complete pr
 Local timing, planting-material health, soil preparation, mulch installation and subsequent care remain site-specific inputs. A general Japanese garden method does not close Osaka, container or controlled-system coverage.
 
 [^takii-itagi-taro]: [Toshitaka Itagi, Takii — 里芋（サトイモ）の栽培方法・育て方](https://shop.takii.co.jp/info/article/detail/taro1302).
+
+## Whole-clump harvest follow-up — 2026-12-31
+
+Reopened original article and downloaded the harvest illustration after browser image retrieval failed. Visually inspected both harvest branches and the bottom handling note. The [lifting task](../procedures/harvest-taro-takii.md) owns three new claims; the early small-corm branch, calendar months and cooking suggestion were not adopted. No fixed digging radius inferred from the drawing. Storage guidance was used only for attached-clump handling, not pit design or shelf life.[^takii-itagi-taro]

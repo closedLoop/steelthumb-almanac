@@ -72,6 +72,8 @@ After planting, record stock, layout, actual soil cover and film installation. I
 
 If emergence is uneven, inspect failed positions for absent or decayed corms and record soil moisture, cover depth and whether shoots were trapped below film. These are proposed observations, not a disease diagnosis. Seek local advice for repeated loss before replanting. Use the [taro hub](../crops/taro.md) for later care, retaining each route's regional limits; Japanese fertilization, irrigation and earthing-up still need a complete local plan.
 
+For a later whole-clump harvest, use [Takii lifting guidance](harvest-taro-takii.md) after confirming local readiness.
+
 [Ishikawa Wase reference](../cultivars/taro-ishikawa-wase.md) · [Source and diagram interpretation](../sources/takii-taro-research.md).
 
 [^takii-itagi-taro]: [Toshitaka Itagi, Takii — 里芋（サトイモ）の栽培方法・育て方](https://shop.takii.co.jp/info/article/detail/taro1302).

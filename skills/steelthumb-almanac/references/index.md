@@ -1642,6 +1642,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Investigate suspected rust on oregano](procedures/investigate-oregano-rust.md): Observe rust-like signs, obtain identification and choose a scoped response.
 - [Lay out a Crandall currant row](procedures/lay-out-crandall-currant.md): Mark a supplier-described layout before planting; transplant inputs must be obtained separately.
 - [Lay out a watercress floating cover](procedures/lay-out-watercress-floating-cover.md): Nominal-panel net-pot coordinates, floating clearance and actual-pot fit checks.
+- [Lift a taro clump using Takii guidance](procedures/harvest-taro-takii.md): A Japanese garden whole-clump lifting task that preserves attached corms.
 - [Lift and hold ground-grown horseradish roots](procedures/lift-horseradish-roots.md): Minnesota hand digging and trimming, with separately scoped intact-root refrigeration and Iowa storage conditions.
 - [Lift and prepare forcing-chicory roots](procedures/prepare-chicory-for-forcing.md): Select, trim and hold outdoor-grown roots for the RHS home forcing route.
 - [Lift and renew saffron corms](procedures/divide-saffron-corms.md): Recover sound dormant planting stock from an established saffron bed.

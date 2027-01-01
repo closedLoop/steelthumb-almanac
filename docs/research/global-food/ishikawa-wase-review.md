@@ -31,3 +31,19 @@ Reader walk starts with identified unsprouted stock and prepared ground, resolve
 Skill reflection: visual verification was essential because image alternative text mislabeled a measurement. Existing skill instructions already require original graphic inspection; no amendment needed.
 
 Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,020 concepts), canonical and standalone copied-bundle checks (3,021 documents, 9,733 claims, 18,640 local references each), three claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual prose/diagram and navigation checks completed. Full OKF/PROV conformance, independent review, field efficacy and global completeness remain untested.
+
+## Takii whole-clump harvest follow-up — 2026-12-31
+
+Codex author review after `d453c4d`. Added [lifting procedure](../../../skills/steelthumb-almanac/references/procedures/harvest-taro-takii.md), three claims, source inspection and crop/planting navigation. Reopened original article; downloaded actual harvest illustration after browser image failure. Visually checked early selective and whole-clump panels and bottom storage-handling note. Adopted only cutting, broad hoe lifting and attached-clump handling. No calendar, fixed digging distance, pit design or incomplete steaming instruction imported.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Lifting procedure | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger addition | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and planting navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Reader walk establishes cultivar-specific local readiness first, clears foliage, loosens/lifts the clump, inspects damage and records observations. Deductions: readiness is a prerequisite, tool geometry depends on actual roots and full storage remains unresolved. Detached/cut corms trigger tool-position/support review; tissue decline is not automatically mechanical damage. The task ends at lifted, inspected clumps and does not complete storage or food preparation. No blocker within that task scope; no field trial or global coverage claim. Previous claims not recertified.
+
+Skill reflection: existing task-boundary and original-image rules handled early-versus-main harvest and storage wording; no amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,021 concepts), canonical and standalone copied-bundle checks (3,022 documents, 9,736 claims, 18,651 local references each), three claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual image/prose and navigation checks completed. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
