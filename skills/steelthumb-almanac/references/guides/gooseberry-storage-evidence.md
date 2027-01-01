@@ -57,7 +57,7 @@ sources:
 
 # Interpret gooseberry storage and affected-fruit evidence
 
-Use this guide to evaluate a proposed extended-storage method before applying it to a household harvest. The maintained [picking task](../procedures/harvest-gooseberry.md) provides basic handling; it promises no number of storage days.
+Use this guide to evaluate a proposed extended-storage method before applying it to a household harvest. The maintained [picking task](../procedures/harvest-gooseberry.md) provides basic handling; it promises no number of storage days. A separate [unsweetened freezing route](../procedures/freeze-gooseberry.md) is now available.
 
 ## Historical commercial observations
 

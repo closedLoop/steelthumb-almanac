@@ -1197,7 +1197,8 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
 - [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
 - [Form raised nursery beds for finger millet](procedures/form-finger-millet-nursery-beds.md): TNAU nursery-bed geometry and inlet arrangement, separate from fertility and sowing.
-- [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Direct dry-pack preparation, container headspace, freezing and refrigerator thawing.
+- [Freeze gooseberries without added sugar](procedures/freeze-gooseberry.md): Purpose-specific maturity and preparation, linked to a shared direct or tray freezing task.
+- [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Redcurrant-specific preparation followed by the shared direct or tray packing procedure.
 - [Fruit a purchased shiitake block](procedures/fruit-purchased-shiitake-block.md): Field & Forest first-flush setup, dry-condition response and harvest handling.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
@@ -1709,6 +1710,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
 - [Pack rutabagas for household root-cellar storage](procedures/pack-rutabaga-root-cellar.md): OSU sawdust packing with traced Missouri storage targets and an explicit humidity alternative.
+- [Pack, freeze and thaw prepared redcurrants or gooseberries](procedures/pack-freeze-prepared-berries.md): Shared unsweetened direct and tray packing, with distinct headspace rules and household cold-chain checks.
 - [Pick and handle gooseberries](procedures/harvest-gooseberry.md): Regional cooking-stage harvest, ripe cues and household hygiene without an unsupported storage deadline.
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Armenian snake melon](procedures/pick-armenian-snake-melon.md): Named-stock immature harvest cue, stem cutting and qualified fruit-shape investigation.
@@ -2993,6 +2995,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry high-tunnel research source](sources/raspberry-tunnel-research.md): Inspected regional advisory and boundaries on protected-crop transfer.
 - [Raspberry research sources](sources/raspberry-research.md): Inspected RHS, Minnesota and Maryland guidance with bearing-type and regional limits.
 - [Raspberry Shortcake research sources](sources/raspberry-shortcake-research.md): Supplier identity and care passages for a named compact raspberry.
+- [Redcurrant and gooseberry freezing research](sources/berry-freezing-research.md): Original crop-specific preparation and shared packing inspection, with distinct direct and tray branches.
 - [Redcurrant freezing research notes](sources/redcurrant-freezing-research.md): Original-source inspection, red-fruit scope and limits of dry-pack preservation guidance.
 - [Redcurrant: sources and route differences](sources/redcurrant-research.md): Inspected regional guidance, bush-training alternatives and unresolved pot setup.
 - [Refractometer research sources](sources/refractometer-research.md): Inspected instrument manuals and boundaries of application to crop measurements.

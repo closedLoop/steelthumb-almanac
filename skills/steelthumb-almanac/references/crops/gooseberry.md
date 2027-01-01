@@ -48,6 +48,7 @@ Keep the cultivar label and training form. This hub covers nursery fruit bushes 
 | Dormant stock delay | [Ontario temporary holding](../procedures/hold-dormant-currant-gooseberry-stock.md) |
 | Prune | [UK bush alternatives, Ontario renewal and single-cordon stages](../procedures/prune-gooseberry.md); choose the existing architecture |
 | Pick | [Cultivar color, softer fruit and easy separation](../procedures/harvest-gooseberry.md#ripe-cues); [UK cooking-stage alternative](../procedures/harvest-gooseberry.md#uk-culinary-pick) |
+| Freezing | [Pie/jelly maturity and unsweetened direct or tray packing](../procedures/freeze-gooseberry.md) |
 | Food handling | [Household refrigeration and washing](../procedures/harvest-gooseberry.md#refrigerate); [extended-storage evidence limits](../guides/gooseberry-storage-evidence.md) |
 | Mildew check | [Patch color and distorted tips](../procedures/prune-gooseberry.md#mildew-check); diagnosis and [scoped removal](../procedures/prune-gooseberry.md#mildew-response) |
 | Light, mature habit, establishment interval | Obtain cultivar- and site-specific nursery guidance; the establishment review does not establish these values |

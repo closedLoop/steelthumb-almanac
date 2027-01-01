@@ -48,7 +48,7 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 | Water / nutrition | [Ground versus container care](../procedures/care-for-redcurrant.md) |
 | Pruning | [Choose a regional bush-training method](../procedures/prune-redcurrant.md); avoid combining cuts |
 | Harvest | [Fruit readiness and whole-truss cutting](../procedures/harvest-redcurrant.md#cut) |
-| Freezing | [Unsweetened direct pack and cold-chain requirements](../procedures/freeze-redcurrant.md) |
+| Freezing | [Unsweetened direct or tray pack and cold-chain requirements](../procedures/freeze-redcurrant.md) |
 | Leaf loss | [Inspect larvae before selecting a response](../procedures/care-for-redcurrant.md#sawfly) |
 
 [Plant](../procedures/plant-redcurrant.md) → [care](../procedures/care-for-redcurrant.md) → [prune](../procedures/prune-redcurrant.md) → [harvest](../procedures/harvest-redcurrant.md) · [Sources](../sources/redcurrant-research.md).

@@ -101,7 +101,7 @@ Before preparation or eating, wash fruit under running water and dry with a clea
 
 Wash hands and keep produce and its utensils separate from raw meat, poultry and seafood.[^fda-produce] No shelf-life endpoint is inferred from the refrigerator limit. For visible fungal growth or uncertain decay, obtain food-safety advice rather than treating the plant disease description as a reliable kitchen diagnosis. The RHS mildew-specific food statement and the limits of older commercial-storage sources are documented in [storage evidence](../guides/gooseberry-storage-evidence.md).
 
-For freezing, jam or canning, obtain a tested recipe with quantities, process and altitude adjustments where relevant. Those tasks are not supplied by an instruction to pick under-ripe fruit. [Pruning](prune-gooseberry.md), [establishment](establish-gooseberry.md) and [inspection scope](../sources/gooseberry-research.md).
+For freezing, use [gooseberry preparation and the shared packing task](freeze-gooseberry.md). Jam, jelly or canning still require a tested recipe with quantities, process and altitude adjustments where relevant; freezing preparation does not supply those later tasks. [Pruning](prune-gooseberry.md), [establishment](establish-gooseberry.md) and [inspection scope](../sources/gooseberry-research.md).
 
 [^rhs_gooseberry_grow]: [Royal Horticultural Society (RHS) — How to Grow Gooseberries](https://www.rhs.org.uk/fruit/gooseberries/grow-your-own).
 

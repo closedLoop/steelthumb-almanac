@@ -48,7 +48,7 @@ Inspected 2026-12-31. Read the original NCHFP HTML sections named below. Guidanc
 
 The first six pages credit *So Easy to Preserve*, sixth edition (2014), Bulletin 989, revised by Elizabeth L. Andress and Judy A. Harrison, University of Georgia. They are connected parts of the same guidance, not six independent trials. The overview’s publication/revision date was not established. The underlying printed book and experimental validation records were not separately inspected.
 
-All eight [procedure claims](../procedures/freeze-redcurrant.md) were checked against their passages, including headspace type, temperature ceilings and loading basis. Celsius values are explicitly approximate conversions. Equipment organization and follow-up records are editorial application. No nutritional, cultivar-storage-life or global cold-chain performance claim is made. Next obtain separately scoped black/white-currant food guidance, cultivar-quality evidence and any outage/refreezing decision support before extending those tasks. Existing [redcurrant cultivation research](redcurrant-research.md) remains separate.
+At that review, all eight claims in the [redcurrant procedure](../procedures/freeze-redcurrant.md) were checked against their passages, including headspace type, temperature ceilings and loading basis. Celsius values are explicitly approximate conversions. Equipment organization and follow-up records are editorial application. No nutritional, cultivar-storage-life or global cold-chain performance claim is made. Next obtain separately scoped black/white-currant food guidance, cultivar-quality evidence and any outage/refreezing decision support before extending those tasks. Existing [redcurrant cultivation research](redcurrant-research.md) remains separate.
 
 [^nchfp-currants]: [NCHFP — Freezing Currants](https://nchfp.uga.edu/how/freeze/fruits/freezing-currants/).
 
@@ -64,3 +64,5 @@ All eight [procedure claims](../procedures/freeze-redcurrant.md) were checked ag
 
 [^nchfp-freezing]: [NCHFP — Freezing](https://nchfp.uga.edu/how/freeze/).
 
+
+Follow-up, 2027-01-01: preparation remains in the redcurrant page; seven common claims now belong to [shared packing/freezing](../procedures/pack-freeze-prepared-berries.md), with newly inspected tray alternatives. See [current inspection scope](berry-freezing-research.md). The earlier direct-only scope describes the previous revision.
