@@ -1855,6 +1855,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sample soil before planting aronia in Polish ground conditions](procedures/sample-preplant-aronia-soil-poland.md): Separate areas and depths before obtaining a local nutrient plan.
 - [Save basil seed and plan seasonal continuity](procedures/save-basil-seed.md): Recognize mature basil seed, clean it and record identity limitations.
 - [Save garden orach seed](procedures/save-orach-seed.md): Separate seed production, staged branch harvest and careful cleaning.
+- [Schedule established dry-bean irrigation in southern Alberta](procedures/schedule-dry-bean-irrigation-alberta.md): A stage-dependent field schedule conditional on calibrated profile measurements and application equipment.
 - [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
 - [Select and hold harvested Tamatsukuri shiro-uri](procedures/hold-tamatsukuri-shiro-uri.md): Local produce-source quality cues and refrigerated holding for whole fruit.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
@@ -2150,6 +2151,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.
+- [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
@@ -2793,6 +2795,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Soursop Research & Source Verification Ledger](sources/soursop-research.md): Verified HTTP 200 primary botanical, university extension, risk-assessment, and peer-reviewed clinical literature backing the Annona muricata OKF collection.
 - [South African nectarine material research](sources/nectarine-south-africa-research.md): Original ARC-NE-2 descriptors and uninspected regional production leads.
 - [South Sudan cowpea harvest research](sources/cowpea-south-sudan-research.md): Recovered original methods, site-specific results and unresolved removal basis.
+- [Southern Alberta dry-bean irrigation evidence](sources/dry-bean-alberta-irrigation-research.md): Regional water thresholds, measurement arithmetic and limits of transfer.
 - [Spanish almond rootstock trial research](sources/almond-rootstock-research.md): Original experimental methods and cultivar-specific results.
 - [Spelt: inspected sources](sources/spelt-research.md): Identity, food purpose and scoped NSW production evidence.
 - [Sprouting broccoli research sources](sources/sprouting-broccoli-research.md): UK branch distinctions and retained sowing/layout differences.

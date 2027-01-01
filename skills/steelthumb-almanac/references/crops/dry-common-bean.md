@@ -66,6 +66,7 @@ This is a harvest-purpose hub within the same species as [bush snap bean](bush-b
 | Ontario white-bean sowing | [Ground-row branch and seed-quality prerequisites](../procedures/sow-white-dry-beans-ontario.md); local cultivar and later-care decisions remain open |
 | Sowing | [1½–2 inches deep; distinct bush/pole row layouts](../procedures/grow-dry-common-bean-washington.md#layout) |
 | Establishment | [WSU table's soil-temperature and emergence context](../procedures/grow-dry-common-bean-washington.md#emergence) |
+| Southern Alberta irrigation | [Stage-specific established-crop schedule](../procedures/schedule-dry-bean-irrigation-alberta.md); calibrated soil/delivery prerequisites, no Ontario transfer |
 | Water / maturity | [Monitor water during flowering; stop irrigation as pods yellow](../procedures/grow-dry-common-bean-washington.md#dry-down) |
 | Harvest | [Dry pods opening readily; pick or cut before shattering](../procedures/harvest-and-shell-dry-common-bean.md#ready) |
 | Nutrient investigation | [Ontario tissue and companion-soil sampling](../procedures/sample-dry-bean-tissue-ontario.md); laboratory interpretation, not an automatic fertilizer dose |
