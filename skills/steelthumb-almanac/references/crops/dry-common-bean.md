@@ -63,6 +63,7 @@ This is a harvest-purpose hub within the same species as [bush snap bean](bush-b
 | Decision | Supported owner |
 | --- | --- |
 | Site and stock | [Drained sunny bed, disease-resistance choice and local fertility](../procedures/grow-dry-common-bean-washington.md#site) |
+| Ontario white-bean sowing | [Ground-row branch and seed-quality prerequisites](../procedures/sow-white-dry-beans-ontario.md); local cultivar and later-care decisions remain open |
 | Sowing | [1½–2 inches deep; distinct bush/pole row layouts](../procedures/grow-dry-common-bean-washington.md#layout) |
 | Establishment | [WSU table's soil-temperature and emergence context](../procedures/grow-dry-common-bean-washington.md#emergence) |
 | Water / maturity | [Monitor water during flowering; stop irrigation as pods yellow](../procedures/grow-dry-common-bean-washington.md#dry-down) |
@@ -73,7 +74,7 @@ This is a harvest-purpose hub within the same species as [bush snap bean](bush-b
 
 ## Next decisions
 
-The initial procedure is regional Washington guidance. Ontario field production and other requested cultures/climates require their own originals, stock choices and harvest-season evidence. Named cultivars, measured storage moisture, small-batch drying equipment, preparation of other market types, greenhouse, hydroponic, aquaponic and aeroponic performance remain open. Obtain those inputs before claiming a full seed-to-stored-food system. [Source inspection](../sources/dry-common-bean-research.md).
+The initial procedure is regional Washington guidance. Ontario now has a conditional white-bean sowing task and emergence inspection; complete local stock, care and harvest evidence remain open. Other requested cultures/climates require their own original guidance. Named cultivars, measured storage moisture, small-batch drying equipment, preparation of other market types, greenhouse, hydroponic, aquaponic and aeroponic performance remain open. Obtain those inputs before claiming a full seed-to-stored-food system. [Source inspection](../sources/dry-common-bean-research.md).
 
 
 [^wolfe2019]: [Kathy Wolfe (2019) — Growing Dried Beans in a Home Garden](https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2019/04/Growing-Dried-Beans-in-the-Home-Garden.pdf).

@@ -1925,6 +1925,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow Takinogawa Long burdock and maintain the young crop](procedures/sow-care-takinogawa-burdock.md): One supplier sowing branch with disclosed supplemental care.
 - [Sow tatsoi for baby leaves](procedures/sow-tatsoi.md): Prepare a soil bed and choose a harvest-purpose-specific seed layout.
 - [Sow turnips for roots](procedures/sow-turnip.md): A UK direct-sown ground route with harvest-purpose spacing.
+- [Sow white dry beans in Ontario ground rows](procedures/sow-white-dry-beans-ontario.md): Hand-sowing adaptation of the Ontario 53-cm row branch, with seed-quality and local-season prerequisites.
 - [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
 - [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
 - [Start and lift tiger nut: Quebec supplier route](procedures/start-and-lift-tiger-nut-quebec.md): Supplier establishment and physical harvest tasks; intervening care remains incomplete.
@@ -2651,6 +2652,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Olive Research Notes](sources/olive-research.md)
 - [Ontario dry-bean emergence evidence](sources/dry-bean-emergence-ontario-research.md): Regional extension inspection guidance, seasonal context and limits of garden-scale adaptation.
 - [Ontario stevia research](sources/ontario-stevia-research.md): Historical provincial production profile and its limits for modern local adaptation.
+- [Ontario white dry-bean planting evidence](sources/dry-bean-ontario-planting-research.md): Original planting tables, seed-rate interpretation and links to complete cultivar comparisons.
 - [Orange research: Clonal rootstocks, HLB biosecurity, aerobic irrigation, and Brix-acid maturity](sources/orange-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS citrus rootstock/irrigation/Phytophthora/HLB bulletins, UC IPM & CCPP quarantine protocols, UGA B 804, Texas A&M citrus guidance, and Purdue Morton orange monograph.
 - [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
