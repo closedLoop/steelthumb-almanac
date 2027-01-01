@@ -73,3 +73,23 @@ Scoped extension I/S/F/C/Q/T/D/G/O/N: **3/3/4/4/3/3/3/4/4/4 = 86.25/100** (resea
 Existing skill requirements for source dates, task boundaries and explicit synthesis were applied; no new skill rule needed. Next: local stage/input evidence and calibrated processing/storage, alongside unresolved African branches and other climates/systems. Global objective stays active.
 
 Final PASS: repository and standalone-copy checks (2745 documents, 9064 claims, 17069 local references), index generation (2744 concepts, seven types), registry integrity (499 candidates, 487 linked profiles, 22 system queues), and `git diff --check`. Five new claim/source/body and navigation comparisons completed manually. Full specification conformance, performance of the combined route, local input calibration and comprehensive global coverage remain unverified.
+
+## Kenyan flour-porridge route — 2026-12-31
+
+Codex author review of working tree after `a1ed156`. Previous turn made progress by adding and pushing Sudan sorghum evidence. This addition addresses finger millet's missing cooking task with two concepts, three embedded claims and two navigation edits. Global coverage remains incomplete.
+
+[Source ledger](../../../skills/steelthumb-almanac/references/sources/finger-millet-cooking-research.md): original cookbook publication/credit pages and recipe page read; page 7 visually inspected from the downloaded original PDF. Compared the separate original web recipe. The two versions were not combined. Optional sugar omission preserves the intermediate simmer as an explicit editorial implementation. Fermentation is not supplied as an executable method. No recipe image, table, health benefit, nutrient value, field report or actual kitchen outcome was imported.
+
+| Concept | Identity/source/fidelity/conflicts/summary/task/troubleshooting/gaps/structure/navigation | Weighted groups / total |
+| --- | --- | --- |
+| [Cooking task](../../../skills/steelthumb-almanac/references/procedures/cook-finger-millet-porridge.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and harvest, navigation only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Deductions: food-grade flour is a prerequisite; household milling and food-lot acceptance are unresolved. Cookbook instructions are suitable evidence for the named recipe, not independent efficacy or high-altitude validation. No rescue method for scorching or altered ingredient substitutions supplied. Investigate quantities, heat and stage before another attempt. Source metadata and version comparison are sufficient for the scoped task; publication date of the separate web page remains unknown. No known release blocker for the draft recipe.
+
+Reader walk: identify food flour; measure ingredients; prepare smooth slurry; cook in the stated sequence; inspect for lumps; serve or follow linked general cooling guidance. All three numerical claims, water allocation and ordering were manually compared with the original page. Neither final cooked storage nor the entire seed-to-food chain is complete. Ground and all controlled-system cultivation coverage are unchanged. No global regional queue is closed.
+
+Skill reflection: the existing requirements for original-source inspection, visual recipe review, quantity basis, single-owner recommendations and explicit synthesis handled the version differences. No skill amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index regeneration (2,999 concepts), canonical and standalone copied-bundle checks (3,000 documents, 9,683 claims, 18,517 local references each), three claim-statement/anchor/footnote checks, two review links and `git diff --check`. Manual passage, recipe-order and water-allocation checks completed. Full specification conformance, recipe replication and global completeness remain untested.

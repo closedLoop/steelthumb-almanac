@@ -902,6 +902,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect, Chill, Evaporate, and Hot-Pack Sugar Maple Sap into Syrup](procedures/harvest-sugar-maple.md): Freeze-thaw daily sap pickup, cold storage <=38 F, two-stage filtration, lead-free boiling to 66-67% Brix (7.1-7.25 F rise), hot-pack at 185 F, and bud-swell spile removal.
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
+- [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
 - [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
@@ -2584,6 +2585,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fig winter-storage research sources](sources/fig-winter-research.md): New England guidance and research handling alongside Pennsylvania advice.
 - [Finger lime research sources and limits](sources/finger-lime-research.md): Identity, separate regional inputs, original passage inspection and unresolved production decisions.
 - [Finger millet: inspected sources and conflicts](sources/finger-millet-research.md): Ugandan direct-sowing guidance, East African blast management and separate Indian harvest methods.
+- [Finger-millet porridge: inspected cooking evidence](sources/finger-millet-cooking-research.md): Recipe provenance, differing web directions and the boundary between flour cooking and home grain handling.
 - [Finnish blackcurrant selection research](sources/blackcurrant-finnish-selection-research.md): Finnish blackcurrant selection research; Finnish source context and evidence limits.
 - [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.

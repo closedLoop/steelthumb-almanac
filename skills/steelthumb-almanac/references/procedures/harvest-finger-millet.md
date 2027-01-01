@@ -112,7 +112,7 @@ Dry the heads and arrange measurement of seed moisture before the selected thres
 
 The two final moisture endpoints differ and the inspected sources do not resolve the tradeoff for a given household's duration, climate and packaging. Do not average them or mistake the threshing endpoint for the storage endpoint. Obtain a grain service's moisture method and food-lot acceptance criteria before selecting a storage protocol. Record the method, reading and packaging decision; no shelf-life guarantee follows from these pages.
 
-Cooking, milling, malting, nutrient composition and handling mold-damaged food remain separate research topics. No seed-treatment chemical is recommended for food grain. [Crop](../crops/finger-millet.md) · [Sources](../sources/finger-millet-research.md).
+A [flour-porridge cooking task](cook-finger-millet-porridge.md) is now available. Milling, malting, nutrient composition and handling mold-damaged food remain separate research topics. No seed-treatment chemical is recommended for food grain. [Crop](../crops/finger-millet.md) · [Sources](../sources/finger-millet-research.md).
 
 
 [^tnau-finger]: [TNAU Agritech — Crop Production, Ragi](https://agritech.tnau.ac.in/agriculture/millets_ragi.html).

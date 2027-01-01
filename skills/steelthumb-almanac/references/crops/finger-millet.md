@@ -48,6 +48,7 @@ Scope: mature cultivated grain. This is not the same crop as [pearl millet](pear
 | Weeding | [First check two weeks after emergence; second two weeks later](../procedures/care-for-finger-millet.md#weed) |
 | Failure investigation | [Leaf/neck/head blast distinction and hygiene](../procedures/care-for-finger-millet.md#blast) |
 | Harvest | [Brown-head readiness and physical cutting](../procedures/harvest-finger-millet.md); Indian maturity cue is an explicit regional addition |
+| Cooking | [Measured flour-porridge route](../procedures/cook-finger-millet-porridge.md); milling and raw food-lot acceptance remain open |
 | Storage | [13% versus 10% source endpoints](../procedures/harvest-finger-millet.md#storage-boundary); measured home-storage route remains incomplete |
 
 [Plant](../procedures/plant-finger-millet.md) → [care](../procedures/care-for-finger-millet.md) → [harvest](../procedures/harvest-finger-millet.md) · [Sources](../sources/finger-millet-research.md).
