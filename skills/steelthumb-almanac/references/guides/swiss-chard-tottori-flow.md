@@ -8,6 +8,9 @@ sources:
   title: Baiyin et al. (2021) — Effect of the Flow Rate on Plant Growth and Flow Visualization of Nutrient
     Solution in Hydroponics
   resource: https://www.mdpi.com/2311-7524/7/8/225
+- id: baiyin-flow-supplement
+  title: Baiyin et al. (2021) — supplementary archive, Supplymentary.pdf, Table S1
+  resource: https://mdpi-res.com/horticulturae/horticulturae-07-00225/article_deploy/horticulturae-07-00225-s001.zip
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -77,6 +80,42 @@ steelthumb:
     - source_id: baiyin-chard-flow-2021
       relation: supports
       locator: Section 2.1, treatment maintenance and harvest paragraph
+  - id: standard-composition
+    kind: descriptive
+    statement: 'Table 1 reports standard OTA fertilizer A in ppm: T-N 260, P₂O₅ 120, K₂O 405, CaO 230,
+      MgO 60, MnO 1.5, B₂O₃ 1.5, Fe 2.7, Cu 0.03, Zn 0.09 and Mo 0.03.'
+    applicability:
+      conditions: Original Tottori Seiyou Shirokuki apparatus; standard composition precedes the reported
+        nursery and treatment dilutions.
+    evidence:
+    - source_id: baiyin-chard-flow-2021
+      relation: supports
+      locator: Table 1, standard solution; rendered PDF page 3
+  - id: support-layout
+    kind: descriptive
+    statement: Figure 2 shows four 25 mm planting holes arranged with 130 mm between centers in both directions.
+    applicability:
+      conditions: Original Tottori Seiyou Shirokuki apparatus; standard composition precedes the reported
+        nursery and treatment dilutions.
+    evidence:
+    - source_id: baiyin-chard-flow-2021
+      relation: supports
+      locator: Figure 2a, rendered PDF page 3
+  - id: whole-plant-comparison
+    kind: descriptive
+    statement: Recalculation of Table S1 gives mean whole-plant fresh weights of 10.977 g/plant at 0 L/min
+      and 12.276 g/plant at 6 L/min, approximately 11.8% higher at 6 L/min.
+    applicability:
+      conditions: Arithmetic means of three reported container-replicate values per treatment in the Tottori
+        experiment; whole-plant endpoint includes roots.
+    evidence:
+    - source_id: baiyin-flow-supplement
+      relation: supports
+      locator: Supplymentary.pdf page 1, Table S1, Whole Plant fresh-weight column, rows 0-1 through 0-3
+        and 6-1 through 6-3
+    - source_id: baiyin-chard-flow-2021
+      relation: supports
+      locator: Sections 2.3 and 3.1; published 11.8% comparison
 ---
 
 # Swiss chard circulation evidence from Tottori
@@ -103,6 +142,25 @@ Each treatment container held four plants and 40 L of half-strength OTA fertiliz
 <a id="renewal"></a>
 The researchers replaced nutrient solution every ten days and harvested after a reported twenty days under the flow treatments.[^baiyin-chard-flow-2021]
 
+
+
+## Inspected composition and support details
+
+<a id="standard-composition"></a>
+Table 1 reports standard OTA fertilizer A in ppm: T-N 260, P₂O₅ 120, K₂O 405, CaO 230, MgO 60, MnO 1.5, B₂O₃ 1.5, Fe 2.7, Cu 0.03, Zn 0.09 and Mo 0.03.[^baiyin-chard-flow-2021]
+
+<a id="support-layout"></a>
+Figure 2 shows four 25 mm planting holes arranged with 130 mm between centers in both directions.[^baiyin-chard-flow-2021]
+
+Keep the table’s labels intact: oxide-labelled values are not elemental P, K, Ca, Mg, Mn or B concentrations. This standard table is not the half-strength treatment solution or a mass-of-product mixing recipe. Obtain the cited formulation and product analysis before making conversions or preparing stock solutions. Hole diameter does not establish support material or secure root placement.
+
+## Limited outcome comparison
+
+<a id="whole-plant-comparison"></a>
+Recalculation of Table S1 gives mean whole-plant fresh weights of 10.977 g/plant at 0 L/min and 12.276 g/plant at 6 L/min, approximately 11.8% higher at 6 L/min.[^baiyin-flow-supplement][^baiyin-chard-flow-2021]
+
+This arithmetic check is not a new statistical test. It does not establish a preferred rate for another system, repeated harvest, marketable shoot yield, or an economic return. The plant count within a container is not the independent replicate count.
+
 ## Applying the evidence
 
 Keep nursery and treatment concentrations separate. EC does not identify a nutrient formula; the named standard and product versions must be resolved before mixing. Container height is not measured solution depth, and four plants per container does not specify all support dimensions. A pump’s rated capacity is not the measured flow through the installed circuit.
@@ -111,13 +169,15 @@ Do not transplant these settings to Fordhook Giant, a long channel, vertical tow
 
 | Decision still needed | Evidence to obtain |
 | --- | --- |
-| Nutrient preparation | Inspect the original composition table and cited formulation; match product revision, water analysis and mixing basis. |
+| Nutrient preparation | Table 1 is inspected; resolve the cited formulation, oxide/element basis, product revision, water analysis and mixing quantities. |
 | Seedling establishment | Seed-lot depth, emergence conditions and transfer readiness; the reported calendar is not a readiness test. |
 | Hydraulics | Confirm operating depth, fittings, circuit volume, plant support and measured flow under root growth. |
-| Environment and maintenance | Inspect original climate data; define monitoring, top-up and interventions between replacements. |
+| Environment and maintenance | Figure 1 is inspected as observations; obtain numerical climate records and define monitoring, top-up and interventions between replacements. |
 | Harvest and reset | Define edible-leaf readiness, handling, repeat-cut suitability and cleaning; experimental destructive harvest is not a repeat-harvest protocol. |
-| Performance | Inspect result figures and supplementary numerical data before claiming benefit or selecting a preferred rate. |
+| Performance | One whole-plant contrast is checked; inspect remaining outcomes and statistics before selecting a rate or claiming shoot-yield benefit. |
 
 [Source scope and experiment separation](../sources/swiss-chard-tottori-flow-research.md).
 
 [^baiyin-chard-flow-2021]: [Baiyin et al. (2021) — Effect of the Flow Rate on Plant Growth and Flow Visualization of Nutrient Solution in Hydroponics](https://www.mdpi.com/2311-7524/7/8/225).
+
+[^baiyin-flow-supplement]: [Baiyin et al. (2021) — supplementary archive, Supplymentary.pdf, Table S1](https://mdpi-res.com/horticulturae/horticulturae-07-00225/article_deploy/horticulturae-07-00225-s001.zip).

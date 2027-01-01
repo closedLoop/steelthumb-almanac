@@ -72,3 +72,20 @@ The separate indoor/LED paper indexed at PMC8465728 was blocked by a verificatio
 Skill reflection: existing rules cover stage-specific controls, treatment geometry, experimental units and study separation. No amendment needed. Next evidence is the actual nutrient table, climate observations and numerical supplement, followed by operational gaps.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,858 claims, 18,927 local references each); six claim/body/anchor joins, manual passage/stage/units/geometry checks, review links and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.
+
+## Tottori table and supplement follow-up — 2027-01-01
+
+Codex working-tree author review after `8481244`. Added three claims to the existing guide: standard-solution composition with original nutrient labels, planting-hole geometry and one recalculated whole-plant fresh-weight contrast. Updated the source inspection record and backlog. Inspected publisher-linked v2 PDF page 3 and the supplementary archive’s one-page `Supplymentary.pdf` visually and as text. Archive includes five MP4s; these were not viewed. The landing page failed, but publisher CDN retrieval succeeded. Overlapping old layout text in PDF extraction was resolved against the rendered page.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Guide additions | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source update | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+
+Manual audit: verified all eleven nutrient labels/values, standard-strength basis, hole diameter and center spacing. Table S1 whole-plant means at 0 and 6 L/min were recalculated from three reported rows each: 10.977 and 12.276333 g/plant, relative change 11.836871%. This reproduces the paper’s rounded contrast, without rerunning significance tests. Root-inclusive weight is not marketable shoot yield. Figure 1 was inspected; no numerical climate settings were digitized or inferred. The guide’s recipe/performance gaps now reflect these actual inspections rather than calling the tables unread.
+
+Deductions: formulation and product masses unresolved, no independent plant-level analysis, limited contrast, incomplete operating controls and transfer. Reader can distinguish nutrient reporting bases, standard vs applied strength, support geometry and measured biomass endpoint before adapting a design. A complete operational hydroponic route remains unapproved. Earlier claims were not recertified.
+
+Skill reflection: existing instructions already require unit/basis preservation and rendered-table inspection. They prevented an elemental-dose recipe from being fabricated from oxide-labelled data. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,861 claims, 18,927 local references each); nine claim/body/anchor joins including three new claims, manual rendered-table/geometry/units review, arithmetic reproduction and `git diff --check`. Independent review, field transfer, full specification conformance and global completeness remain untested.
