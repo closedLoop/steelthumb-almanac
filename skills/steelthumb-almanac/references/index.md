@@ -851,6 +851,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect anise seed-spice harvest](procedures/harvest-anise.md): Keep differing maturity cues explicit and collect mature heads.
 - [Collect black-pepper spikes by intended use](procedures/harvest-black-pepper-spikes.md): Fresh green and black-pepper processing endpoints kept separate.
 - [Collect coffee cherries for Hawaiian wet processing](procedures/collect-coffee-cherries-hawaii.md): Cultivar-aware selection and prompt delivery to the chosen pulping operation.
+- [Collect dry-bean tissue for nutrient investigation](procedures/sample-dry-bean-tissue-ontario.md): Separate affected and comparison areas, collect stage-matched leaves and companion soil, and submit for contextual interpretation.
 - [Collect epazote seasoning leaves](procedures/harvest-epazote-leaves.md): Physical repeated harvest with explicit food-purpose limits.
 - [Collect grape leaves for culinary preparation](procedures/harvest-grape-leaves.md): Tender-leaf picking and initial cleaning, with vine and preservation limits.
 - [Collect Indian long-pepper spikes](procedures/harvest-indian-long-pepper-spikes.md): Stage-based collection with explicit processing limits.
@@ -2440,6 +2441,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dragon Fruit (Pitaya) Research Notes: Sources, Maturity & Storage Contrasts, and Knowledge Gaps](sources/dragon-fruit-research.md): Source ledger for Selenicereus undatus, S. costaricensis, and S. megalanthus synthesizing UH-CTAHR guides, Florida FSHS postharvest/anthracnose papers, GRIN-Global taxonomy, NParks, and 2026 Frontiers trials.
 - [Dry common bean: inspected sources](sources/dry-common-bean-research.md): Regional production, drying uncertainty and distinct kidney-bean food-safety evidence.
 - [Dry pea research sources](sources/dry-pea-research.md): Inspected garden and Canadian pulse-production guidance with storage limits.
+- [Dry-bean nutrient-testing evidence](sources/dry-bean-nutrient-testing-research.md): Ontario tissue guidance, laboratory handling and unresolved rate and irrigation decisions.
 - [Durian Research Summary](sources/durian-research.md): Synthesized taxonomic, tropical extension, Phytophthora palmivora pathology, nocturnal pollination ecology, harvest-route, and alcohol-interaction literature supporting Durio zibethinus cultivation guidance.
 - [Durum wheat: inspected sources](sources/durum-wheat-research.md): Regional scope and limits of initial sowing and grain-handling guidance.
 - [East Sudan cucurbit research boundaries](sources/east-sudan-cucurbit-research.md): Inspected origins, conflicting food-use evidence and blocked cultivation decisions.

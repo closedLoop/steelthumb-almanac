@@ -156,7 +156,7 @@ Check the intended depth in the actual bed before making the row. This branch re
 
 Track rain and root-zone moisture under the agreed local watering plan. Record emergence across marked row lengths without interpreting every delay as seed failure. Use the [Ontario emergence inspection task](check-dry-bean-emergence-ontario.md) if patches stall or seedlings are damaged; it covers seed handling, crust and root comparisons. Record the resulting stand and any intervention separately from the planned rate.
 
-The task ends with a documented sowing and an establishment follow-up route. Later fertility, irrigation through pod fill, local hand harvest and drying still need a complete Ontario protocol. The [existing harvest task](harvest-and-shell-dry-common-bean.md) remains separately sourced, and [food preparation](../guides/dry-common-bean-food-preparation.md) is a distinct endpoint.
+The task ends with a documented sowing and an establishment follow-up route. For nutrient concerns, use the [tissue/soil sampling task](sample-dry-bean-tissue-ontario.md). Fertilizer dosing, irrigation through pod fill, local hand harvest and drying still need a complete Ontario protocol. The [existing harvest task](harvest-and-shell-dry-common-bean.md) remains separately sourced, and [food preparation](../guides/dry-common-bean-food-preparation.md) is a distinct endpoint.
 
 [^ontario-planting]: [Field Crop News Team, Planting Dry Beans (2025), Table 2 and planting sections](https://fieldcropnews.com/2025/04/planting-dry-beans/).
 [^ontario-site]: [Field Crop News Team, Site Selection and Crop Rotation (2025)](https://fieldcropnews.com/2025/04/site-selection-and-crop-rotation/).

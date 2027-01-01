@@ -68,6 +68,7 @@ This is a harvest-purpose hub within the same species as [bush snap bean](bush-b
 | Establishment | [WSU table's soil-temperature and emergence context](../procedures/grow-dry-common-bean-washington.md#emergence) |
 | Water / maturity | [Monitor water during flowering; stop irrigation as pods yellow](../procedures/grow-dry-common-bean-washington.md#dry-down) |
 | Harvest | [Dry pods opening readily; pick or cut before shattering](../procedures/harvest-and-shell-dry-common-bean.md#ready) |
+| Nutrient investigation | [Ontario tissue and companion-soil sampling](../procedures/sample-dry-bean-tissue-ontario.md); laboratory interpretation, not an automatic fertilizer dose |
 | Uneven emergence | [Ontario seed/crust/root inspection and follow-up](../procedures/check-dry-bean-emergence-ontario.md); a regional diagnostic task, not full Ontario production coverage |
 | Food endpoint | [Drying is not cooking: kidney-bean preparation requirements](../guides/dry-common-bean-food-preparation.md) |
 | Container / protected / soilless | Dry-seed duration, supports, root volume and nutrient/water regimes remain unassessed; snap-bean pot geometry alone does not establish these routes. |
