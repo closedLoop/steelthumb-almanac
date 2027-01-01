@@ -43,6 +43,7 @@ Keep this crop separate from [turnip](turnip.md). Select labeled root-purpose se
 
 | Decision | Guidance |
 | --- | --- |
+| Named Swedish option | [Wilhelmsburger supplier profile](../cultivars/rutabaga-wilhelmsburger.md); confirm lot and local season |
 | Establish | [Iowa sowing window](../procedures/sow-rutabaga.md#season), [seed depth and rows](../procedures/sow-rutabaga.md#depth), [thinning](../procedures/sow-rutabaga.md#thin) |
 | Ground | [Site selection](../procedures/sow-rutabaga.md#site), soil testing before sowing |
 | Feed | [Soil-test inputs](../procedures/care-for-rutabaga.md#soil-test) and [Minnesota side-dress example](../procedures/care-for-rutabaga.md#side-dress) |

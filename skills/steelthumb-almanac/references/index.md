@@ -690,6 +690,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Westerveld medlar](cultivars/westerveld-medlar.md): Named supplier material with Quince A labeling and an explicit scion-rooting planting intent.
 - [Whitecurrant Blanka](cultivars/whitecurrant-blanka.md): Named pale-fruited selection with source-described relative season.
 - [WhiteGold sweet cherry](cultivars/whitegold-sweet-cherry.md): Named self-fertile selection with a scoped pollen-donor recommendation.
+- [Wilhelmsburger rutabaga](cultivars/rutabaga-wilhelmsburger.md): Swedish supplier-listed rutabaga with a named sowing layout and qualified maturity estimate.
 - [Windsor fava bean](cultivars/fava-windsor.md): Supplier-scoped Windsor identity, habit and distinct spring/fall maturity clocks.
 - [Winged bean Urizun Japanese](cultivars/winged-bean-urizun.md): Original Japanese Urizun evidence alongside a separately attributed commercial description.
 - [Yabukita tea](cultivars/yabukita-tea.md): Named Japanese material with explicitly preliminary Hawai‘i applicability.

@@ -37,3 +37,21 @@ Reader walk: identify the local cultivar and intended use, select garden or fiel
 Guide ratings **3/4/4/4/3/2/3/4/4/4 = 85/100**: research 37.5, usefulness 27.5, structure/navigation 20. Deductions reflect date uncertainty, regional/cultivar selection and missing operational inputs. Pass is limited to this explicitly partial regional-reference scope; Sweden-wide production coverage remains incomplete. Existing route scores unchanged.
 
 Repository and standalone-copy checks pass: **420 documents, 1383 claims, 3131 local references**. All eight new statements match the readable body; principal quantities and claim anchors checked. Registry generation passes: **443 candidates, 77 linked profiles, 22 system queues**. Full OKF/PROV conformance, independent fidelity assessment and field outcomes remain untested.
+
+## Wilhelmsburger supplier option — 2026-12-31
+
+Codex author review of working tree after `dfe468b`. Prior turn made progress with committed shiitake food-handling evidence. Added one Cultivar and four claims, source inspection, regional/crop navigation and backlog next steps. This is a named Swedish seed option, not proof of northern climate coverage.
+
+Read original Lindbloms product description and cultivation list, including the actual product article number. All four claims were compared with those passages; the listed maturity estimate has no defined starting event. English translations retain the units and approximate wording. Runåbergs' product page and development-days definition were inspected as context but no additional settings imported. SLU's older Gul svensk PDF returned 404; its search excerpt was not used. The current SLU heritage list was read but cannot replace that missing cultivation sheet.
+
+| Changed concept scope | Identity/source/fidelity/conflicts/summary/task/troubleshooting/gaps/structure/navigation | Weighted groups / total |
+| --- | --- | --- |
+| [Wilhelmsburger](../../../skills/steelthumb-almanac/references/cultivars/rutabaga-wilhelmsburger.md) | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| [Source ledger, added section](../../../skills/steelthumb-almanac/references/sources/rutabaga-research.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and Swedish guide, navigation only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Scores cover this addition, not all earlier evidence. Deductions: source-specific lot identity, seasonal transfer, maturity basis, thinning stage and complete nutrition/water program remain unresolved. Next evidence is actual packet/local trial information, not a generic national calendar. No supplier disease-resistance or storage promise adopted. No known blocker for this scoped cultivar draft.
+
+Reader walk: select labeled material and fresh-versus-storage purpose; choose the supplier layout without averaging regional alternatives; resolve local timing and establishment inputs; record sowing/transplanting separately; inspect root readiness; investigate moisture/spacing before assigning a cultivar cause. Ground route remains conditional; containers, greenhouse and recirculating systems are unassessed. No observed outcome or yield invented.
+
+Existing skill rules handled supplier estimates and inaccessible originals; no amendment needed. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,006 concepts), canonical and standalone copied-bundle checks (3,007 documents, 9,703 claims, 18,563 local references each), four claim/body/anchor/footnote checks, two added review links and `git diff --check`. All new claims and navigation links were checked manually against their source scope. Full specification conformance, independent regional performance and global completeness remain untested.

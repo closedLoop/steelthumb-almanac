@@ -24,6 +24,9 @@ sources:
 - id: sjv-organic-vegetables
   title: Jordbruksverket — Odlingsbeskrivningar för ekologiska grönsaker (publication date unconfirmed)
   resource: https://www2.jordbruksverket.se/webdav/files/SJV/trycksaker/Pdf_ovrigt/p7_24.pdf
+- id: lindbloms-wilhelmsburger
+  title: Lindbloms Frö — Wilhelmsburger, demeter/ekologiskt frö, article 1986
+  resource: https://www.lindbloms.se/gronsaker/kalrot/wilhelmsburger-demeter-ekologiskt-fro/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -63,3 +66,11 @@ Supplier history, pest-flight calendar, deficiency diagnosis and storage instruc
 [^runabergs-rutabaga]: [Runåbergs fröer — Kålrot (undated)](https://www.runabergsfroer.se/?m=151).
 
 [^sjv-organic-vegetables]: [Jordbruksverket — Odlingsbeskrivningar för ekologiska grönsaker (publication date unconfirmed)](https://www2.jordbruksverket.se/webdav/files/SJV/trycksaker/Pdf_ovrigt/p7_24.pdf).
+
+## Named Swedish supplier option — 2026-12-31
+
+Read Lindbloms' original product description and Odla kålrot list; article 1986. No publication date is shown. [Wilhelmsburger](../cultivars/rutabaga-wilhelmsburger.md) owns the four adopted statements. The maturity estimate has no explicit starting event. Pricing, stock, seed mass/rate, germination and storage-performance claims were not adopted.[^lindbloms-wilhelmsburger]
+
+English text is an editorial translation. This is supplier guidance, not an independent regional cultivar trial. No cultivar disease-resistance or deficiency-tolerance conclusion is inferred. Local season, lot identity, thinning stage and food-storage protocol remain next inputs.
+
+[^lindbloms-wilhelmsburger]: [Lindbloms Frö — Wilhelmsburger, demeter/ekologiskt frö, article 1986](https://www.lindbloms.se/gronsaker/kalrot/wilhelmsburger-demeter-ekologiskt-fro/).

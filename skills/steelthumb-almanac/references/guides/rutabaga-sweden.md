@@ -122,6 +122,8 @@ steelthumb:
 
 Use this regional reference with the [rutabaga hub](../crops/rutabaga.md). The supplier and government manual address different production contexts. Their publication dates are unconfirmed; the manual cites older material, including 2003 storage guidance. Treat its calendar as an archived regional reference requiring local confirmation, not a current recommendation for every Swedish latitude.
 
+A named supplier option is [Wilhelmsburger](../cultivars/rutabaga-wilhelmsburger.md), with its own layout and qualified maturity estimate. This does not establish performance at every Swedish latitude.
+
 ## Garden establishment
 
 <a id="garden-depth"></a>
