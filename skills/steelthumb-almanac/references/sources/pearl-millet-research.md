@@ -69,3 +69,12 @@ Table columns were inspected to preserve the conventional method separately from
 Inspected printed pages 23–24 as original text and locally rendered images. Five claims extend the [harvest owner](../procedures/harvest-pearl-millet.md#zimbabwe-maturity). Selected the manual method; no claim of equivalent machine recovery or contamination removal. Source identity and date uncertainty remain as recorded above.[^lfsp-small-grains]
 
 Storage treatment suggestions are not adopted. The inspected passage does not supply a calibrated moisture method, drying duration or complete household storage design. Its qualitative release check is not substituted for moisture measurement. No field outcomes, processed-food nutrient estimates or kitchen instructions added. No source images or full passages bundled.
+
+<a id="pmv3-review"></a>
+## PMV-3 identity and timing — 2026-12-31
+
+The Zimbabwe Super Seeds page returned an application shell without readable product text. Retrieved that original HTML and its referenced JavaScript asset; inspected the pearl-millet product object and PMV-3 description directly. The [cultivar entry](../cultivars/pearl-millet-pmv3.md) records catalog identity and an attributed maturity estimate, not stock availability or trial validation. No catalog yield or resistance claims adopted.
+
+Read the original AGRITEX handbook cover and PMV-3 prose on printed page 38. Cover date is April 2008, not the hosting site's upload-path date. Compiler S. Chikobvu; editors F. Gamu and S. Mangena; Department of Agricultural Technical and Extension Services. Its timing remains separate from the supplier's estimate. No quantitative table or figure result adopted in this review, and no historic pesticide or current comparative ranking imported. Mukushi's product page failed browser retrieval and supports no new claim.
+
+Original summaries only; external materials retain their rights. No source asset bundled, seed purchase made or local trial outcome invented. Other listed cultivars and Dube's cultivar table need separate inspection; they are not covered by this review.

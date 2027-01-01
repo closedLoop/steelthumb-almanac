@@ -602,6 +602,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Peanut Oomasari Neo (おおまさりネオ)](cultivars/peanut-oomasari-neo.md): A Chiba selection for boiled peanuts, kept distinct from original Oomasari.
 - [Pigeon pea BSR 1](cultivars/pigeon-pea-bsr-1.md): TNAU perennial kitchen-garden selection; cultivar and seasonal applicability remain explicit.
 - [Plein Blanc Inerme cardoon — Vilmorin](cultivars/cardoon-plein-blanc-inerme.md): Named French selection with tied-stalk blanching and moisture-care evidence.
+- [PMV-3 pearl millet](cultivars/pearl-millet-pmv3.md): Zimbabwe planting-material identity with separately attributed maturity estimates.
 - [Porto Spineless cardoon](cultivars/cardoon-porto-spineless.md): Named stalk-purpose selection; reduced spines do not establish complete absence of spines.
 - [Quarantina cima di rapa — Ingegnoli](cultivars/raab-quarantina-ingegnoli.md): Named supplier stock with retained calendar and unresolved cutting branches.
 - [Radicchio Leonardo F1](cultivars/radicchio-leonardo.md): Supplier head form and explicitly based maturity estimate for a named radicchio.

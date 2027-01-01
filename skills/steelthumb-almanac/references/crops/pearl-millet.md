@@ -64,11 +64,15 @@ The older production references use Pennisetum glaucum for pearl millet.[^icrisa
 | Storage | [Measured moisture and unresolved measurement protocol](../procedures/harvest-pearl-millet.md#storage-boundary) |
 | Time / yield | No cultivar-specific global maturity interval or yield promise established here. |
 
+## Named material
+
+[PMV-3](../cultivars/pearl-millet-pmv3.md) is a documented Zimbabwe catalog option with differing maturity estimates; seed-lot suitability and availability require confirmation.
+
 ## Coverage
 
 [Plant](../procedures/plant-pearl-millet.md) → [care and investigate](../procedures/care-for-pearl-millet.md) → [harvest](../procedures/harvest-pearl-millet.md). [Sources and regional limits](../sources/pearl-millet-research.md).
 
-The field route combines identified Indian recommendations with an explicitly labeled small-plot setup adaptation. Full storage, kitchen processing, named African cultivars, short northern seasons, containers and controlled-water systems remain incomplete. In particular, no hydroponic, aquaponic or aeroponic grain-production recipe is implied by soil guidance.
+The field route combines identified Indian recommendations with an explicitly labeled small-plot setup adaptation. Full storage, kitchen processing, local performance of named African cultivars, short northern seasons, containers and controlled-water systems remain incomplete. In particular, no hydroponic, aquaponic or aeroponic grain-production recipe is implied by soil guidance.
 
 
 [^kew-pearl]: [Kew POWO — Pennisetum glaucum synonym record](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415048-1).
