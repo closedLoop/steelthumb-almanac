@@ -1,7 +1,7 @@
 ---
 type: Source
 title: 'Oyster mushroom: inspected sources'
-description: Source scope, inspected passages and unresolved kit-rehydration conflict.
+description: Inspected kit and straw-treatment sources, method boundaries and unresolved inputs.
 status: draft
 sources:
 - id: cornell-indoor
@@ -16,6 +16,12 @@ sources:
 - id: ns-oyster-care
   title: Taking Care of Your Oyster Kit — North Spore
   resource: https://north-spore.reamaze.com/kb/troubleshooting-your-spray-and-grow-kit/taking-care-of-your-oyster-kit
+- id: cornell-straw
+  title: Four Methods of Commercial Cultivation — Cornell Small Farms
+  resource: https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/
+- id: nama-straw
+  title: Preparation of Mushroom Growing Substrates — North American Mycological Association
+  resource: https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -37,3 +43,12 @@ Supplier pages share an origin; they are not independent replications. Product m
 [^ns-booklet]: [Spray & Grow Kit Instructions — North Spore](https://cdn.shopify.com/s/files/1/2418/8179/files/SprayandGrowKitInstructionsforweb.pdf?v=1679503103).
 [^ns-faq]: [Spray & Grow Kit FAQ — North Spore](https://northspore.com/pages/grow-at-home-kit-faq).
 [^ns-oyster-care]: [Taking Care of Your Oyster Kit — North Spore](https://north-spore.reamaze.com/kb/troubleshooting-your-spray-and-grow-kit/taking-care-of-your-oyster-kit).
+
+## Straw extension — 2026-12-31
+
+Read the original Cornell page's Oysters on Straw, Substrate Treatment and Inoculating and Packing prose, and NAMA's Preparation of Straw Substrate prose. Publication/revision dates were not established. These are instructional sources, not an independently replicated comparison. No numerical table or figure supplies the adopted claims; photographs and linked guidebooks were not inspected.[^cornell-straw][^nama-straw]
+
+The [preparation procedure](../procedures/heat-treat-oyster-straw.md) retains the different water/substrate measurement bases. NAMA's timing start and cooling endpoint remain unspecified. Neither adopted passage establishes a named strain's full production route. Chemical treatment, fermentation, yields and commercial-cost claims were not imported.
+
+[^cornell-straw]: [Four Methods of Commercial Cultivation — Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/).
+[^nama-straw]: [Preparation of Mushroom Growing Substrates — NAMA](https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/).

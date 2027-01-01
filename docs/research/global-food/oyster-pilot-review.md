@@ -35,3 +35,25 @@ Full source/fidelity/conflict ratings refer to inspected passages supporting the
 `Crop` now includes cultivated fungi in CONTEXT and the ontology; `Taxon` describes organism classification rather than only botanical classification. The existing types, directories and claim schema are retained. Strains are not silently treated as cultivars. Spawn, block preparation and fruiting are distinct tasks. No conflict with the bundle-layout ADR was found, and no irreversible architecture decision required another ADR.
 
 Repository and standalone copied-bundle checks both passed: **156 documents, 439 claims, 1398 local references**. The registry check passed with 440 candidate records and 35 linked profiles. `git diff --check` passed. These are structural checks, not complete OKF conformance, PROV validation, food-safety testing or field trials. No garden or mushroom-growing outcome was supplied.
+
+## Straw heat-treatment extension — 2026-12-31
+
+Codex author review, working tree after `3594520`; five new claims. Scope: [straw preparation](../../../skills/steelthumb-almanac/references/procedures/heat-treat-oyster-straw.md), its crop navigation and source-catalog additions. Existing supplier claims were not re-reviewed. This does not renew the earlier whole-kit score or report a field outcome.
+
+Read original Cornell “Four Methods” sections Oysters on Straw, Substrate Treatment and Inoculating and Packing, and NAMA “Preparation of Straw Substrate.” All five adopted claims were compared with the prose. No numerical figure/table supports these claims; photographs, linked manuals and underlying trials were not inspected. UF/IFAS SS662 retrieval failed; snippets supplied no claims. Publication dates remain unspecified.
+
+Task walk: choose supplier-confirmed straw-compatible spawn and a complete subsequent protocol before committing a batch; choose one heat method; monitor its stated temperature basis and duration; drain/cool where established; hand off to the strain protocol. Cornell's substrate-temperature target is distinct from NAMA's water temperature. Cornell's temperature cooling branch is selected explicitly; its shortcut is not a substitute for measuring the hold. NAMA lacks a timing-start convention and cooling endpoint. No combined method, moisture percentage, equivalence, sterilization guarantee, spawn dose or successful culture is inferred. If the thermal record does not establish the hold, the procedure calls for marking the batch unconfirmed and resolving it with the provider rather than inventing a reheating remedy.
+
+Entity ratings use I/S/F/C/Q/T/D/G/O/N. These assess the extension only; source-catalog task completion means locating evidence and its limits.
+
+| Entity / scope | Ratings | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Remaining decision |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop navigation extension | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Named strain and complete raw-substrate route still needed. |
+| Straw preparation | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Obtain probe/load/timing details and inoculation handoff; NAMA cooling remains unresolved. |
+| Source-catalog extension | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Recover UF/IFAS original and named-strain methods; no comparative trial reviewed. |
+
+No release blocker in the explicitly partial draft. Full source/fidelity scores apply only to adopted instructional claims, not global applicability. No new greenhouse, hydroponic, regional, food-storage or independent efficacy coverage is claimed. The crop remains globally unassessed. Priority: retrieve complete original spawn-to-fruiting instructions with dose/mass basis, container, incubation and contamination controls; resolve kit taxonomy/reboot separately.
+
+Skill feedback: the existing requirement to retain temperature type and starting event caught a consequential water-versus-substrate distinction. No skill edit is needed for this increment; the existing rule applies directly.
+
+Validation: repository and standalone copied-bundle checks passed with **2746 documents, 9069 claims and 17077 local references**. Index: **2745 concepts / 7 types**. Registry: **499 candidates, 487 linked profiles, 22 system queues**. Manual claim/body quantities and source locators were checked; `git diff --check` passed. Structural success does not establish complete OKF conformance, field efficacy or global coverage. The next retrieval lead is [UF/IFAS SS662](https://ask.ifas.ufl.edu/publication/SS662); its original remains uninspected.

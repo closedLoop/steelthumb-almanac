@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Cultivated oyster mushroom
-description: Oyster mushroom crop with an initial supplier-specific indoor fruiting-kit route.
+description: Cultivated oyster mushroom with a supplier kit route and separate straw heat-treatment guidance.
 status: draft
 sources:
 - id: cornell-indoor
@@ -33,6 +33,7 @@ This first route uses a labeled North Spore oyster Spray & Grow kit. The supplie
 
 | Decision | Guidance |
 | --- | --- |
+| Raw straw preparation | [Separate hot-water methods and inoculation prerequisites](../procedures/heat-treat-oyster-straw.md); full spawn-to-harvest route still incomplete. |
 | Starting material | [Purchased colonized kit; inspect and retain batch label](../procedures/fruit-oyster-mushroom-kit.md#inspect) |
 | Establish | [Keep bag/box; open front and cut X](../procedures/fruit-oyster-mushroom-kit.md#open) |
 | Site / light | [Humid indoor position outside direct sun](../procedures/fruit-oyster-mushroom-kit.md#site) |
@@ -46,7 +47,7 @@ This first route uses a labeled North Spore oyster Spray & Grow kit. The supplie
 
 [Fruit and harvest the kit](../procedures/fruit-oyster-mushroom-kit.md) · [Indoor block system](../systems/indoor-mushroom-fruiting-blocks.md) · [Inspected sources and conflicts](../sources/oyster-mushroom-research.md).
 
-Spawn production, substrate formulation/treatment/inoculation, repeat-flush rescue, outdoor logs/beds and regional performance remain open research tasks. This profile does not identify wild mushrooms or establish that a discolored kit is fit to eat. The supported supplier route is not a global production protocol.
+[Straw heat treatment](../procedures/heat-treat-oyster-straw.md) now has separate source-specific methods. Spawn production, complete substrate formulation/inoculation and incubation, repeat-flush rescue, outdoor logs/beds and regional performance remain open research tasks. This profile does not identify wild mushrooms or establish that a discolored kit is fit to eat. The supported supplier route is not a global production protocol.
 
 
 [^cornell-indoor]: [Indoor Production — Cornell Small Farms](https://smallfarms.cornell.edu/resources/indoor-production/).

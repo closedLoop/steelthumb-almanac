@@ -152,7 +152,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cultivated edible purslane](crops/purslane.md): Leaf and stem crop with supplier ground routes, atoll context and Cyprus hydroponic evidence limits.
 - [Cultivated enoki](crops/enoki-cultivated.md): Initial Mori prepared-kit route, with culture identity and commercial production still separate.
 - [Cultivated nameko](crops/nameko.md): Nameko with an initial supplier-specific outdoor plug-spawn log route.
-- [Cultivated oyster mushroom](crops/oyster-mushroom.md): Oyster mushroom crop with an initial supplier-specific indoor fruiting-kit route.
+- [Cultivated oyster mushroom](crops/oyster-mushroom.md): Cultivated oyster mushroom with a supplier kit route and separate straw heat-treatment guidance.
 - [Cumin](crops/cumin.md): Seed-spice cumin with separate Canadian supplier, UK garden and Rajasthan field contexts.
 - [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
 - [Daikon](crops/daikon.md): Long-rooted culinary radish with a named fall-harvest growing branch.
@@ -1532,6 +1532,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvesting, Latex Cleanup, and Off-Tree Ripening of Canistel (Pouteria campechiana)](procedures/harvest-canistel.md): Distinguish mature firm yellow-orange vs green-peel 'Fitzpatrick' harvest readiness, prevent on-tree stem-end splitting and fragile-skin bruising, clear white Sapotaceae latex, and soften fruits 3-10 days at 24-28 °C.
 - [Harvesting, Off-Tree Ripening, and Safety Screening of Black Sapote (Diospyros nigra)](procedures/harvest-black-sapote.md): Identify olive-green color and upward-reflexed calyx sepals to clip full-size black sapote fruit safely, soften fruit off-tree to chocolate-pudding texture without drop bruising, and exclude toxic unripe fruit and poisonous Diospyros revoluta lookalikes.
 - [Head Soldam long fruiting shoots: Yamanashi branch](procedures/head-soldam-fruiting-shoots-yamanashi.md): A scoped cut-selection task with cultivar and vigor prerequisites.
+- [Heat-treat straw for cultivated oyster mushrooms](procedures/heat-treat-oyster-straw.md): Separate Cornell and NAMA hot-water preparation methods, with inoculation prerequisites still required.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
 - [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
 - [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
@@ -2559,7 +2560,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
 - [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.
 - [Oyster leaf research: coastal shingle cultivation, salinity decline, and pyrrolizidine alkaloids](sources/oyster-leaf-research.md): Inspected horticultural, ecological, phytochemistry, and food-toxicology records covering Mertensia maritima dormancy stratification, 0 mM freshwater yield superiority, conservation decline, and 1,2-unsaturated PA limits.
-- [Oyster mushroom: inspected sources](sources/oyster-mushroom-research.md): Source scope, inspected passages and unresolved kit-rehydration conflict.
+- [Oyster mushroom: inspected sources](sources/oyster-mushroom-research.md): Inspected kit and straw-treatment sources, method boundaries and unresolved inputs.
 - [Paddy straw mushroom research sources](sources/paddy-straw-mushroom-research.md): Inspected Indian institutional guidance and retained method boundaries.
 - [Pak choi: inspected sources](sources/pak-choi-research.md): Source scope, distinct sowing depths, maturity clocks and hydroponic evidence boundary.
 - [Pandan Research Dossier](sources/pandan-research.md): Source evaluation, clonal biology, light/leaf-position aroma evidence, and research gaps for Pandanus amaryllifolius.
