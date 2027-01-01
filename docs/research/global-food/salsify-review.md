@@ -44,3 +44,19 @@ Deductions: supplier-only provenance/description, unknown publication dates and 
 Skill reflection: existing named-stock, supplier-scope and conflict rules cover this case. Do not silently combine one supplier's moisture advice with another's geometry or count repeated prose as independent trial evidence. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index regeneration (3,031 concepts); canonical and standalone copied-bundle checks (3,032 documents, 9,766 claims, 18,719 local references each); five claim/body/anchor/footnote joins; manual passage, translation, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Winter harvest, storage and kitchen limits — 2026-12-31
+
+Codex author review of working-tree additions after `e9bdb81`: [winter guide](../../../skills/steelthumb-almanac/references/guides/salsify-winter-harvest-storage.md), source ledger, navigation and target update. All five new claims checked against original Runåbergs introduction/SKÖRD, RHS Harvesting and Iowa State Salsify prose. Iowa author/review date inspected. No table or image-derived values; no storage-life guarantee, medical claim, wild-plant identification or fabricated observation.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Winter guide | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Deductions: regional transfer and household equipment applicability remain unresolved; environmental targets alone do not complete storage. Reader compares harvest cutoffs, checks whether storage conditions can be measured, identifies missing packing/monitoring inputs, and records deterioration rather than assuming a duration. Peeling preference is not a heat-treatment recipe. This passes as a partial decision guide; complete Swedish cooking, storage and severe-winter routes remain open. Earlier evidence not recertified.
+
+Skill reflection: existing regional applicability, quantity-basis and full-task rules suffice. Air relative humidity must not be relabeled as medium moisture; new growth and flowering are different harvest cutoffs. No skill amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,033 concepts); canonical and standalone copied-bundle checks (3,034 documents, 9,771 claims, 18,729 local references each); five claim/body/anchor joins; two unit conversions; manual source, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, household outcomes and global completeness remain untested.

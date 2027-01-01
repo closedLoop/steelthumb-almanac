@@ -50,7 +50,7 @@ Mark the chosen row geometry and use a depth reference. Resolve initial seed dis
 
 If emergence is uneven, compare seed placement and moisture along the rows before changing fertilizer or resowing. If the cause remains unclear, obtain local seed or horticultural advice. Germination temperature, expected emergence under the actual conditions and a rescue interval remain unresolved.
 
-The [UK route](sow-care-salsify-uk.md) is a separately sourced option with different geometry. Do not average its settings with these. Use the [harvest reference](harvest-salsify-roots.md) with its UK scope visible; Swedish overwintering, complete lifting/storage and severe-winter limits need further work. Late-autumn sowing is outside this spring task.
+The [UK route](sow-care-salsify-uk.md) is a separately sourced option with different geometry. Do not average its settings with these. Use the [harvest reference](harvest-salsify-roots.md) with its UK scope visible; Compare the [regional winter cutoffs and storage evidence](../guides/salsify-winter-harvest-storage.md); complete Swedish lifting/storage and severe-winter limits still need work. Late-autumn sowing is outside this spring task.
 
 [Source comparison](../sources/salsify-sweden-research.md).
 

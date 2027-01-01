@@ -2327,6 +2327,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
+- [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
 - [Polish oilseed flax: separate establishment routes](guides/flax-poland.md): Organic institute and breeder methods with explicit seed-count and stand distinctions.
@@ -2924,6 +2925,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sakai Takanotsume research notes](sources/sakai-takanotsume-research.md): Original-source scope, common-name ambiguity and unresolved growing and drying routes.
 - [Salicornia food crop research: temperate European, UAE/Egypt biosaline, and safety evidence](sources/salicornia-food-crop-research.md): Inspected primary literature and taxonomic records covering annual Salicornia vs Sarcocornia and Crithmum, germination salinity, leaching drainage, photoperiod control, Fe-EDDHA diagnostics, and shoot sodium/metal safety.
 - [Salsify research sources](sources/salsify-research.md): UK ground/container guidance, supplier comparison and scope limits.
+- [Salsify winter harvest and storage evidence](sources/salsify-winter-research.md): Swedish supplier, UK RHS and Iowa extension passages with regional boundaries.
 - [Sand ginger: regional evidence and unresolved differences](sources/sand-ginger-research.md): Inspected Singapore and Kerala instructions without cross-species inheritance.
 - [Sansho: species, products and conflicting source scope](sources/sansho-research.md): Inspected Japanese cultivation and food references, with an ornamental-source conflict.
 - [Sapodilla Research Bibliography and Source Gaps](sources/sapodilla-research.md): Verified botanical, extension, postharvest, toxicological, and invasive-species bibliography and unresolved research gaps for Manilkara zapota (sapodilla).
