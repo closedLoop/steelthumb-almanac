@@ -40,6 +40,8 @@ steelthumb:
 
 <a id="identity"></a>ANPSA identifies desert lime as *Citrus glauca*, formerly *Eremocitrus glauca*, family Rutaceae, from arid and semi-arid parts of NSW, Queensland and South Australia.[^anpsa-desert-lime] This hub concerns cultivated fruit stock, not all native-lime hybrids or wild collection.
 
+[Desert Ice cultivar profile](../cultivars/desert-ice-desert-lime.md): source-attributed selection identity and habit; rootstock and garden performance unresolved.
+
 ## Quick reference
 
 | Decision | Supported route or next check |

@@ -15,6 +15,10 @@ sources:
   title: Angus Stewart — Native Citrus, ABC Gardening Australia, 25 June 2016, transcript
     and article
   resource: https://www.abc.net.au/gardening/how-to/native-citrus/9437906
+- id: fruit-register52
+  title: Karp and Gasic, coeditors — Register of New Fruit and Nut Cultivars List
+    52, HortScience 59(8), August 2024
+  resource: https://jujube.nmsu.edu/documents/2024-fruit-cultivar-registration-52-hortsci-article-p1220.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -30,7 +34,9 @@ Read with the [crop hub](../crops/desert-lime.md), [stock/care guide](../guides/
 - Tucker Bush: full crop text and FAQs.[^tucker-desert-lime] Rootstock identity is absent. The collection does not adopt universal height, first-year fruiting, winter irrigation, nutrient-change or thorn-cause claims. Supplier-specific performance is not a comparative graft trial.
 - ABC: original transcript, feature list and general-care article, dated 25 June 2016.[^abc-native-citrus2016] The transcript moves from desert lime to explicit finger-lime planting and feeding statements. Its hole dimensions and feeding instructions were not silently assigned to desert lime. The video itself was not watched. No claim from this source is added to the operating route.
 
-Other search leads include an older cultivation article, cultivar-registration records and a citrus-identification reference; their original passages remain uninspected. Neither snippets nor the broad “native citrus” category supply missing planting inputs.
+The 2024 cultivar register was inspected at its preface and complete Desert Ice entry, printed p. 1239 (PDF p. 20), including a visual page check.[^fruit-register52] The [cultivar profile](../cultivars/desert-ice-desert-lime.md) preserves secondary attribution. Its qualitative productivity and mechanical-harvesting statements are not comparative trial results and supply no numerical yield. The original IP Australia journal was inaccessible; its search excerpts are not adopted evidence. No grafting history, C35 recommendation or current legal-rights conclusion is established here.
+
+Other search leads include an older cultivation article and a citrus-identification reference; their original passages remain uninspected. Neither snippets nor the broad “native citrus” category supply missing planting inputs.
 
 ## Next research
 
@@ -49,3 +55,5 @@ Original summaries and links only; source rights remain with their owners. MIT c
 [^anpsa-desert-lime]: [ANPSA — Citrus glauca, undated plant profile](https://anpsa.org.au/plant_profiles/citrus-glauca/).
 [^tucker-desert-lime]: [Tucker Bush — Desert Lime, Citrus glauca, undated supplier page](https://tuckerbush.com.au/desert-lime-citrus-glauca/).
 [^abc-native-citrus2016]: [Angus Stewart — Native Citrus, ABC Gardening Australia, 25 June 2016, transcript and article](https://www.abc.net.au/gardening/how-to/native-citrus/9437906).
+
+[^fruit-register52]: [Karp and Gasic, coeditors — Register of New Fruit and Nut Cultivars List 52, HortScience 59(8), August 2024](https://jujube.nmsu.edu/documents/2024-fruit-cultivar-registration-52-hortsci-article-p1220.pdf), printed p. 1239, Desert Ice entry; preface for register conventions.

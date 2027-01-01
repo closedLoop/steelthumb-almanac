@@ -556,6 +556,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Convoy F1 savoy cabbage](cultivars/cabbage-convoy-f1.md): Breeder-identified savoy selection with seasonal positioning and unresolved local growing inputs.
 - [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
 - [Dakota Black popcorn](cultivars/dakota-black-popcorn.md): Named supplier ground route with scoped maturity and container limits.
+- [Desert Ice desert lime](cultivars/desert-ice-desert-lime.md): Named Citrus glauca selection with source-attributed origin, habit and fruit description.
 - [Dill Mammuth — Runåbergs selection](cultivars/dill-mammuth.md): Named Swedish supplier selection with purpose-specific ground layout.
 - [Duborskian upland rice](cultivars/rice-duborskian.md): Named northern-growing example with attributed seed lineage and limited Maine observations.
 - [Dwarf Grey Sugar pea for shoots](cultivars/dwarf-grey-sugar-pea-shoots.md): Named supplier material for the green tray-shoot route.
