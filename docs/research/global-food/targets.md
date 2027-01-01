@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-506 candidate names/purposes; 3 queued, 178 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
+506 candidate names/purposes; 1 queued, 180 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -115,8 +115,8 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Watermelon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/watermelon.md) | Complete named cultivar and seedless pollenizer/germination routes; containers, protected/soilless and African/Asian systems; food and storage. |
 | Horned melon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/horned-melon.md) | Resolve packet sowing/thinning and named harvest cues; African regional/food evidence, containers and protected/soilless routes. |
 | Gboma eggplant (Solanum macrocarpon) | researching; Infonet Biovision African Eggplant (New), species identity | [Page](../../../skills/steelthumb-almanac/references/crops/gboma-eggplant.md) | Nursery/field maintenance and fertility comparison added; resolve hardening/depth, local soil-product plan, post-cut water response, fruit harvest/preparation and protected systems. |
-| Coccinia adoensis | queued; east-sudan-fps-2025 | — | Resolve accepted taxonomy and distinction from ivy gourd; prioritize food-part safety and validated processing, cultivated material and home-growing feasibility before authoring food instructions. |
-| Cucumis prophetarum | queued; east-sudan-fps-2025 | — | Prioritize identity, bitter-fruit safety and independently supported food preparation; determine cultivated stock/feasibility before recommending any use or inheriting cucumber methods. |
+| Coccinia adoensis | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/coccinia-adoensis.md) | Resolve accession-specific food safety and original ethnobotanical evidence before authoring preparation or a complete home-growing route. |
+| Cucumis prophetarum | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/cucumis-prophetarum.md) | Resolve accession-specific food safety and original ethnobotanical evidence before authoring preparation or a complete home-growing route. |
 | Capsicum frutescens peppers | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/capsicum-frutescens-peppers.md) | Verify regional bird-pepper stock and Sudanese/tropical calendars; complete nursery lot decisions, bed row spacing, mature Tabasco container capacity and greenhouse controls. Retain feeding-stage difference; assess soilless protocols and food preservation separately. |
 
 ## root-and-allium

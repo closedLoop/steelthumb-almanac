@@ -122,6 +122,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Claytonia / miner’s lettuce](crops/claytonia.md): Cultivated Claytonia perfoliata for salad leaves and rosettes, with winter-production limits.
 - [Clove](crops/clove.md): Syzygium aromaticum nursery, young-tree care and unopened-bud harvest.
 - [Clove currant](crops/clove-currant.md): Variety-specific identity and an autumn seedbed route; fruit-production tasks remain incomplete.
+- [Coccinia adoensis](crops/coccinia-adoensis.md): Identity and unresolved food-use evidence for a research candidate.
 - [Coconut](crops/coconut.md): Long-lived coastal tropical palm (Cocos nucifera) comprising cross-pollinated Tall ecotypes, self-pollinated Dwarf selections, and Dwarf x Tall hybrids; tolerant of maritime salt spray on well-drained sandy or atoll soils, harvested at 6-7 months for tender water (requiring intact husk and calyx for storage) or 11-12 months for copra, and constrained by Lethal Yellowing phytoplasma, boron deficiency, rhinoceros beetle, and falling-nut crush hazards.
 - [Cocoyam: culinary Xanthosoma (tannia)](crops/cocoyam.md): Initial Kerala cormel route, distinguished from Colocasia taro.
 - [Coffee](crops/coffee.md): Species-aware coffee navigation with Florida landscape and UK protected arabica care.
@@ -137,6 +138,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cranberry (Vaccinium macrocarpon)](crops/cranberry.md): Evergreen trailing Ericaceae bog vine grown in strongly acidic coarse sand or upland moisture-retentive beds; separates upland dry-rake fresh production from commercial wet-flood processing.
 - [Cucamelon / Mexican sour gherkin](crops/cucamelon.md): Melothria scabra with crop-specific nursery and fresh-fruit harvest guidance.
 - [Cucumber](crops/cucumber.md): Outdoor cucumbers for fresh fruit; Bush Slicer provides the compact pot route, with optional vertical support.
+- [Cucumis prophetarum](crops/cucumis-prophetarum.md): Accepted identity and unresolved cultivation and food preparation.
 - [Culantro (recao)](crops/culantro.md): Warm-climate culinary leaf crop with Puerto Rican nursery/field routes and separate home picking.
 - [Culinary Barleygrass (Hordeum vulgare, Tray Grass Stage)](crops/barleygrass-culinary.md)
 - [Culinary bottle gourd](crops/bottle-gourd.md): Young-fruit Lagenaria with a named seed route and Singapore/Tamil Nadu evidence.
@@ -2381,6 +2383,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dry pea research sources](sources/dry-pea-research.md): Inspected garden and Canadian pulse-production guidance with storage limits.
 - [Durian Research Summary](sources/durian-research.md): Synthesized taxonomic, tropical extension, Phytophthora palmivora pathology, nocturnal pollination ecology, harvest-route, and alcohol-interaction literature supporting Durio zibethinus cultivation guidance.
 - [Durum wheat: inspected sources](sources/durum-wheat-research.md): Regional scope and limits of initial sowing and grain-handling guidance.
+- [East Sudan cucurbit research boundaries](sources/east-sudan-cucurbit-research.md): Inspected origins, conflicting food-use evidence and blocked cultivation decisions.
 - [Edamame: inspected regional sources](sources/edamame-research.md): Japanese source translation, illustrated planter guidance and Utah differences.
 - [Egusi melon: identity, production and Benin field study](sources/egusi-melon-research.md): Inspected originals and boundaries between Citrullus egusi and other seed crops.
 - [Egusi-itoo: taxonomy and growing evidence](sources/egusi-itoo-research.md): Current synonymy, regional field methods and unresolved supplier identity.
