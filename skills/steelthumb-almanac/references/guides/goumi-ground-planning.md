@@ -114,6 +114,8 @@ Do not turn this surface-soil trigger into a fixed weekly dose. The document doe
 
 <a id="mature"></a>For mature bushes, Jung recommends thinning old wood during early-spring dormancy to keep the center open.[^jung-goumi]
 
+For Japanese named stock, read the [Bikkuri-gumi pollination disagreement](../cultivars/goumi-bikkuri-gumi.md#niitsu); species-level advice above does not settle it. A separate [Japanese deciduous pruning method](../procedures/prune-goumi-japanese-deciduous.md) retains bud-bearing branches.
+
 Keep the cultivar labels and record flowering overlap. Do not automatically perform both this dormant thinning and another source’s postharvest branch removal in the same season. Ask the nursery to demonstrate branch selection where the intended cut is unclear.
 
 <a id="establishment"></a>

@@ -618,6 +618,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Gboma Côte d’Ivoire (BenGbo-02)](cultivars/gboma-cote-divoire.md): Named Benin gboma selection with regional descriptive traits and linked growing decisions.
 - [Giant Bullet Head wax melon](cultivars/giant-bullet-head-wax-melon.md): Supplier-scoped culinary wax melon selection, Baker Creek WX111.
 - [Goldrich apricot](cultivars/goldrich-apricot.md): A named apricot requiring explicit pollen-partner planning.
+- [Goumi Bikkuri-gumi](cultivars/goumi-bikkuri-gumi.md): Japanese Gigantea name mapping and unresolved nursery disagreement about self-fruitfulness.
 - [Green Road garlic chives](cultivars/garlic-chives-green-road.md): Sakata’s グリーンロード leaf selection, with cultivar-specific growing instructions.
 - [Groninger Brussels sprouts](cultivars/brussels-sprouts-groninger.md): Polish supplier selection and field-layout guidance, with a mild-winter qualification.
 - [Guelph Millennium asparagus](cultivars/asparagus-guelph-millennium.md): Named Canadian hybrid identity with cold-climate breeding context and a supplier nursery reference.
@@ -1972,6 +1973,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prune and Train Blackberry](procedures/prune-and-train-blackberry.md): Distinguish erect, semi-erect, trailing, and primocane-fruiting blackberry pruning—summer soft-tipping vs no-tip red raspberry rules—and separate orange rust roguing from cane-rust sanitation.
 - [Prune and Train Hybrid Caneberries](procedures/prune-and-train-hybrid-caneberries.md): Biennial cane training and pruning for trailing hybrid caneberries: multi-wire heights, fan or row-floor primocane separation, weave-looping, late-winter cold timing, and post-harvest floricane removal.
 - [Prune blackcurrants by age and regional method](procedures/prune-blackcurrant.md): Separate initial cutting from annual renewal of mature bushes.
+- [Prune deciduous goumi using the Japanese branch-selection method](procedures/prune-goumi-japanese-deciduous.md): Leafless-season selection that retains bud-bearing wood, distinct from evergreen hedge pruning.
 - [Prune Fuzzy Kiwi (Actinidia deliciosa and Actinidia chinensis)](procedures/prune-fuzzy-kiwi.md)
 - [Prune Hardy Kiwi (Actinidia arguta) Winter and Summer Canopy](procedures/prune-hardy-kiwi.md)
 - [Prune Jostaberry](procedures/prune-jostaberry.md): Annual dormant renewal pruning for Ribes x nidigrolaria: preserving short fruiting spurs on 2- and 3-year wood (unlike blackcurrant), balancing 9 to 12 upright canes across 1/2/3-year cohorts, removing >=4-year canes, and avoiding blind heading cuts.
@@ -2873,6 +2875,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese bucket-rice research sources](sources/japanese-bucket-rice-research.md): JA Group original Japanese guidance and unresolved kit/lifecycle inputs.
 - [Japanese cabbage cultivar evidence](sources/cabbage-japanese-cultivars-research.md): Ayakaze and historical Chorus descriptions, calendar inspection and transfer limits.
 - [Japanese cabbage harvest evidence](sources/cabbage-japan-harvest-research.md): Readiness, cutting and seasonal head habit from original Japanese sources.
+- [Japanese goumi identity, pollination and pruning evidence](sources/goumi-japanese-research.md): Direct Japanese-language inspection, cultivar-specific disagreement and deciduous-only task boundaries.
 - [Japanese jute-mallow establishment research](sources/jute-mallow-japan-research.md): Supplier direct-sowing instructions and prefectural moisture guidance, with unresolved food-use differences.
 - [Japanese nameko log guidance: inspected evidence](sources/nameko-japanese-research.md): Kinokkusu source scope and unresolved differences from the North American supplier route.
 - [Japanese peach hand-pollination sources](sources/peach-pollination-research.md): Fresh donor transfer from a dated JA bulletin and scoped weather advice from Yamanashi.

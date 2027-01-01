@@ -44,7 +44,7 @@ Inspected 2027-01-01. This collection adds an omitted cultivated-fruit candidate
 
 ## Follow-up
 
-Resolve the actual nursery stock’s planting depth/backfill, establishment water and local soil nutrition before presenting a complete ground route. Then inspect named-cultivar compatibility and regional trials, Japanese/Korean cultural and cultivation sources, and local spread assessments. Container and greenhouse husbandry, hydroponics, aquaponics, aeroponics, microgreen suitability and food-storage methods remain unassessed, not presumed feasible or unsuitable.
+Resolve the actual nursery stock’s planting depth/backfill, establishment water and local soil nutrition before presenting a complete ground route. Initial [Japanese-language follow-up](goumi-japanese-research.md) adds named-cultivar identity, a self-fruitfulness disagreement and deciduous pruning. Continue named-stock compatibility and regional trials, Japanese/Korean cultural and cultivation evidence, and local spread assessments. Container and greenhouse husbandry, hydroponics, aquaponics, aeroponics, microgreen suitability and food-storage methods remain unassessed, not presumed feasible or unsuitable.
 
 The Missouri Botanical Garden page was discovered but inaccessible in the web reader; its search extract is not evidence adopted here. No figures, source PDFs or recipes are reproduced. These are attributed original summaries; no field reports or validated outcomes are invented.
 
