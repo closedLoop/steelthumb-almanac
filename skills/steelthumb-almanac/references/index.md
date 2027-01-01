@@ -1725,6 +1725,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
 - [Pack rutabagas for household root-cellar storage](procedures/pack-rutabaga-root-cellar.md): OSU sawdust packing with traced Missouri storage targets and an explicit humidity alternative.
 - [Pack, freeze and thaw prepared redcurrants or gooseberries](procedures/pack-freeze-prepared-berries.md): Shared unsweetened direct and tray packing, with distinct headspace rules and household cold-chain checks.
+- [Patch-bud dabai and inspect the union](procedures/patch-bud-dabai.md): Regional budding sequence through initial union inspection, with bud-break and nursery-aftercare gaps.
 - [Pick and handle gooseberries](procedures/harvest-gooseberry.md): Regional cooking-stage harvest, ripe cues and household hygiene without an unsupported storage deadline.
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Armenian snake melon](procedures/pick-armenian-snake-melon.md): Named-stock immature harvest cue, stem cutting and qualified fruit-shape investigation.

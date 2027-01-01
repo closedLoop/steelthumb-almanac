@@ -26,6 +26,10 @@ sources:
   title: Lau Cheng Yuon and Pearlycia Brooke — Changes to Dabai Fruit during Maturation
     Process, Agriculture Research Centre, Semongok; publication date unspecified
   resource: https://doa.sarawak.gov.my/web/attachment/show/?docid=Sytnc1hqNmVkNmMyamtibkJWK3dCZz09OjopNYNxzzJLLOcTkA9wbeUz
+- id: sarawak-brooke-publications
+  title: Department of Agriculture Sarawak — ARC List of Publications, Pearlycia Brooke;
+    entries for 2009–2017
+  resource: https://doa.sarawak.gov.my/web/subpage/webpage_view/262
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -60,3 +64,13 @@ Next obtain replicated/local selection evidence and complete physical planting, 
 [^sarawak-dabai-package]: [Department of Agriculture Sarawak — Dabai Technology Package; publication date unspecified](https://doa.sarawak.gov.my/web/attachment/show/?docid=UHlZSGViL2tCT3Z6S2doMHFPRVgrUT09OjrnVUoRHjYdTFW2D9HnNkXj).
 
 [^lau-brooke-dabai-maturation]: [Lau Cheng Yuon and Pearlycia Brooke — Changes to Dabai Fruit during Maturation Process, Agriculture Research Centre, Semongok; publication date unspecified](https://doa.sarawak.gov.my/web/attachment/show/?docid=Sytnc1hqNmVkNmMyamtibkJWK3dCZz09OjopNYNxzzJLLOcTkA9wbeUz).
+
+## Patch-budding task and publication lineage
+
+On 2027-01-01, authored the [patch-budding task](../procedures/patch-bud-dabai.md) from the complete original PDF text retrieved earlier in this session, specifically pp. 3–6. Refresh attempts at the original and alternate department endpoints failed; direct retrieval returned HTTP 403. The new task does not rely on search snippets or new image interpretation. Original diagrams were not visually audited, and no geometry beyond the inspected prose was inferred. Donor/rootstock dimensions remain separate, as do initial bud take and subsequent bud break. Local nursery controls, later pruning, hardening and performance remain unresolved.
+
+Read the department's researcher publication list.[^sarawak-brooke-publications] It lists the matching propagation title/authors as a New Sunday Tribune article dated 28 April 2013. It lists the maturation work both as a 2011 progress-meeting contribution and a New Sunday Tribune article dated 22 April 2012. These entries improve bibliographic lineage but do not date the hosted PDF revisions or prove that all versions have identical text. Earlier inspection notes accurately record that the PDFs themselves were undated. Newspaper and proceedings originals were not retrieved.
+
+The university repository propagation-project page was unavailable during this refresh. Its search abstract remains only a lead; no pruning or laboratory instructions are taken from it.
+
+[^sarawak-brooke-publications]: [Department of Agriculture Sarawak — ARC List of Publications, Pearlycia Brooke; entries for 2009–2017](https://doa.sarawak.gov.my/web/subpage/webpage_view/262).

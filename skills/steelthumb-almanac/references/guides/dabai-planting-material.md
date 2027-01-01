@@ -80,7 +80,7 @@ Use this guide for identified [dabai](../crops/dabai.md). Record whether stock i
 
 <a id="diameter"></a>The Sarawak guide specifies rootstock stem diameter of 2–3 cm for budding.[^sarawak-dabai-propagation] Resolve the nursery's measurement convention before using this range as a pass/fail test.
 
-<a id="leaves"></a>Rootstock leaves should be fully expanded and mature at budding.[^sarawak-dabai-propagation] Assess both criteria rather than substituting elapsed age for readiness. This guide stops before cutting or joining material: budwood selection, execution, hygiene, union care, bud break and hardening require a complete reviewed method.
+<a id="leaves"></a>Rootstock leaves should be fully expanded and mature at budding.[^sarawak-dabai-propagation] Assess both criteria rather than substituting elapsed age for readiness. Continue with the [patch-budding sequence](../procedures/patch-bud-dabai.md) for donor preparation, joining and initial inspection. Locally resolved hygiene and union care remain prerequisites; bud-break management and hardening are still incomplete.
 
 If material history is unknown, seek nursery records. If a plant has not flowered, absence of fruit does not by itself establish its sex. Record flowering separately from fruit set; persistent failure needs local assessment. These are editorial checks, not field results.
 
