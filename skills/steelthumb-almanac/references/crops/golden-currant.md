@@ -91,7 +91,7 @@ Love places western golden currant in full sun through moderate shade.[^love-gol
 | Light | [Sun to moderate shade](#light); landscape scope |
 | Establishment | [California supplier planting branch](../procedures/plant-golden-currant.md), subject to stock confirmation; [new-shrub aftercare](../procedures/tend-new-golden-currant.md) |
 | Established care | [Maintenance and aphid response](../procedures/care-for-golden-currant.md) |
-| Harvest | [Source-dependent fruit colour](#fruit-colour); [fruit-set and repeated-picking evidence](../guides/golden-currant-fruit-set.md); selection-specific ripeness, pollinizer and storage unresolved |
+| Harvest | [Source-dependent fruit colour](#fruit-colour); [fruit-set and repeated-picking evidence](../guides/golden-currant-fruit-set.md); [Alberta ripeness cues and pruning limits](../guides/golden-currant-harvest-pruning.md); selection-specific validation, pollinizer and storage unresolved |
 | California comparison | [Separate ornamental context](../guides/golden-currant-contexts.md) |
 | Systems | Ground fruit production incomplete; container fruiting, greenhouse and recirculating systems unassessed |
 

@@ -46,6 +46,12 @@ sources:
   title: Eugene P. Van Arsdel and Brian W. Geils (2004) — The Ribes of Colorado and New Mexico and Their
     Rust Fungi, FHTET 04-13
   resource: https://research.fs.usda.gov/treesearch/download/66502.pdf
+- id: mossfield-golden-2026
+  title: Rachel Castelletti — Golden Currant, Mossfield (updated September 28, 2026)
+  resource: https://www.mossfield.ca/plants/golden-currant
+- id: jvwcd-golden
+  title: Jordan Valley Water Conservancy District — Golden Currant, Conservation Garden Park (undated)
+  resource: https://conservationgardenpark.jvwcd.gov/plants/316/golden-currant/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -103,3 +109,17 @@ Read the Forest Service report’s original title and printed pp.6–7, 25 throu
 [^arizona-cane-2013]: [Tom DeGomez and Robert E. Call (2013) — Backyard Cane Fruit Production at Elevations 4,000 to 6,000 Feet, AZ1585](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1585.pdf).
 
 [^van-arsdel-geils-2004]: [Eugene P. Van Arsdel and Brian W. Geils (2004) — The Ribes of Colorado and New Mexico and Their Rust Fungi, FHTET 04-13](https://research.fs.usda.gov/treesearch/download/66502.pdf).
+
+## Harvest and pruning source boundaries, 2026-12-31
+
+Read Mossfield’s original profile, author/update line, Growing & Cultivation and Harvest & Uses. The [harvest comparison](../guides/golden-currant-harvest-pruning.md) retains its qualitative cue as attributed secondary advice. No underlying harvest study is cited there. Its ethnobotanical summary and propagation settings were not adopted; the cited ethnobotanical original was not inspected.[^mossfield-golden-2026]
+
+Read Conservation Garden Park’s original species description and maintenance section. Adopted the flowering/pruning relationship with landscape scope; no quantitative renewal prescription, irrigation setting or fruit response imported.[^jvwcd-golden]
+
+Read Richard L. Wynia’s March 2011 [NRCS fact sheet](https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_riauv.pdf), both pages. Its heading specifies var. villosum. The harvest passage concerns seed extraction, and its storage period concerns seeds; neither supplies a western-variety food-storage rule. No settings or cultivar-resistance claim adopted.
+
+Opened Victory Nursery’s [product page](https://victorynursery.us/products/ribes-aureum-var-aureum) and linked [plant database record](https://victorynursery.us/pages/ribes-aureum-var-aureum). Detailed pruning/fruit language seen in search results was absent from both retrieved originals. Those snippets therefore supply no claim. Next evidence: identified-stock fruit-pruning guidance and postharvest handling, including measured storage conditions and quality endpoints.
+
+[^mossfield-golden-2026]: [Rachel Castelletti — Golden Currant, Mossfield (updated September 28, 2026)](https://www.mossfield.ca/plants/golden-currant).
+
+[^jvwcd-golden]: [Jordan Valley Water Conservancy District — Golden Currant, Conservation Garden Park (undated)](https://conservationgardenpark.jvwcd.gov/plants/316/golden-currant/).
