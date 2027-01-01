@@ -11,6 +11,9 @@ sources:
 - id: baiyin-flow-supplement
   title: Baiyin et al. (2021) — supplementary archive, Supplymentary.pdf, Table S1
   resource: https://mdpi-res.com/horticulturae/horticulturae-07-00225/article_deploy/horticulturae-07-00225-s001.zip
+- id: oat-house-manufacturer
+  title: OAT Agrio — OAT House fertilizer series, manufacturer product tables; inspected 1 January 2027
+  resource: https://www.oat-agrio.co.jp/product/oatハウス肥料シリーズ/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -116,6 +119,39 @@ steelthumb:
     - source_id: baiyin-chard-flow-2021
       relation: supports
       locator: Sections 2.3 and 3.1; published 11.8% comparison
+  - id: manufacturer-base
+    kind: descriptive
+    statement: OAT Agrio’s standard A formulation lists 1,500 g OAT House No. 1 and 1,000 g OAT House
+      No. 2 per 1,000 L.
+    applicability:
+      conditions: Manufacturer product instructions inspected in 2027, not a dated record of the 2020
+        chard experiment or a general-purpose fertilizer recipe.
+    evidence:
+    - source_id: oat-house-manufacturer
+      relation: supports
+      locator: 標準培養液の調製方法と特長, g/1000 L table, A column
+  - id: manufacturer-low-ec
+    kind: descriptive
+    statement: For nutrient solutions used at EC 1.3 dS/m or below, the manufacturer’s table note specifies
+      approximately 20–30 g OAT House No. 5 per 1,000 L.
+    applicability:
+      conditions: Manufacturer product instructions inspected in 2027, not a dated record of the 2020
+        chard experiment or a general-purpose fertilizer recipe.
+    evidence:
+    - source_id: oat-house-manufacturer
+      relation: supports
+      locator: 備考 below standard formulation table
+  - id: manufacturer-ec-basis
+    kind: descriptive
+    statement: The manufacturer reports standard A-formula EC as 2.6 dS/m, measured using tap water of
+      EC 0.11 dS/m at 25°C.
+    applicability:
+      conditions: Manufacturer product instructions inspected in 2027, not a dated record of the 2020
+        chard experiment or a general-purpose fertilizer recipe.
+    evidence:
+    - source_id: oat-house-manufacturer
+      relation: supports
+      locator: 標準培養液の濃度, A column and EC measurement note
 ---
 
 # Swiss chard circulation evidence from Tottori
@@ -161,6 +197,21 @@ Recalculation of Table S1 gives mean whole-plant fresh weights of 10.977 g/plant
 
 This arithmetic check is not a new statistical test. It does not establish a preferred rate for another system, repeated harvest, marketable shoot yield, or an economic return. The plant count within a container is not the independent replicate count.
 
+## Manufacturer formulation follow-up
+
+<a id="manufacturer-base"></a>
+OAT Agrio’s standard A formulation lists 1,500 g OAT House No. 1 and 1,000 g OAT House No. 2 per 1,000 L.[^oat-house-manufacturer]
+
+<a id="manufacturer-low-ec"></a>
+For nutrient solutions used at EC 1.3 dS/m or below, the manufacturer’s table note specifies approximately 20–30 g OAT House No. 5 per 1,000 L.[^oat-house-manufacturer]
+
+<a id="manufacturer-ec-basis"></a>
+The manufacturer reports standard A-formula EC as 2.6 dS/m, measured using tap water of EC 0.11 dS/m at 25°C.[^oat-house-manufacturer]
+
+These are product-specific reference quantities, not evidence of the exact masses used in the study. The experiment reports quarter- and half-strength A solution but does not report adding No. 5. Resolve that difference before claiming replication; adding it would change the documented formulation. Do not substitute Amino House, S1 or another product merely because its name resembles No. 1.
+
+The manufacturer lists concentrated stocks separately from working solutions. This guide does not provide a concentrate preparation procedure. Match the actual product label, dilution basis, water analysis and calibrated measurements before preparing a working solution. The quoted EC is conditional on source water and temperature, not a universal mass-to-EC conversion.
+
 ## Applying the evidence
 
 Keep nursery and treatment concentrations separate. EC does not identify a nutrient formula; the named standard and product versions must be resolved before mixing. Container height is not measured solution depth, and four plants per container does not specify all support dimensions. A pump’s rated capacity is not the measured flow through the installed circuit.
@@ -169,7 +220,7 @@ Do not transplant these settings to Fordhook Giant, a long channel, vertical tow
 
 | Decision still needed | Evidence to obtain |
 | --- | --- |
-| Nutrient preparation | Table 1 is inspected; resolve the cited formulation, oxide/element basis, product revision, water analysis and mixing quantities. |
+| Nutrient preparation | Manufacturer A-formula quantities are inspected; resolve historical product equivalence, No. 5 addition, water analysis and actual preparation/dilution steps. |
 | Seedling establishment | Seed-lot depth, emergence conditions and transfer readiness; the reported calendar is not a readiness test. |
 | Hydraulics | Confirm operating depth, fittings, circuit volume, plant support and measured flow under root growth. |
 | Environment and maintenance | Figure 1 is inspected as observations; obtain numerical climate records and define monitoring, top-up and interventions between replacements. |
@@ -181,3 +232,5 @@ Do not transplant these settings to Fordhook Giant, a long channel, vertical tow
 [^baiyin-chard-flow-2021]: [Baiyin et al. (2021) — Effect of the Flow Rate on Plant Growth and Flow Visualization of Nutrient Solution in Hydroponics](https://www.mdpi.com/2311-7524/7/8/225).
 
 [^baiyin-flow-supplement]: [Baiyin et al. (2021) — supplementary archive, Supplymentary.pdf, Table S1](https://mdpi-res.com/horticulturae/horticulturae-07-00225/article_deploy/horticulturae-07-00225-s001.zip).
+
+[^oat-house-manufacturer]: [OAT Agrio — OAT House fertilizer series, manufacturer product tables; inspected 1 January 2027](https://www.oat-agrio.co.jp/product/oatハウス肥料シリーズ/).

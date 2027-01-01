@@ -89,3 +89,15 @@ Deductions: formulation and product masses unresolved, no independent plant-leve
 Skill reflection: existing instructions already require unit/basis preservation and rendered-table inspection. They prevented an elemental-dose recipe from being fabricated from oxide-labelled data. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,861 claims, 18,927 local references each); nine claim/body/anchor joins including three new claims, manual rendered-table/geometry/units review, arithmetic reproduction and `git diff --check`. Independent review, field transfer, full specification conformance and global completeness remain untested.
+
+## OAT formulation lineage — 2027-01-01
+
+Codex working-tree author review after `1ef5e0d`. Added three manufacturer-table claims to the Tottori guide and updated source/target records. Read current Japanese product HTML, formulation and concentration tables, footnotes and concentrate distinction. The cited legacy URL was partially accessible; no archived May 2021 edition was established. Linked flyer text inspected without adopting additional image-derived claims.
+
+Guide additions: I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/2/3/4/4/4, groups 35 + 27.5 + 20 = 82.5. Source update: 3/3/4/4/3/3/3/4/4/4, groups 35 + 31.25 + 20 = 86.25. Scoped reference drafts pass, not a complete preparation procedure.
+
+Manually checked manufacturer A-column product masses, 1000 L basis, low-EC note, inclusive threshold and EC water/temperature conditions. All eleven paper standard-composition values match the manufacturer table’s A column. Product quantity is not stock concentration; current product matching does not prove historical lot equivalence. No. 5 supplementation is specified by the manufacturer at low EC but absent from the study’s methods; neither historical use nor an amended experiment recipe was inferred. Reader must resolve this before replication.
+
+Deductions: unresolved historical preparation, incomplete mixing/handling and water-analysis inputs, no field transfer. Prior claims not recertified. Existing skill instructions cover product revision, conditional notes and provenance; no amendment needed. Next work is to establish actual preparation controls and historical supplementation or retain the replication gap explicitly.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,864 claims, 18,927 local references each); twelve claim/body/anchor joins including three new claims, manual Japanese table/footnote/basis review and `git diff --check`. Full specification conformance, independent review, field performance and global completeness remain untested.
