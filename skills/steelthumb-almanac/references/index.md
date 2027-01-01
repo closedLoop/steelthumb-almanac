@@ -592,6 +592,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
 - [Dakota Black popcorn](cultivars/dakota-black-popcorn.md): Named supplier ground route with scoped maturity and container limits.
 - [Desert Ice desert lime](cultivars/desert-ice-desert-lime.md): Named Citrus glauca selection with source-attributed origin, habit and fruit description.
+- [Dessie teff](cultivars/teff-dessie.md): Named selection with two-season western Türkiye sowing-date evidence and explicit irrigation and harvest limits.
 - [Dill Como — Nelson Garden selection](cultivars/dill-como.md): Named Swedish supplier leaf/head selection, with a calendar kept distinct from local field validation.
 - [Dill Mammuth — Runåbergs selection](cultivars/dill-mammuth.md): Named Swedish supplier selection with purpose-specific ground layout.
 - [Duborskian upland rice](cultivars/rice-duborskian.md): Named northern-growing example with attributed seed lineage and limited Maine observations.
@@ -2744,6 +2745,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Desert lime research sources and gaps](sources/desert-lime-research.md): Species and rootstock scope, inspected horticultural guidance and unresolved establishment.
 - [Desert-date research sources](sources/desert-date-research.md): Inspected taxonomy, regional synthesis and original germination methods with remaining evidence gaps.
 - [Dessert banana source research and evidence synthesis](sources/banana-dessert-research.md): Source dossier for Musa acuminata dessert bananas covering AA/AAA taxonomy vs AAB plantains, wind/temperature physiology, high-K/early-water bunch fixation, 3-sucker mat thinning, BBTV aphid-first roguing, Fusarium TR4 containment, and mature-green off-plant ripening.
+- [Dessie teff sowing-date evidence](sources/teff-dessie-research.md): Original Söke–Aydın study inspection, harvest-failure context and limits of regional transfer.
 - [Dill: inspected sources and applicability](sources/dill-research.md): Swedish cultivar and culinary context alongside UK and Utah growing guidance.
 - [Dragon Fruit (Pitaya) Research Notes: Sources, Maturity & Storage Contrasts, and Knowledge Gaps](sources/dragon-fruit-research.md): Source ledger for Selenicereus undatus, S. costaricensis, and S. megalanthus synthesizing UH-CTAHR guides, Florida FSHS postharvest/anthracnose papers, GRIN-Global taxonomy, NParks, and 2026 Frontiers trials.
 - [Dry common bean: inspected sources](sources/dry-common-bean-research.md): Regional production, drying uncertainty and distinct kidney-bean food-safety evidence.

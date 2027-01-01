@@ -121,3 +121,5 @@ Use this as a documented observation convention when comparing regional trials. 
 [^adet-teff]: [Sowing methods and seeding rates effects on yield and yield components of Tef at Adet — Mengie, Assefa and Jenber, Heliyon 7, e06519, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8020411/).
 
 The [Kenyan trial guide](../guides/teff-kenya-trial-methods.md#moisture) adds a post-threshing sample-count convention, not a moisture instrument method or storage threshold.
+
+The [Dessie study’s second-harvest failure](../cultivars/teff-dessie.md#second-failure) shows why a scheduled repeat harvest must not be counted as grain output without its actual result.

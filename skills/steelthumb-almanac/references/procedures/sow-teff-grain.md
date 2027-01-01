@@ -197,3 +197,5 @@ If emergence fails, check actual burial depth, measured soil temperature and sur
 [^adet-teff]: [Sowing methods and seeding rates effects on yield and yield components of Tef at Adet — Mengie, Assefa and Jenber, Heliyon 7, e06519, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8020411/).
 
 For a separate national trial benchmark, see [Kenyan teff trial methods](../guides/teff-kenya-trial-methods.md). Those plot inputs are not a replacement home-plot recommendation.
+
+The [Dessie study profile](../cultivars/teff-dessie.md) provides a separate western Türkiye comparison; its sowing depth and sprinkler context do not replace the pilot above.

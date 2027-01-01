@@ -50,6 +50,7 @@ This collection concerns human-food grain, not hay, grazing or microgreen produc
 | --- | --- |
 | Establishment season | [Supplier spring route](../procedures/sow-teff-grain.md#season); [soil-temperature and frost context](../procedures/sow-teff-grain.md#warmth) |
 | Sowing depth | [Shallow placement ceiling](../procedures/sow-teff-grain.md#depth), transferred explicitly from forage establishment guidance |
+| Mediterranean cultivar evidence | [Dessie at Söke–Aydın](../cultivars/teff-dessie.md): establishment methods, sowing-date comparison and a failed second grain harvest |
 | Kenyan selections | [KISTEFF B27-1](../cultivars/teff-kisteff-b27-1.md), [AILA RED 2](../cultivars/teff-aila-red-2.md), [LUSIKE WHITE](../cultivars/teff-lusike-white.md): 2025 list scope, not complete production routes |
 | Ethiopian field evidence | [Quncho trial methods](../procedures/sow-teff-grain.md#adet-layout), separate from the supplier route; [maturity observation](../procedures/harvest-and-clean-teff-grain.md#adet-maturity) |
 | Small-plot layout | [A. L. White bunches and center spacing](../procedures/sow-teff-grain.md#layout) |
