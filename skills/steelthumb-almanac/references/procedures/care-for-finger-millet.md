@@ -17,6 +17,9 @@ sources:
   title: Gangaiah B and C Tara Satyavathi — Good Agricultural Practices Manual for Sustainable Millets
     Production in India (December 2025), ICAR-IIMR
   resource: https://www.millets.res.in/pub/2026/GAP-English.pdf
+- id: tnau-finger
+  title: TNAU Agritech — Crop Production, Ragi; publication date unspecified
+  resource: https://agritech.tnau.ac.in/agriculture/millets_ragi.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -81,8 +84,8 @@ steelthumb:
     kind: descriptive
     statement: LFSP thins finger millet to 10 cm at 2–3 weeks after germination or the 3–4-leaf stage.
     applicability:
-      conditions: Zimbabwe finger millet grain guidance; source-specific conventional-row account, not the
-        Ugandan route.
+      conditions: Zimbabwe finger millet grain guidance; source-specific conventional-row account, not
+        the Ugandan route.
     evidence:
     - source_id: lfsp-small-grains
       relation: supports
@@ -118,6 +121,36 @@ steelthumb:
     - source_id: iimr-gap-2025
       relation: supports
       locator: Printed pp. 65–66, Water management and moisture conservation
+  - id: transplant-hand
+    kind: descriptive
+    statement: TNAU specifies hand weeding 10 and 20 days after transplanting when pre-emergence herbicide
+      is not used.
+    applicability:
+      conditions: Tamil Nadu transplanted crop; one source branch, not an added round on another schedule.
+    evidence:
+    - source_id: tnau-finger
+      relation: supports
+      locator: III.2 Weed management
+  - id: transplant-hoe
+    kind: descriptive
+    statement: Its separate hoeing schedule uses days 15 and 30 in light soils, or 17 and 32 in heavy
+      soils, after planting.
+    applicability:
+      conditions: TNAU III.3 branch; relationship to III.2 is unexplained.
+    evidence:
+    - source_id: tnau-finger
+      relation: supports
+      locator: III.3 Hoeing and hand weeding
+  - id: transplant-window
+    kind: descriptive
+    statement: ICAR-IIMR identifies the first 4–6 weeks after planting as critical for weed competition
+      in irrigated transplanted finger millet.
+    applicability:
+      conditions: Indian transplanted crop; a competition window, not a fixed weeding interval.
+    evidence:
+    - source_id: iimr-gap-2025
+      relation: supports
+      locator: Printed p. 65 (PDF p. 80), Weed management
   relations:
   - predicate: applies_to
     target: /crops/finger-millet.md
@@ -154,6 +187,23 @@ During long dry spells, prioritize supplemental irrigation at tillering and flow
 
 Check soil moisture and water availability before irrigation. The source's stage priorities do not supply a local application volume or frequency; resolve those from soil, weather and equipment. Record weeds and surviving crop before and after hoeing, and avoid confusing a sowing-based schedule with the Uganda emergence-based schedule. This remains regional guidance, not a tested combination with the East African blast protocol below.
 
+## Plan transplanted-crop weed control
+
+Use this evidence with the [Tamil Nadu transplant task](transplant-finger-millet-tnau.md). Record the transplant date separately from nursery sowing.
+
+<a id="transplant-hand"></a>
+TNAU specifies hand weeding 10 and 20 days after transplanting when pre-emergence herbicide is not used.[^tnau-finger]
+
+<a id="transplant-hoe"></a>
+Its separate hoeing schedule uses days 15 and 30 in light soils, or 17 and 32 in heavy soils, after planting.[^tnau-finger]
+
+<a id="transplant-window"></a>
+ICAR-IIMR identifies the first 4–6 weeks after planting as critical for weed competition in irrigated transplanted finger millet.[^iimr-gap-2025]
+
+These are source-specific planning alternatives, not a combined schedule. TNAU does not explain how to choose between its two branches. Before adopting either, confirm the local soil category, whether herbicide was used and the intended manual method with local extension guidance. Do not perform every listed date or substitute sowing age for transplant age.
+
+Editorial follow-up: inspect the stand for weed emergence and crop establishment, record the method actually chosen, and compare crop and weed condition afterward. If crop identity is uncertain among grass seedlings, obtain identification before removing them. Revisit the plan when weeds persist; the competition window alone does not supply an extra operation date. Complete local aftercare remains unresolved, and none of these passages establishes a home-garden outcome.
+
 ## Zimbabwe thinning branch
 
 <a id="zimbabwe-thin"></a>
@@ -176,3 +226,5 @@ Water management is still a gap: rain-onset sowing does not specify an irrigatio
 [^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf), printed p. 13.
 
 [^iimr-gap-2025]: [Gangaiah B and C Tara Satyavathi (December 2025) — Good Agricultural Practices Manual for Sustainable Millets Production in India](https://www.millets.res.in/pub/2026/GAP-English.pdf), ICAR-IIMR, printed pp. 65–66.
+
+[^tnau-finger]: [TNAU Agritech — Crop Production, Ragi](https://agritech.tnau.ac.in/agriculture/millets_ragi.html), III.2–3; publication date unspecified.

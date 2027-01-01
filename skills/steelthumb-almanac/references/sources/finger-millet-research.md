@@ -90,3 +90,9 @@ Inspected original HTML I.1, I.4 and I.5. The [nursery task](../procedures/sow-f
 ## Nursery layout inspection — 2026-12-31
 
 Read original HTML I.1–2 and I.5; viewed its bed photograph. Dimensions come from prose, not image measurement. The [bed task](../procedures/form-finger-millet-nursery-beds.md) owns four claims. No photograph redistributed. Nursery footprint versus net-bed area remains unresolved for scaling sowing rates.
+
+## Transplant weed-control review — 2026-12-31
+
+Read TNAU III.2–3 and ICAR-IIMR printed p. 65 (PDF p. 80) in the locally downloaded original GAP manual. The [care page](../procedures/care-for-finger-millet.md#transplant-hand) preserves three scoped claims and the unresolved branch choice. No pesticide settings, loss percentages or performance rankings adopted.
+
+The [TNAU expert-system cultivation page](https://agritech.tnau.ac.in/expert_system/ragi/cultivationpractices.html) was retrieved directly after browser access failed. Its weed-management prose repeats the alternatives without resolving their relationship; it is not independent trial evidence. Search results for other manuals remain discovery leads. Seek original local recommendations or extension clarification before merging the schedules. No full source text redistributed.

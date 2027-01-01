@@ -46,6 +46,7 @@ Scope: mature cultivated grain. This is not the same crop as [pearl millet](pear
 | Ugandan sowing depth | Cover with loose soil; exact depth unresolved for this Ugandan route |
 | Seed rate | [Conflicting mass rates in the same guide](../procedures/plant-finger-millet.md#seed-rate-conflict); confirm the actual lot's instructions |
 | Nutrients | [Named fertilizer-product rate](../procedures/plant-finger-millet.md#fertilizer) needs a locally appropriate product/soil decision |
+| Transplant aftercare | [Two unreconciled TNAU schedules and an ICAR competition window](../procedures/care-for-finger-millet.md#transplant-hand); select a local plan before use. |
 | Weeding | [First check two weeks after emergence; second two weeks later](../procedures/care-for-finger-millet.md#weed) |
 | Failure investigation | [Leaf/neck/head blast distinction and hygiene](../procedures/care-for-finger-millet.md#blast) |
 | Harvest | [Brown-head readiness and physical cutting](../procedures/harvest-finger-millet.md); Indian maturity cue is an explicit regional addition |

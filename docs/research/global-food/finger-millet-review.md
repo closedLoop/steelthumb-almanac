@@ -145,3 +145,19 @@ Reader walk: choose a suitable site and prepared soil, form measured plots/chann
 Skill reflection: existing quantity-basis and image-inspection rules suffice. Excavation depth does not establish finished bed height. Nursery allocation must not silently become net bed area during scaling. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,027 concepts); canonical and standalone copied-bundle checks (3,028 documents, 9,758 claims, 18,690 local references each); four claim/body/anchor joins; manual passage, image and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Transplanted-crop weed planning — 2026-12-31
+
+Codex author review of working-tree additions after `2f90a64`: three descriptive claims in [care](../../../skills/steelthumb-almanac/references/procedures/care-for-finger-millet.md#transplant-hand), source note, navigation and target update. Checked TNAU III.2–3 and original ICAR-IIMR manual printed p. 65 (PDF p. 80). Retrieved TNAU expert-system HTML directly after browser failure: it repeats alternatives and does not resolve them. No added independent experiment or chemical recommendation claimed.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Care planning addition | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source note | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader walk identifies transplant date, soil and prior treatment, chooses a local manual-control plan, then records actual intervention and persistence of weeds. Deductions: unresolved branch selection, regional/undated TNAU guidance, incomplete local aftercare and no field outcome. The broad competition window is not an operation calendar. This passes as scoped planning evidence, not as a complete transplanted-care protocol. Earlier crop claims not recertified; global coverage remains open.
+
+Skill reflection: existing conflict-retention and time-origin rules suffice. Repetition on a second institutional page does not resolve a conflict or create independent experimental support. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index regeneration (3,027 concepts; unchanged navigation index); canonical and standalone copied-bundle checks (3,028 documents, 9,761 claims, 18,694 local references each); three claim/body/anchor joins; manual source-passage, time-origin and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
