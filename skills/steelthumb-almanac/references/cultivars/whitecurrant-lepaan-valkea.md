@@ -70,6 +70,8 @@ The spelling used here follows the Finnish record and SLU’s heading/table; the
 
 The narrative and table belong to the same report. Their difference remains unexplained; do not combine the numbers into a single maturity window. The report's [methods and limits](../sources/currant-slu-2026-research.md) apply. Ask for annual records and the definition of harvest duration before using these entries for production scheduling.
 
+A separately scoped [Finnish supplier planting task](../procedures/plant-whitecurrant-finnish-supplier.md) supplies ground placement for matching nursery stock; it does not come from the trial.
+
 Use the [whitecurrant crop hub](../crops/whitecurrant.md) to find separately scoped planting, care and picking guidance. Confirm nursery stock history, local planting depth, training and winter conditions. The crop's Blanka-specific whole-truss harvest branch is not automatically validated for this selection. Observe actual ripeness and within-truss uniformity, and obtain cultivar-specific picking guidance if they do not match the existing route.
 
 Editorial follow-up: record local flowering, fruit set, first ripe fruit and final picking separately. If fruit fails to develop, distinguish missing flowers, failed set and later fruit loss before changing nutrition or pruning. These trial summaries do not diagnose the failure. Request local advice with those observations. No complete Finnish or Swedish production method, container geometry, aquaponic/hydroponic settings, guaranteed yield or nutrient composition is established here.

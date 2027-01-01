@@ -95,7 +95,7 @@ For ordinary shrubs, RHS advises spreading bare roots, setting the first root fl
 <a id="pot"></a>
 Use a pot at least 45 cm wide and soil-based peat-free compost, such as John Innes No.3.[^rhs-white]
 
-The shrub depth application is an editorial synthesis, not a whitecurrant depth trial. If nursery instructions prescribe a different depth, resolve that difference before planting. Do not import the extra burial used by the blackcurrant route. Remove the nursery pot before setting a rootball; water potted stock before removal as directed in the general shrub guide.[^rhs-shrub-plant]
+The shrub depth application is an editorial synthesis, not a whitecurrant depth trial. If nursery instructions prescribe a different depth, resolve that difference before planting. Do not import the extra burial used by the blackcurrant route. A separate [Finnish supplier task](plant-whitecurrant-finnish-supplier.md) has direct whitecurrant depth guidance for matching Lepaan Valkea stock; it is an alternative, not an additional step. Remove the nursery pot before setting a rootball; water potted stock before removal as directed in the general shrub guide.[^rhs-shrub-plant]
 
 Container width alone does not choose depth, rootball fit, drainage or winter protection. Obtain those inputs before buying a pot or fabric bag; do not inherit blackcurrant depth. One bush per pot is a possible editorial layout, not an experimentally established optimum.
 

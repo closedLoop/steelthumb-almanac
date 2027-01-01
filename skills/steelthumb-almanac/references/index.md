@@ -1821,6 +1821,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant kolokasi using Cyprus field guidance](procedures/plant-kolokasi-cyprus.md): A regional cormel planting task with explicit hand-scale adaptation and unresolved later care.
 - [Plant leaf lettuce](procedures/plant-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Plant leek](procedures/plant-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Plant Lepaan Valkea using Finnish supplier instructions](procedures/plant-whitecurrant-finnish-supplier.md): Scoped ground planting and optional initial cut, kept separate from UK root-flare guidance.
 - [Plant lima beans in a temperate garden](procedures/plant-lima-bean.md): Direct-sowing layout with local frost, cultivar and fertility inputs.
 - [Plant myoga rhizomes in a bed](procedures/plant-myoga-bed.md): Saga planting-stock and bed dimensions with explicitly combined Oita site and moisture guidance.
 - [Plant nagaimo above prepared pipe receivers](procedures/plant-nagaimo-pipe-bed.md): Place identified nagaimo planting stock in a mapped buried-pipe bed and arrange emergence support.
@@ -2656,6 +2657,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Finger-millet porridge: inspected cooking evidence](sources/finger-millet-cooking-research.md): Recipe provenance, differing web directions and the boundary between flour cooking and home grain handling.
 - [Finnish blackcurrant selection research](sources/blackcurrant-finnish-selection-research.md): Finnish blackcurrant selection research; Finnish source context and evidence limits.
 - [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.
+- [Finnish supplier whitecurrant planting evidence](sources/whitecurrant-finnish-planting-research.md): Original Lepaan Valkea product-care instructions and limits on transferring their depth.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
 - [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
 - [Food thermometer ice-check evidence](sources/food-thermometer-check-research.md): Original source inspection and limits of a household equipment check.
