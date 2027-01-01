@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Lion's mane mushrooms
-description: Cultivated Hericium food mushrooms with an initial supplier-specific indoor kit route.
+description: Cultivated Hericium food mushrooms with separate indoor-kit and log-totem tasks.
 status: draft
 sources:
 - id: cornell-hericium
@@ -45,9 +45,11 @@ This collection concerns cultivated edible fruiting bodies. The initial product 
 
 [Full kit task](../procedures/fruit-lions-mane-kit.md) · [Indoor block system](../systems/indoor-mushroom-fruiting-blocks.md) · [Sources and conflicts](../sources/lions-mane-research.md).
 
+[Outdoor totem inoculation](../procedures/inoculate-lions-mane-totems.md) now supplies a separate assembly task; [source limits](../sources/lions-mane-totem-research.md). Its local incubation and complete fruiting cycle remain open.
+
 ## Remaining research
 
-Substrate production, sterilization, spawn work, outdoor logs/totems, regional wood choices, greenhouse climate control, storage, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
+Substrate production, sterilization, spawn work, complete outdoor log/totem cropping, regional wood choices, greenhouse climate control, storage, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
 
 
 [^cornell-hericium]: [Lion's Mane: A new candidate for profitable forest mushroom cultivation — Ken Mudge, Cornell, 2015-04-06](https://smallfarms.cornell.edu/2015/04/lions-mane/).

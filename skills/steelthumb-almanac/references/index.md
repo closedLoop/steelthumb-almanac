@@ -285,7 +285,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lime: Persian (Citrus × latifolia) and Key Lime (Citrus × aurantiifolia)](crops/lime.md)
 - [Linden Flower (Tilia cordata & Tilia platyphyllos)](crops/linden-flower.md): Evidence-linked horticultural and postharvest profile for Tilia cordata, Tilia platyphyllos, and Tilia × vulgaris flower-plus-bract tisanes, distinguishing lime flower from Citrus lime and enforcing strict street-tree systemic pesticide, traffic-dust, and honeydew safety boundaries.
 - [Lingonberry (Vaccinium vitis-idaea)](crops/lingonberry.md): Evergreen rhizomatous Ericaceae groundcover shrub grown in well-drained acidic organic soils; contrasts single-bloom North American plants with twice-bearing European cultivars requiring pollinizer pairing.
-- [Lion's mane mushrooms](crops/lions-mane.md): Cultivated Hericium food mushrooms with an initial supplier-specific indoor kit route.
+- [Lion's mane mushrooms](crops/lions-mane.md): Cultivated Hericium food mushrooms with separate indoor-kit and log-totem tasks.
 - [Little millet / samai](crops/little-millet.md): Panicum sumatrense grain with Indian field guidance and attributed postharvest observations.
 - [Longan (Dimocarpus longan): Botanical Profile, Induction, Diagnostics, and Safety](crops/longan.md)
 - [Loquat](crops/loquat.md)
@@ -1567,6 +1567,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Incubate and fruit inoculated oyster straw bags](procedures/incubate-oyster-straw-bags.md): UF/IFAS environmental stages for prepared bags, with strain and inoculation prerequisites.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
 - [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
+- [Inoculate lion’s mane log totems](procedures/inoculate-lions-mane-totems.md): A Fedco assembly branch with explicit wood-source adaptation and colonization limits.
 - [Inoculate prepared oyster straw bags](procedures/inoculate-oyster-straw-bags.md): Field & Forest wet-mass spawn dosing and bag packing, conditional on compatible preparation and care.
 - [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
 - [Inspect and lift daikon roots](procedures/harvest-daikon.md): Use cultivar size and a sample root, then loosen and lift carefully.
@@ -2563,6 +2564,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lima bean: inspected sources and regional limits](sources/lima-bean-research.md): Temperate and Hawaiian guidance, source inconsistencies and remaining research.
 - [Lime Research Bibliography and Source Gaps](sources/lime-research.md)
 - [Lingonberry research: acid evergreen beds, pollination gain, and two-flush harvests](sources/lingonberry-research.md): Inspected university extension, organic grower, and boreal pollination ecology sources covering Vaccinium vitis-idaea establishment, salt/N sensitivity, diagnostics, and cold benzoic-acid storage.
+- [Lion’s mane totem research](sources/lions-mane-totem-research.md): Assembly-method separation, local adaptation limits and original inspection.
 - [Lion’s mane: inspected sources](sources/lions-mane-research.md): Supplier kit route, species scope and unresolved rehydration differences.
 - [Little millet: inspected sources](sources/little-millet-research.md): Indian agronomic guidance and attributed farmer-reported processing constraints.
 - [Longan (Dimocarpus longan): Verified Research Sources](sources/longan-research.md)
