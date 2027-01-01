@@ -60,6 +60,10 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Historical regional sowing windows](../guides/swiss-chard-south-africa-seasons.md) distinguish frost-free, very cold and other South African areas. [WRC direct sowing](../procedures/sow-swiss-chard-south-africa.md) and [outer-leaf harvest](../procedures/harvest-swiss-chard-south-africa.md) add scoped tasks. Local classification, seed-lot details, water and nutrient inputs remain open. [WRC/supplier lineage and spacing discrepancy](../sources/swiss-chard-wrc-research.md). [Source and access limits](../sources/swiss-chard-south-africa-research.md).
 
+## Hydroponic research
+
+[Tottori circulation methods](../guides/swiss-chard-tottori-flow.md) document Seiyou Shirokuki in a specific greenhouse container experiment. Nutrient composition, operating details and transferable performance remain unresolved. [Source scope](../sources/swiss-chard-tottori-flow-research.md).
+
 ## Remaining decisions
 
 The [RHS heat-bolting claim](../procedures/care-for-swiss-chard.md#heat-bolting) and [NC State’s contrary statement](../procedures/care-for-swiss-chard.md#heat-disagreement) disagree. That causal disagreement is unresolved: record cultivar, age, overwintering and conditions instead of diagnosing a flower stem from heat alone. The response here is tied to an observed stalk.

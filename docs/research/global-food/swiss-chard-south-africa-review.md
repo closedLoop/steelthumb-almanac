@@ -54,3 +54,21 @@ Additional inspected source: Sakata Wholesale Vegetable Seed’s [Fordhook Giant
 Skill reflection: existing passage, scope and source-quality rules correctly prevent carrying apparent template contamination into a cultivar’s identity or harvest method. No skill amendment needed. A current corrected bulletin and actual seed-lot instructions are the next evidence targets.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,065 concepts); canonical and standalone copied-bundle checks (3,066 documents, 9,852 claims, 18,920 local references each); six claim/body/anchor joins, manual passage/units/date/harvest-basis checks, review links and `git diff --check`. Independent review, field outcomes, full specification conformance and global completeness remain untested.
+
+## Japanese hydroponic methods branch — 2027-01-01
+
+Codex working-tree author review after `52f75ad`. Added [Tottori circulation guide](../../../skills/steelthumb-almanac/references/guides/swiss-chard-tottori-flow.md), [source record](../../../skills/steelthumb-almanac/references/sources/swiss-chard-tottori-flow-research.md), six claims, crop navigation and target follow-up. This section extends the crop review beyond its original South African scope. Read original publisher methods 2.1–2.3 and Figure 2 caption; viewed the original diagram/photo. Exact container dimensions, measured flow basis, nursery/treatment concentrations and renewal/harvest interval checked against the passages.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Methods guide | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader distinguishes the named study material, nursery stage, treatment stage and measured circuit flow. Container height is not solution depth; measured flow is not a pump label; plants are not independent container replicates. Before adaptation, reader resolves recipe, water quality, hardware/support, monitoring and harvest/reset inputs. Deductions: one experimental context, incomplete operating controls and recipe inspection, no audited outcome or transfer. Scoped methods guide passes; complete hydroponic growing route does not. No numeric result, optimal rate, seed-lot readiness or generic maturity promise was adopted. Prior claims were not recertified.
+
+The separate indoor/LED paper indexed at PMC8465728 was blocked by a verification page. Its search snippets were not merged with this greenhouse study. The nutrient-composition table and supplementary results still require inspection; displayed result prose alone was not promoted to an outcome claim.
+
+Skill reflection: existing rules cover stage-specific controls, treatment geometry, experimental units and study separation. No amendment needed. Next evidence is the actual nutrient table, climate observations and numerical supplement, followed by operational gaps.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,067 concepts); canonical and standalone copied-bundle checks (3,068 documents, 9,858 claims, 18,927 local references each); six claim/body/anchor joins, manual passage/stage/units/geometry checks, review links and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.

@@ -2396,6 +2396,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swedish oilseed flax: establishment evidence](guides/flax-sweden.md): Historical organic field settings and supplier seedbed guidance with local gaps.
 - [Swedish rutabaga establishment and harvest context](guides/rutabaga-sweden.md): Swedish garden and archived field guidance, with source-specific layouts and remaining local inputs.
 - [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
+- [Swiss chard circulation evidence from Tottori](guides/swiss-chard-tottori-flow.md): A scoped greenhouse methods reference with unresolved recipe and operational details.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
@@ -3039,6 +3040,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tomatillo research sources](sources/tomatillo-research.md): Regional transplant methods, pollination and cultivar-specific harvest.
 - [Tomato research expansion sources](sources/tomato-research.md): Species navigation, seedling stages and habit-specific support beyond the cherry route.
 - [Tondabayashi ebiimo: inspected sources](sources/ebiimo-research.md): Regional specification evidence and a missing operational manual.
+- [Tottori Swiss chard flow evidence](sources/swiss-chard-tottori-flow-research.md): Source inspection and limits of transferring a container circulation experiment.
 - [Tropical Guava (Psidium guajava) Research Notes](sources/guava-research.md): Source catalog, taxonomic context, and evidence gaps for Psidium guajava pruning on current-season terminal wood, fruit fly bagging, harvest classes, and caution management.
 - [True cinnamon: regional evidence and bark-harvest boundaries](sources/cinnamon-research.md): Identity, field establishment and peeling with explicit regional differences.
 - [Truffle Host Systems (Tuber spp.) Research & Orchard-Risk Dossier](sources/truffle-host-systems-research.md)
