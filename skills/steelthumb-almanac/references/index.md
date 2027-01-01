@@ -2011,6 +2011,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
 - [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
 - [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
+- [Store and reheat refrigerated cooked leftovers](procedures/use-refrigerated-cooked-leftovers.md): Regional storage windows, protected refrigeration and measured reheating for household leftovers.
 - [Store chicory roots before forcing](procedures/store-chicory-roots.md): A supplier cold-storage branch with humidity, packaging and inspection controls.
 - [Store harvested parsnip roots](procedures/store-parsnip.md): Select, trim and refrigerate roots while monitoring conditions and quality.
 - [Sun-dry and inspect rice paddy: Philippine guidance](procedures/dry-rice-paddy-philippines.md): A threshed-paddy drying and monitoring route with explicit measurement limits.
@@ -2521,6 +2522,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
 - [Container pear: inspected guidance and limits](sources/pear-container-research.md): Pear-specific dimensions and care compared with general container-fruit guidance.
 - [Coojong sources and unresolved growing decisions](sources/coojong-research.md): Original botanical and forestry evidence with a directly inspected supplier method.
+- [Cooked leftovers: storage and reheating evidence](sources/cooked-leftover-use-research.md): Inspected U.S. and Canadian household guidance with distinct duration and reuse boundaries.
 - [Coonavittra wattle sources and research gaps](sources/coonavittra-wattle-research.md): Botanical, historical food-candidate and seed-bank guidance with inspection limits.
 - [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
 - [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.

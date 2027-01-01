@@ -96,7 +96,7 @@ Do not use the time limit as a planned wait on the counter. Portion large amount
 
 Editorial failure handling: if time or refrigerator conditions are unknown or limits were exceeded, withhold the food and obtain applicable food-safety guidance. Do not certify a batch by smell, appearance or reheating. Check the thermometer and elapsed time when investigating a failure, correct the refrigeration problem before another batch, and record what happened.
 
-This task ends at promptly refrigerated leftovers. It does not establish how many days every dish can be kept or a reheating process. Use the source’s linked food-specific storage guidance before planning later use; do not infer a new storage period from this task. [Evidence scope](../sources/grain-amaranth-cooking-research.md).
+This task ends at promptly refrigerated leftovers. Continue with [storage and measured reheating](use-refrigerated-cooked-leftovers.md), which preserves regional general duration guidance and its limits. Obtain applicable food-specific guidance before claiming a shelf life for a particular dish. [Evidence scope](../sources/grain-amaranth-cooking-research.md).
 
 
 [^foodsafety-four-steps]: [FoodSafety.gov — 4 Steps to Food Safety; last reviewed 18 September 2023, accessed 31 December 2026](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety).

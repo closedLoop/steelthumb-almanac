@@ -67,7 +67,7 @@ Serve hot.[^icrisat-kenya-cookbook2019] Editorial implementation: optional flavo
 
 Check the slurry for dry pockets before pouring. During addition, watch for lumps and keep stirring; a smooth paste and gradual addition are the source's preventive steps. If the batch scorches, dries out or remains lumpy, record the heat, quantities and stage before changing the next attempt. No tested rescue-water dose or alternate cooking time is supplied here. The recipe time is not a measured food-core temperature or a universal microbial kill claim.
 
-For food not eaten promptly, use [cool cooked leftovers](cool-cooked-food-leftovers.md); that general handling task does not supply a porridge shelf life. Record preparation time and handling conditions. Fermentation, sprouting, malting, infant feeding, nutritional therapy and high-altitude adaptations are outside this task.
+For food not eaten promptly, use [cool cooked leftovers](cool-cooked-food-leftovers.md); then follow [storage and measured reheating](use-refrigerated-cooked-leftovers.md). These general tasks do not establish a porridge-specific shelf life. Record preparation time and handling conditions. Fermentation, sprouting, malting, infant feeding, nutritional therapy and high-altitude adaptations are outside this task.
 
 [Crop hub](../crops/finger-millet.md) · [Evidence and recipe differences](../sources/finger-millet-cooking-research.md).
 

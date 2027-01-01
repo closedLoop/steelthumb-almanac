@@ -24,7 +24,7 @@ The [cooking task](../procedures/cook-finger-millet-porridge.md) follows the mea
 
 The separately inspected Smart Food web recipe uses spoon/cup quantities, a shorter simmer and milk added off heat; it leaves the cold-water allocation unclear.[^smartfood-porridge-web] It is not substituted for the PDF's quantities or sequence. These are two versions from the same publisher, not independent validation. The web page's publication date was not established from its recipe text.
 
-[Leftover handling](../procedures/cool-cooked-food-leftovers.md) is separately sourced general household guidance. It does not establish this porridge's storage duration, freezing or reheating protocol. Resolve those decisions before planning stored servings.
+[Leftover handling](../procedures/cool-cooked-food-leftovers.md) is separately sourced general household guidance. A [general storage/reheating task](../procedures/use-refrigerated-cooked-leftovers.md) now supplies regional household guidance. Neither task establishes a porridge-specific shelf life or freezing protocol.
 
 [Finger-millet crop](../crops/finger-millet.md).
 

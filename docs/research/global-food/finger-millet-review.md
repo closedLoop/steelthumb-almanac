@@ -93,3 +93,7 @@ Reader walk: identify food flour; measure ingredients; prepare smooth slurry; co
 Skill reflection: the existing requirements for original-source inspection, visual recipe review, quantity basis, single-owner recommendations and explicit synthesis handled the version differences. No skill amendment needed.
 
 Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index regeneration (2,999 concepts), canonical and standalone copied-bundle checks (3,000 documents, 9,683 claims, 18,517 local references each), three claim-statement/anchor/footnote checks, two review links and `git diff --check`. Manual passage, recipe-order and water-allocation checks completed. Full specification conformance, recipe replication and global completeness remain untested.
+
+### Shared leftover task follow-up — 2026-12-31
+
+[Cooked-leftover review](cooked-leftover-use-review.md) records the added general storage/reheating task and its source-specific limits. Millet cooking and source pages now link to it; this does not establish a porridge-specific shelf life or finish raw-grain handling.
