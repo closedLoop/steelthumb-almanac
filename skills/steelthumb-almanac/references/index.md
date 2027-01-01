@@ -2478,6 +2478,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
 - [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
+- [Plan field-anise establishment: Upper Austrian guidance](guides/anise-upper-austria-establishment.md): Field seed and stand targets, soil-temperature timing and a false-seedbed sequence.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Japanese nameko logs and plug inoculation](guides/nameko-japanese-log-planning.md): Wood, seasonal planning and matched tool distinctions with missing depth and strain-range conflict retained.
 - [Plan Jiangsu wine-cap materials and casing](guides/wine-cap-jiangsu-materials.md): Referenced handling requirements and initial casing choices with sequencing ambiguity retained.
@@ -3287,6 +3288,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Udo research sources](sources/udo-research.md): Japanese home and commercial routes, UK identity/site guidance, and translation limits.
 - [Ulluco research](sources/ulluco-research.md): Inspected guidance and unresolved regional evidence for ulluco.
 - [Upland rice research sources](sources/upland-rice-research.md): Inspected original guidance and observations, with regional and lifecycle gaps.
+- [Upper Austrian anise guidance: inspected evidence](sources/anise-austria-research.md): Original February 2026 chamber sheet, field-planning scope and unresolved source details.
 - [Urdbean research sources](sources/urdbean-research.md): Inspected Indian advisory and cultivar sources with branch and postharvest limits.
 - [USask dwarf sour-cherry research](sources/usask-dwarf-sour-cherry-research.md): Hybrid scope, original breeder descriptions and Juliet visual maturity evidence.
 - [USask own-root cherry establishment research](sources/usask-sour-cherry-establishment-research.md): Planting and early-care passages with material-specific depth and remaining inputs.

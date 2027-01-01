@@ -69,3 +69,7 @@ Named cultivars, market trials, Mediterranean/West Asian/North African and South
 
 [^rhs-anise]: [RHS — Pimpinella anisum plant profile; date unspecified](https://www.rhs.org.uk/plants/73715/pimpinella-anisum/details).
 [^ifas-anise2018]: [James M. Stephens, UF/IFAS — Anise, HS541; revised August 2015, reviewed October 2018; publisher document mirrored by Growables](https://www.growables.org/informationVeg/documents/Anise.pdf).
+
+## Upper Austrian field planning
+
+[Regional establishment targets and false-seedbed sequence](../guides/anise-upper-austria-establishment.md) extend the field-spice scope. Matching layout, water/feed and harvest/drying inputs remain open.

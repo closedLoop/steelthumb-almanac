@@ -102,3 +102,5 @@ Continue [care](tend-anise.md) and plan [harvest](harvest-anise.md). Pot dimensi
 
 [^rhs-anise]: [RHS — Pimpinella anisum plant profile; date unspecified](https://www.rhs.org.uk/plants/73715/pimpinella-anisum/details).
 [^johnnys-anise]: [Johnny’s Selected Seeds — Anise: Key Growing Information; date unspecified](https://www.johnnyseeds.com/growers-library/herbs/anise/anise-key-growing-information.html).
+
+For a separate commercial-field branch, see [Upper Austrian establishment planning](../guides/anise-upper-austria-establishment.md). Retain its seed-count and established-stand distinction; its density is not this supplier’s thinning layout.
