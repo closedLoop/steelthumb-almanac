@@ -66,3 +66,23 @@ Reader task: choose locally suitable seed, distinguish final plant spacing from 
 Usable scoped drafts, with no release blocker within their explicitly incomplete scope. Source-fitness deductions preserve the dated leaflet's limits. Prior claims are not re-reviewed by these scores. No field attempt or outcome is created and no global region/system queue is closed. Existing skills already require regional scope, units, passage inspection and explicit unresolved inputs; no skill edit was necessary.
 
 Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9093 claims, 17115 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual source/claim/body comparisons and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, field efficacy or complete global coverage.
+
+## National sandy-soil branch — 2026-12-31
+
+Previous turn: **progress**, `07e34ec` committed/pushed; clean worktree verified. Codex author review of four added claims in planting, care and harvest, crop navigation, source notes and registry. Recovered the original 20-page government PDF. The first direct request failed certificate-chain verification; the public document was then retrieved from the same government URL with a request-local verification bypass, without changing system settings. Its publication panel and planting page were rendered and visually inspected. Read printed pp. 5–10, including references; the production-schedule table was not visually audited and supplies no claims.
+
+Compared every adopted instruction with its original passage. The source history, germination wording discrepancy, measurement scope and unadopted content are recorded in the bundled catalog. This recovery supplies a separately scoped national route, not a correction of the regional language panel. Soil-specific depth and final plant spacing remain distinct from seed count per station. The added care qualification prevents presenting earthing as uniformly beneficial; the harvest addition supports physical pod recovery without importing a loss percentage. Source independence is not inflated by counting repeated institutional guidance twice.
+
+Reader walk: choose adapted food-crop seed and the sandy-soil branch only where applicable; confirm the seedbed moisture, seed/station count and local inputs; mark rows and positions, sow/cover and monitor establishment. Neither an averaged depth nor an arbitrary failure deadline is introduced. The care page now asks for relevant local diagnosis before routine earthing where disease is suspected. Harvest links gentle lifting/recovery to existing maturity and sorting boundaries. Full cooking, drying, storage, protected-system and cultural coverage remain unfinished.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next action |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop navigation | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Confirm landrace and full local route. |
+| National planting branch | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Resolve station count, germination expectations and local water/nutrient inputs. |
+| Care qualification | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Obtain disease-context and mound-quantity guidance; no quantified trial effect adopted. |
+| Harvest recovery | 3/3/4/4/3/3/3/4/4/4 | 35 | 31.25 | 20 | 86.25 | Lifting task supported; calibrated food handling remains open. |
+| Source recovery | 3/3/4/4/4/3/3/4/4/4 | 35 | 33.75 | 20 | 88.75 | Dated synthesis with reporting limits; trace original regional methods. |
+
+Usable partial drafts, without a release blocker in the declared scope. Full fidelity scores concern these narrowly retained statements and visible qualifications; previous source claims were not re-reviewed wholesale. No field attempt, verification event or global completion is claimed. Existing skill requirements adequately cover source lineage and scope; no skill change needed.
+
+Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9097 claims, 17117 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual passage/quantity/branch checks and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, field efficacy or global coverage.

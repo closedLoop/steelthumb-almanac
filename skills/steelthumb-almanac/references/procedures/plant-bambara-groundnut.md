@@ -13,6 +13,9 @@ sources:
 - id: mpumalanga-bambara-2012
   title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
   resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
+- id: daff-bambara-2016
+  title: Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016
+  resource: https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,6 +77,25 @@ steelthumb:
       relation: supports
       locator: PDF p. 2, Lowveld Research Unit recommendations, row spacing and planting-time
         bullets
+  - id: national-season
+    kind: recommendation
+    statement: Plant October to early December after good rainfall.
+    applicability:
+      conditions: DAFF South Africa, 2016; soil-grown Bambara.
+    evidence:
+    - source_id: daff-bambara-2016
+      relation: supports
+      locator: Printed p. 6 / PDF p. 12, Planting
+  - id: national-sand-layout
+    kind: recommendation
+    statement: In sandy soil, sow 5–7.5 cm deep; space plants 10–15 cm in rows 45–90
+      cm apart.
+    applicability:
+      conditions: DAFF South Africa, 2016; soil-grown Bambara.
+    evidence:
+    - source_id: daff-bambara-2016
+      relation: supports
+      locator: Printed p. 6 / PDF p. 12, Planting
   relations:
   - predicate: applies_to
     target: /crops/bambara-groundnut.md
@@ -96,6 +118,19 @@ For rainfed sandy soils, PROTA advises sowing at least 6 cm deep.[^prota-bambara
 The NRC emphasizes loose soil that allows developing fruit stalks to enter the ground.[^nrc-bambara]
 
 
+
+## South African national sandy-soil branch
+
+<a id="national-season"></a>
+DAFF gives **October to early December, after good rainfall**.[^daff-bambara-2016]
+
+<a id="national-sand-layout"></a>
+For **sandy soil**, sow **5–7.5 cm deep**, with **10–15 cm between plants** and **45–90 cm between rows**.[^daff-bambara-2016]
+
+This is a separate dated national branch. It does not resolve the regional leaflet's bilingual depth wording or justify averaging the different layouts. Select locally adapted seed and confirm that the actual seedbed moisture and soil match this branch. Seed count per station and thinning instructions still need confirmation; final plant spacing is not a multi-seed station specification.
+
+Mark the chosen rows and plant positions, sow and cover at this branch's depth, and record the actual depth and soil condition. Observe emergence and failed positions using the checks below. Do not derive a seed-lot failure deadline from the guide's inconsistent germination intervals. The heavy-soil alternative and chemical treatment advice are not adopted into this sandy-soil branch.
+
 ## Mpumalanga regional branch
 
 <a id="mpumalanga-layout"></a>
@@ -116,3 +151,5 @@ The route remains partial until local stand and moisture inputs are resolved. [C
 [^nrc-bambara]: [National Research Council — Lost Crops of Africa II, Bambara Bean, 2006](https://www.nationalacademies.org/read/11763/chapter/4).
 
 [^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).
+
+[^daff-bambara-2016]: [Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016](https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf).

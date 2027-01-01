@@ -13,6 +13,9 @@ sources:
 - id: mpumalanga-bambara-2012
   title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
   resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
+- id: daff-bambara-2016
+  title: Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016
+  resource: https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -54,6 +57,15 @@ steelthumb:
     - source_id: mpumalanga-bambara-2012
       relation: supports
       locator: PDF p. 2, Harvesting, final sentence
+  - id: national-recover
+    kind: recommendation
+    statement: Handle plants gently and collect detached pods left in the soil.
+    applicability:
+      conditions: DAFF South Africa, 2016; soil-grown Bambara.
+    evidence:
+    - source_id: daff-bambara-2016
+      relation: supports
+      locator: Printed p. 8 / PDF p. 14, Harvesting methods
   relations:
   - predicate: applies_to
     target: /crops/bambara-groundnut.md
@@ -78,6 +90,12 @@ The Mpumalanga leaflet warns that delayed harvest in **moist, humid conditions c
 
 Use this as a reason to inspect actual mature pods and recent soil conditions, not as a fixed harvest deadline or proof that all discolored pods have the same cause. Follow the maturity and lifting checks above; the source does not validate a household salvage or storage treatment.
 
+
+<a id="national-recover"></a>
+Handle plants gently and collect detached pods left in the soil.[^daff-bambara-2016]
+
+Check the disturbed area after lifting so attached-pod weight alone is not mistaken for total harvested material. Record damaged pods separately. No numerical recovery rate or storage acceptance test is inferred.
+
 Editorial physical handling: loosen the soil around the selected plant, lift it and collect attached pods, then inspect the disturbed soil for detached pods. Keep damaged or deteriorated material separate while checking the rest of the harvest. Retain landrace and harvest-stage identity.
 
 For immature seeds intended for cooked food, obtain a local tenderness/readiness criterion and picking method that match the dish. This collection does not supply a validated repeated-picking method that preserves the rest of the plant. The mature lifting task is destructive and is not presented as that method.
@@ -89,3 +107,5 @@ Clean recovered pods and plan appropriate postharvest handling. Final moisture m
 [^nrc-bambara]: [National Research Council — Lost Crops of Africa II, Bambara Bean, 2006](https://www.nationalacademies.org/read/11763/chapter/4).
 
 [^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).
+
+[^daff-bambara-2016]: [Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016](https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf).

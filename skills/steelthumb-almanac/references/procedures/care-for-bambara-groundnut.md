@@ -10,6 +10,9 @@ sources:
 - id: mpumalanga-bambara-2012
   title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
   resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
+- id: daff-bambara-2016
+  title: Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016
+  resource: https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -70,6 +73,15 @@ steelthumb:
     - source_id: mpumalanga-bambara-2012
       relation: supports
       locator: PDF p. 2, Lowveld Research Unit recommendations, earthing-up bullet
+  - id: national-earthing-risk
+    kind: descriptive
+    statement: DAFF warns earthing up can increase Sclerotium rolfsii occurrence.
+    applicability:
+      conditions: DAFF South Africa, 2016; soil-grown Bambara.
+    evidence:
+    - source_id: daff-bambara-2016
+      relation: supports
+      locator: Printed p. 8 / PDF p. 14, Other cultivation practices — Earthing up
   relations:
   - predicate: applies_to
     target: /crops/bambara-groundnut.md
@@ -102,6 +114,12 @@ Earth up **after flowers develop**.[^mpumalanga-bambara-2012]
 
 These are the leaflet's regional operations, not a quantified yield guarantee. It does not specify exact hoeing dates, mound height or soil amount. Confirm those operational details locally before covering the crop. Record weed stage, flowering and any disturbance; revisit plants to observe pod development. The general pod-zone cautions below still apply. No chemical option from the leaflet is imported.
 
+
+<a id="national-earthing-risk"></a>
+DAFF warns that earthing up can increase **Sclerotium rolfsii** occurrence.[^daff-bambara-2016]
+
+This qualifies the regional practice; it supplies neither a risk percentage nor a diagnosis of a particular plant. Obtain local plant-health advice where this disease is suspected or previously identified before treating earthing up as routine. Retain observations of soil conditions and plant decline alongside any earthing operation. No disease-free outcome or treatment is inferred.
+
 Distinguish no flowers, flowers without developing underground pods, and pods that formed but deteriorated. Record season, seed origin, soil condition and recent moisture. Inspect a small sample without treating the whole planting as a destructive test. Do not diagnose poor podding from the absence of aboveground bean pods.
 
 Keep access to the pod zone when managing weeds. If using a locally supported earthing-up method, confirm its timing and amount before covering plants; the broad report above does not justify burying foliage or disturbing developing fruits. Observe later pod development after any management change.
@@ -114,3 +132,5 @@ A flowering plant that fails to fill pods may need a better-adapted landrace or 
 [^prota-bambara]: [PROTA — Vigna subterranea, species account](https://prota.prota4u.org/protav8.asp?g=pe&p=Vigna+subterranea).
 
 [^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).
+
+[^daff-bambara-2016]: [Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016](https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf).
