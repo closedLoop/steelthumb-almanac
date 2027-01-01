@@ -51,12 +51,14 @@ The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012
 
 [Northeastern-US South Asian market branch](../guides/jute-mallow-northeast-market.md) adds credited local-name context, thinning and early weed management; [node-relative stem cutting](../procedures/harvest-jute-mallow-northeast.md) retains food-stage and cooling gaps.
 
+[Japanese leaf ohitashi](../procedures/prepare-jute-mallow-ohitashi.md) now supplies one attributed preparation method for accepted culinary leaves; it does not make excluded plant parts edible.
+
 ## Growing task and research boundaries
 
 [Establish, maintain, harvest and investigate](../procedures/grow-jute-mallow.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
 
-Japanese sowing depth and thinning are documented; seed-lot dormancy treatment and emergence conditions still need local evidence. Named cultivar choice, harvest intervals, food preparation and storage, container geometry and nutrient-solution production remain open. The warm-season source gives no defensible global sowing calendar.
+Japanese sowing depth and thinning are documented; seed-lot dormancy treatment and emergence conditions still need local evidence. Named cultivar choice, harvest intervals, additional regional preparation and crop-specific storage, container geometry and nutrient-solution production remain open. The warm-season source gives no defensible global sowing calendar.
 
-This is cultivated leaf-production guidance, not a wild-food identification key or a researched recipe. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
+This is cultivated leaf-production guidance, not a wild-food identification key; the linked cooking task has its own scope. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
 
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).

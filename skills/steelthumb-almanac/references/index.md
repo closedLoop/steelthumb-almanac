@@ -1940,6 +1940,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
+- [Prepare jute-mallow leaf ohitashi](procedures/prepare-jute-mallow-ohitashi.md): An attributed Japanese leaf-and-dashi dish, separate from growing-stage and storage approval.
 - [Prepare matched watercress nutrient stocks](procedures/prepare-watercress-nutrient-stocks.md): CTAHR’s matched stock preparation and initial tank dilution, with product and water checks.
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Prepare nameko with grated daikon, Yamagata style](procedures/prepare-nameko-daikon.md): A regional cooked dish with separate general cold-handling guidance and explicit storage limits.
@@ -2900,6 +2901,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.
 - [Jujube Research Notes](sources/jujube-research.md)
+- [Jute-mallow cooking evidence](sources/jute-mallow-cooking-research.md): Attributed Japanese leaf dish and an incomplete reproduced Tanzanian recipe.
 - [Kakadu plum research sources and gaps](sources/kakadu-plum-research.md): Inspected botanical, nursery and industry accounts with separate wild-harvest and cultivated-stock scope.
 - [Kale microgreens: research sources and evidence gaps](sources/kale-microgreens-research.md): Source registry and evidence assessment for Brassica napus ('Red Russian') and Brassica oleracea ('Toscano'/'Lacinato') kale microgreens covering taxons, seeding schedules, bottom watering, LED physiology, and produce safety.
 - [Kanjime Goromaru spinach evidence](sources/spinach-goromaru-research.md): Supplier identity and breeder advice kept distinct from regional performance verification.

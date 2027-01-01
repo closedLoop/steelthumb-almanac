@@ -74,3 +74,5 @@ Inspect the collected material for excluded parts and retain the lot identity an
 Record the cut position and observe side growth before planning another harvest. Neither promised branching nor a successful household result is recorded here. This is a physical leafy-harvest task, not a cooking method, seedling-harvest route or fiber-retting procedure. [Regional planning](../guides/jute-mallow-northeast-market.md) · [Source limits](../sources/jute-mallow-northeast-research.md).
 
 [^enyf-south-asian-guide]: [East New York Farms! — Growing Specialty Ethnic Crops for a South Asian Market in the Northeast; undated guide](https://projects.sare.org/media/pdf/C/r/o/Crop-Guide-for-South-Asian-Vegetables-in-NE1.pdf).
+
+For an accepted culinary leaf lot, [Ohara’s Japanese ohitashi](prepare-jute-mallow-ohitashi.md) is a separate preparation option. It does not establish northeastern-US storage or food-stage suitability.
