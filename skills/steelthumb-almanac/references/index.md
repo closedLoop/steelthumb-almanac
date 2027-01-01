@@ -438,6 +438,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Scorzonera / black salsify](crops/scorzonera.md): Black-rooted crop with a qualified Utah ground route.
 - [Sea buckthorn](crops/sea-buckthorn.md): Strictly dioecious wind-pollinated Hippophae rhamnoides L. with Frankia actinorhizal nitrogen fixation, second-year fruiting wood, suckering/dieback diagnostics, and thorny cut-freeze-shake harvest tradeoffs.
 - [Sea kale](crops/sea-kale.md): Crambe maritima with Vermont flower-shoot and separate blanched-shoot routes.
+- [Seinat edible-seed melon](crops/seinat-seed-melon.md): Sudanese Cucumis melo seed-food purpose with laboratory evidence kept separate from cultivation and household processing.
 - [Sesame](crops/sesame.md): Seed-purpose sesame with regional establishment and hand-recovery guidance.
 - [Shallot](crops/shallot.md): Bulb shallots with a UK spring-set route for ground and pots.
 - [Shelling pea](crops/shelling-pea.md): Fresh garden pea seeds with a Utah bed route and Tamil Nadu evidence boundaries.
@@ -3060,7 +3061,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Second crop batch: inspected sources](sources/next-crops2-research.md): Source contexts and inspected passages for the second ten-crop batch.
 - [Seed perilla: Korean route and regional distinctions](sources/perilla-seed-research.md): Original source inspections, thinning conflict and incomplete food handling.
 - [Seed-purpose bottle gourd: Aklamkpa evidence](sources/seed-bottle-gourd-research.md): Named material, Benin trial methods and limits on generic harvest transfer.
-- [Seinat seed ingredient research](sources/seinat-seed-study-research.md): Wad Medani sample provenance and the limits of a protein-hydrolysate study for household seed food.
+- [Seinat seed ingredient research](sources/seinat-seed-study-research.md): Wad Medani sample provenance and the limits of oil and protein experiments for household seed food.
 - [Sesame: inspected sources](sources/sesame-research.md): Regional source passages, harvest-type boundaries and incomplete routes.
 - [Shallot research sources](sources/shallot-research.md): UK set route, Utah comparison and excluded uncertain material.
 - [Shelling pea research sources](sources/shelling-pea-research.md): Original regional sources and limits of the initial fresh-seed collection.
