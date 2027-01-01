@@ -66,6 +66,8 @@ Their Revamped Su Kota instructs dipping bele leaves in boiling water, then cold
 <a id="filling"></a>
 The Su Kota dumpling filling combines cooked ivi, coconut vara and curry leaves inside bele leaves.[^pifr-su-kota]
 
+The Su Kota ingredient list identifies its ivi as Tahitian chestnuts; see the [crop profile](../crops/tahitian-chestnut.md) for growing guidance and unresolved preparation details.[^pifr-su-kota]
+
 Follow the linked original recipes for their intended complete dishes. These short descriptions preserve contributor credit without reproducing a cookbook entry. The recipes belong to Krystelle and Pio’s Team Fiji contribution; they are not presented as the sole or definitive preparation of bele throughout Fiji or the Pacific.
 
 ## Preparation decisions still unresolved

@@ -1,39 +1,54 @@
-# Aibika initial author review
+# Aibika collection author review
 
-2026-09-28, uncommitted working tree; Codex author review, no independent verification. Previous goal turn classified as progress: NSW water-spinach evidence guide authored and checked. Registry inspection found aibika/bele absent, so a new candidate and scoped collection were added to expand Pacific coverage rather than treating the original inventory as exhaustive.
+Codex author review, 2027-01-01, working tree after `16fb1bd`. This fills the target registry's missing review link; it does not upgrade the collection to globally complete.
 
-## Sources and task walk
+## Scope and source inspection
 
-Original PROSEA HTML record 2131, Gurnah 1993: taxon/synonyms, uses, regional distribution, ecology, propagation, husbandry and harvest, credits/license inspected. Appropriate historical reference synthesis; underlying studies not inspected. Green Harvest original HTML: identity, description, uses and planting details inspected. Supplier instructions establish its proposed method, not efficacy. No source graphics/text copied, no trial outcomes manufactured. Fiji booklet and CTAHR search hits remain discovery leads, not adopted evidence.
+Read all seven collection concepts and inspected the original passages for **all 21 existing claims**, not a sample. PROSEA: taxon/synonyms, regional distribution, Uses, Ecology, Propagation and planting, Harvesting, author/citation and rights. Green Harvest: botanical/common names, Plant Description and Planting Details. ACATA: downloaded original PDF anew; read producer/date on printed p. 2, acknowledgments/endorsement on p. 4, and visually inspected the entire Bele row and headings on printed p. 67 (PDF p. 68). Team Fiji: read both complete ingredient/method sections, titles and participant credit. Linked videos, underlying agronomic experiments and unrelated recipe ingredients' botanical/safety evidence were not independently investigated.
 
-Four new documents: Crop, two Procedures and Source; ten embedded claims, four principal quantities. Nursery task: identify edible cultivated material, measure soil warmth, choose short cutting, half-bury in moist mix, record establishment; resolve readiness and field transfer separately. Harvest task: select young shoot tips, editorial cutting-tool implementation, retain regrowth observation before repeat harvest. Longer traditional direct-field material is not averaged with nursery cuttings. Exact cutting technique and new-growth diagnosis are editorial limitations, not unsupported source assertions.
+No supported value needed correction. Distinct regional and nursery branches remain separate; source calendars and numerical inputs are not averaged. The Fiji planting-method cell is genuinely blank, so adjacent crop instructions do not fill it. Soil temperature remains distinct from air temperature. The Team Fiji recipes retain their named contributors and documented ambiguities; their inclusion does not validate cooking endpoints, preservation or substitutions.
 
-## Rubric
+Added navigation from the recipe's explicitly identified ivi to the new Tahitian chestnut profile and back to the culinary example. This is a source-supported identity connection, not a completed preparation route. Updated the source catalog with the present inspection scope while retaining its earlier history. No new agronomic claim or field outcome was created.
 
-I/S/F/C/Q/T/D/G/O/N weights follow the project rubric. Crop and nursery Procedure: **3/4/4/4/3/2/2/4/4/4 = 82.5/100**. Harvest Procedure: **3/4/4/4/3/3/2/4/4/4 = 86.25/100**. Source: **4/4/4/4/3/3/3/4/4/4 = 91.25/100**. Source/fidelity credit concerns only precise adopted assertions. Deductions: unnamed material/localization; incomplete rooting-to-field transfer and nutrient inputs; limited diagnostic evidence; no mature container or controlled-system route. Harvest physical action is an explicit editorial implementation of the documented tip target. No release blocker concealed by scores: incomplete routes remain drafts with named next evidence.
+## Reader task walk
 
-Next: inspect a Pacific institutional cultivation guide for final-site planting, maintenance and diagnosis; seek culinary instructions with preparation context. Global coverage remains unassessed. No full OKF/PROV conformance or field efficacy claim.
+- **Choose material:** cultivated edible-leaf identity is supported; local stock, cultivar and node requirements need supplier evidence. The two cutting routes are not interchangeable specifications.
+- **Establish:** direct-field preparation, placement and sprouting follow-up are supported within the historical source's context. The short nursery route still lacks rooted-transfer criteria, root-ball handling and container geometry. The Fiji table adds layout, not a complete local propagation package.
+- **Maintain:** site and qualitative moisture guidance are available; current nutrient inputs, irrigation triggers and crop-specific pest diagnosis remain unfinished.
+- **Harvest:** the tip target and regrowth mechanism are supported for established plants. Minimum establishment readiness and maximum removal remain open. No calendar-only maturity or yield guarantee is inferred.
+- **Investigate:** procedures distinguish no sprouting from growth followed by decline, and require moisture/temperature/visible-damage records with referral for recurring failure. These are editorial checks, not validated diagnoses.
+- **Prepare food:** attributed dishes add cultural context; missing blanching endpoints and ambiguous steps remain unresolved. Controlled-system, mature-container and cold-season routes are unassessed.
 
-Validation: repository and standalone-copy structural checks passed at **757 documents, 2768 claims, 5562 local references**. Ten statements match readable bodies; four principal quantities checked against inspected source prose. Registry check passed: 448 candidate records, 137 linked profiles, 22 system queues. `git diff --check` passed. Automated checks do not prove citation truth, full conformance or plant performance.
+## Entity rubric
 
+Ratings I/S/F/C/Q/T/D/G/O/N apply to the declared role and scope, not to the entire global objective. No release blocker within the scoped draft. Incomplete routes remain incomplete regardless of totals.
 
-## Pacific field follow-up, 2026-09-28
+| Entity | Ratings | Research /40 | Usefulness /40 | Structure /20 | Total | Deductions / next work |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop / existing collection hub | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Complete care, nursery transfer and preparation; all system branches need separate assessment. |
+| Procedure / short nursery cuttings | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Container geometry, nodes and rooted-transfer readiness unresolved. |
+| Procedure / direct-field cuttings | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | Local nutrient/water inputs and recurring-failure diagnosis needed. |
+| Procedure / established-plant tip harvest | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | Initial readiness and removal limits require evidence. |
+| Guide / Fiji layout | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Planting method and local care missing from table. |
+| Guide / attributed culinary examples | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Resolve recipe ambiguities and preparation endpoints. |
+| Source / five documentary origins | 4/4/4/4/4/3/4/4/4/4 | 40 | 36.25 | 20 | 96.25 | Underlying studies and missing operational evidence remain open. |
 
-Previous turn made progress with the initial aibika collection. Added a direct-field Procedure (six claims, four principal quantities) and Fiji layout Guide (two claims, one principal quantity). PROSEA Ecology and Propagation and planting support the field route. ACATA Trust Fiji original 2014 handbook downloaded, title/credits and table read; PDF page 68 (printed 67) visually inspected. Bele row identity, spacing headers and blank planting-method cell confirmed. No adjacent-crop instructions inherited. Grow Your Own Food ministry booklet retrieval failed; its search snippet was not adopted.
+The skill already requires per-entity review, task coverage and a contributor record. No new skill rule was needed; this pass repairs a missing application of that workflow. The registry remains scoped-draft rather than being upgraded solely because it now has a review link.
 
-Task walk: choose identified stock and drained site, remove perennial weeds, use regional long cuttings, half-bury at seasonal onset, select a disclosed spacing, check sprouting and replace failures at the supported time. Refer recurrent failure using recorded conditions; no invented treatment. Harvest navigation retained. Fiji guide supplies layout/siting only, not a complete local establishment procedure.
+## Reviewed file snapshots
 
-Rubric I/S/F/C/Q/T/D/G/O/N: field Procedure **3/4/4/4/3/3/3/4/4/4 = 88.75/100**; Fiji Guide **3/4/4/4/3/2/2/4/4/4 = 82.5/100**. Deductions reflect broad historical material/density choices, incomplete fertility/irrigation and limited diagnosis; guide additionally lacks planting method and harvest. Original collection scores not retroactively inflated. No independent review, full conformance or field outcome claimed.
+Hashes identify the reviewed bytes after the navigation/source-note changes, not truth or future freshness. Reinspect changed assertions before updating them. This table is a contributor ledger, not a new OKF convention or automatic approval.
 
-Validation: repository and standalone-copy checks passed at **759 documents, 2776 claims, 5576 local references**. Eight new statements match bodies; five principal quantities checked against source prose or visually inspected table. Registry check passed at 448 candidates, 137 linked profiles, 22 system queues. `git diff --check` passed. Structural success does not establish field efficacy or full conformance.
+| File | Claims checked | SHA-256 |
+| --- | ---: | --- |
+| [crops/aibika.md](../../../skills/steelthumb-almanac/references/crops/aibika.md) | 3 | `e79c8d13a9281c1c4eade8f11115374e531ce6f2c7214fe79425fb3986724d7c` |
+| [procedures/root-aibika-cuttings.md](../../../skills/steelthumb-almanac/references/procedures/root-aibika-cuttings.md) | 5 | `7071544d6eda6e940cdae91d8f4c4d4f20ab0da92f2fd8ca756f9c993b8d26b0` |
+| [procedures/plant-aibika-field-cuttings.md](../../../skills/steelthumb-almanac/references/procedures/plant-aibika-field-cuttings.md) | 6 | `d970035022559df71a07c1ed79e4504ffc7df5708849cf300f8d82af5fc19475` |
+| [procedures/harvest-aibika-tips.md](../../../skills/steelthumb-almanac/references/procedures/harvest-aibika-tips.md) | 2 | `b37f48277f9118cd5ae6b83914bc8c99d42b35011975a2b3e73198b5d5a0d758` |
+| [guides/aibika-fiji-layout.md](../../../skills/steelthumb-almanac/references/guides/aibika-fiji-layout.md) | 2 | `956bb1a9615a6ad2c463f5b155f14ee296f2d2f5b972a10561e8f48273488515` |
+| [guides/aibika-fiji-culinary-uses.md](../../../skills/steelthumb-almanac/references/guides/aibika-fiji-culinary-uses.md) | 3 | `6c3e7b148b46d2f91ffc86d4b3692c7eced46756c9042cec77ec4b7198377e0a` |
+| [sources/aibika-research.md](../../../skills/steelthumb-almanac/references/sources/aibika-research.md) | 0 | `43399e87ca6bcbeb5bc164e7234f45c3a7bae51f7a2a6b3914e2bfcf01d5633d` |
 
+## Validation
 
-## Culinary follow-up, 2026-09-28
-
-Previous turn classified as progress: field procedure and Fiji layout were added. Read original Pacific Island Food Revolution HTML for Krystelle and Pio's Must Baba Bele Wraps and Revamped Su Kota, complete ingredients/method and named Team Fiji attribution. Added one Guide with three descriptive claims, no quantitative settings. Source title/common name does not independently prove botanical identity; connection to identified cultivated aibika is explicit. No recipe/photo reproduction, raw-fern recommendation, health claim or inferred processing minimum.
-
-Retained preparation gaps: untimed blanching, repeated greens addition in Su Kota broth, unspecified bunch masses, honey used without quantity in Must Baba. Task walk: connect identified harvest to wrapper use, credit named cooks, find original recipes, flag missing endpoints and do not infer a precise scalable or preservation process. Rubric I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/2/2/4/4/4 = 82.5/100**. Deductions reflect common-name source linkage, incomplete preparation controls and limited troubleshooting. Strong attribution/fidelity does not close task gaps.
-
-SPC Pasifika Plates original discovery URL returned web 403 and direct-download 404: https://www.spc.int/sites/default/files/resources/2018-05/Pasifika_plates_web2.compressed.pdf . Its indexed planting calendar was not adopted; search excerpt is not source inspection. It remains a discovery lead outside the bundle.
-
-Validation: repository and standalone-copy checks passed at **760 documents, 2779 claims, 5583 local references**. Three new statements match readable bodies and inspected recipe passages. Registry check passed at 448 candidates, 137 linked profiles, 22 system queues. `git diff --check` passed. No full conformance or food-process validation claimed.
+Repository and standalone-copy structural checks passed: **3212 documents, 10292 claims, 19791 local references**. Index generation passed with 3211 concepts. All 21 exact claim/body anchors, seven reviewed-file hashes and contributor links passed. Numerical card/source comparisons and the Fiji row layout were checked manually. Registry validation passed with 550 candidates, 538 linked profiles and 22 system queues; all eight route-map records and snapshots remained valid. `git diff --check` passed. These checks do not establish field efficacy, independent review, food-process validation or full OKF/PROV conformance. All global coverage states remain unassessed.
