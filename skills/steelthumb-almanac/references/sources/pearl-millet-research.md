@@ -63,3 +63,9 @@ Read the original PDF's introduction and planting prose; visually inspected rend
 Table columns were inspected to preserve the conventional method separately from basin and ripper approaches. No cultivar-table outcome, fertilizer rate, chemical instruction or storage claim adopted. This does not fill the Dube station branch by silently combining different layouts. The manuals' underlying evidence and possible shared lineage remain unreviewed, so they are not counted as independent trials. No PDF, screenshot or illustration is bundled; original factual summaries only. Named cultivars, local inputs, cultural processing and other growing systems remain open.
 
 [^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf).
+
+## LFSP household harvest handling — 2026-12-31
+
+Inspected printed pages 23–24 as original text and locally rendered images. Five claims extend the [harvest owner](../procedures/harvest-pearl-millet.md#zimbabwe-maturity). Selected the manual method; no claim of equivalent machine recovery or contamination removal. Source identity and date uncertainty remain as recorded above.[^lfsp-small-grains]
+
+Storage treatment suggestions are not adopted. The inspected passage does not supply a calibrated moisture method, drying duration or complete household storage design. Its qualitative release check is not substituted for moisture measurement. No field outcomes, processed-food nutrient estimates or kitchen instructions added. No source images or full passages bundled.
