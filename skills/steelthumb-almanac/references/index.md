@@ -1266,6 +1266,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hand-pollinate nectarines: UK route](procedures/hand-pollinate-nectarines-uk.md): Transfer pollen between open flowers and observe subsequent set.
 - [Hand-pollinate peaches with fresh donor pollen in Japan](procedures/hand-pollinate-peaches-japan.md): Direct donor-flower transfer and two bloom-stage passes for pollen-deficient peaches.
 - [Handle and prepare harvested Osaka shirona](procedures/prepare-osaka-shirona.md): Freshness selection, refrigerated holding arrangement and cooked-greens preparation.
+- [Handle cabbage seedlings during field transplanting](procedures/handle-cabbage-transplants-africa.md): Lift, retain root moisture, place upright and settle cabbage using separately credited African guidance.
 - [Harden cabbage seedlings using Kenyan SHEP guidance](procedures/harden-cabbage-kenya.md): A nursery-to-field transition task with source timing and unresolved local controls.
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
@@ -2446,6 +2447,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Achira: initial source review](sources/achira-research.md): Colombian field manual and Kew name reconciliation, with processing and regional gaps.
 - [Adzuki bean: inspected sources](sources/adzuki-bean-research.md): Japanese cultivar, home-growing and seasonal evidence with explicit limits.
 - [Aeroponic systems: source inspection and transfer limits](sources/aeroponic-systems-research.md): Primary lettuce methods and CIP equipment guidance; incomplete recipes remain unresolved.
+- [African cabbage transplant-handling evidence](sources/cabbage-africa-handling-research.md): Distinct supplier and training sources for a conditional field handling task.
 - [African eggplant identity and establishment sources](sources/african-eggplant-research.md): Inspected species boundaries and primary Tanzanian methods; production guidance still incomplete.
 - [African leafy vegetables: inspected production guidance](sources/african-leafy-vegetables-research.md): South African manual, inspected crop and shared handling passages, with irrigation and transfer limits.
 - [African nightshade research sources](sources/african-nightshade-research.md): East African originals, species-group boundaries and unresolved establishment and food-use decisions.

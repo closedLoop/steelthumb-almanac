@@ -65,6 +65,8 @@ Named Japanese material: [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus]
 
 [Establishment inputs](../guides/cabbage-kenya-establishment.md), [nursery hardening](../procedures/harden-cabbage-kenya.md) and [harvest/packing](../procedures/harvest-cabbage-kenya.md) retain the 2019 SHEP scope. [Source discrepancies](../sources/cabbage-kenya-research.md) keep fertilizer rates unresolved; this is not a complete Kenyan cultivation program.
 
+[Field transplant handling](../procedures/handle-cabbage-transplants-africa.md) adds root-moisture and upright-placement instructions from separately credited African sources; exact local depth and nutrition remain prerequisites.
+
 ## Remaining decisions
 
 RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.
