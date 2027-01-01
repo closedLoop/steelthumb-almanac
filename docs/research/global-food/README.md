@@ -192,3 +192,9 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Capsicum frutescens increment, 2026-12-31
 
 [Capsicum frutescens review](capsicum-frutescens-review.md) adds seven draft concepts and sixteen inspected claims, including a named Tabasco supplier selection, nursery and planting routes, care and physical harvest. General UK guidance remains distinct from supplier-specific instructions; the feeding-stage difference is explicit. The registry now links **492 profiles across 506 candidates**. Regional bird-pepper identity, tropical calendars, mature container performance, full protected/soilless operation and preservation remain open; no global coverage axis closes.
+
+## Osaka regional discovery, 2026-12-31
+
+[Osaka discovery review](osaka-discovery-review.md) maps the prefecture's 26 named entries in [an HTML-source crosswalk](osaka-discovery.csv). Seven entries create six queued candidates; nineteen flag local-selection or purpose work in existing hubs. The registry now has **512 candidates and 494 linked profiles**. These are research mappings, not species counts or completed Osaka routes. Start with the Suita kuwai pilot in the review.
+
+`python scripts/check_regional_discovery.py docs/research/global-food/osaka-discovery.csv` checks the new heading-locator format. The earlier East Sudan PDF format remains supported. Both are contributor administration; the installable bundle and its schemas are unchanged. All regional, climate and system coverage queues remain open.
