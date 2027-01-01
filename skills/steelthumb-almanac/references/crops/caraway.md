@@ -75,6 +75,10 @@ MTT distinguishes annual and biennial caraway forms; its project trials used the
 
 [Sow](../procedures/sow-caraway.md) · [Care, investigate and harvest](../procedures/care-and-harvest-caraway.md) · [Sources](../sources/caraway-research.md).
 
+## Finnish commercial-practice branch
+
+[Field establishment planning](../guides/caraway-finnish-field-planning.md), [cultivar-sensitive harvest decisions](../guides/caraway-finnish-harvest-decisions.md) and a [Wile 78 reading check](../procedures/check-caraway-wile78-reading.md) extend the regional evidence. These remain separate from the home synthesis above; no household drying/storage endpoint or complete Finnish production package is established.
+
 ## Global coverage still to build
 
 The culinary examples above are an extension source's usage description, not a comprehensive cultural history. Nordic, Central/Eastern European, West Asian and other local crop and food sources remain priorities. Research named annual and biennial selections, regional winter behavior, controlled systems, food composition and yield separately. A temperate outdoor synthesis does not prove suitability in a tropical or frost-free location. No observed outcomes are claimed.

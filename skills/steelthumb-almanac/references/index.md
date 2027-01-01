@@ -907,6 +907,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care, environmental control, strain monitoring, and cadmium risk management for almond mushroom](procedures/care-for-almond-mushroom.md)
 - [Care, misty humidity control, ventilation, and mold prevention for wood ear mushrooms](procedures/care-for-wood-ear.md)
 - [Care, water management, disease diagnostics, and sanitation for Agaricus bisporus](procedures/care-for-button-cremini-portobello.md)
+- [Check a caraway moisture reading with Wile 78](procedures/check-caraway-wile78-reading.md): Manufacturer-based sample and instrument checks, distinguishing prepared-sample readings from bulk storage acceptance.
 - [Check a food thermometer in ice water](procedures/check-food-thermometer-ice-water.md): A household reference-point check with instrument-specific adjustment and retest boundaries.
 - [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
@@ -2275,6 +2276,8 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Bunya food research: keep preparation and mass basis together](guides/bunya-food-study-basis.md): Interpretation of mixed-basis composition evidence without inventing a generic serving profile or home cooking validation.
 - [Bunya germination: separate underground development from shoot emergence](guides/bunya-germination-stages.md): A historical sowing account and original abstract clarify observation stages without supplying a complete nursery protocol.
 - [Cacao regional production systems](guides/cacao-regional-production-systems.md): Attributed regional examples that guide further cultivation and processing research.
+- [Caraway: Finnish field establishment planning](guides/caraway-finnish-field-planning.md): Trans Farm sowing context with explicit field-scale and seed-lot limits.
+- [Caraway: Finnish harvest and measurement decisions](guides/caraway-finnish-harvest-decisions.md): Cultivar-sensitive harvest interpretation and a separate moisture-meter handoff.
 - [Care checks for cultivated Davidsonia jerseyana](guides/davidson-jerseyana-care.md): Stage-specific shelter and moisture guidance with a young-tree leaf-burn investigation.
 - [Care decisions for Osaka shirona](guides/osaka-shirona-care.md): Home-soil light and watering cues, with separate greenhouse ventilation and sanitation guidance.
 - [Care decisions for Turkish hazelnut ocak plantings](guides/hazelnut-ocak-care-turkey.md): Maintain the grouped structure while separating replacement shoots from unwanted growth.
@@ -2697,6 +2700,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Capsicum baccatum research sources](sources/capsicum-baccatum-research.md): Aji Rico evidence, support conflict and uncompleted regional routes.
 - [Capsicum chinense research sources](sources/capsicum-chinense-research.md): Named supplier instructions and regional extension boundaries.
 - [Capsicum frutescens research sources](sources/frutescens-research.md): Named supplier, species guidance and explicitly general chilli instructions.
+- [Caraway: Finnish practice and meter evidence](sources/caraway-finnish-practice-research.md): Commercial sowing/harvest guidance and manufacturer measurement scope, with unresolved household storage endpoints.
 - [Caraway: inspected sources](sources/caraway-research.md): Evidence scope for biennial caraway and the regional home-garden synthesis.
 - [Cardoon research sources](sources/cardoon-research.md): Named stalk-production evidence and explicit taxonomy, readiness and system gaps.
 - [Carob Research Notes](sources/carob-research.md)

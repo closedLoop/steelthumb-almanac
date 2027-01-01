@@ -59,3 +59,7 @@ Maryland pages share an institutional origin, not independent replication. Canad
 - Johnny’s: read all growing headings. Added a separate layout and processing option; missing moisture measurement details still block a complete storage procedure.[^johnny-caraway]
 
 The added regional evidence qualifies a simple two-year calendar without creating a Nordic production protocol. Source dates are publication dates, not repository upload times. No current Finnish pesticide instructions, economic results, yield claims or cultivar rankings are imported. Annual selections remain a separate research task. The two seed-harvest cues and field layouts are not silently combined.
+
+## Finnish practice and measurement follow-up
+
+The [Trans Farm and Wile comparison](caraway-finnish-practice-research.md) adds field establishment, cultivar shedding and a model-specific moisture-reading task. Original annual-selection trials, moisture basis/reference acceptance and a complete small-harvest drying/storage method remain unresolved. Earlier source claims are not re-certified by this addition.
