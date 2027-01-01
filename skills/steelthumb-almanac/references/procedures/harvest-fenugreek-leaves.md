@@ -79,3 +79,7 @@ Record the kind of harvest and inspect retained plants for new growth; do not in
 
 [^uc-fenugreek]: [UC Master Gardeners of Santa Clara County — Fenugreek](https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/fenugreek).
 [^tnau-fenugreek]: [TNAU Agritech — Fenugreek production guidance](https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_fenugreek.html).
+
+## UK first-cut alternative
+
+The [UK leaf-cut task](harvest-fenugreek-leaves-uk.md) adds source-specific readiness and qualitative residual-stem guidance. It does not establish universal repeat-cut settings; [methi identity and regrowth wording](../sources/fenugreek-uk-leaf-research.md#regrowth) remain important.

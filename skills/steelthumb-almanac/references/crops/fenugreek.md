@@ -39,11 +39,12 @@ Fenugreek (Trigonella foenum-graecum), called methi in Hindi, is grown for both 
 | Tamil Nadu layout | [20 × 15 cm, regional seasons; sowing depth still needed](../procedures/plant-fenugreek.md#tamil-layout) |
 | Santa Clara season | [Late-summer direct sowing; cool-season herb](../procedures/plant-fenugreek.md#california) |
 | Water / feed | [Regional schedules and soil-test decisions](../procedures/care-for-fenugreek.md) |
+| UK leaf bed | [Direct sowing](../procedures/sow-fenugreek-leaves-uk.md) and [first leaf cut](../procedures/harvest-fenugreek-leaves-uk.md); repeat-cut stock remains unresolved |
 | Leaf purpose | [Young shoots/leaves or thinned seedlings](../procedures/harvest-fenugreek-leaves.md) |
 | Seed purpose | [Yellowing pods, cut/bundle/dry and thresh](../procedures/harvest-fenugreek-seed.md) |
 | Protected production | [Gujarat trial context and limits](../guides/fenugreek-regional-evidence.md#protected-trial) |
 
-The detailed seed route uses PAU regional establishment and an explicitly combined Indian IPM harvest method. Leaf guidance is partial where sowing depth, repeat-cut height or region-specific nutrition is missing. Container dimensions, indoor lighting, hydroponic/aquaponic/aeroponic operation and microgreen/sprout hygiene need separate research. The separate [microgreen collection](fenugreek-microgreens.md) provides a named home-tray route with ongoing evidence review.
+The detailed seed route uses PAU regional establishment and an explicitly combined Indian IPM harvest method. The UK leaf branch adds a separate layout and first-cut task. Repeat-cut performance and region-specific leaf nutrition remain unresolved. Container dimensions, indoor lighting, hydroponic/aquaponic/aeroponic operation and microgreen/sprout hygiene need separate research. The separate [microgreen collection](fenugreek-microgreens.md) provides a named home-tray route with ongoing evidence review.
 
 [Regional evidence](../guides/fenugreek-regional-evidence.md) · [Sources](../sources/fenugreek-research.md). No seedling-density instructions here are a sprouting protocol, and no medicinal use or guaranteed nitrogen contribution is claimed.
 

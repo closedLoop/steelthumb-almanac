@@ -961,6 +961,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
 - [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.
+- [Cut common fenugreek leaves in the UK garden route](procedures/harvest-fenugreek-leaves-uk.md): First-cut readiness and physical harvest, with repeated-cut identity and stage limitations.
 - [Cut jute greens for northeastern-US market bunches](procedures/harvest-jute-mallow-northeast.md): Node-relative stem cutting, with food-stage and unspecified cold-storage limits.
 - [Diagnose agretti stand failure, clip tender pine-needle shoots, and apply thermal/mineral safety](procedures/harvest-agretti.md): Separate dead aged seed from slow cold-soil germination and woody transplant stems, clip young stems cleanly above growth points before lignification, and respect sodin RIP cooking and soil-element bounds.
 - [Diagnose bine decline and harvest and dry hop cones](procedures/harvest-hops.md): Distinguish downy mildew spikes from Verticillium wilt and herbicide residue, pick cones when papery and lupulin-rich, dry safely, and exclude pets.
@@ -2080,6 +2081,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow cabbage transplants for the Canadian prairies](procedures/sow-cabbage-prairies.md): Indoor sowing and emergence using USask crop guidance and its linked watering instructions.
 - [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
 - [Sow clove currant in an autumn seedbed](procedures/sow-clove-currant.md): A source-scoped seed placement task with winter suitability and later nursery management left explicit.
+- [Sow common fenugreek for UK garden leaves](procedures/sow-fenugreek-leaves-uk.md): A leaf-bed layout with explicit UK scope and general RHS sowing mechanics.
 - [Sow Coojong using the ABCeeds method](procedures/sow-coojong.md): Supplier seed preparation through individual potting, with regional and food-use limits.
 - [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
 - [Sow finger millet in a prepared Tamil Nadu nursery](procedures/sow-finger-millet-tnau-nursery.md): Nursery sowing and initial channel watering, with separate preparation and transplanting prerequisites.
@@ -2812,6 +2814,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fennel microgreens research source](sources/fennel-microgreens-research.md): Inspection scope, experimental limitations and unresolved harvest timing.
 - [Fenugreek Almería LED research](sources/fenugreek-almeria-led-research.md): Original methods and visually inspected lamp/growth tables, with sampling and transfer limitations.
 - [Fenugreek research sources](sources/fenugreek-research.md): Inspected regional guidance, named selection and limited trial evidence.
+- [Fenugreek: UK leaf-route evidence](sources/fenugreek-uk-leaf-research.md): Garden Organic and RHS task synthesis, with methi identity and regrowth limitations.
 - [Fig high-tunnel research sources](sources/fig-tunnel-research.md): Visually inspected UNH research brief and table, with unavailable full-report details.
 - [Fig Japanese research sources](sources/fig-japan-research.md): JA Kyoto and Saitama prose plus visually inspected mature-arm training diagrams.
 - [Fig pruning research sources](sources/fig-pruning-research.md): RHS bush-specific prose inspection and limits of seasonal transfer.

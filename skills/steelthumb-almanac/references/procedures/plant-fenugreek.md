@@ -126,3 +126,7 @@ Record location, purpose, variety, date, actual depth/rate and emergence. Inspec
 [^pau-rabi]: [Punjab Agricultural University — Package of Practices for Crops of Punjab, Rabi 2025–26, p. 94](https://www.pau.edu/content/ccil/pf/pp_rabi.pdf).
 [^tnau-fenugreek]: [TNAU Agritech — Fenugreek production guidance](https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_fenugreek.html).
 [^uc-fenugreek]: [UC Master Gardeners of Santa Clara County — Fenugreek](https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/fenugreek).
+
+## UK leaf-bed alternative
+
+For UK garden leaf production, use the separate [leaf sowing task](sow-fenugreek-leaves-uk.md). Its layout does not replace these seed-field or regional instructions.

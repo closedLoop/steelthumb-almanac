@@ -68,3 +68,7 @@ Seed harvest includes physical steps, but a quantitative storage-dryness endpoin
 [^nip-package]: [NIPHM/DPPQ&S — AESA Based IPM Package: Fenugreek; author-uploaded full text under mismatched Horsegram catalog title](https://www.researchgate.net/publication/350342894_AESA_BASED_IPM_PACKAGE_-_Horsegram).
 [^parmar-2023]: [Parmar, Verma, Leua and Thakar (2023) — Effect of growing conditions and sowing time on growth, yield and quality of fenugreek](https://epubs.icar.org.in/index.php/IJAgS/article/download/136328/50838).
 [^singh-2021]: [Singh, Singh, Meena, Shekhawat and Gupta (2021) — Identification of an extra early maturing accession IC 0624520 of fenugreek](https://epubs.icar.org.in/index.php/IJSS/article/download/160703/61497/478228).
+
+## UK leaf follow-up
+
+[Garden Organic and RHS evidence](fenugreek-uk-leaf-research.md) adds a UK leaf-bed layout and first-cut task, retaining the difference between standing height and residual stem. Named repeat-cut material, local nutrition and food handling remain open. This addition does not re-audit the earlier Indian or Santa Clara claims.
