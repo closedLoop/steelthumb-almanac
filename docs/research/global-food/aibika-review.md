@@ -1,6 +1,6 @@
 # Aibika collection author review
 
-Codex author review, 2027-01-01, working tree after `16fb1bd`. This fills the target registry's missing review link; it does not upgrade the collection to globally complete.
+Codex author review, 2027-01-01, working tree after `16fb1bd`. This fills the target registry's missing review link and refreshes the [existing September 2026 review](aibika-review-2026-09-28.md), preserved unchanged as dated history. It does not upgrade the collection to globally complete.
 
 ## Scope and source inspection
 
@@ -33,7 +33,7 @@ Ratings I/S/F/C/Q/T/D/G/O/N apply to the declared role and scope, not to the ent
 | Guide / attributed culinary examples | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Resolve recipe ambiguities and preparation endpoints. |
 | Source / five documentary origins | 4/4/4/4/4/3/4/4/4/4 | 40 | 36.25 | 20 | 96.25 | Underlying studies and missing operational evidence remain open. |
 
-The skill already requires per-entity review, task coverage and a contributor record. No new skill rule was needed; this pass repairs a missing application of that workflow. The registry remains scoped-draft rather than being upgraded solely because it now has a review link.
+The skill already requires per-entity review, task coverage and a contributor record. No new skill rule was needed; this pass repairs the missing registry navigation and refreshes the earlier inspection. The registry remains scoped-draft rather than being upgraded solely because it now has a review link.
 
 ## Reviewed file snapshots
 
