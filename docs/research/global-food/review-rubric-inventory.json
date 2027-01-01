@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "6479c84fe9958aa5ced2e73498f051e634213335fa483ef93752b2677d0c799c",
+  "registry_sha256": "bad763c4bb117f72c2c756f6af2b39eefea686655b541cd689ce2b2a1691e27e",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 571,
   "unlinked_target_ids": [
@@ -16,7 +16,6 @@
     "tamabuki",
     "taranoki-shoots",
     "ukogi-shoots",
-    "uwabamiso",
     "warabi",
     "zenmai"
   ],
@@ -17744,6 +17743,36 @@
         {
           "line": 26,
           "notation": "3/3/4/4/4/3/4/4/4/4",
+          "kind": "raw-range"
+        }
+      ],
+      "findings": []
+    },
+    {
+      "path": "docs/research/global-food/uwabamiso-review.md",
+      "sha256": "e90b0266cb46118f1f68a31a0acfbf10f3acbf26b788a7f632724cf7e735c102",
+      "target_ids": [
+        "uwabamiso"
+      ],
+      "records": [
+        {
+          "line": 23,
+          "notation": "4/3/4/4/3/2/2/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 24,
+          "notation": "4/3/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 25,
+          "notation": "4/3/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 26,
+          "notation": "4/4/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         }
       ],

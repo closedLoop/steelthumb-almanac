@@ -523,6 +523,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ulluco](crops/ulluco.md): Andean tuber crop with a conditional maritime route and UK plant-health qualification.
 - [Upland rice for food grain](crops/upland-rice.md): Initial Nigerian direct-sowing route and a distinct northern US cultivar example.
 - [Urdbean (black gram)](crops/urdbean.md): Warm-season dry pulse with Indian field routes and a named regional cultivar.
+- [Uwabamiso / mizu](crops/uwabamiso.md): Japanese culinary stems and bulbils, with a partial Yamanashi soil branch.
 - [Vana Tulsi (Ocimum gratissimum)](crops/vana-tulsi.md): Tall, woody, frost-tender perennial clove basil rich in eugenol, distinct from O. tenuiflorum and O. × africanum and suited to long warm seasons or indoor container overwintering.
 - [Vanilla planifolia](crops/vanilla.md): Vanilla vine establishment, hand pollination and green-pod collection.
 - [Vietnamese coriander (rau ram / laksa leaf)](crops/vietnamese-coriander.md): Persicaria odorata leaf crop with a tropical cutting route and distinct temperate shelter branch.
@@ -1457,6 +1458,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
 - [Harvest cultivated purslane leaves and stems](procedures/harvest-purslane.md): Physical picking with a retained base and separately scoped leaf-age flavour guidance.
 - [Harvest cultivated rampion leaves and roots](procedures/harvest-rampion.md): Pre-flowering root selection and young-leaf collection, with conflicting French harvest advice retained.
+- [Harvest cultivated uwabamiso stems](procedures/harvest-uwabamiso-stems.md): A conditional established-stock harvest combining separately identified regional sources.
 - [Harvest cultivated watercress shoots](procedures/harvest-watercress.md): Keep harvest height, retained stems and food-safety decisions separate.
 - [Harvest cultivated wine caps](procedures/harvest-wine-cap.md): Separate identification from harvest readiness and physical removal.
 - [Harvest curry leaves for fresh use](procedures/harvest-curry-leaf.md): Field timing context and explicitly editorial small-scale leaf picking.
@@ -2597,6 +2599,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Understanding Takii’s cabbage bag route](guides/cabbage-takii-bags.md): Named cabbage material and distinct reused-bag and prefilled-product contexts; setup gaps retained.
 - [Use the Spanish almond rootstock trial in planting decisions](guides/almond-rootstock-trial-spain.md): Interpret cultivar-specific size and management evidence without exporting a universal stock ranking.
 - [Usui pea winter and support decisions](guides/usui-pea-winter-support.md): Supplier evidence for seasonal choice, winter stage and support, with local protection limits.
+- [Uwabamiso: Yamanashi establishment decisions](guides/uwabamiso-yamanashi-establishment.md): Separate nursery and food bulbils while retaining missing inputs and the source calendar conflict.
 - [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
 - [Walnut pollen and rootstock choices in Oregon](guides/walnut-pollination-and-rootstocks-oregon.md): Separate flowering overlap from graft-rootstock suitability.
 - [Wasabi: Tochigi shade and insect-cover decisions](guides/wasabi-tochigi-cover-decisions.md): Interpret relative light and the low-tunnel tradeoff before selecting a cover.
@@ -3339,6 +3342,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [USask sour-cherry shrub pruning: research](sources/usask-sour-cherry-pruning-research.md): Original pruning prose and visual layout inspected, with measurement limits.
 - [Usui pea rice: inspected sources](sources/usui-pea-cooking-research.md): Recipe attribution, Japanese measurement interpretation and appliance limits.
 - [Usui pea: inspected sources](sources/usui-pea-research.md): Regional name and food-purpose evidence separated from commercial sowing instructions.
+- [Uwabamiso: Japanese cultivation and food evidence](sources/uwabamiso-research.md): Inspection record, historical taxonomy and limits of the initial soil and stem-harvest branch.
 - [Vanilla: source scope and reproductive stages](sources/vanilla-research.md): Florida growing evidence and Indian harvest guidance, with retained conflicts.
 - [Vietnamese coriander: inspected sources](sources/vietnamese-coriander-research.md): Identity, Singapore food use, regional propagation and partial care routes.
 - [Walking onion research sources](sources/walking-onion-research.md): Extension identity and propagation guidance with a grower harvest comparison.

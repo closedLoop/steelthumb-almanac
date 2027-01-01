@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-571 candidate names/purposes; 14 queued, 229 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+571 candidate names/purposes; 13 queued, 230 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -86,7 +86,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Small-flowered mallow (Malva parviflora) | researching; cyprus-mallow-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/small-flowered-mallow.md) | Resolve authenticated stock, full pot inputs, harvest/preparation and toxicity context; reconcile Cyprus food attribution. Bangladesh trial is not a complete global food-growing route. |
 | Ippon-warabi | queued; ffpri-forest-plants-2011 | — | Resolve current fern identity separately from ostrich fern and bracken; inspect Niigata cultivation, stock availability, harvest stage and food preparation before authoring a route. |
 | Ukogi shoots (Yama/Hime identity group) | queued; ffpri-forest-plants-2011 | — | Resolve the chapter’s Yama/Hime group and historical botanical label; obtain named cultivated stock, cutting/planting inputs, leaf harvest and preparation evidence. |
-| Uwabamiso | queued; ffpri-forest-plants-2011 | — | Resolve current identity and historical synonym; inspect Yamanashi moist-site propagation, planting/harvest methods and food preparation, keeping bulbil and stem purposes distinct. |
+| Uwabamiso | researching; ffpri-forest-plants-2011 | [Page](../../../skills/steelthumb-almanac/references/crops/uwabamiso.md) | Resolve nursery depth, spacing, pot geometry and calendar conflict; inspect Chubu woodland trial and complete cooking guidance; controlled-system and global regional routes remain unassessed. |
 | Oonarukoyuri | queued; ffpri-forest-plants-2011 | — | Resolve exact cultivated Polygonatum identity and edible part/stage; inspect Niigata establishment and food-preparation evidence before transferring any Solomon’s-seal advice. |
 | Ooba-giboshi | queued; ffpri-forest-plants-2011 | — | Reconcile Japanese spelling and current Hosta identity; inspect cultivated planting stock, harvest stage and preparation; do not infer all ornamental hostas share the food route. |
 | Koshiabura | queued; ffpri-forest-plants-2011 | — | Resolve modern identity from the historical name; inspect young-shoot production, propagation, sustainable picking and preparation before creating a wooded-garden route. |
