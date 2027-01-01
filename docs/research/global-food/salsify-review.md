@@ -60,3 +60,19 @@ Deductions: regional transfer and household equipment applicability remain unres
 Skill reflection: existing regional applicability, quantity-basis and full-task rules suffice. Air relative humidity must not be relabeled as medium moisture; new growth and flowering are different harvest cutoffs. No skill amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,033 concepts); canonical and standalone copied-bundle checks (3,034 documents, 9,771 claims, 18,729 local references each); five claim/body/anchor joins; two unit conversions; manual source, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, household outcomes and global completeness remain untested.
+
+## Attributed purée task — 2026-12-31
+
+Codex author review of working-tree additions after `67fe0b5`: [cooking procedure](../../../skills/steelthumb-almanac/references/procedures/cook-salsify-puree.md), source ledger, navigation and target update. Read original Callaway recipe on The Kitchn: ingredient identity, quantities, both method paragraphs and author/update metadata. Three claim/body assertions checked. Black/white permission supports the chosen white-root branch; no Swedish provenance inferred. Baker Creek URL redirected; no search-only recipe imported.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cooking task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader starts with identified cleaned food roots, measures ingredients, follows one peeling sequence, checks tenderness and produces purée. Water coverage, fork check and equipment handling are editorial implementation. Deductions: unspecified horseradish form, uncalibrated source cup/spoon measures and no local outcome or leftover-storage evidence. Flavor adjustment remains subjective. The recipe task passes within scope; Swedish culinary history, preservation and global routes remain open. Earlier claims not recertified.
+
+Skill reflection: existing identity, culinary-endpoint and adaptation rules suffice. Distinct peeling sequences are not averaged; publication/update dates and cultural provenance remain separate. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,035 concepts); canonical and standalone copied-bundle checks (3,036 documents, 9,774 claims, 18,739 local references each); three claim/body/anchor joins; manual ingredient, method, endpoint and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, household outcomes and global completeness remain untested.

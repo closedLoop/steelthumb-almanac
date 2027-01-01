@@ -911,6 +911,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
 - [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
+- [Cook salsify purée with horseradish](procedures/cook-salsify-puree.md): An attributed white-salsify preparation with a tenderness endpoint, separate from storage guidance.
 - [Cook Usui pea rice](procedures/cook-usui-pea-rice.md): JA Kishu rice-cooker method with explicit Japanese measures and appliance prerequisites.
 - [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
@@ -2924,6 +2925,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Safou Research Synthesis (Dacryodes edulis)](sources/safou-research.md): Source evaluation, taxonomic disambiguation from Vitex doniana and Prunus africana, recalcitrant seed physics, floral sex morphs, disease mapping, and research gaps for Dacryodes edulis.
 - [Sakai Takanotsume research notes](sources/sakai-takanotsume-research.md): Original-source scope, common-name ambiguity and unresolved growing and drying routes.
 - [Salicornia food crop research: temperate European, UAE/Egypt biosaline, and safety evidence](sources/salicornia-food-crop-research.md): Inspected primary literature and taxonomic records covering annual Salicornia vs Sarcocornia and Crithmum, germination salinity, leaching drainage, photoperiod control, Fe-EDDHA diagnostics, and shoot sodium/metal safety.
+- [Salsify cooking evidence: Callaway purée](sources/salsify-cooking-research.md): Original recipe inspection, white-root scope and retained preparation differences.
 - [Salsify research sources](sources/salsify-research.md): UK ground/container guidance, supplier comparison and scope limits.
 - [Salsify winter harvest and storage evidence](sources/salsify-winter-research.md): Swedish supplier, UK RHS and Iowa extension passages with regional boundaries.
 - [Sand ginger: regional evidence and unresolved differences](sources/sand-ginger-research.md): Inspected Singapore and Kerala instructions without cross-species inheritance.

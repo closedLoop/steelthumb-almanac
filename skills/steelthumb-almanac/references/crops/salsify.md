@@ -43,7 +43,8 @@ Use a labeled culinary seed lot. This collection starts with root harvest; shoot
 | Water / nutrients | [Different ground and pot care](../procedures/sow-care-salsify-uk.md#water) |
 | Forked roots | [Check preparation and transplant history](../procedures/sow-care-salsify-uk.md#investigate) |
 | Harvest | [Season and careful lifting](../procedures/harvest-salsify-roots.md) |
-| Winter holding / storage | [Regional cutoffs and storage targets](../guides/salsify-winter-harvest-storage.md); complete household storage and cooking remain open. |
+| Winter holding / storage | [Regional cutoffs and storage targets](../guides/salsify-winter-harvest-storage.md); complete household storage remains open. |
+| Cooking | [Callaway salsify purée](../procedures/cook-salsify-puree.md); attributed recipe, not Swedish cultural provenance. |
 | Hydro / aqua / aeroponic | Root support, nutrients, oxygen and environment remain unresearched |
 
 [Sources](../sources/salsify-research.md). The UK container branch is documented; fabric-bag drying, severe-winter protection and wider regional suitability still need evidence. Neither a yield nor a universal maturity interval is supplied.

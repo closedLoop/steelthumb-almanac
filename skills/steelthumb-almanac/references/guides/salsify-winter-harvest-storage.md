@@ -99,7 +99,7 @@ Editorial observation plan: keep lots identifiable and inspect for shrivelling, 
 <a id="peel"></a>
 RHS recommends cooking roots before peeling because raw roots release sticky latex.[^rhs-salsify]
 
-This does not complete a cooking task. Obtain a root-specific recipe with preparation, heat and doneness instructions before use; general culinary mentions do not supply those details. The research here found no inspected complete Swedish haverrot recipe. Do not silently substitute instructions for [scorzonera](../crops/scorzonera.md).
+This preference does not complete a cooking task. A separately sourced [salsify purée procedure](../procedures/cook-salsify-puree.md) supplies ingredients, preparation and a tenderness endpoint using a different peeling order. The research here found no inspected complete Swedish haverrot recipe. Do not silently substitute instructions for [scorzonera](../crops/scorzonera.md).
 
 [Source inspection and unresolved transfer](../sources/salsify-winter-research.md).
 

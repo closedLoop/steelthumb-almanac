@@ -62,7 +62,7 @@ Johnny’s advises late-fall digging before ground freezes, with spring harvest 
 
 Editorial sequence: insert the fork beside the root zone, loosen beneath it and lever gently while supporting the root. Avoid spearing or bending it; lift once the surrounding soil releases. Record usable size and any branching or breakage, then use those observations in the [next crop's preparation](sow-care-salsify-uk.md#investigate).
 
-Do not assume prolonged waterlogging or frozen ground is an acceptable holding system. Use the [winter harvest and storage guide](../guides/salsify-winter-harvest-storage.md) to compare regional cutoffs and storage requirements. Complete protection, packing/monitoring and cooking tasks remain unresolved. No storage duration is claimed. [Evidence](../sources/salsify-research.md).
+Do not assume prolonged waterlogging or frozen ground is an acceptable holding system. Use the [winter harvest and storage guide](../guides/salsify-winter-harvest-storage.md) to compare regional cutoffs and storage requirements. Complete protection and packing/monitoring remain unresolved. For kitchen use, see the separately sourced [purée task](cook-salsify-puree.md). No storage duration is claimed. [Evidence](../sources/salsify-research.md).
 
 
 [^rhs-salsify]: [RHS Advice Team — How to Grow Salsify](https://www.rhs.org.uk/vegetables/salsify/grow-your-own).
