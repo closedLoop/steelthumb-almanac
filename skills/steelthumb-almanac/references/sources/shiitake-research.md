@@ -34,6 +34,10 @@ sources:
   title: Deborah B. Hill — Monitoring Moisture Content of Logs, Kentucky Shiitake Production Workbook
     FOR-82 (revised July 2010)
   resource: https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/for82.pdf
+- id: anses-mushrooms2026
+  title: 'Balbi, Bruneau and Lecot — Champignons sauvages et de culture : des intoxications toute l’année,
+    Vigil’Anses 30, December 2026, pp. 2–5'
+  resource: https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -96,3 +100,13 @@ Inspected 2026-12-31: Alabama Extension, dated 21 May 2026, Log Moisture section
 Inspected 2026-12-31: FOR-82 original PDF; printed pp. 2–3 rendered and visually checked. Author Deborah B. Hill; revised July 2010; acknowledges Kozak/Krawczyk (1989), not independently inspected. Formula examples truncate intermediate precision. No oven recipe, physiological threshold or source illustration adopted; original summaries only.[^kentucky-for82-2010]
 
 [^kentucky-for82-2010]: [Deborah B. Hill — Monitoring Moisture Content of Logs, Kentucky Shiitake Production Workbook FOR-82 (revised July 2010)](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/for82.pdf).
+
+## December 2026 French food-handling update
+
+Inspected 2026-12-31: original PDF cover and mushroom article prose, pages 2–5, including page 5 author credit and good-practice text. Authors are Ana Balbi (Anses), Chloé Bruneau and Jérémy Lecot (Angers poison centre). No surveillance counts or charts adopted.[^anses-mushrooms2026]
+
+The [harvest task](../procedures/harvest-shiitake.md#french-fresh-storage) retains the scope of this general public advice. It is not a controlled shiitake storage study. The following morel article begins on page 6; its method-specific temperature/time directions are not shiitake evidence. Current general advice supplements, rather than silently replaces, the earlier shiitake-specific warning.
+
+The underlying surveillance report and clinical references were not inspected in this update. A direct PDF download attempt reset the connection; the browser exposed the original PDF text. No visual chart review is claimed. A complete shiitake culinary protocol remains a priority, with preparation form and heating conditions explicitly specified.
+
+[^anses-mushrooms2026]: [Balbi, Bruneau and Lecot — Champignons sauvages et de culture : des intoxications toute l’année, Vigil’Anses 30, December 2026, pp. 2–5](https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf).

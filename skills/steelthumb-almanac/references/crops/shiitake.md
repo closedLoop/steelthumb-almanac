@@ -42,7 +42,8 @@ The initial route starts with purchased, labeled sawdust spawn and fresh oak log
 | Fruit | [Colonized logs and strain suitability before forcing](../procedures/force-shiitake-logs.md#strain) |
 | Harvest | [Cap stage, positive identity, twist or cut](../procedures/harvest-shiitake.md) |
 | Purchased block | [Supplier-specific first flush](../procedures/fruit-purchased-shiitake-block.md); this does not manufacture a block |
-| Food | [Thorough cooking required](../procedures/harvest-shiitake.md#cook) |
+| Fresh handling | [French temperature and use-window guidance](../procedures/harvest-shiitake.md#french-fresh-storage); general public advice |
+| Food | [Thorough cooking required](../procedures/harvest-shiitake.md#cook), with a [general French minimum duration](../procedures/harvest-shiitake.md#french-cooking-minimum); complete shiitake method still unresolved |
 
 [Source notes and disagreements](../sources/shiitake-research.md). Global strain selection, local wood alternatives, tropical/arid log management, block manufacture and repeat flushes, drying/storage and culinary time-temperature protocols remain research tasks. No global suitability, yield guarantee or observed garden outcome is asserted.
 
