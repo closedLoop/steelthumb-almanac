@@ -26,3 +26,20 @@ The 82.5 entries score research 35/40, usefulness 27.5/40 and structure/navigati
 ## Validation
 
 Repository and standalone-copy checks pass: **1173 documents, 3905 claims, 8274 local references**. Registry integrity passes: **451 candidates, 211 linked profiles, 22 system queues**. Statement/body agreement and review links pass. These checks do not establish full OKF/PROV conformance, independent citation review or observed garden outcomes.
+
+## Swedish named stock and sowing — 2027-01-01
+
+Codex author review of working-tree additions after `515381a`: [cultivar](../../../skills/steelthumb-almanac/references/cultivars/scorzonera-hoffmanns-schwarze-pfahl.md), [sowing task](../../../skills/steelthumb-almanac/references/procedures/sow-scorzonera-sweden.md), source ledger, navigation and target update. Four assertions checked against original Lindbloms product prose and HTML bullet list. No table/image measurement or germination-performance claim. USU original HTML conflicts rechecked; PDF retrieval failed, so no author-version reconciliation claimed.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cultivar | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Sowing task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader chooses identified stock, confirms soil/water prerequisites, measures seed allocation and layout, and compares uneven emergence with placement/moisture before diagnosis. Deductions: supplier-only root description, undated regional advice, unresolved local care/thinning stage and no household trial. Seed density must not be confused with retained spacing. The named sowing task is usable within prerequisites; full Swedish growing routes and USU conflict resolution remain incomplete. Earlier crop assertions not recertified.
+
+Skill reflection: existing regional-alternative and source-inspection rules suffice. Failure to retrieve the PDF does not justify inferring its contents or treating another supplier's layout as a correction. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,038 concepts); canonical and standalone copied-bundle checks (3,039 documents, 9,778 claims, 18,759 local references each); four claim/body/anchor joins; manual source, translation, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.

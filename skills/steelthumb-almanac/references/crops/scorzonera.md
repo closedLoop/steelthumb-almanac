@@ -45,6 +45,10 @@ Scorzonera is a perennial root vegetable with black skin and white flesh.[^johnn
 
 Choose labeled culinary seed and retain the lot. [Salsify](salsify.md) is a separate crop; its container and feeding instructions do not transfer automatically.
 
+## Named Swedish stock
+
+[Hoffmanns Schwarze Pfahl](../cultivars/scorzonera-hoffmanns-schwarze-pfahl.md) has a [separate Lindbloms sowing branch](../procedures/sow-scorzonera-sweden.md), including initial seed density and retained plant spacing. [Source review](../sources/scorzonera-sweden-research.md).
+
 ## Quick reference
 
 | Decision | Guidance / boundary |

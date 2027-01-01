@@ -665,6 +665,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Salsify Gammal Gotländsk](cultivars/salsify-gammal-gotlandsk.md): A supplier-maintained Gotland selection with attributed collection history.
 - [Salsify Mammoth Sandwich Island](cultivars/salsify-mammoth-sandwich-island.md): Swedish supplier identity, root description and sowing-moisture instruction.
 - [Sawney large cardamom](cultivars/sawney-large-cardamom.md): Regional cultivar selection without inferred yield superiority.
+- [Scorzonera Hoffmanns Schwarze Pfahl](cultivars/scorzonera-hoffmanns-schwarze-pfahl.md): Swedish supplier-described root form and a separately maintained sowing layout.
 - [Sessantina cima di rapa — Franchi](cultivars/raab-sessantina-franchi.md): Named supplier selection with a separately scoped sowing calendar.
 - [Shiro Japanese plum](cultivars/shiro-japanese-plum.md): Named fruit and pollination context without an inferred universal donor.
 - [Shu-Lin water chestnut](cultivars/water-chestnut-shu-lin.md): Taiwanese cultivar identified in historical Australian research, with scoped comparative findings.
@@ -2005,6 +2006,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow root parsley](procedures/sow-root-parsley.md): Direct seed with source-specific final root spacing.
 - [Sow rutabaga for autumn roots](procedures/sow-rutabaga.md): Direct-sown Iowa ground route, with local timing kept explicit.
 - [Sow salsify in Swedish spring soil](procedures/sow-salsify-sweden.md): Runåbergs spring timing and layout, separate from the RHS route.
+- [Sow scorzonera using Lindbloms Swedish guidance](procedures/sow-scorzonera-sweden.md): Named-stock seed density, depth and retained stand kept separate from the Utah route.
 - [Sow seed flax](procedures/sow-flax.md): Separate field depth and stand targets from a Pacific Northwest grower layout.
 - [Sow sesame](procedures/sow-sesame.md): Choose a regional method and retain its seed-depth and layout settings.
 - [Sow sweet corn outdoors](procedures/sow-sweet-corn.md): Choose material and pollen context before establishing a soil-grown block.
@@ -2984,6 +2986,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swedish parsnip research](sources/parsnip-sweden-research.md): Supplier-specific layouts, cultivar limits and explicitly adapted care links.
 - [Swedish protected raspberry research source](sources/raspberry-sweden-research.md): Historical SLU advisory on tunnels, greenhouse pots and climate observation.
 - [Swedish salsify supplier evidence](sources/salsify-sweden-research.md): Named stock, original Swedish passages and explicit limits on regional transfer.
+- [Swedish scorzonera supplier evidence](sources/scorzonera-sweden-research.md): Original product description and sowing bullets with explicit transfer limits.
 - [Sweet cherry initial research](sources/sweet-cherry-research.md): RHS and UC originals with climate, planting and pruning distinctions.
 - [Sweet cherry selection in Iowa: research](sources/sweet-cherry-iowa-research.md): Regional extension evidence and cultivar-promoter claims, with boundary differences.
 - [Sweet corn: inspected sources](sources/sweet-corn-research.md): Source passages, regional disagreements and remaining systems coverage.

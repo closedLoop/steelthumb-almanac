@@ -35,3 +35,7 @@ Next: resolve USU density and splitting contradictions with authors or original 
 [^rhs-scorzonera]: [RHS — Pseudopodospermum hispanicum](https://www.rhs.org.uk/plants/525236/pseudopodospermum-hispanicum/details).
 [^usu-black-salsify]: [Jodie M.H. Moser and Dan Drost — How to Grow Black Salsify in Your Garden, USU Extension, April 2020](https://extension.usu.edu/yardandgarden/research/black-salsify-in-the-garden).
 [^johnny-scorzonera]: [Johnny’s Selected Seeds — Scorzonera Production, #8995, revision May 20, 2015](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw30fea096/assets/information/scorzonera-production.pdf).
+
+## Recheck of USU conflicts — 2027-01-01
+
+Reopened original USU HTML: summary/detail density and splitting-FAQ tensions remain. The linked Digital Commons PDF failed in the browser and returned HTTP 403 on direct retrieval; it was not inspected. General root-splitting search results do not establish a scorzonera-specific correction. The [new Swedish supplier branch](scorzonera-sweden-research.md) provides separate named-stock guidance, not a resolution or independent test of the Utah advice.
