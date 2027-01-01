@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-512 candidate names/purposes; 6 queued, 180 researching, 16 reviewed-route, 310 scoped-draft. Global coverage remains unassessed.
+512 candidate names/purposes; 5 queued, 180 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -80,7 +80,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Moringa stenopetala leaves | researching; World Agroforestry species profile and Redae et al. 2025 Kobo experiment | [Page](../../../skills/steelthumb-almanac/references/crops/moringa-stenopetala.md) | Resolve Kobo table/prose yield and test conflict plus water dose; complete regional propagation/care/harvest from independent species-specific evidence; container/controlled systems pending. |
 | Mitsuba | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/mitsuba.md) | Translate Tables 2-4 of Imazu & Oda (1964) for exact critical sowing/daylength dates and verify the compound behind NC State's repeated-handling contact dermatitis flag. |
 | Osaka kurona | queued; osaka-prefecture-2026 | — | Resolve botanical and maintained-stock identity before assigning a related brassica hub; research local establishment, harvest and food use. |
-| Osaka shirona | queued; osaka-prefecture-2026 | — | Distinguish named selections and identity from other leafy brassicas; inspect local seed suppliers and complete a soil/container growing route. |
+| Osaka shirona | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-shirona.md) | Obtain full local soil and container setup instructions, including sowing depth, water, feeding, pest diagnosis and physical harvest; retain selection-specific seed guidance and separate experimental branches. |
 | Takayama mana | queued; osaka-prefecture-2026 | — | Resolve maintained food-stock identity and leaf versus flowering-shoot purposes; inspect local sowing, harvest and preparation evidence. |
 
 ## fruiting-vegetable

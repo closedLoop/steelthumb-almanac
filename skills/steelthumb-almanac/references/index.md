@@ -338,6 +338,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Olive](crops/olive.md)
 - [Orange / Sweet Orange (Citrus x sinensis)](crops/orange.md): Clonal subtropical citrus grown on budded rootstocks; requires HLB and Asian citrus psyllid biosecurity, well-drained aerobic root zones, and Brix-acid taste testing rather than rind color alone.
 - [Oregano — Origanum vulgare](crops/oregano.md): Culinary Origanum vulgare with a UK young-plant growing route.
+- [Osaka shirona](crops/osaka-shirona.md): Named leafy-brassica crop with selection-specific seed guidance and partial soil tasks.
 - [Ostrich fern fiddleheads](crops/fiddlehead-ostrich-fern.md): Identified Matteuccia struthiopteris for spring shoots, with harvest and cooking tasks.
 - [Oyster leaf](crops/oyster-leaf.md): Cold-maritime Boraginaceae shingle perennial (Mertensia maritima) prized for young oyster-flavored blue foliage, sharply drained mineral scree culture, and strict Boraginaceae pyrrolizidine-alkaloid dietary caution.
 - [Paddy straw mushroom](crops/paddy-straw-mushroom.md): Volvariella volvacea: initial Indian cultivation references and physical harvest task.
@@ -620,6 +621,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry Shortcake (NR7)](cultivars/raspberry-shortcake.md): Named compact raspberry with supplier-specific container and cane-retention guidance.
 - [Roselle Thai Red](cultivars/roselle-thai-red.md): Named roselle selection with supplier-scoped seasonal and nursery evidence.
 - [Runner bean Moonlight](cultivars/runner-bean-moonlight.md): Named runner/French hybrid; supplier pollination claims remain attributed.
+- [Sakata early Osaka shirona](cultivars/sakata-early-osaka-shirona.md): Supplier-specific seed temperature and spacing for the early named selection.
 - [Salad Musume / Tegaru burdock](cultivars/salad-musume-burdock.md): A named Japanese short-rooted selection with a separate loose-seed route.
 - [Sawney large cardamom](cultivars/sawney-large-cardamom.md): Regional cultivar selection without inferred yield superiority.
 - [Sessantina cima di rapa — Franchi](cultivars/raab-sessantina-franchi.md): Named supplier selection with a separately scoped sowing calendar.
@@ -1935,6 +1937,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tend Japanese bucket rice through heading](procedures/tend-japanese-bucket-rice.md): Stage-specific water management and kit-feeding limits in JA’s soil-container route.
 - [Tend rosemary and investigate decline](procedures/tend-rosemary.md): Scoped watering, feeding, trimming and wet-winter checks.
 - [Tend seed-spice anise](procedures/tend-anise.md): Maintain the chosen site and investigate lodging and uneven development.
+- [Thin and select Osaka shirona for harvest](procedures/thin-harvest-osaka-shirona.md): Leaf-stage guidance for an existing identified soil bed; establishment and physical harvest details remain partial.
 - [Thin excess Asian pear fruit](procedures/thin-asian-pear-fruit.md): Penn State cluster thinning with an explicit clipping method distinct from ripe harvest.
 - [Thin excess European pear fruit](procedures/thin-european-pear-fruit.md): A UK crop-load route with form-specific counts and an explicitly adapted hand-removal method.
 - [Thin heavily set apricots: UK route](procedures/thin-apricot-fruit-uk.md): Select and remove excess young fruit using the RHS stage, spacing and cutting method.
@@ -2112,6 +2115,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpreting stevia hydroponic evidence](guides/stevia-hydroponic-evidence.md): Separate reported cultivation conditions from unresolved treatment and product claims.
 - [Interpreting Sudanese sorghum cultivar trials](guides/sorghum-sudan-trial-evidence.md): Interpreting Sudanese sorghum cultivar trials; interpretation and transfer limits.
 - [Investigate irregular apple cropping](guides/apple-irregular-cropping.md): Separate fruit-size management from diagnosis of alternating heavy and light crops.
+- [Investigate uneven Osaka shirona emergence](guides/osaka-shirona-emergence.md): Separate seed-cover, moisture and lot questions without merging experimental branches.
 - [Italian seasonal routes for broccoli raab](guides/raab-italian-seasonal-routes.md): Separate regional and named-supplier choices for cima di rapa.
 - [Jack bean and sword bean: food evidence boundaries](guides/canavalia-food-boundaries.md): Distinguish crop production from a validated preparation pathway.
 - [Japanese apricot material and crop-load decisions](guides/apricot-japan-material-and-crop-load.md): Harvest purpose, frost-site choice and bounded thinning evidence.
@@ -2595,6 +2599,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Orange research: Clonal rootstocks, HLB biosecurity, aerobic irrigation, and Brix-acid maturity](sources/orange-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS citrus rootstock/irrigation/Phytophthora/HLB bulletins, UC IPM & CCPP quarantine protocols, UGA B 804, Texas A&M citrus guidance, and Purdue Morton orange monograph.
 - [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
+- [Osaka shirona research notes](sources/osaka-shirona-research.md): Identity, product scope and original trial boundaries for a partial regional collection.
 - [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.
 - [Oyster leaf research: coastal shingle cultivation, salinity decline, and pyrrolizidine alkaloids](sources/oyster-leaf-research.md): Inspected horticultural, ecological, phytochemistry, and food-toxicology records covering Mertensia maritima dormancy stratification, 0 mM freshwater yield superiority, conservation decline, and 1,2-unsaturated PA limits.
 - [Oyster mushroom: inspected sources](sources/oyster-mushroom-research.md): Inspected kit and straw-treatment sources, method boundaries and unresolved inputs.
