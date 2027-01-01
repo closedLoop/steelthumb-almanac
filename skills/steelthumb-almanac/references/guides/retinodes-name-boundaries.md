@@ -57,7 +57,7 @@ Use the [stock identity task](../procedures/check-retinodes-stock-identity.md) b
 
 For a plant performing poorly under supposed swamp-wattle instructions, assemble its original label, supplier provenance, site and treatment history. Ask the nursery or a botanical specialist to resolve identity before changing watering based on a different species' habitat. Record identification and subsequent growth separately; neither establishes edible preparation.
 
-[Swamp wirilda hub](../crops/swamp-wirilda.md) · [Hills Wirilda hub](../crops/hills-wirilda.md) · [source scope](../sources/retinodes-research.md). Complete growing routes for all three taxa require further work.
+[Coast wirilda research boundary](coast-wirilda-research-boundary.md) · [Swamp wirilda hub](../crops/swamp-wirilda.md) · [Hills Wirilda hub](../crops/hills-wirilda.md) · [source scope](../sources/retinodes-research.md). Complete growing routes for all three taxa require further work.
 
 [^wattle-retinodes]: [B.R. Maslin, revised by B.R. Maslin and M. O'Leary — Acacia retinodes, WATTLE fact sheet, copyright 2018](https://apps.lucidcentral.org/wattle/pdf/entities/acacia_retinodes.pdf).
 

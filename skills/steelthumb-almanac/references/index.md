@@ -2179,6 +2179,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose sour-cherry pruning guidance for Poland](guides/sour-cherry-pruning-context-poland.md): Separate tree stage, cultivar and orchard system before selecting cuts.
 - [Choosing a sumac propagation route](guides/sumac-propagation-evidence.md): Evidence for nursery-stock questions and unresolved Rhus coriaria seed protocols.
 - [Christ-thorn jujube growing and harvest decisions](guides/christ-thorn-growing-decisions.md): Separate nursery experiments, climate limits, spreading growth and edible-fruit scope.
+- [Coast wirilda: identity and food-research boundary](guides/coast-wirilda-research-boundary.md): Acacia uncifolia remains a food-use research target, with nursery and regional evidence kept distinct.
 - [Coffee wet-processing decisions](guides/coffee-wet-processing-decisions.md): Stages, equipment and measurements to resolve before authoring a complete bean-processing procedure.
 - [Cole's wattle growing context](guides/coles-wattle-growing.md): Niger nursery and competition evidence with household and other-climate adaptations unresolved.
 - [Collards in a Washington winter trial](guides/collards-washington-winter.md): Historical field evidence with a uniformity endpoint and unresolved evaluation-date discrepancy.
@@ -2505,6 +2506,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Claytonia: inspected sources and gaps](sources/claytonia-research.md): Supplier routes, UK botanical/pest guidance and winter-production boundaries.
 - [Clove currant: research sources](sources/clove-currant-research.md): Identity and seedbed evidence, with unresolved fruit-management and source-lineage questions.
 - [Clove: seed, bud and regional route distinctions](sources/clove-research.md): Inspected tropical cultivation sources and unfinished processing scope.
+- [Coast wirilda sources and unresolved food eligibility](sources/coast-wirilda-research.md): Inspection record separating taxonomy, nursery evidence and missing species-specific food support.
 - [Coconut Research Sources](sources/coconut-research.md): Verified HTTP 200 taxonomy, Pacific agroforestry, ICAR-CPCRI and Coconut Development Board Indian production guides, UF/IFAS palm diagnostics, CAHFSA quarantine manuals, and peer-reviewed Lethal Yellowing and tender coconut postharvest papers.
 - [Cocoyam / tannia research](sources/cocoyam-research.md): KAU regional guidance with PROSEA identity context and genebank qualifications.
 - [Coffee research](sources/coffee-research.md): Inspected horticultural sources, scope distinctions and excluded numerical claims.

@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-540 candidate names/purposes; 2 queued, 208 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+540 candidate names/purposes; 1 queued, 209 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -381,7 +381,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Acacia coriacea wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/wirewood.md) | Resolve subspecies and historical trial material; complete nursery, care and current food handling. Keep sericophylla separate; global routes open. See wirewood-review.md. |
 | Acacia colei wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/coles-wattle.md) | Complete nursery, local establishment and care; resolve production timing and food processing. Variety-specific collection is partial; all global system adaptations remain open. See coles-wattle-review.md. |
 | Acacia provincialis seed-use identity | researching; retinodes-taxonomy-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/swamp-wirilda.md) | Complete lot-specific sowing/establishment, local care and edible harvest/processing. Reconcile treatment duration when extending TreeProject context; global systems open. See swamp-wirilda-review.md. |
-| Acacia uncifolia seed-use identity | queued; retinodes-taxonomy-discovery | — | Resolve current species-specific food seed evidence, preparation and home cultivation; do not inherit broad retinodes claims. See retinodes-discovery.csv and retinodes-review.md. |
+| Acacia uncifolia seed-use identity | researching; retinodes-taxonomy-discovery | [Page](../../../skills/steelthumb-almanac/references/guides/coast-wirilda-research-boundary.md) | Establish species-specific food eligibility and preparation before creating a Crop; resolve conflicting nursery instructions and provenance-specific regeneration. All food-production routes open. See coast-wirilda-review.md. |
 | Acacia sericophylla wattleseed | researching; wirewood-taxonomy-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/desert-dogwood.md) | Complete lot-specific nursery protocol, local care and physical harvest/current food handling. Swelling endpoint is not a complete method; global routes open. See desert-dogwood-review.md. |
 
 ## fruit-and-nut
