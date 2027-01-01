@@ -216,6 +216,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Greater galangal for fresh rhizomes](crops/galangal.md): Species-resolved galangal with Florida growing and selective home harvest routes.
 - [Greater yam (Dioscorea alata), ubi / ube](crops/yam-dioscorea-alata.md): A shared species hub with an initial Philippine tuber-production route.
 - [Grewia tenax (guddeim)](crops/grewia-tenax.md): Dryland fruit shrub: identity, seed preparation and incomplete Sudanese nursery route.
+- [Grewia villosa (mallow raisin)](crops/grewia-villosa.md): Identified fruit shrub with Ethiopian seed preparation and unresolved production inputs.
 - [Ground cherry](crops/ground-cherry.md): Cultivated husk cherries with an initial Aunt Molly’s and Minnesota garden route.
 - [Guar (cluster bean)](crops/guar.md): Vegetable-pod guar with Florida and Tamil Nadu establishment branches.
 - [Guarana: Paullinia cupana](crops/guarana.md)
@@ -1816,6 +1817,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Shell and winnow dried flour corn](procedures/shell-and-winnow-grain-maize.md): Small-batch removal of kernels and cob debris, with drying and food acceptance kept separate.
 - [Simmer culinary oca tubers](procedures/simmer-culinary-oca.md): A New Zealand cooking route for identified food-market oca.
 - [Site, Establish, and Manage Pesticide-Free Linden Trees (Tilia spp.)](procedures/establish-linden-flower.md): Species verification (T. cordata, T. platyphyllos, T. × vulgaris vs. adulterants), shade-tree spatial clearance, roadside/systemic-pesticide buffer siting, and epicormic basal sucker management for edible linden blossom orchards.
+- [Soak Grewia villosa seed using Ethiopian guidance](procedures/soak-grewia-villosa-seed.md): A timed presowing task for identified seed, with an explicit nursery handoff.
 - [Sow adzuki bean](procedures/sow-adzuki-bean.md): Local cultivar selection followed by ground or partial container establishment.
 - [Sow ajwain in the Indian field route](procedures/sow-ajwain-india.md): Region- and water-system-specific seedbed layout.
 - [Sow and care for bunching onions](procedures/sow-care-bunching-onions.md): Direct-sown bands with explicit layout and regional limits.
@@ -2072,6 +2074,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
 - [Grewia tenax nursery evidence and fruit decisions](guides/grewia-tenax-nursery-and-fruit.md): Separate a historical nursery experiment, browsing protection and reported pulp use.
+- [Grewia villosa establishment and fruit decisions](guides/grewia-villosa-fruit-and-establishment.md): Grazing protection, ripe-fruit cues and remaining food-production decisions.
 - [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
 - [Grow sweet potato for leaves](guides/sweet-potato-leaf-production.md): Leaf-purpose decisions and care, linked to the existing species hub and a scoped harvest task.
 - [Growing Capsicum chinense: regional decisions](guides/capsicum-chinense-growing.md): Oregon orientation, site checks and unresolved system decisions.
@@ -2419,6 +2422,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Greater galangal: inspected evidence and species boundaries](sources/galangal-research.md): Scope of Singapore, Florida and Australian growing guidance.
 - [Greater yam / ubi research](sources/greater-yam-research.md): Philippine planting, harvest and preparation with retained regional alternatives.
 - [Grewia tenax research sources](sources/grewia-tenax-research.md): Inspected taxonomy, agroforestry synthesis and original Sudanese nursery paper.
+- [Grewia villosa research sources](sources/grewia-villosa-research.md): Direct taxonomy and handbook inspection, inaccessible material and unresolved commercial identity.
 - [Ground-cherry research sources](sources/ground-cherry-research.md): Named stock, species boundaries and ripe fallen-fruit harvest.
 - [Guar: inspected vegetable-production sources](sources/guar-research.md): Regional packages, botanical synthesis and unresolved support and food-processing details.
 - [Guarana Research Sources](sources/guarana-research.md)

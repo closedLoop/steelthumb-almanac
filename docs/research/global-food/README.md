@@ -176,3 +176,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Grewia tenax research increment, 2026-12-31
 
 [Grewia tenax review](grewia-tenax-review.md) adds four draft concepts and six inspected claims: identified-stock identity, seed cleaning, browsing protection, nursery context and fruit-use/readiness boundaries. The registry now links **488 profiles across 506 candidates**. Complete establishment and fruit processing remain unresolved; no global coverage axis closes. Continue with the nursery and production evidence gaps in the review and the remaining East Sudan candidates.
+
+## Grewia villosa research increment, 2026-12-31
+
+[Grewia villosa review](grewia-villosa-review.md) adds four draft concepts and six inspected claims, keeping the Ethiopian presowing task, genus-level protection statement and fruit cues within their source scopes. A commercial identity discrepancy and inaccessible SANBI guidance remain explicit. The registry now links **489 profiles across 506 candidates**. Complete nursery, production and processing routes remain unresolved; global coverage is unassessed. Continue regional operational evidence work and the remaining dryland fruit candidates, including desert date.

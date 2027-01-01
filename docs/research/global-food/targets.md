@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-506 candidate names/purposes; 7 queued, 174 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
+506 candidate names/purposes; 6 queued, 175 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -488,7 +488,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Clove currant | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/clove-currant.md) | Pollination guide separates supplier expectations from open-orchard observations and Ribes nigrum studies. Obtain Crandall-specific compatibility evidence, resolve pruning, add bare-root handling and specified food storage; regional/system transfer remains unresolved. |
 | Balanites aegyptiaca | queued; east-sudan-fps-2025 | — | Research fruit-purpose identity, nursery/direct sowing, mature tree space and dryland water needs; distinguish seed/leaf processing from fruit use. |
 | Grewia tenax | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-tenax.md) | Complete local seed-to-transplant depth, medium, water volumes and shade; inspect fruit-production spacing, inputs and processing; assess mature containers and protected/soilless systems. Identified-stock seed cleaning is supported; full route remains partial. |
-| Grewia villosa | queued; east-sudan-fps-2025 | — | Verify identity independently; research seed establishment, garden spacing/water, fruit readiness and handling without inheriting other Grewia methods. |
+| Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
 | Ziziphus spina-christi | queued; east-sudan-fps-2025 | — | Distinguish from existing jujube species and unrelated crown-of-thorns plants; research food stock, propagation, orchard/home space and edible-part handling. |
 
 ## cultivated-fungi
