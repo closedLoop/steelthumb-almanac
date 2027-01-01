@@ -47,7 +47,7 @@ The report's abstract/methods use differing genotype counts and its aggregate fr
 
 ## Next evidence
 
-Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. The ground-planting follow-up below supplies root-ball-relative hole dimensions. Resolve stock-specific root handling, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply those inputs.
+Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. The ground-planting follow-up below supplies root-ball-relative hole dimensions. The [irrigated-trellis examples](../guides/muntries-irrigated-layout.md) now supply scoped layout options. Resolve their transfer to actual stock/site, root handling, seasonal window, fertility and irrigation endpoints. A layout example cannot supply those remaining inputs.
 
 The harvest follow-up below supplies physical collection guidance. Washing, storage, freezing and preservation still require separate evidence. Container volume and mix are unresolved. No complete greenhouse, hydroponic, aquaponic or aeroponic route is established. Consult named local cultural sources before incorporating community knowledge; a vendor history paragraph does not stand for all Traditional Owners.
 

@@ -120,6 +120,12 @@ Keep crop-specific limitations beside the affected decision. Consolidate general
 
 Locate each adaptation at the decision it changes: identify the source system and what is being transferred, such as pot dimensions to fabric or ground spacing to a pot layout. Shared source notes can explain the general evidence limit once; a repeated disclaimer in every follow-up section adds no task guidance.
 
+## Reconcile existing gaps after an extension
+
+When new guidance resolves part of a previously recorded gap, search the crop collection's existing procedures, guides, source notes and registry next actions for that decision, including incoming references to its new owner. Compare each gap with the actual scope now supported. Update current navigation and stale statements that guidance is absent; retain missing inputs, source conflicts and unassessed systems. For example, a new hand-picking task can replace “physical collection is missing” with a link while storage remains unresolved. An irrigated-trellis layout does not resolve container spacing.
+
+Preserve dated author reviews and their original snapshots. Add a follow-up record rather than rewriting historical findings or refreshing hashes without re-review. Report navigation reconciliation separately from new source inspection, rubric assessment and field outcomes. File presence, a new link or a structural pass does not promote a crop's research status. A focused text/link review is sufficient when claims and metadata are unchanged; do not generate substitute horticultural claims merely to make old prose match a template.
+
 ## Sources, reports, and revision history
 
 Use inline source entries for ordinary citations. Create a separate `Source` concept when shared attribution, source context, permitted assets, or review notes warrant independent maintenance; a source record need not contain a full copy of the original. Inspect source reuse terms before copying text, images, or datasets. Paraphrase in original language and retain license/attribution notices for adaptations.

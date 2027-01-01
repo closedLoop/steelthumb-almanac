@@ -63,7 +63,7 @@ For imported material, research and write standalone gardening guidance using di
 
 ## 5. Check and connect
 
-Update the bundle index, crop navigation, related procedures, and incoming links. Keep required sources, licensed assets, and license notices inside the installed skill. A local link must remain valid when the bundle is copied away from the repository.
+Update the bundle index, crop navigation, related procedures, and incoming links. After extending a collection, [reconcile its existing gap statements](references/authoring.md#reconcile-existing-gaps-after-an-extension) against the new scope while preserving historical reviews. Keep required sources, licensed assets, and license notices inside the installed skill. A local link must remain valid when the bundle is copied away from the repository.
 
 Check YAML, required project metadata, unique claim/source IDs, evidence joins, body footnotes, claim anchors, relative paths, typed relationships, and agreement between quantities in prose and metadata. Check citation support separately: a valid URL does not establish that its page supports the sentence. Confirm that lifecycle, source review, and actual outcomes have not been conflated.
 

@@ -92,7 +92,7 @@ The recordkeeping and observation steps are editorial implementation guidance, n
 
 Check whether the plant remains at the intended level and whether water drains as expected. Distinguish visibly dry soil, persistent wetness and new physical disturbance before selecting a response. Unexplained decline needs nursery or local plant-health assessment; none of these observations alone diagnoses root rot.
 
-Record planting date, stock identity, root handling, actual watering and subsequent condition separately. Full nutrition, seasonal timing, spacing and measured establishment water inputs remain local decisions. Physical fruit collection and storage still need evidence. The [source record](../sources/muntries-research.md) preserves the retailer's scope and the unresolved handling boundary.
+Record planting date, stock identity, root handling, actual watering and subsequent condition separately. Full nutrition, seasonal timing, spacing and measured establishment water inputs remain local decisions. Use the [hand-harvest task](harvest-muntries.md) for collection with locally resolved readiness; measured storage and preservation endpoints remain open. The [source record](../sources/muntries-research.md) preserves the retailer's scope and the unresolved handling boundary.
 
 [^bunnings-muntries]: [Bunnings Australia — How to grow muntries; author and revision date unspecified](https://www.bunnings.com.au/diy-advice/garden/planting-and-growing/how-to-grow-muntries).
 
