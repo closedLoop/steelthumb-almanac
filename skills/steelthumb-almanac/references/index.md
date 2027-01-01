@@ -2388,6 +2388,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret the Adet teff grain trial](guides/teff-adet-results.md): Quncho yield units, treatment comparisons and measurement limits for local planning.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the He-2 lion’s mane substrate study](guides/lions-mane-he2-substrates.md): Separate culture stages and a documented supplement comparison from unresolved block-production inputs.
+- [Interpret the jute-mallow floating-system study](guides/jute-mallow-floating-study.md): Experimental setup and harvest descriptions, with unresolved commissioning and food-stage evidence.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpret Tibish stock names and flowers](guides/tibish-stock-and-flowers.md): Named accession provenance and a flower-observation distinction, without a fruit-set or growing recipe.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
@@ -2902,6 +2903,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.
 - [Jujube Research Notes](sources/jujube-research.md)
 - [Jute-mallow cooking evidence](sources/jute-mallow-cooking-research.md): Attributed Japanese leaf dish and an incomplete reproduced Tanzanian recipe.
+- [Jute-mallow floating-study evidence](sources/jute-mallow-floating-research.md): Original article methods accessed through an author upload; unresolved operating and food-stage inputs.
 - [Kakadu plum research sources and gaps](sources/kakadu-plum-research.md): Inspected botanical, nursery and industry accounts with separate wild-harvest and cultivated-stock scope.
 - [Kale microgreens: research sources and evidence gaps](sources/kale-microgreens-research.md): Source registry and evidence assessment for Brassica napus ('Red Russian') and Brassica oleracea ('Toscano'/'Lacinato') kale microgreens covering taxons, seeding schedules, bottom watering, LED physiology, and produce safety.
 - [Kanjime Goromaru spinach evidence](sources/spinach-goromaru-research.md): Supplier identity and breeder advice kept distinct from regional performance verification.

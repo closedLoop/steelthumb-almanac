@@ -41,7 +41,7 @@ The jute mallow crop treated in the manual is Corchorus olitorius.[^wrc-alv-2012
 | South African tall layout | [10 cm plants, 30–50 cm rows](../procedures/grow-jute-mallow.md#tall-spacing). |
 | South African branching layout | [30 × 50 cm](../procedures/grow-jute-mallow.md#branching-spacing). |
 | Care / harvest | [Water through growth](../procedures/grow-jute-mallow.md#moisture); [pick tops or cut at about 15 cm](../procedures/grow-jute-mallow.md#harvest). |
-| Timing and systems | Emergence and maturity intervals are not established for the chosen material; observe establishment and regrowth. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
+| Timing and systems | Emergence and maturity intervals are not established for the chosen material; observe establishment and regrowth. Executable guidance remains ground-based. [Floating-study interpretation](../guides/jute-mallow-floating-study.md) is available, but pot, bag, greenhouse and nutrient-solution operation remains unresolved. |
 
 [Kenyan transplant branch](../procedures/grow-jute-mallow.md#kenya-stage) retains a separate age and habit-dependent layout. Its [seed-soak description](../procedures/grow-jute-mallow.md#kenya-soak) lacks a calibrated temperature and is not a complete propagation protocol.
 
@@ -62,3 +62,5 @@ Japanese sowing depth and thinning are documented; seed-lot dormancy treatment a
 This is cultivated leaf-production guidance, not a wild-food identification key; the linked cooking task has its own scope. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
 
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
+
+The [original floating-study guide](../guides/jute-mallow-floating-study.md) records experimental setup and sampling stage without authorizing baby-leaf food use or a home nutrient recipe.
