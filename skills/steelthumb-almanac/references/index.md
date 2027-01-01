@@ -2290,6 +2290,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
 - [Jute-mallow food-use boundaries by growth stage](guides/jute-mallow-food-stage-boundaries.md): Distinguish established leaf harvest from seedlings, seeds and pods using Japanese public guidance.
 - [Kakadu plum stock and care](guides/kakadu-plum-stock-and-care.md): Keep graft identity, supplier climate advice and seasonal leaf loss distinct.
+- [Kale hydroponics in Kenyan arid and semi-arid contexts](guides/kale-asal-hydroponics.md): Reported regional experience and explicit requirements for an operational crop route.
 - [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
@@ -2722,6 +2723,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
 - [Kenyan amaranth field and food-context sources](sources/kenyan-amaranth-field-context.md): Juja/Thika harvest leaflet and Busia/Tharaka-Nithi project report with explicit evidence boundaries.
 - [Kenyan amaranth variety-list evidence](sources/kenyan-amaranth-variety-list.md): Inspected register identities with maturity, yield and applicability limits.
+- [Kenyan ASAL hydroponic kale evidence review](sources/kale-asal-hydroponic-research.md): Original report inspection, experience limits and a nutrient-table labeling discrepancy.
 - [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.

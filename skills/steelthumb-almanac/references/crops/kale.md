@@ -55,6 +55,8 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 [SHEP nursery guidance](../procedures/raise-kale-kenya-nursery.md), [field transplanting](../procedures/transplant-kale-kenya.md) and [leaf picking](../procedures/harvest-kale-kenya.md) add separately scoped outdoor tasks. Confirm actual planting material and a local transplant/aftercare plan. The source’s broad crop category does not merge collards or Ethiopian kale into this identity. [Source review](../sources/kale-kenya-research.md).
 
+[ASAL hydroponic evidence](../guides/kale-asal-hydroponics.md) records regional experience and missing operational inputs; it does not certify a hydroponic route.
+
 ## Decisions needing more evidence
 
 Exact container feeding concentration and interval remain unestablished → consult the edible-crop fertilizer label and medium nutrient charge before dosing.

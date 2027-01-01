@@ -40,3 +40,21 @@ Reader resolves hardening and prepared-bed inputs, chooses cultivar-dependent la
 Skill reflection: existing unit-basis and source-combination rules handled this discrepancy. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,054 concepts); canonical and standalone copied-bundle checks (3,055 documents, 9,822 claims, 18,866 local references each); six new claim/body/anchor joins, arithmetic, source footnotes, review links, manual passage/scope review and `git diff --check`. Full specification conformance, independent review, local field outcomes and global completeness remain untested.
+
+## ASAL hydroponic evidence — 2027-01-01
+
+Codex working-tree review after `585e523`. Added [regional hydroponic guide](../../../skills/steelthumb-almanac/references/guides/kale-asal-hydroponics.md) and [source review](../../../skills/steelthumb-almanac/references/sources/kale-asal-hydroponic-research.md), four claims and crop/backlog navigation. Read original GIZ report pp. 3–4, 39–44, 48–49, 78 and 82; imprint says Bonn 2024. Authors Blumenthal and Leakey and organizational contributors retained. This is an experience/literature synthesis, not an original controlled comparative trial.
+
+Rendered and visually inspected p. 40: row really reads Sodium with K symbol. No concentration values or silent correction adopted. Nutrient formulation requires original-source tracing and crop/system validation. The report’s homemade nutrient recipe, yield, fixed maturity, oxygen concentrations, broad sanitation and bolting guarantees were not adopted. Images and full table not redistributed. External source restrictions distinguished from MIT original summaries.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Guide | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+All four new statements checked against original passages. Deductions: mixed crop category, reported experience without raw trial methods, missing operational settings and unresolved nutrient labeling. Reader can choose the evidence branch and identify required material, structure, delivery, nutrient/heat, nursery and reset information; cannot yet execute a complete hydroponic lifecycle. Stem-rot investigation records symptoms and conditions without asserting exclusive cause or cultivar resistance. Guide passes as an explicitly partial evidence map; hydroponic, aquaponic and aeroponic routes remain incomplete. Earlier field claims not recertified.
+
+Skill reflection: institutional authorship does not remove the need to inspect table labels, crop identity and operational completeness. Existing rules covered this; no skill amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,056 concepts); canonical and standalone copied-bundle checks (3,057 documents, 9,826 claims, 18,876 local references each); four new claim/body/anchor joins, source footnotes, review links, manual passage and visual table-label inspection, and `git diff --check`. Full specification conformance, independent review, operational hydroponic validation and global completeness remain untested.
