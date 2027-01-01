@@ -210,3 +210,7 @@ The [Australian native-food discovery review](australian-native-food-discovery-r
 ## Lemon myrtle research increment, 2026-12-31
 
 The [lemon-myrtle review](lemon-myrtle-review.md) adds five draft OKF concepts and sixteen claims covering culinary-stock identity, nursery establishment, leaf picking and suspected-rust referral. The registry now links **503 profiles across 528 candidates**. Propagation, first-harvest readiness, drying/storage and protected or water-based systems remain incomplete. The original RIRDC report could not be recovered; inspected horticultural sources support only the stated partial scope. No regional or global coverage closes.
+
+## Finger lime research increment, 2026-12-31
+
+The [finger-lime review](finger-lime-review.md) adds four draft concepts and twelve claims for identity, regional establishment decisions and ripe-fruit picking. The registry now contains **528 candidates and 504 linked profiles**. Stock-specific planting/input details, cultivar/rootstock evidence, containers and food handling/storage remain open; no global or regional queue closes.

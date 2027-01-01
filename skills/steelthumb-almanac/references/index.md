@@ -44,6 +44,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Asian Persimmon](crops/persimmon-asian.md)
 - [Asparagus](crops/asparagus.md): Perennial spear crop with Minnesota crown establishment and staged harvest guidance.
 - [Atemoya (Annona x atemoya Mabb.): Hybrid Subtropical Growing Profile](crops/atemoya.md): Inter-specific cherimoya x sugar apple hybrid combining cool-subtropical flavor with wider warm-subtropical adaptability, requiring cultivar-specific pollination and pruning, carpel-gap harvest before splitting, and toxic-seed exclusion.
+- [Australian finger lime](crops/finger-lime.md): Fruit-crop identity, nursery-stock decisions and a scoped ripe-fruit picking procedure.
 - [Avocado (Persea americana)](crops/avocado.md): Subtropical and tropical Lauraceae tree with Mexican, Guatemalan, and West Indian races; requires synchronous Type A/B dichogamy management, Phytophthora-free mounded drainage with gypsum, mature dry-matter/oil harvesting for off-tree ripening, and strict persin containment around birds, livestock, and pets.
 - [Bael](crops/bael.md)
 - [Bambara groundnut](crops/bambara-groundnut.md): Vigna subterranea for immature or mature seeds, with African growing and cultural contexts.
@@ -1020,6 +1021,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish epazote and care for the leaf crop](procedures/establish-and-care-for-epazote.md): Supplier row sowing with moisture, spread and leaf-damage checks.
 - [Establish Ethiopian kale for leaf production](procedures/raise-ethiopian-kale.md): African nursery and separate Florida supplier direct-sowing guidance; local inputs and transfer details remain explicit.
 - [Establish Fenugreek Microgreens in Home Trays](procedures/establish-fenugreek-microgreens.md)
+- [Establish finger lime from nursery stock: scoped decisions](procedures/establish-finger-lime.md): Florida site checks and separate Australian supplier care instructions; stock-specific planting inputs remain required.
 - [Establish food einkorn](procedures/establish-food-einkorn.md): Initial field layout and seed-delivery decisions; local care remains incomplete.
 - [Establish food emmer](procedures/establish-food-emmer.md): Hulled-seed establishment decisions and lodging risk from LTZ guidance.
 - [Establish food spelt](procedures/establish-food-spelt.md): Initial field sowing and crop-risk decisions from NSW organic guidance.
@@ -1860,6 +1862,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
 - [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
 - [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.
+- [Recognize and pick ripe finger limes](procedures/harvest-finger-lime.md): On-tree maturity test, dry-fruit handling and investigation of postharvest rind injury.
 - [Refrigerate and prepare fresh lion’s mane](procedures/store-lions-mane.md): Breathable packaging, monitored cooling and cleaning; no guaranteed storage duration.
 - [Refrigerate dried English walnuts](procedures/refrigerate-dried-english-walnuts.md): Packaging and refrigerated quality storage after the drying endpoint.
 - [Refrigerate fresh green cobnuts](procedures/store-fresh-green-cobnuts.md): A fresh-product handling branch distinct from ripe-nut drying and long-term storage.
@@ -2496,6 +2499,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fig pruning research sources](sources/fig-pruning-research.md): RHS bush-specific prose inspection and limits of seasonal transfer.
 - [Fig research sources](sources/fig-research.md): UK container and US type/care evidence with unresolved regional differences.
 - [Fig winter-storage research sources](sources/fig-winter-research.md): New England guidance and research handling alongside Pennsylvania advice.
+- [Finger lime research sources and limits](sources/finger-lime-research.md): Identity, separate regional inputs, original passage inspection and unresolved production decisions.
 - [Finger millet: inspected sources and conflicts](sources/finger-millet-research.md): Ugandan direct-sowing guidance, East African blast management and separate Indian harvest methods.
 - [Finnish blackcurrant selection research](sources/blackcurrant-finnish-selection-research.md): Finnish blackcurrant selection research; Finnish source context and evidence limits.
 - [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.

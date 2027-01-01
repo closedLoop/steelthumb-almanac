@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 14 queued, 186 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 13 queued, 186 researching, 16 reviewed-route, 313 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -510,7 +510,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Lemon Aspen | queued; australian-native-food-discovery | — | Resolve species and fruit purpose; inspect mature-space and climate requirements, nursery establishment, harvest and food handling before recommending home cultivation. See australian-native-food-discovery-review.md. |
 | Desert Limes | queued; australian-native-food-discovery | — | Resolve species and hybrid/rootstock boundaries; inspect starting material, frost/heat context, planting, fruit readiness and handling; generic lime routes do not establish compatibility. See australian-native-food-discovery-review.md. |
 | Quandong | queued; australian-native-food-discovery | — | Resolve botanical and food-part identity; investigate host-plant requirements, nursery establishment, home-space feasibility and fruit harvest/processing without assuming an ordinary orchard route. See australian-native-food-discovery-review.md. |
-| Finger Limes | queued; australian-native-food-discovery | — | Resolve species, named selections and rootstock; inspect a regional container/bed route, fruit readiness and handling; do not inherit generic dwarf-citrus settings without support. See australian-native-food-discovery-review.md. |
+| Finger Limes | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/finger-lime.md) | Resolve stock-specific planting, nutrient rate, rootstock/cultivar trials, first-bearing/pollination, container inputs and food handling/storage; retain distinct regional sources and unassessed water-based systems. See finger-lime-review.md. |
 
 ## cultivated-fungi
 

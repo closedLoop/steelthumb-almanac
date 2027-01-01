@@ -39,3 +39,7 @@ Checks passed: registry generation (**528 candidates, 502 linked profiles, 22 sy
 ## Lemon-myrtle follow-up
 
 The [lemon-myrtle research review](lemon-myrtle-review.md) now records the first five draft concepts from this queue. Identity and partial nursery/leaf-picking guidance are supported; the original fact-sheet contents, propagation, first harvest and preservation remain unresolved. The other thirteen candidate groups remain queued.
+
+## Finger-lime follow-up
+
+The [finger-lime review](finger-lime-review.md) adds the next four scoped concepts from this queue. On-tree readiness and physical picking are supported; a complete establishment and food-storage route remains unresolved. Twelve of the fourteen new candidate groups still have no crop profile after the lemon-myrtle and finger-lime increments.
