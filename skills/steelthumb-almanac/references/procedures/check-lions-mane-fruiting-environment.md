@@ -8,6 +8,9 @@ sources:
 - id: ncat-mushrooms2026
   title: Gabriella Soto-Velez, NCAT ATTRA — Mushroom Cultivation, IP677, April 2026
   resource: https://www.ncat.org/wp-content/uploads/2026/05/mushroom-cultivation.pdf
+- id: mycelia-m9514
+  title: Mycelia — M9514 Hericium erinaceus, cultivation technical sheet; undated living page
+  resource: https://mycelia.be/m9514-hericium-erinaceus/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -90,6 +93,84 @@ steelthumb:
     - source_id: ncat-mushrooms2026
       relation: supports
       locator: Page 13, Fresh Air, final paragraph
+  - id: m9514-identity
+    kind: descriptive
+    statement: Mycelia identifies M9514 as Hericium erinaceus.
+    applicability:
+      conditions: Mycelia M9514 supplier guidance compiled from experienced cultivators. Apply only to
+        identified M9514 fruiting-stage material; not an independent environmental optimization trial
+        or the unidentified kit strain.
+    evidence:
+    - source_id: mycelia-m9514
+      relation: supports
+      locator: Product title and Mushroom Production, Binomial name
+  - id: m9514-temperature
+    kind: descriptive
+    statement: For M9514 fruiting, Mycelia lists room temperature of 16–21°C.
+    applicability:
+      conditions: Mycelia M9514 supplier guidance compiled from experienced cultivators. Apply only to
+        identified M9514 fruiting-stage material; not an independent environmental optimization trial
+        or the unidentified kit strain.
+    evidence:
+    - source_id: mycelia-m9514
+      relation: supports
+      locator: Mushroom Production, Fruiting conditions, room temperature
+    quantity:
+      property: fruiting_room_temperature
+      min: 16
+      max: 21
+      unit: degC
+      basis: M9514 supplier fruiting range; not substrate or incubation temperature.
+  - id: m9514-rh
+    kind: descriptive
+    statement: For M9514 fruiting, Mycelia lists 85–95% relative humidity.
+    applicability:
+      conditions: Mycelia M9514 supplier guidance compiled from experienced cultivators. Apply only to
+        identified M9514 fruiting-stage material; not an independent environmental optimization trial
+        or the unidentified kit strain.
+    evidence:
+    - source_id: mycelia-m9514
+      relation: supports
+      locator: Mushroom Production, Fruiting conditions, relative humidity
+    quantity:
+      property: fruiting_relative_humidity
+      min: 85
+      max: 95
+      unit: '%'
+      basis: M9514 supplier fruiting range; separate from primordia induction.
+  - id: m9514-co2
+    kind: descriptive
+    statement: For M9514 fruiting, Mycelia lists a CO₂ concentration of 500–1000 ppm.
+    applicability:
+      conditions: Mycelia M9514 supplier guidance compiled from experienced cultivators. Apply only to
+        identified M9514 fruiting-stage material; not an independent environmental optimization trial
+        or the unidentified kit strain.
+    evidence:
+    - source_id: mycelia-m9514
+      relation: supports
+      locator: Mushroom Production, Fruiting conditions, CO2-concentration
+    quantity:
+      property: fruiting_air_co2_concentration
+      min: 500
+      max: 1000
+      unit: ppm
+      basis: Supplier crop condition, not a human exposure limit or air-exchange rate.
+  - id: m9514-light
+    kind: descriptive
+    statement: For M9514 fruiting, Mycelia specifies light below 500 lux.
+    applicability:
+      conditions: Mycelia M9514 supplier guidance compiled from experienced cultivators. Apply only to
+        identified M9514 fruiting-stage material; not an independent environmental optimization trial
+        or the unidentified kit strain.
+    evidence:
+    - source_id: mycelia-m9514
+      relation: supports
+      locator: Mushroom Production, Fruiting conditions, light
+    quantity:
+      property: fruiting_illuminance_upper_boundary
+      value: 500
+      unit: lux
+      basis: Strictly below this value; no lamp duration or daily-light-integral supplied.
   relations:
   - predicate: applies_to
     target: /crops/lions-mane.md
@@ -113,6 +194,25 @@ Confirm the actual strain’s fruiting settings with its supplier. Keep any diff
 
 Editorial measurement sequence: follow each instrument’s placement and reading instructions, check conditions near the fruiting blocks, and record temperature, RH, instrument position, misting and ventilation state. Repeat at different points in the operating cycle rather than relying on one convenient reading. NCAT supplies no sensor accuracy, logging interval, controller hysteresis or room-capacity calculation. Resolve those with instrument/equipment instructions before automated scaling.
 
+
+## Named-strain branch: Mycelia M9514
+
+<a id="m9514-identity"></a>Mycelia identifies M9514 as Hericium erinaceus.[^mycelia-m9514]
+
+<a id="m9514-temperature"></a>For M9514 fruiting, Mycelia lists room temperature of 16–21°C.[^mycelia-m9514]
+
+<a id="m9514-rh"></a>For M9514 fruiting, Mycelia lists 85–95% relative humidity.[^mycelia-m9514]
+
+<a id="m9514-co2"></a>For M9514 fruiting, Mycelia lists a CO₂ concentration of 500–1000 ppm.[^mycelia-m9514]
+
+<a id="m9514-light"></a>For M9514 fruiting, Mycelia specifies light below 500 lux.[^mycelia-m9514]
+
+Use this branch only after confirming M9514 on the culture or block record and confirming fruiting-stage readiness. Mycelia states that its technical sheets compile experienced cultivators’ data and that differences in cultivation conditions can substantially affect results.[^mycelia-m9514] These values are not a validated replacement for another supplier’s kit instructions.
+
+Add a suitable CO₂ meter and lux meter to the temperature/RH instruments. Follow their calibration, placement and reading instructions, recording readings near the crop during the operating cycle. A concentration range does not determine fan size or switching frequency: block load, enclosure and incoming air still require a separate design. If readings remain outside the agreed range, investigate equipment operation with the supplier before altering bag openings or substrate moisture. Recheck conditions and development after each recorded adjustment. The light limit supplies neither a lamp schedule nor a lower bound.
+
+Mycelia’s induction and incubation rows describe other stages and are not adopted here. Its substrate percentages omit enough preparation detail that this task does not become a block-making recipe. No production duration, flush count or yield is promised.
+
 ## Inspect moisture and air together
 
 <a id="air"></a>Use gentle air movement rather than a direct fan blast.[^ncat-mushrooms2026]
@@ -125,8 +225,10 @@ Compare persistent wet surfaces with the recorded RH and ventilation state. Cond
 
 Adjust the existing setup within its operating instructions, record what changed, and recheck air readings, surface wetness and subsequent fruit development. Increased air movement may alter both temperature and moisture; a fan timer alone does not establish effective fresh-air exchange. If wetness or drying persists despite the apparent readings, check instrument placement and consult the supplier before escalating the change.
 
-The source gives no lion’s-mane CO₂ limit, airflow rate, fan duty cycle or quantified water dose. Those remain necessary design inputs for a controlled room; do not borrow them from plant hydroponics or a different fungus. Use the [kit’s development-based harvest instructions](fruit-lions-mane-kit.md#harvest) only for that product, then its [fresh handling task](store-lions-mane.md). No outcome or yield is asserted by reaching a numerical range.
+NCAT gives no lion’s-mane CO₂ limit; the M9514 branch supplies a supplier-specific concentration range only. Airflow rate, fan duty cycle and quantified water dose remain unresolved design inputs for a controlled room; do not borrow them from plant hydroponics or a different fungus. Use the [kit’s development-based harvest instructions](fruit-lions-mane-kit.md#harvest) only for that product, then its [fresh handling task](store-lions-mane.md). No outcome or yield is asserted by reaching a numerical range.
 
 [Source inspection](../sources/lions-mane-environment-research.md).
 
 [^ncat-mushrooms2026]: [Gabriella Soto-Velez, NCAT ATTRA — Mushroom Cultivation, IP677, April 2026](https://www.ncat.org/wp-content/uploads/2026/05/mushroom-cultivation.pdf).
+
+[^mycelia-m9514]: [Mycelia — M9514 Hericium erinaceus, cultivation technical sheet; undated living page](https://mycelia.be/m9514-hericium-erinaceus/).
