@@ -1,7 +1,8 @@
 ---
 type: Procedure
-title: Plant European hazelnut in a UK garden
-description: Establish nursery-prepared bare-root nut-purpose stock using RHS planting guidance.
+title: Plant cobnuts and filberts in a UK garden
+description: Shared RHS establishment for nursery-prepared bare-root C. avellana and
+  C. maxima nut stock.
 status: draft
 sources:
 - id: rhs-hazel
@@ -16,18 +17,21 @@ steelthumb:
   claims:
   - id: site
     kind: recommendation
-    statement: Use a sheltered, well-drained site in sun or light shade, outside frost pockets.
+    statement: Use a sheltered, well-drained site in sun or light shade, outside frost
+      pockets.
     applicability:
-      conditions: UK nut-producing cobnut guidance.
+      conditions: UK nut-producing cobnut and filbert guidance; C. avellana and C.
+        maxima.
     evidence:
     - source_id: rhs-hazel
       relation: supports
       locator: Growing cobnuts and filberts
   - id: layout
     kind: recommendation
-    statement: RHS groups trees 5 m apart and advises supplier-confirmed compatible cultivars.
+    statement: RHS groups trees 5 m apart and advises supplier-confirmed compatible
+      cultivars.
     applicability:
-      conditions: UK ground-grown cobnuts; not a compact-container layout.
+      conditions: UK ground-grown cobnuts and filberts; not a compact-container layout.
     evidence:
     - source_id: rhs-hazel
       relation: supports
@@ -50,7 +54,8 @@ steelthumb:
     kind: recommendation
     statement: Soak bare roots for about 30 minutes before planting.
     applicability:
-      conditions: General RHS woody-plant method applied to nursery-prepared bare-root hazel.
+      conditions: General RHS woody-plant method applied to nursery-prepared bare-root
+        hazel.
     evidence:
     - source_id: rhs-trees
       relation: supports
@@ -62,7 +67,8 @@ steelthumb:
       basis: Approximate bare-root soak immediately before planting.
   - id: position
     kind: recommendation
-    statement: Spread roots in a fitting hole; leave the first root flare at final soil level.
+    statement: Spread roots in a fitting hole; leave the first root flare at final
+      soil level.
     applicability:
       conditions: RHS general planting method; do not substitute Oregon top-root depth.
     evidence:
@@ -80,8 +86,8 @@ steelthumb:
       locator: Site preparation; Guide to planting
   - id: water
     kind: recommendation
-    statement: 'Check soil beside the roots before watering when uncertain: wet-root stress can resemble
-      drought.'
+    statement: 'Check soil beside the roots before watering when uncertain: wet-root
+      stress can resemble drought.'
     applicability:
       conditions: Newly planted ground-grown shrubs; no fixed water volume.
     evidence:
@@ -91,9 +97,13 @@ steelthumb:
   relations:
   - predicate: applies_to
     target: /crops/european-hazelnut.md
+  - predicate: applies_to
+    target: /crops/corylus-maxima.md
 ---
 
-# Plant European hazelnut in a UK garden
+# Plant cobnuts and filberts in a UK garden
+
+For [European hazelnut](../crops/european-hazelnut.md) and [Corylus maxima filbert](../crops/corylus-maxima.md). RHS explicitly includes both species; retain actual nursery identity and local suitability.
 
 Before starting, resolve cultivar identity, pollen partners, mature space and local disease suitability. Have a spade, water and nursery instructions identifying the root flare and any graft. This route is for small, nursery-prepared bare-root plants; root surgery, graft burial and large-tree staking are not supplied here. If the flare is unclear, obtain nursery advice before setting depth. Avoid frozen or waterlogged ground under the RHS planting guidance.[^rhs-trees]
 

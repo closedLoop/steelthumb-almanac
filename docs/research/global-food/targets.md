@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-514 candidate names/purposes; 3 queued, 183 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+514 candidate names/purposes; 2 queued, 184 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -496,7 +496,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Grewia tenax | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-tenax.md) | Complete local seed-to-transplant depth, medium, water volumes and shade; inspect fruit-production spacing, inputs and processing; assess mature containers and protected/soilless systems. Identified-stock seed cleaning is supported; full route remains partial. |
 | Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
 | Ziziphus spina-christi | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/christ-thorn-jujube.md) | Complete local nursery depth/medium/water/transplant protocol without merging experimental branches; recover 2020 climate study, named fruit stock/pollination and local harvest/processing. Assess mature containers and protected/soilless systems. |
-| Corylus maxima filbert | queued; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | — | Resolve taxon and Cypriot makroula stock identity independently of C. avellana; inspect propagation, pollination, local climate/disease fit, mature space, nut harvest and preparation; home/container feasibility unassessed. |
+| Corylus maxima filbert | researching; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | [Page](../../../skills/steelthumb-almanac/references/crops/corylus-maxima.md) | Accepted-name and food-purpose scope established; shared RHS UK planting task linked. Verify Cypriot makroula stock and pollen compatibility, local disease/space inputs, training, harvest and measured storage. Containers/controlled systems and global transfer unassessed. |
 
 ## cultivated-fungi
 

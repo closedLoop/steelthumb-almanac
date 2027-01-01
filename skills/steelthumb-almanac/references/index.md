@@ -134,6 +134,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coriander seed spice](crops/coriander-seed.md): Seed-purpose Coriandrum sativum with a Utah garden route.
 - [Corn shoots](crops/corn-shoots.md): Young corn shoots grown in substrate trays, distinct from mature grain.
 - [Cornelian Cherry](crops/cornelian-cherry.md)
+- [Corylus maxima filbert](crops/corylus-maxima.md): Nut-purpose filbert with an initial shared RHS UK planting task and unresolved regional stock identity.
 - [Cowpea — kunde / southern pea](crops/cowpea.md): Food cowpea with separate East African leaf, Kenyan grain and Maryland seed-production branches.
 - [Cranberry (Vaccinium macrocarpon)](crops/cranberry.md): Evergreen trailing Ericaceae bog vine grown in strongly acidic coarse sand or upland moisture-retentive beds; separates upland dry-rake fresh production from commercial wet-flood processing.
 - [Cucamelon / Mexican sour gherkin](crops/cucamelon.md): Melothria scabra with crop-specific nursery and fresh-fruit harvest guidance.
@@ -1696,6 +1697,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant cilantro (coriander leaf)](procedures/plant-cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
 - [Plant Citrullus egusi melon for seed](procedures/plant-egusi-melon.md): Direct sowing and thinning in a sole-crop ground plot.
 - [Plant climbing French beans: UK direct-sowing route](procedures/plant-pole-bean-uk.md): Establish supported common snap beans in ground or a large stable container.
+- [Plant cobnuts and filberts in a UK garden](procedures/plant-european-hazelnut-uk.md): Shared RHS establishment for nursery-prepared bare-root C. avellana and C. maxima nut stock.
 - [Plant common buckwheat for grain](procedures/plant-buckwheat.md): Select a grain purpose, regional season and complete field layout before sowing.
 - [Plant common thyme](procedures/plant-thyme.md): UK outdoor planting from rooted plants, in soil or a draining pot.
 - [Plant cowpea for the selected harvest](procedures/plant-cowpea.md): Direct-sown regional branches; choose purpose and growth habit before combining settings.
@@ -1707,7 +1709,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant edamame: Kyoto and Saga ground branches](procedures/plant-edamame-japan.md): Regional maturity selection and distinct sowing/thinning instructions.
 - [Plant edamame: Utah ground route](procedures/plant-edamame-utah.md): Direct sowing after frost with the original regional spacing.
 - [Plant eggplant (aubergine)](procedures/plant-eggplant.md): Outdoor Little Prince F1 fruit crop from seed/transplants; supplier ground and pot route supplemented with Minnesota care and harvest actions.
-- [Plant European hazelnut in a UK garden](procedures/plant-european-hazelnut-uk.md): Establish nursery-prepared bare-root nut-purpose stock using RHS planting guidance.
 - [Plant fava beans for food](procedures/plant-fava-bean.md): Direct sow a selected regional soil route; retain partial dwarf-container coverage.
 - [Plant fenugreek for the chosen harvest](procedures/plant-fenugreek.md): Keep regional seed and leafy establishment decisions separate.
 - [Plant finger millet in rows](procedures/plant-finger-millet.md): Separate Ugandan, Zimbabwe and Indian grain-establishment accounts with explicit method and evidence limits.
@@ -2408,6 +2409,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
 - [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.
 - [Cornelian Cherry Research Sources](sources/cornelian-cherry-research.md)
+- [Corylus maxima research](sources/corylus-maxima-research.md): Accepted species, shared planting scope and unresolved stock and regional transfer.
 - [Cowpea leaf-harvest trial research](sources/cowpea-harvest-trials-research.md): Original evidence access, statistical interpretation and unresolved transfer inputs.
 - [Cowpea: inspected regional guidance](sources/cowpea-research.md): Source passages, harvest-purpose distinctions and unresolved transfer decisions.
 - [Cranberry research: acidic sand-peat bogs, upland beds, and dry vs. wet harvest](sources/cranberry-research.md): Inspected North American university extension and grower publications covering Vaccinium macrocarpon site acidification, sanding/pruning, diagnostics, and fresh vs. processing harvest.

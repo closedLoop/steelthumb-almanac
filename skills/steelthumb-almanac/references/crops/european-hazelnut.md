@@ -29,7 +29,7 @@ steelthumb:
 <a id="identity"></a>
 European hazelnut is Corylus avellana, the cultivated species described for Pacific Northwest production.[^osu-intro]
 
-This hub covers labeled nut-producing European hazelnut. American hazel, beaked hazel, C. maxima filberts and interspecific breeding material require separate identity and regional evidence. A common name such as cobnut or filbert does not establish nursery-stock identity. This is not a wild-food identification key.
+This hub covers labeled nut-producing European hazelnut. American hazel, beaked hazel, [C. maxima filberts](corylus-maxima.md) and interspecific breeding material require separate identity and regional evidence. A common name such as cobnut or filbert does not establish nursery-stock identity. This is not a wild-food identification key.
 
 ## Quick reference
 
