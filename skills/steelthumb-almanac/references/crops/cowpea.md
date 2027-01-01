@@ -105,6 +105,8 @@ Retain the seed label, named selection, growth habit and intended harvested part
 | Maturity / emergence | Use the actual seed packet and local observations; no cultivar-independent grain deadline or guaranteed emergence interval established. |
 | Containers / controlled systems | Pot/bag geometry, support, nursery transplanting, greenhouse climate control, hydroponics, aquaponics and aeroponics remain unresearched for this collection. |
 
+[Choose a leaf-harvest strategy](../guides/cowpea-leaf-harvest-strategy.md) before transferring trial intervals to a leaf-and-grain crop.
+
 ## Tasks and scope
 
 [Plant](../procedures/plant-cowpea.md) → [care and investigate](../procedures/care-for-cowpea.md) → [harvest](../procedures/harvest-cowpea.md). [Source inspection and differences](../sources/cowpea-research.md).

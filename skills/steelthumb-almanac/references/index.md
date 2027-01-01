@@ -2062,6 +2062,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check Sakai Takanotsume stock and harvest scope](guides/sakai-takanotsume-stock.md): Maintainer provenance, a contrasting supplier description and the limits of reported picking guidance.
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
+- [Choose a cowpea leaf-harvest strategy](guides/cowpea-leaf-harvest-strategy.md): Separate leaf and grain goals, harvest operations and evidence limits.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
 - [Choose a peach training system before combining instructions](guides/peach-training-system-decisions.md): Separates standard-spacing open-centre establishment from UGA perpendicular-V planning.
 - [Choose a Suita kuwai container setup](guides/suita-kuwai-container-choice.md): Keep local container specifications and supplied-material contexts together.
@@ -2398,6 +2399,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
 - [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.
 - [Cornelian Cherry Research Sources](sources/cornelian-cherry-research.md)
+- [Cowpea leaf-harvest trial research](sources/cowpea-harvest-trials-research.md): Original evidence access, statistical interpretation and unresolved transfer inputs.
 - [Cowpea: inspected regional guidance](sources/cowpea-research.md): Source passages, harvest-purpose distinctions and unresolved transfer decisions.
 - [Cranberry research: acidic sand-peat bogs, upland beds, and dry vs. wet harvest](sources/cranberry-research.md): Inspected North American university extension and grower publications covering Vaccinium macrocarpon site acidification, sanding/pruning, diagnostics, and fresh vs. processing harvest.
 - [Cucamelon research sources](sources/cucamelon-research.md): Species-specific seed guidance and retained retailer/template conflicts.

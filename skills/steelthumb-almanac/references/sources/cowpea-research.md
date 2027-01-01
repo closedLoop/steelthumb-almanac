@@ -53,6 +53,8 @@ Inspected 2026-09-27. Original summaries retain source region and harvest purpos
 
 **Food and storage.** Cooked uses are documented; microgreens, raw sprouts and complete preparation protocols are not. KALRO's dry-seed moisture and salt-test passages do not support one consistent storage threshold. Nairobi's preservation figures and quality endpoints need inspection as complete processes before any recipe is authored. A clean drying surface is not proof of storage safety or a completed preservation method.
 
+Later [harvest-trial inspection](cowpea-harvest-trials-research.md) separates accessible abstract findings from full-PDF evidence; it does not resolve a transferable removal intensity.
+
 ## Remaining global coverage and reuse
 
 Resolve named cultivar/day-length response, Nairobi-site and other regional adaptation, container geometry/support, greenhouse climate control, microgreens, hydroponics, aquaponics and aeroponics. Examine primary storage and preparation protocols and measured food composition with a clear fresh/dry/cooked basis. These gaps do not close merely because this soil-route draft passes its scoped rubric.

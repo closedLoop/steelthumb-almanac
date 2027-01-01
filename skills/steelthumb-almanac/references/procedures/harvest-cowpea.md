@@ -153,6 +153,8 @@ Pluck selected tender leaves and retain the growing plant for follow-up; keep ba
 
 The manuals also describe destructive whole-plant vegetable harvest, but disagree on its stage/timing. That method and its optimal density require a separate resolved branch; it is not silently substituted for repeated plucking here.
 
+For the experimental context behind schedule choices, see [leaf-harvest strategy](../guides/cowpea-leaf-harvest-strategy.md). It does not supply a new removal percentage or replace the physical task above.
+
 ## Tender pods and fresh shell peas
 
 <a id="young-pods"></a>
