@@ -1126,6 +1126,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish small cardamom and investigate clump decline](procedures/establish-and-care-for-small-cardamom.md): Malabar-type field setup with distinct protected-growing limits.
 - [Establish snake gourd in a pit-grown field route](procedures/establish-snake-gourd-pits.md): A partial Tamil Nadu ground route with separate local care decisions.
 - [Establish Soursop: Site Selection, Grafting, Spacing, and Early Feeding](procedures/establish-soursop.md): Step-by-step establishment guide for Annona muricata L. covering warm frost-free windbreak siting, pH 5.0-6.5 drainage prep, propagation, planting depth, and juvenile nutrition.
+- [Establish spinach in an Asahikawa-style planter](procedures/establish-spinach-asahikawa-planter.md): Municipal Japanese sowing, watering and thinning guidance with unresolved container and seasonal inputs.
 - [Establish sprouting broccoli in UK beds](procedures/plant-sprouting-broccoli.md): RHS module-to-field branch with cultivar and soil-plan inputs.
 - [Establish Sugar Apple: Cultivar Selection, Drainage Mounds, and Juvenile Care](procedures/establish-sugar-apple.md): Practical establishment procedure for Annona squamosa L. covering grafted vs. seedling stock, cultivar choices, flood-safe mound planting, spacing for humidity, and 3-year juvenile fertilizer schedules.
 - [Establish Sugarcane from Clean Seedcane and Nodal Setts](procedures/establish-sugarcane.md): Bed drainage preparation, hot-water sanitation and clean seedcane selection, soil-specific furrow cover depths, and winter stand protection for sugarcane.
@@ -2456,6 +2457,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Arrowroot: Indian source review](sources/arrowroot-research.md): CTCRI production guidance, a regional cultivar and retained differences in a national compilation.
 - [Arugula floating-system research source](sources/arugula-floating-research.md): Inspection scope and reproducibility limits of the Milan microgreen substrate experiment.
 - [Arugula microgreen research sources](sources/arugula-microgreens-research.md): Inspected supplier guidance, generic instruction boundaries and remaining evidence needs.
+- [Asahikawa spinach planter evidence](sources/spinach-asahikawa-research.md): Original municipal instructions and limits of transfer to a complete regional growing route.
 - [Asian pear establishment: Maryland evidence](sources/asian-pear-establishment-research.md): General tree-fruit planting adapted explicitly to Asian pear, with input and pollination conflicts retained.
 - [Asian pear: initial research and regional limits](sources/asian-pear-research.md): Identity, pollination uncertainty and distinct thinning/harvest actions in inspected extension guidance.
 - [Asian Persimmon Research Notes](sources/persimmon-asian-research.md)

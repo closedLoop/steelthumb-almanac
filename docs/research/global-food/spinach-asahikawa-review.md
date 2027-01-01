@@ -1,0 +1,19 @@
+# Spinach: Asahikawa planter branch
+
+Codex author review, 2027-01-01, working-tree additions after `5e5b882`. The previous turn made progress by publishing a traced rutabaga citation. This increment extends Japanese regional coverage for an existing crop.
+
+Read original [Asahikawa municipal page](https://www.city.asahikawa.hokkaido.jp/kurashi/364/374/385/d073344.html), updated 24 June 2021: preparation, sowing, watering, light and thinning sections. All five translated claims compared with the Japanese prose. One seed per approximately 1 cm is initial placement; 10 cm at four to five true leaves is retained spacing. No photograph measurements, numerical conversions, source-image copying or germination guarantee. General municipal instructions are not trial outcomes.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| [Establishment task](../../../skills/steelthumb-almanac/references/procedures/establish-spinach-asahikawa-planter.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| [Source record](../../../skills/steelthumb-almanac/references/sources/spinach-asahikawa-research.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation addition | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader walk: select locally suitable annual-spinach seed and season; resolve the planter/medium/nutrient prerequisites; sow and manage emergence; thin to a stage-based stand; continue locally specified care and use the existing harvest reference only as a disclosed transfer. Uneven emergence prompts placement/moisture inspection before causal claims or resowing. Container capacity, nutrition, cultivar and timing are unresolved; the page's medium-sized planter does not establish dimensions. Ground, protected, hydroponic, aquaponic and aeroponic completion is not asserted. No blocker for the explicitly conditional task draft; no complete Japanese crop route claimed.
+
+Deductions: unspecified material and operational prerequisites, older undetailed municipal advice, no comparative trial and partial regional lifecycle. Next evidence should be an actual local seed packet, container/medium program and Japanese harvest guidance. Earlier UK/Utah claims not recertified. The five new claims are fully reviewed; other existing claims remain outside this review.
+
+Skill reflection: retain initial seed density separately from final spacing and prefer the supplied stage endpoint over a calendar promise when conditions are absent. Existing skill instructions cover these distinctions; no amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,044 concepts); canonical and standalone copied-bundle checks (3,045 documents, 9,793 claims, 18,791 local references each); five claim/body/anchor matches, source footnotes, review links, manual numeric/translation review and `git diff --check`. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.

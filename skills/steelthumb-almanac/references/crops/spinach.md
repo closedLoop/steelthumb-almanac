@@ -50,6 +50,10 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 [Plant](../procedures/plant-spinach.md) · [Care and investigate](../procedures/care-for-spinach.md) · [Harvest](../procedures/harvest-spinach.md) · [Grow-bag setup](../systems/outdoor-grow-bags.md).
 
+## Japanese planter branch
+
+[Asahikawa establishment](../procedures/establish-spinach-asahikawa-planter.md) supplies a separate sowing/watering/thinning task. Container dimensions, local season, cultivar and nutrition remain prerequisites; this is not a complete Hokkaido or Japan-wide route. [Evidence limits](../sources/spinach-asahikawa-research.md).
+
 ## Decisions needing more evidence
 
 No cultivar-specific critical day length or heat threshold for bolting is established → use local cultivar/sowing trials before promising summer production. Slow bolting does not mean bolt-proof.
