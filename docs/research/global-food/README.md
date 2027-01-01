@@ -222,3 +222,7 @@ The [muntries review](muntries-review.md) adds four scoped concepts and ten clai
 ## Muntries propagation follow-up, 2026-12-31
 
 The [propagation review](muntries-propagation-review.md) adds three concepts and seven claims for semi-hardwood material preparation and interpretation of cutting/seed trials. The registry remains **528 candidates and 505 linked profiles**. Complete rooting, hardening, planting and food handling remain open. The research skill now explicitly checks propagation endpoints, denominators and solvent controls.
+
+## Mountain pepper research increment, 2026-12-31
+
+The [mountain-pepper review](mountain-pepper-review.md) adds four draft concepts and seven claims covering identity, leaf/berry purpose selection, sexed nursery stock and regional care checks. The registry now links **506 profiles across 528 candidates**. Establishment, separate harvesting and storage, and protected/water-based routes remain incomplete; no global coverage queue closes. Existing research skill rules handled these boundaries without further changes.

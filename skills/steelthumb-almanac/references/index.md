@@ -320,6 +320,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moringa leaves](crops/moringa-leaves.md): Moringa oleifera leaf-purpose collection with Taiwan and Senegal production contexts.
 - [Moringa stenopetala leaves](crops/moringa-stenopetala.md): East African vegetable tree kept distinct from Moringa oleifera production guidance.
 - [Moth bean](crops/moth-bean.md): Matki or moth bean for mature grain, with initial western Indian dryland guidance.
+- [Mountain pepper](crops/mountain-pepper.md): Cultivated leaf and berry purposes, sexed stock selection and scoped Australian care evidence.
 - [Mulberry](crops/mulberry.md)
 - [Mungbean (green gram)](crops/mungbean.md): Grain-purpose mungbean with distinct regional establishment and harvest evidence.
 - [Muntries](crops/muntries.md): Fruit-crop identity, supplier care and trellis guidance, with evidence on pollination limitations.
@@ -1885,6 +1886,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Select and hold harvested Tamatsukuri shiro-uri](procedures/hold-tamatsukuri-shiro-uri.md): Local produce-source quality cues and refrigerated holding for whole fruit.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
 - [Select Cucurbita maxima leaves for harvest](procedures/select-maxima-leaves.md): Leaf-position selection on identified food plants, with unresolved repeat-harvest limits.
+- [Select mountain pepper stock for leaves or berries](procedures/select-mountain-pepper-stock.md): A nursery selection task that separates crop purpose from reproductive requirements.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
 - [Separate and clean dried cumin seed](procedures/clean-and-dry-cumin-seed.md): Manual seed separation and batch handling; drying endpoint and storage validation remain unresolved.
 - [Shell and winnow dried flour corn](procedures/shell-and-winnow-grain-maize.md): Small-batch removal of kernels and cob debris, with drying and food acceptance kept separate.
@@ -2217,6 +2219,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Microgreen water and handling decisions](guides/microgreen-water-and-handling.md): Production water checks and the distinction between packaging and immediate-use washing.
 - [Moringa leaf beds in Senegal](guides/moringa-senegal-leaf-beds.md): Published grower experience with explicit input, season and transfer limits.
 - [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
+- [Mountain pepper site and heat-stress checks](guides/mountain-pepper-care.md): Tasmanian home-growing guidance and a supplier-scoped symptom check.
 - [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
 - [Muntries pollination: why stock identity matters](guides/muntries-pollination.md): Controlled-cross evidence and a cautious diagnostic path for poor fruit set.
 - [Myanmar tea: beverage and edible products](guides/myanmar-tea-products.md): Regional product distinctions and the evidence needed for processing instructions.
@@ -2659,6 +2662,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moringa leaf research sources](sources/moringa-leaves-research.md): Taiwan extension guidance and Senegal grower account, with uninspected evidence retained.
 - [Moringa stenopetala research sources](sources/moringa-stenopetala-research.md): Species identity and an Ethiopian trial with deliberately limited adoption.
 - [Moth bean: inspected dryland sources](sources/moth-bean-research.md): Historical CAZRI cultivation, later Rajasthan demonstrations and a national synthesis.
+- [Mountain pepper research sources and gaps](sources/mountain-pepper-research.md): Inspected identity and horticultural passages, with explicit limits on harvest and global transfer.
 - [Mulberry Research Sources](sources/mulberry-research.md)
 - [Mungbean: inspected sources](sources/mungbean-research.md): Regional evidence, historical limits and next research for grain mungbean.
 - [Muntries propagation research inspection](sources/muntries-propagation-research.md): Original cutting-trial methods and independent nursery seed evidence, with endpoint and denominator limitations.
