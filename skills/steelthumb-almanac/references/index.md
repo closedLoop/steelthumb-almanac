@@ -922,6 +922,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect black-pepper spikes by intended use](procedures/harvest-black-pepper-spikes.md): Fresh green and black-pepper processing endpoints kept separate.
 - [Collect coffee cherries for Hawaiian wet processing](procedures/collect-coffee-cherries-hawaii.md): Cultivar-aware selection and prompt delivery to the chosen pulping operation.
 - [Collect Coonavittra wattle propagation seed](procedures/collect-coonavittra-wattle-seed.md): Pod maturity and seed separation, ending before storage or sowing.
+- [Collect cultivated prairie turnip roots](procedures/harvest-prairie-turnip.md): Seasonal stage and spade lifting for identified cultivated plants; size and food-handling decisions remain open.
 - [Collect dry-bean tissue for nutrient investigation](procedures/sample-dry-bean-tissue-ontario.md): Separate affected and comparison areas, collect stage-matched leaves and companion soil, and submit for contextual interpretation.
 - [Collect epazote seasoning leaves](procedures/harvest-epazote-leaves.md): Physical repeated harvest with explicit food-purpose limits.
 - [Collect grape leaves for culinary preparation](procedures/harvest-grape-leaves.md): Tender-leaf picking and initial cleaning, with vine and preservation limits.
@@ -2452,6 +2453,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomegranate ground care and investigation](guides/pomegranate-ground-care.md): Moisture, split-fruit and young-fruit-drop decisions with regional boundaries.
 - [Pomegranate growing decisions in Turkish guidance](guides/pomegranate-turkey-growing-decisions.md): Cultivar purpose, seasonal planting, moisture and training-form choices from Alata.
 - [Pomegranate planting material and seasons in India](guides/pomegranate-india-material-and-seasons.md): Nursery evidence and regional timing before choosing a propagation or pruning route.
+- [Prairie turnip establishment observations](guides/prairie-turnip-establishment.md): Interpret early growth and moisture observations using a South Dakota common-garden report.
 - [Prairie turnip production decisions](guides/prairie-turnip-decisions.md): Harvest-age differences, indoor limitations and an attributed published Lakota food account.
 - [Protected winged bean: Japanese trial evidence](guides/winged-bean-protected-japan.md): Ogasawara protected production and an unsuccessful shade treatment, with replication limits.
 - [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Cyprus NFT study designs, nursery stages and nutrient-comparison limits before home adaptation.

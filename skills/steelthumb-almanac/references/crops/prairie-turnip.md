@@ -64,9 +64,9 @@ This entry concerns cultivated root-food plants from identified, responsibly sup
 | Sowing | [Spring scarification and seed placement](../procedures/sow-prairie-turnip.md). |
 | Depth | Approximately [0.5 inch](../procedures/sow-prairie-turnip.md#depth) into a firm seedbed. |
 | Layout | Minimum [18-inch rows](../procedures/sow-prairie-turnip.md#rows), [4 inches within rows](../procedures/sow-prairie-turnip.md#plants); these are minima, not yield optima. |
-| Site / water | [Sun and soil](#site); seedbed water delivery, nutrient plan and local season require producer advice. |
+| Site / water | [Sun and soil](#site); [establishment observations](../guides/prairie-turnip-establishment.md); water delivery, nutrients and local season require producer advice. |
 | Failure | [Seed-treatment damage check](../procedures/sow-prairie-turnip.md#damage); [indoor seedling limitations](../guides/prairie-turnip-decisions.md#indoor). |
-| Harvest / food | [Age disagreement and attributed food context](../guides/prairie-turnip-decisions.md); lifting, readiness by root size and handling remain incomplete. |
+| Harvest / food | [Root collection](../procedures/harvest-prairie-turnip.md) and [age/food context](../guides/prairie-turnip-decisions.md); readiness by root size and food handling remain incomplete. |
 | Other systems | Container, greenhouse food production, hydroponic, aquaponic and aeroponic routes unassessed. |
 
 The [source record](../sources/prairie-turnip-research.md) documents the research boundaries. A planting task does not establish a complete multi-year food route. No yield, actual garden outcome or global climate suitability is asserted.

@@ -81,13 +81,13 @@ Use this with the [crop hub](../crops/prairie-turnip.md). Start by choosing root
 
 <a id="quality"></a>Norton Naturals favors second-year roots for eating quality in its own experience.[^norton-prairie]
 
-Size and eating quality are different endpoints. Do not average these accounts into a universal age or treat the earlier preference as a refutation of later root enlargement. Ask the grower for a root-size criterion, local seasonal stage and lifting demonstration; document plant age and quality separately in any future trial. Physical collection and washing/storage are not yet supplied by this collection.
+Size and eating quality are different endpoints. Do not average these accounts into a universal age or treat the earlier preference as a refutation of later root enlargement. Ask the grower for a root-size criterion; document plant age and quality separately in any future trial. The [collection task](../procedures/harvest-prairie-turnip.md) now covers seasonal stage and lifting, while washing/storage remain unresolved.
 
 ## Indoor propagation is not greenhouse food production
 
 <a id="indoor"></a>NRCS identifies low light, high humidity and poor drainage as indoor seedling risks.[^nrcs-prairie2025]
 
-For struggling seedlings, record light conditions, humidity and whether containers drain before seeking a diagnosis. These are candidate checks, not proof of a particular disease or a reason to invent controller settings. The [direct-sowing task](../procedures/sow-prairie-turnip.md) avoids depending on an unreviewed transplant schedule. A complete container or protected food route still needs evidence from establishment through harvest.
+For struggling seedlings, record light conditions, humidity and whether containers drain before seeking a diagnosis. These are candidate checks, not proof of a particular disease or a reason to invent controller settings. The [direct-sowing task](../procedures/sow-prairie-turnip.md) avoids depending on an unreviewed transplant schedule. The [field establishment guide](prairie-turnip-establishment.md) adds early growth/moisture interpretation. A complete container or protected food route still needs evidence from establishment through harvest.
 
 ## Attributed food context
 
