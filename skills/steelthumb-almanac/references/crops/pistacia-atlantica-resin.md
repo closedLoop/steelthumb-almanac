@@ -93,8 +93,8 @@ The Cyprus Forestry Department describes Pistacia atlantica as a broad-crowned d
 | --- | --- |
 | Identity and purpose | Accepted species and the source's subspecies wording are joined above; ask a nursery to confirm actual stock and resin purpose |
 | Space and site | A tree, not an annual herb; obtain mature dimensions, root-space requirements and local site advice for the offered stock before committing space |
-| Seed and propagation | A Cyprus forestry nursery protocol exists, but seed freshness, seasonal handling and the original table layout still need reconciliation; see source notes |
-| Sowing depth, spacing and germination | No adopted values yet; resolve the nursery protocol before turning it into home instructions |
+| Seed and propagation | [Compare supplier seed states and treatment branches](../guides/pistacia-atlantica-seed-routes.md); Cyprus nursery timing and original table layout still need reconciliation |
+| Sowing depth, spacing and germination | No complete sowing settings yet; supplier pretreatment values belong to their own branches, not a combined recipe |
 | Light, water and fertility | A complete local establishment and maintenance schedule remains unresolved |
 | Resin harvest and processing | No supported home tapping or finished-product acceptance procedure; consult a local forestry specialist and a documented food producer before harvesting |
 | Failure investigation | If the supplier label says only “mastic” or “pistachio,” retain photographs and the original label and obtain botanical confirmation before using any resin; update the record after identification |

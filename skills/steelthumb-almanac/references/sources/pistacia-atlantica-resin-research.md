@@ -23,8 +23,17 @@ sources:
   resource: https://www.moa.gov.cy/moa/fd/fd.nsf/DE66D6BE413A3D6BC225812900295144/%24file/Tree%20of%20the%20year%202005%20-%20Two%20fold%20flyer.pdf
 - id: cyprus-nursery
   title: Cyprus Forestry Department — Πρωτόκολλα Παραγωγής Δασικού Πολλαπλασιαστικού
-    Υλικού, protocol 63, 2017, pp. 131–132; text inspected, visual verification incomplete
+    Υλικού, January 2018; protocol 63 prepared 2017, pp. 131–132; visual verification
+    incomplete
   resource: https://www.moa.gov.cy/moa/fd/fd.nsf/60417D727D8E32CEC2257E51002F89B4/%24file/%CE%A0%CF%81%CF%89%CF%84%CF%8C%CE%BA%CE%BF%CE%BB%CE%BB%CE%B1%20%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%CF%82%20%CE%94%CE%B1%CF%83%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%B1%CF%83%CE%B9%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A5%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D.pdf
+- id: vilmorin-atlantica
+  title: Vilmorin tree seeds — PISTACIA ATLANTICA, product 513546-KG; undated, accessed
+    2026-12-31
+  resource: https://www.vilmorin-baumsamen.com/saatgut/zierbaumschule/1208-pistacia-atlantica.html
+- id: exot-atlantica
+  title: Exotische Nutz- und Zierpflanzen — Pistacia atlantica, product details 7365;
+    undated, accessed 2026-12-31
+  resource: https://www.exot-nutz-zier.de/Samenliste/Samen_P/Pistacia_atlantica/ProductDetails7365.aspx
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -51,9 +60,13 @@ Heating, filtering and hand-working in a cultural description do not by themselv
 
 ## Nursery evidence and outstanding work
 
-The Forestry Department's [Greek 2017 production protocol 63](https://www.moa.gov.cy/moa/fd/fd.nsf/60417D727D8E32CEC2257E51002F89B4/%24file/%CE%A0%CF%81%CF%89%CF%84%CF%8C%CE%BA%CE%BF%CE%BB%CE%BB%CE%B1%20%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%CF%82%20%CE%94%CE%B1%CF%83%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%B1%CF%83%CE%B9%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A5%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D.pdf) for P. atlantica, printed pages 131–132, was accessible as extracted PDF text. Direct PDF retrieval redirected to a blocked page, and the web screenshot service failed. No numerical nursery values have been adopted; the table layout still requires visual inspection. The text describes prompt use after collection but lists collection and sowing seasons that do not fully overlap. Clarify how the nursery handles that interval, actual seed condition and storage before adopting its sowing branch. A nursery production protocol also needs a separate home adaptation and food-purpose review.
+The Forestry Department's [Greek 2017 production protocol 63](https://www.moa.gov.cy/moa/fd/fd.nsf/60417D727D8E32CEC2257E51002F89B4/%24file/%CE%A0%CF%81%CF%89%CF%84%CF%8C%CE%BA%CE%BF%CE%BB%CE%BB%CE%B1%20%CE%A0%CE%B1%CF%81%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%CF%82%20%CE%94%CE%B1%CF%83%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A0%CE%BF%CE%BB%CE%BB%CE%B1%CF%80%CE%BB%CE%B1%CF%83%CE%B9%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A5%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D.pdf) for P. atlantica, printed pages 131–132, was accessible as extracted PDF text. Direct PDF retrieval redirected to a blocked page, and the web screenshot service failed. No numerical Cyprus nursery values have been adopted; the table layout still requires visual inspection. The cover, title page and foreword identify the publication as January 2018; the species protocol itself is dated 2017. These dates describe different editorial stages. The text describes prompt use after collection but lists collection and sowing seasons that do not fully overlap. Clarify how the nursery handles that interval, actual seed condition and storage before adopting its sowing branch. A nursery production protocol also needs a separate home adaptation and food-purpose review.
 
 Next evidence: obtain the original nursery pages or an accessible publisher copy; confirm seed handling with a regional nursery; inspect home-scale establishment, drainage and disease guidance; then investigate sustainable resin collection and processing with local forestry and producer sources. Stock provenance and any collection requirements must be resolved for the actual location. Conservation notes from an old leaflet are not a current permission check.
+
+## Supplier comparison
+
+Original German-language product pages were read on 2026-12-31, including the complete sowing paragraph on Exotische Nutz- und Zierpflanzen and the pre-germination, provenance and product-reference fields on Vilmorin. The [seed-route guide](../guides/pistacia-atlantica-seed-routes.md) owns the adopted supplier claims. These are descriptions of each supplier’s instructions, not independent trials. Neither identifies the lot history or a Cyprus resin selection. Vilmorin’s missing stratification setup and the other supplier’s undefined hot-water temperature prevent either excerpt from becoming a complete household propagation recipe. No claim of equivalence, treatment superiority or current stock availability is made.
 
 ## Attribution and reuse
 
