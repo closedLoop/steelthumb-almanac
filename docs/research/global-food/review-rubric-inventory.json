@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "ad67080c8220371e475be60244cb64716b821626986babcdc3c261d381c451a4",
+  "registry_sha256": "c7e495d317ad3eff32a4d4b05232350cdea1a2efc65591d0e5576ccdccb718a8",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -17940,67 +17940,26 @@
       "findings": []
     },
     {
-      "path": "docs/research/global-food/water-spinach-review.md",
-      "sha256": "7a0fec5af61bf41b7206afbffb29cdaf94116257475a43d57c89d3919e0ec44b",
+      "path": "docs/research/global-food/water-spinach-nitrate-review.md",
+      "sha256": "08d51756ceba709ebef36a03669a18fbf3196ccdcd8ffaec8e78fad0fdef1f26",
       "target_ids": [
         "water-spinach"
       ],
       "records": [
         {
-          "line": 9,
-          "notation": "3/4/4/4/2/2/2/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "80",
-          "calculated_total": "80.0"
+          "line": 25,
+          "notation": "4/3/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
         },
         {
-          "line": 9,
-          "notation": "3/4/4/4/3/3/2/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "86.25",
-          "calculated_total": "86.25"
+          "line": 26,
+          "notation": "4/4/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
         },
         {
-          "line": 9,
-          "notation": "4/4/4/4/3/3/3/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "91.25",
-          "calculated_total": "91.25"
-        },
-        {
-          "line": 20,
-          "notation": "4/4/4/4/3/3/2/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "88.75",
-          "calculated_total": "88.75"
-        },
-        {
-          "line": 20,
-          "notation": "3/4/4/4/3/2/3/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "85",
-          "calculated_total": "85.0"
-        },
-        {
-          "line": 29,
-          "notation": "3/3/4/4/3/2/3/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "82.5",
-          "calculated_total": "82.5"
-        },
-        {
-          "line": 40,
-          "notation": "3/4/4/4/3/2/3/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "85",
-          "calculated_total": "85.0"
-        },
-        {
-          "line": 51,
-          "notation": "3/4/4/4/3/2/3/4/4/4",
-          "kind": "raw-range",
-          "stated_total": "85",
-          "calculated_total": "85.0"
+          "line": 27,
+          "notation": "4/3/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
         }
       ],
       "findings": []

@@ -2031,6 +2031,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Save basil seed and plan seasonal continuity](procedures/save-basil-seed.md): Recognize mature basil seed, clean it and record identity limitations.
 - [Save garden orach seed](procedures/save-orach-seed.md): Separate seed production, staged branch harvest and careful cleaning.
 - [Schedule established dry-bean irrigation in southern Alberta](procedures/schedule-dry-bean-irrigation-alberta.md): A stage-dependent field schedule conditional on calibrated profile measurements and application equipment.
+- [Screen solution nitrate with QUANTOFIX 91313](procedures/screen-nitrate-quantofix-91313.md): A named visual strip task with interference checks and explicit reporting basis.
 - [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
 - [Select and hold harvested Tamatsukuri shiro-uri](procedures/hold-tamatsukuri-shiro-uri.md): Local produce-source quality cues and refrigerated holding for whole fruit.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
@@ -2396,6 +2397,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hazelnut pollination and empty nuts](guides/hazelnut-pollination-and-empty-nuts.md): Separate pollen compatibility from later kernel-development failure.
 - [Hazelnut resistance evidence from New Jersey](guides/hazelnut-resistance-trial-new-jersey.md): Interpret regional disease trials before transferring cultivar recommendations.
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
+- [Hydroponic nitrate readings: check the reporting basis](guides/hydroponic-nitrate-reporting-basis.md): Distinguish nitrate ion, nitrate-N, total nitrogen and EC before comparing measurements.
 - [Illawarra plum: stock sex and edible part](guides/illawarra-plum-food-and-pollination.md): Selection and investigation questions without inferring a complete production or seed-food route.
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
 - [Interpret couve shoot propagation in Rio Branco](guides/couve-acre-shoot-nursery.md): Experimental shoot selection, covered rooting and post-transplant transition, with operational gaps.
@@ -2904,6 +2906,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Huacatay research sources](sources/huacatay-research.md): Inspected farm instructions and historical Peruvian evidence boundaries.
 - [Hyacinth bean research sources](sources/hyacinth-bean-research.md): Inspected sources, distinct purposes and unresolved regional and preparation inputs.
 - [Hybrid Caneberries Research Sources](sources/hybrid-caneberries-research.md): Verified HTTP 200 primary botanical, USDA-ARS breeding, university extension, UK RHS, IPM, and postharvest cold-chain references grounding Hybrid Caneberries.
+- [Hydroponic nitrate screening: source and method limits](sources/hydroponic-nitrate-screen-research.md): Instruction revision, unit interpretation, access failures and limits of nutrient-solution transfer.
 - [Hyssop Source Notes and Evidence Summary](sources/hyssop-research.md): Verified ITIS taxonomy, US/UK horticulture extension guides, agronomic yield literature, and pinocamphone epilepsy toxicology records for Hyssopus officinalis.
 - [Ice plant culinary research: sensory optima, nitrate-oxalate trade-offs, and Carpobrotus separation](sources/ice-plant-culinary-research.md): Inspected peer-reviewed hydroponic sensory trials, glasshouse mineral/oxalate studies, taxonomic records, and California invasive-weed profiles distinguishing culinary Mesembryanthemum crystallinum from Carpobrotus edulis.
 - [Illawarra plum nursery evidence](sources/illawarra-plum-nursery-research.md): Two supplier originals with a calendar disagreement and incomplete operational controls.

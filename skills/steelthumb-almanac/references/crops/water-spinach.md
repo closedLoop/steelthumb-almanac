@@ -84,3 +84,5 @@ This initial collection covers a Nepal moist-soil reference. Pacific naming help
 [^pacific-kangkong]: [University of Hawai‘i at Mānoa, Pacific Food Guide — Kangkong; date unspecified](https://manoa.hawaii.edu/ctahr/pacificfoodguide/index.php/grown-from-the-ground/kangkong/).
 [^ecfr-water-spinach]: [eCFR — 7 CFR 360.200(a), Designation of noxious weeds; displayed current through September 24, 2026, inspected September 28](https://www.ecfr.gov/current/title-7/subtitle-B/chapter-III/part-360/section-360.200).
 [^aphis-fnw2026]: [USDA APHIS — Federal Noxious Weeds; inspected September 28, 2026](https://www.aphis.usda.gov/organism-soil-imports/federal-noxious-weeds).
+
+For hydroponic monitoring, see [nitrate reporting basis](../guides/hydroponic-nitrate-reporting-basis.md) and the linked named screening task. This does not complete nutrient formulation or establish a food-safety test.

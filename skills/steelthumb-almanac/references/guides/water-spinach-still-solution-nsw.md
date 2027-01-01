@@ -146,3 +146,5 @@ The publication's suggested earlier repeated harvest and expected summer respons
 
 
 [^parks-murray2011]: [Sophie Parks and Carly Murray — Leafy Asian vegetables and their nutrition in hydroponics; Industry & Investment NSW, April 2011](https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0007/385576/Leafy-Asian-veg-final-Low-Res.pdf).
+
+A separate [named nitrate-screening task](../procedures/screen-nitrate-quantofix-91313.md) and [reporting-basis guide](hydroponic-nitrate-reporting-basis.md) now support one monitoring decision. They do not identify the case study’s instrument or validate its solution for the named assay.
