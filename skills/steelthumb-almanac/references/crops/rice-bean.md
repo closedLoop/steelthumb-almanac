@@ -65,10 +65,11 @@ Retain the seed lot, species and landrace identity. This collection concerns mat
 | Decision | Guidance |
 | --- | --- |
 | Material, season and site | [Plan planting](../procedures/plan-rice-bean-planting.md) |
+| Historical Assam layout | [30 cm rows and 10 cm plants](../procedures/plan-rice-bean-planting.md#assam-rows), with variety-specific seed budgets; confirm current local use |
 | Experimental depth / layout | [Tehri PRR-1/PRR-2 trial](../guides/rice-bean-tehri-establishment.md); local adoption unresolved |
 | Support and drainage | [Care](../procedures/care-for-rice-bean.md) |
 | Leaf symptoms | [Rust observation](../procedures/care-for-rice-bean.md#rust) |
-| Physical collection | [Approximately 75% brown pods](../procedures/harvest-rice-bean.md#brown-pods) in the Nepal branch, then repeated picking |
+| Physical collection | [Nepal brown-pod cue](../procedures/harvest-rice-bean.md#brown-pods) and [historical Assam brittleness cue](../procedures/harvest-rice-bean.md#assam-pods), kept regionally scoped |
 
 This is a partial regional route. Locally applicable depth and final stand, water amounts, nutrition, cultivar fit and household drying/storage require additional evidence. Containers, greenhouse, hydroponic, aquaponic and aeroponic routes remain unassessed. [Source inspection](../sources/rice-bean-research.md).
 

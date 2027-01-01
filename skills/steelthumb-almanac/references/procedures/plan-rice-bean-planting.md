@@ -9,8 +9,8 @@ sources:
   resource: https://libird.org/wp-content/uploads/2022/04/Ricebean_Booklet_English.pdf
 - id: assam-rice-2009
   title: Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for
-    Kharif Crops of Assam, 2009
-  resource: https://static.vikaspedia.in/media/files_en/agriculture/crop-production/kharif-crops-assam.pdf
+    Kharif Crops of Assam, 2009; KVK Dibrugarh-hosted copy
+  resource: https://kvkdibrugarh.aau.ac.in/pp/kharif.pdf
 - id: prota-rice
   title: R. Rajerison — Vigna umbellata, PROTA, 2006; Pl@ntUse hosted monograph
   resource: https://plantuse.plantnet.org/en/Vigna_umbellata_(PROTA)
@@ -46,7 +46,7 @@ steelthumb:
     evidence:
     - source_id: assam-rice-2009
       relation: supports
-      locator: PDF page 46, printed page 80, Rice bean — varieties and sowing time
+      locator: KVK copy, PDF page 44, printed p. 79, Varieties and Sowing Time
   - id: assam-soil
     kind: descriptive
     statement: The Assam grain package prefers sandy loam and surface drains that remove excess water.
@@ -55,7 +55,7 @@ steelthumb:
     evidence:
     - source_id: assam-rice-2009
       relation: supports
-      locator: PDF page 46, printed page 80, Soil Type and Land Preparation
+      locator: KVK copy, PDF page 44, printed p. 79, Soil Type and Land Preparation
   - id: frost
     kind: descriptive
     statement: PROTA describes rice bean as frost-susceptible.
@@ -66,6 +66,68 @@ steelthumb:
     - source_id: prota-rice
       relation: supports
       locator: Ecology
+  - id: assam-rows
+    kind: descriptive
+    statement: The 2009 Assam package specifies 30 cm between rice-bean rows.
+    applicability:
+      conditions: Historical 2009 grain package, Central Brahmaputra Valley Zone only; RBL 4, RBL 5 and
+        Beziamah context, requiring current local confirmation.
+    evidence:
+    - source_id: assam-rice-2009
+      relation: supports
+      locator: KVK copy, printed p. 80 / PDF page 45, Spacing
+    quantity:
+      property: historical_row_spacing
+      unit: cm
+      basis: Grain rice bean in the stated zone; not the separate fodder package.
+      value: 30
+  - id: assam-plants
+    kind: descriptive
+    statement: It specifies 10 cm between plants.
+    applicability:
+      conditions: Historical 2009 grain package, Central Brahmaputra Valley Zone only; RBL 4, RBL 5 and
+        Beziamah context, requiring current local confirmation.
+    evidence:
+    - source_id: assam-rice-2009
+      relation: supports
+      locator: KVK copy, printed p. 80 / PDF page 45, Spacing
+    quantity:
+      property: historical_within_row_spacing
+      unit: cm
+      basis: Plant interval, not seeds per station or a thinning stage.
+      value: 10
+  - id: assam-rbl-rate
+    kind: descriptive
+    statement: Its seed rate for RBL 4 and RBL 5 is 22–27 kg/ha.
+    applicability:
+      conditions: Historical 2009 grain package, Central Brahmaputra Valley Zone only; RBL 4, RBL 5 and
+        Beziamah context, requiring current local confirmation.
+    evidence:
+    - source_id: assam-rice-2009
+      relation: supports
+      locator: KVK copy, printed p. 80 / PDF page 45, Seed Rate
+    quantity:
+      property: historical_seed_rate
+      unit: kg/ha
+      basis: Area seed mass for named RBL varieties; not a seed-count or germination guarantee.
+      min: 22
+      max: 27
+  - id: assam-beziamah-rate
+    kind: descriptive
+    statement: Its seed rate for Beziamah is 15–20 kg/ha.
+    applicability:
+      conditions: Historical 2009 grain package, Central Brahmaputra Valley Zone only; RBL 4, RBL 5 and
+        Beziamah context, requiring current local confirmation.
+    evidence:
+    - source_id: assam-rice-2009
+      relation: supports
+      locator: KVK copy, printed p. 80 / PDF page 45, Seed Rate
+    quantity:
+      property: historical_seed_rate
+      unit: kg/ha
+      basis: Area seed mass for Beziamah; not interchangeable with the RBL rate.
+      min: 15
+      max: 20
   relations:
   - predicate: applies_to
     target: /crops/rice-bean.md
@@ -92,7 +154,7 @@ Continue [care](care-for-rice-bean.md) and [harvest](harvest-rice-bean.md); retu
 
 [^libird-rice]: [Kamal Khadka and Barun Dev Acharya — Cultivation Practices of Ricebean, LI-BIRD, 2009](https://libird.org/wp-content/uploads/2022/04/Ricebean_Booklet_English.pdf).
 
-[^assam-rice-2009]: [Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for Kharif Crops of Assam, 2009](https://static.vikaspedia.in/media/files_en/agriculture/crop-production/kharif-crops-assam.pdf).
+[^assam-rice-2009]: [Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for Kharif Crops of Assam, 2009; KVK Dibrugarh-hosted copy](https://kvkdibrugarh.aau.ac.in/pp/kharif.pdf).
 
 <a id="assam-season"></a>
 Assam’s 2009 grain package lists mid-August to mid-September sowing for RBL 4, RBL 5 and Beziamah.[^assam-rice-2009]
@@ -109,4 +171,16 @@ PROTA describes rice bean as frost-susceptible.[^prota-rice]
 
 For the Central Brahmaputra Valley branch, first confirm that the named material is available and still locally recommended. Record the selected sowing window, drainage and seasonal frost exposure. The Nepal branch's photoperiod discussion does not prove that any Nepal landrace follows Assam's calendar. PROTA's general Indian kharif calendar also cannot replace a zone-specific recommendation.
 
-The Assam original supplies spacing and seed-rate tables, but these numerical PDF settings remain pending visual verification and are not adopted here. It does not supply sowing depth. The [Tehri experiment](../guides/rice-bean-tehri-establishment.md) now supplies measured depth and layout for two named stocks, but did not test their optimality or applicability to Assam. Obtain a locally supported establishment plan from a grain-purpose supplier or regional agronomist. Keep the planning task partial until the remaining establishment inputs are recorded.
+The KVK-hosted 2009 original has now been visually checked; the historical spacing and variety-specific seed rates appear below. It still does not supply sowing depth. The [Tehri experiment](../guides/rice-bean-tehri-establishment.md) now supplies measured depth and layout for two named stocks, but did not test their optimality or applicability to Assam. Obtain a locally supported establishment plan from a grain-purpose supplier or regional agronomist. Keep the planning task partial until the remaining establishment inputs are recorded.
+
+## Historical Assam layout and seed budgeting
+
+<a id="assam-rows"></a>The 2009 Assam package specifies 30 cm between rice-bean rows.[^assam-rice-2009]
+
+<a id="assam-plants"></a>It specifies 10 cm between plants.[^assam-rice-2009]
+
+<a id="assam-rbl-rate"></a>Its seed rate for RBL 4 and RBL 5 is 22–27 kg/ha.[^assam-rice-2009]
+
+<a id="assam-beziamah-rate"></a>Its seed rate for Beziamah is 15–20 kg/ha.[^assam-rice-2009]
+
+Use the named stock when discussing a local grain plan; do not combine the seed mass for one variety with an unidentified landrace. Keep measured plot area, germination and actual stand separate from the seed budget. These historical figures supply neither seeds per station nor a thinning cue. Obtain those and current seasonal advice before sowing. The [Tehri layout](../guides/rice-bean-tehri-establishment.md) used other varieties and conditions; its settings are not averaged with this package. Confirm access for weeding and picking when adapting a field layout to a bed.

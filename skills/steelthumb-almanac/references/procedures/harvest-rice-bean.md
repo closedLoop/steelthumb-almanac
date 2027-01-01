@@ -10,6 +10,10 @@ sources:
 - id: prota-rice
   title: R. Rajerison — Vigna umbellata, PROTA, 2006; Pl@ntUse hosted monograph
   resource: https://plantuse.plantnet.org/en/Vigna_umbellata_(PROTA)
+- id: assam-rice-2009
+  title: Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for
+    Kharif Crops of Assam, 2009; KVK Dibrugarh-hosted copy
+  resource: https://kvkdibrugarh.aau.ac.in/pp/kharif.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -48,6 +52,22 @@ steelthumb:
       value: 75
       unit: percent
       basis: Approximate proportion of pods brown; not percentage grain moisture.
+  - id: assam-pods
+    kind: descriptive
+    statement: The Assam package starts harvest when 75% of pods are mature, darkish and brittle under
+      slight pressure.
+    applicability:
+      conditions: Historical 2009 grain package, Central Brahmaputra Valley Zone only; RBL 4, RBL 5 and
+        Beziamah context, requiring current local confirmation.
+    evidence:
+    - source_id: assam-rice-2009
+      relation: supports
+      locator: KVK copy, printed p. 80 / PDF page 45, Harvesting
+    quantity:
+      property: historical_mature_pod_fraction_at_harvest
+      unit: percent
+      basis: Regional pod-stage cue, not grain moisture or a storage endpoint.
+      value: 75
   relations:
   - predicate: applies_to
     target: /crops/rice-bean.md
@@ -77,3 +97,12 @@ If leaf decline precedes pod maturity, use the [care investigation](care-for-ric
 PROTA describes sun-drying rice-bean seeds and hand threshing.[^prota-rice]
 
 This additional handling description does not establish a safe sealed-storage moisture or a drying duration. Record measured conditions and seek a food-grain storage protocol before packaging.
+
+## Assam grain-branch maturity check
+
+<a id="assam-pods"></a>The Assam package starts harvest when 75% of pods are mature, darkish and brittle under slight pressure.[^assam-rice-2009]
+
+Check pods across the planting, including apparently early and late patches. Use a collecting surface when testing brittle pods so any released seed is retained. The pressure check is a maturity observation, not a test of safe grain moisture. Keep this historical regional cue distinct from Nepal's brown-pod wording and record actual condition at picking. Neither cue resolves drying or sealed storage.
+
+
+[^assam-rice-2009]: [Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for Kharif Crops of Assam, 2009; KVK Dibrugarh-hosted copy](https://kvkdibrugarh.aau.ac.in/pp/kharif.pdf).
