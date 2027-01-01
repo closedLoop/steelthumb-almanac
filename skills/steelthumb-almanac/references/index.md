@@ -2987,7 +2987,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Takii taro planting: inspected source](sources/takii-taro-research.md): Original planting diagrams, distinct dimensions and a bounded unsprouted-corm branch.
 - [Tamarillo Research Notes and Source Registry](sources/tamarillo-research.md)
 - [Tamarind Research Sources](sources/tamarind-research.md): Verified HTTP 200 USDA GRIN taxonomy, Fairchild and UF/IFAS extension profiles, ICAR-NBPGR cultivar monograph, sodic soil field evaluation, SciELO seed-coat scarification research, FAO AGRIS bruchid pest records, and ASPCApro/Merck Veterinary tartaric acid canine toxicology references.
-- [Taro controlled-system research: inspected methods](sources/taro-controlled-research.md): Two original method inspections, distinct system types and no imported yield ranking.
+- [Taro controlled-system research: inspected methods](sources/taro-controlled-research.md): Three original method inspections, distinct system types and no imported yield ranking.
 - [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.
 - [Tarragon: inspected sources](sources/tarragon-research.md): French/Russian scope and regional planting, watering and winter boundaries.
 - [Tatsoi: inspected sources and route limits](sources/tatsoi-research.md): Supplier baby-leaf directions, northeastern US and Ontario guidance, and UK identification/pest context.
