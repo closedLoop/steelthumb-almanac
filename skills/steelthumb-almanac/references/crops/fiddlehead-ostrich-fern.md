@@ -57,7 +57,7 @@ Use correctly identified culinary nursery stock, with a retained scientific labe
 | Food preparation | [Clean and fully boil before other cooking](../procedures/cook-ostrich-fern-fiddleheads.md) |
 | Containers / greenhouse / soilless | Complete production routes remain unresearched |
 
-[Source scope](../sources/ostrich-fern-research.md). The growing branch is partial; the harvest and cooking tasks are explicitly scoped to established identified ostrich fern. Wider cultural use, named stock, stock-specific establishment, long-term fertility, irrigation adjustments and cold-region container performance remain open. No fresh raw salad route is supported.
+[Source scope](../sources/ostrich-fern-research.md) · [Original harvest-study limits](../sources/ostrich-fern-harvest-study.md). The growing branch is partial; the harvest and cooking tasks are explicitly scoped to established identified ostrich fern. Wider cultural use, named stock, stock-specific establishment, long-term fertility, irrigation adjustments and cold-region container performance remain open. No fresh raw salad route is supported.
 
 
 [^maine-fiddle4198]: [UMaine Cooperative Extension — Facts on Fiddleheads, Bulletin 4198](https://extension.umaine.edu/publications/4198e/).

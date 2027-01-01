@@ -104,7 +104,7 @@ Snap by hand or cut with a knife without damaging the fiddleheads left to grow.[
 <a id="handling"></a>
 Collect into clean containers, use potable cleaning water and refrigerate promptly.[^maine-ostrich2540]
 
-Count emerged shoots before picking and record the crown so it is not revisited later in the season. Where half is not a whole number, round the number taken down; this is an editorial implementation of the maximum. Leave low-vigor and newly established plants to grow. Track subsequent frond growth and next spring’s emergence rather than treating one harvest as proof of sustainability.
+Count emerged shoots before picking and record the crown so it is not revisited later in the season. Where half is not a whole number, round the number taken down; this is an editorial implementation of the maximum. Leave low-vigor and newly established plants to grow. Track subsequent frond growth and next spring’s emergence rather than treating one harvest as proof of sustainability. The [original study and its partial-harvest limits](../sources/ostrich-fern-harvest-study.md#partial-decline) explain why this ceiling is not a guarantee of stable yields; [experimental rounding changed](../sources/ostrich-fern-harvest-study.md#rounding), so the round-down rule here is not a literal reproduction of every study year.
 
 If production declines, stop picking and review earlier removal, disturbance, moisture and visible damage; obtain local diagnosis when unresolved. Source height ranges differ across publications, as recorded in [source notes](../sources/ostrich-fern-research.md); the crown limit and tightly curled state must not be lost when selecting a branch.
 

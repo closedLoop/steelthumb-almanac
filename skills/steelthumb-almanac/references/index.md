@@ -2936,6 +2936,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oregon walnut selection and cold-storage research](sources/walnut-oregon-postharvest-research.md): Regional cultivar decisions and a separately sourced postharvest endpoint.
 - [Osaka kurona research notes](sources/osaka-kurona-research.md): Inspection scope, historical-source boundaries and next evidence for the named Osaka crop.
 - [Osaka shirona research notes](sources/osaka-shirona-research.md): Identity, product scope and original trial boundaries for a partial regional collection.
+- [Ostrich fern long-term harvest study](sources/ostrich-fern-harvest-study.md): Original Maine trial methods and limits on interpreting partial harvest as sustainable yield.
 - [Ostrich fern research sources](sources/ostrich-fern-research.md): Cultivation orientation, sustainable picking and distinct cooking/blanching evidence.
 - [Oyster leaf research: coastal shingle cultivation, salinity decline, and pyrrolizidine alkaloids](sources/oyster-leaf-research.md): Inspected horticultural, ecological, phytochemistry, and food-toxicology records covering Mertensia maritima dormancy stratification, 0 mM freshwater yield superiority, conservation decline, and 1,2-unsaturated PA limits.
 - [Oyster mushroom: inspected sources](sources/oyster-mushroom-research.md): Inspected kit and straw-treatment sources, method boundaries and unresolved inputs.
