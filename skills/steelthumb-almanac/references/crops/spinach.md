@@ -56,6 +56,8 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 [Whole-plant Japanese harvest](../procedures/harvest-spinach-japan-whole.md) offers a separate cutting task; transfer from its warm-temperate garden context to the Asahikawa planter is unvalidated. [Harvest and bag-source comparisons](../sources/spinach-japan-harvest-research.md).
 
+[寒締め吾郎丸 / Kanjime Goromaru](../cultivars/spinach-kanjime-goromaru.md) adds a named supplier option with separately scoped planter and warm-Kantō guidance; full northern and container validation remains open.
+
 ## Decisions needing more evidence
 
 No cultivar-specific critical day length or heat threshold for bolting is established → use local cultivar/sowing trials before promising summer production. Slow bolting does not mean bolt-proof.

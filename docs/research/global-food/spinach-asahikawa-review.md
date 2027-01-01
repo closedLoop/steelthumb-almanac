@@ -35,3 +35,21 @@ Deductions: older or undated source guidance, cultivar and regional transfer unt
 Skill reflection: existing rules handled stage measures, product-specific scope and source disagreement. Do not let a bag-product landing page silently supply a generic fertilizer program. No skill amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,046 concepts); canonical and standalone copied-bundle checks (3,047 documents, 9,798 claims, 18,803 local references each); five new claim/body/anchor joins, source footnotes, review links, manual translation/quantity/scope review and `git diff --check`. Full specification conformance, independent review, container transfer, field outcomes and global completeness remain untested.
+
+## Named Japanese spinach selection — 2027-01-01
+
+Codex author review after `d94e430`. Added [Kanjime Goromaru](../../../skills/steelthumb-almanac/references/cultivars/spinach-kanjime-goromaru.md) and [source ledger](../../../skills/steelthumb-almanac/references/sources/spinach-goromaru-research.md), five claims, crop navigation and backlog update. Read original supplier title/description/caution prose and the breeder interview. Tanaka’s January 2024 interview was published 27 August 2024. The two supplier pages are not independent performance evidence.
+
+All five translations compared to their passages. Planter height is not rooting depth; row spacing is not bed separation or plants per container; the warm-Kantō sowing statement remains regional; pot watering is distinct from the interview’s unwatered field account. Product-table values, calendar graphics and packet images were not adopted. Original Japanese spelling retained for stock identification. No experimental outcome, nutritional or sweetness superiority, cold-survival guarantee or current supplier availability claimed.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Cultivar | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Deductions: supplier-specific identity without actual user packet, incomplete medium/fertility/container geometry, no cultivar-specific harvest threshold or northern trial. Reader can select named material, distinguish available layouts and pot water guidance, then resolve missing operational inputs before sowing. Existing sowing and harvest transfers stay explicit. Failure review starts with lot, placement, temperature and moisture; no sole-cause diagnosis. Scoped cultivar draft passes; complete regional/container lifecycle remains unproved. Prior claims not recertified.
+
+Skill reflection: existing applicability and source-lineage rules cover interview evidence and physical-dimension ambiguity. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,048 concepts); canonical and standalone copied-bundle checks (3,049 documents, 9,803 claims, 18,815 local references each); five claim/body/anchor matches, source footnotes, contributor links, manual passage/quantity/scope checks and `git diff --check`. Full specification conformance, independent review, cultivar field performance and global completeness remain untested.

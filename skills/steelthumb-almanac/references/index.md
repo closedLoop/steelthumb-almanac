@@ -706,6 +706,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Yukon Gold potato](cultivars/yukon-gold-potato.md): Named Yukon Gold cultivar; “Yukon potatoes” is interpreted as Yukon Gold pending an actual planting label.
 - [Zuva finger millet](cultivars/finger-millet-zuva.md): Zimbabwe supplier-listed finger millet with distinct flowering and maturity estimates.
 - [Łutówka sour cherry](cultivars/lutowka-sour-cherry.md): Polish processing-oriented cultivar with a distinct unresolved pruning input.
+- [寒締め吾郎丸 spinach — Kanjime Goromaru](cultivars/spinach-kanjime-goromaru.md): Named Japanese spinach with breeder-scoped planter, spacing, season and watering guidance.
 
 ## Procedures
 
@@ -2709,6 +2710,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jujube Research Notes](sources/jujube-research.md)
 - [Kakadu plum research sources and gaps](sources/kakadu-plum-research.md): Inspected botanical, nursery and industry accounts with separate wild-harvest and cultivated-stock scope.
 - [Kale microgreens: research sources and evidence gaps](sources/kale-microgreens-research.md): Source registry and evidence assessment for Brassica napus ('Red Russian') and Brassica oleracea ('Toscano'/'Lacinato') kale microgreens covering taxons, seeding schedules, bottom watering, LED physiology, and produce safety.
+- [Kanjime Goromaru spinach evidence](sources/spinach-goromaru-research.md): Supplier identity and breeder advice kept distinct from regional performance verification.
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
 - [Kawachi Issun fava: inspected sources](sources/fava-kawachi-research.md): Regional recognition and retail packet evidence with unresolved lineage and nursery inputs.
