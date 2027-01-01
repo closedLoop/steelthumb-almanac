@@ -52,7 +52,7 @@ steelthumb:
 | Material | Identified Inocarpus fagifer planting stock; obtain local selection, seed-lot and collection information. |
 | Sowing / medium / nursery shade | [Seed-sowing task](../procedures/sow-tahitian-chestnut.md); preserve its specific depth convention and shaded nursery context. |
 | Season / containers / nutrients | Obtain local calendar, nursery-container geometry and nutrition guidance before starting. |
-| Field site / planting depth / spacing | A complete site and establishment plan remains unresolved; home-garden occurrence is not a guarantee for a small bed. |
+| Field site / planting depth / spacing | [Readiness, hardening and contextual layouts](../guides/tahitian-chestnut-outplanting.md) are supported; site suitability and root-ball-matched physical planting remain open. |
 | Water / ongoing care | Nursery water guidance is in the sowing task; field irrigation and maintenance remain open. |
 | Harvest / food | Physical harvest, preparation endpoints and storage need directly inspected applicable methods. |
 | Failure | Use the [nursery follow-up](../procedures/sow-tahitian-chestnut.md#follow-up); no fixed germination-failure deadline. |

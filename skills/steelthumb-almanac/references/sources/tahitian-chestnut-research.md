@@ -38,3 +38,7 @@ The source PDF limits reproduction to credited noncommercial educational use. Th
 [^pauku-inocarpus2006]: [Richard L. Pauku — Inocarpus fagifer (Tahitian chestnut), version 2.1, April 2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry, Permanent Agriculture Resources](https://raskisimani.com/wp-content/uploads/2013/01/inocarpus-tahitian-chestnut.pdf).
 [^kew-inocarpus]: [Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online](https://powo.science.kew.org/taxon/500944-1).
 [^prosea-inocarpus]: [PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).
+
+## Subsequent nursery-to-field inspection
+
+On 2027-01-01, inspected printed pages 7–8 from Time to outplanting through Guidelines for outplanting. The [transition guide](../guides/tahitian-chestnut-outplanting.md) preserves six additional claims, separating a reported boundary arrangement from an orchard suggestion. Physical planting remains unresolved because root-ball and hole dimensions are not reconciled; no unstated planting depth, trimming amount or daily light schedule was invented. Cutting propagation on the following pages remains outside this review.

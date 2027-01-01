@@ -107,3 +107,5 @@ Do not transplant solely because a first leaf appears. Obtain hardening and root
 
 
 [^pauku-inocarpus2006]: [Richard L. Pauku — Inocarpus fagifer (Tahitian chestnut), version 2.1, April 2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry, Permanent Agriculture Resources](https://raskisimani.com/wp-content/uploads/2013/01/inocarpus-tahitian-chestnut.pdf).
+
+Continue with the [nursery-to-field planning guide](../guides/tahitian-chestnut-outplanting.md) for readiness and layout decisions; it does not replace a root-ball-matched planting method.

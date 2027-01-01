@@ -2480,6 +2480,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
 - [Swiss chard circulation evidence from Tottori](guides/swiss-chard-tottori-flow.md): A scoped greenhouse methods reference with unresolved recipe and operational details.
 - [Swiss chard repeat-harvest research at Roodeplaat](guides/swiss-chard-roodeplaat-harvest.md): Named-material gravel-film methods with explicit reporting and transfer limits.
+- [Tahitian chestnut: plan the nursery-to-field transition](guides/tahitian-chestnut-outplanting.md): Readiness, gradual light exposure and context-specific layout alternatives with physical planting gaps retained.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
