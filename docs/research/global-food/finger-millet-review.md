@@ -113,3 +113,19 @@ The reader starts with identified seedlings, dates, prepared soil and an irrigat
 Skill reflection: existing task-boundary and source-conflict rules suffice. Preserve separate seedling-age and post-transplant clocks; the original transplant passage controls this task rather than averaging it with nursery pulling advice. No skill amendment needed.
 
 Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues); index regeneration (3,025 concepts); canonical and standalone copied-bundle checks (3,026 documents, 9,750 claims, 18,674 local references each); three claim/body/anchor joins; manual passage, numeric agreement and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.
+
+## Tamil Nadu nursery sowing extension — 2026-12-31
+
+Codex author review of working-tree additions after `c327d0a`: [nursery sowing](../../../skills/steelthumb-almanac/references/procedures/sow-finger-millet-tnau-nursery.md), transplant/crop navigation, source note and target update. All four new assertions checked against original TNAU HTML I.1, I.4 and I.5. The nursery-area denominator is preserved; conversions are editorial arithmetic. No numerical timetable, image, seed treatment or fertilizer protocol adopted. Earlier claims are not recertified.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Nursery sowing task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source note | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation changes | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader walk: identify stock, obtain prepared nursery and local treatment/water decisions, measure nursery area, sow and inspect water distribution, then use the linked transplant-age owner. Deductions cover regional undated guidance, preparation prerequisites, incomplete ongoing water delivery and no household validation. Troubleshooting examines uneven placement/wetting before diagnosis. The named sowing task is usable within prerequisites; a complete nursery-to-harvest route remains open. No field outcomes or global coverage pass claimed.
+
+Skill reflection: existing denominator, task-boundary and arithmetic-adaptation rules cover this case. Keep nursery area distinct from the future field and covering manure distinct from basal fertility. No skill amendment needed.
+
+Validation PASS after correcting a missing readable crop-relation link: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,026 concepts); canonical and standalone copied-bundle checks (3,027 documents, 9,754 claims, 18,682 local references each); four claim/body/anchor joins; two arithmetic conversions; manual passage and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.

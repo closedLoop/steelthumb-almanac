@@ -1977,6 +1977,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow clove currant in an autumn seedbed](procedures/sow-clove-currant.md): A source-scoped seed placement task with winter suitability and later nursery management left explicit.
 - [Sow Coojong using the ABCeeds method](procedures/sow-coojong.md): Supplier seed preparation through individual potting, with regional and food-use limits.
 - [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
+- [Sow finger millet in a prepared Tamil Nadu nursery](procedures/sow-finger-millet-tnau-nursery.md): Nursery sowing and initial channel watering, with separate preparation and transplanting prerequisites.
 - [Sow gai lan for leaves or flowering shoots](procedures/sow-gai-lan.md): Choose a harvest purpose before selecting the ground or baby-leaf container route.
 - [Sow garden cress for leaf picking](procedures/sow-garden-cress.md): Named seed depth and spacing, with local season and nutrient decisions explicit.
 - [Sow golden wattle seed](procedures/sow-golden-wattle.md): Regional seed preparation and sowing, ending before transplant establishment.

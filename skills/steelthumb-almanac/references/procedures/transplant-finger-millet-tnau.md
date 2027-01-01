@@ -49,7 +49,7 @@ steelthumb:
 
 # Transplant finger millet using the TNAU field method
 
-Use this task for an irrigated soil bed and locally suitable finger-millet stock. The task starts with ready seedlings and a prepared main field; it ends with an inspected, labeled transplanted stand. It does not establish the nursery or supply a complete irrigation program.
+Use this task for an irrigated soil bed and locally suitable finger-millet stock. The task starts with ready seedlings and a prepared main field; it ends with an inspected, labeled transplanted stand. Use the separate [nursery sowing task](sow-finger-millet-tnau-nursery.md) once its preparation prerequisites are met. Neither task supplies a complete irrigation program.
 
 ## Before starting
 
@@ -75,6 +75,6 @@ The 3 cm value is transplant placement, not a seed-sowing depth. Use a marked sp
 
 Editorial implementation: inspect the bed for uneven placement, missed positions and seedlings left exposed or buried beyond the intended depth. Correct placement while transplanting, record the date and cultivar, and check establishment again under the agreed irrigation plan. If seedlings fail to establish, compare affected and unaffected positions, root placement and water distribution before assigning a pest or nutrient cause. Seek local diagnosis for unexplained losses; no rescue dose or transplant-survival rate is established here.
 
-Record nursery age separately from days after transplanting. Do not apply a sowing-based weeding schedule automatically to this stand. Complete nursery preparation, transplant aftercare, local irrigation delivery and cultivar-specific harvest timing remain research gaps. The [crop hub](../crops/finger-millet.md) links the separate harvest evidence and describes its limits.
+Record nursery age separately from days after transplanting. Do not apply a sowing-based weeding schedule automatically to this stand. Nursery bed preparation and treatment selection, transplant aftercare, local irrigation delivery and cultivar-specific harvest timing remain research gaps. The [crop hub](../crops/finger-millet.md) links the separate harvest evidence and describes its limits.
 
 [^tnau-finger]: [TNAU Agritech — Crop Production, Ragi](https://agritech.tnau.ac.in/agriculture/millets_ragi.html), III. Management of main field, 1. Transplanting the seedlings; publication date unspecified.

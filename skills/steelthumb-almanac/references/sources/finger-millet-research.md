@@ -82,3 +82,7 @@ The additional seed-depth claim comes from the original Extension Folder 6, PDF 
 ## Tamil Nadu transplant task — 2026-12-31
 
 Reopened TNAU's original HTML and inspected III.1, the main-field transplanting prose. Three claims in the [transplant task](../procedures/transplant-finger-millet-tnau.md) retain its irrigated regional context. Nursery pulling and transplanting passages have slightly different age ranges; the task uses the transplanting passage. No cultivar table, irrigation timetable, chemical treatment or yield was adopted. The separate hoeing and weed-management schedules need reconciliation before an aftercare procedure is added. Date remains unspecified; footer years are not publication evidence. No source images or tables reproduced.
+
+## Tamil Nadu nursery sowing — 2026-12-31
+
+Inspected original HTML I.1, I.4 and I.5. The [nursery task](../procedures/sow-finger-millet-tnau-nursery.md) owns four claims; small-area quantities are arithmetic conversions. Irrigation tables, seed treatments and nursery fertility were not adopted. No images or tables reproduced.
