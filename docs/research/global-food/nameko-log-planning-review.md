@@ -1,0 +1,21 @@
+# Japanese nameko log planning review
+
+Codex author review, 2027-01-01, working tree after `3a7fd16`. Scope: new [planning guide](../../../skills/steelthumb-almanac/references/guides/nameko-japanese-log-planning.md), updated [source record](../../../skills/steelthumb-almanac/references/sources/nameko-japanese-research.md), crop navigation and management-guide handoff. The earlier [nameko review](nameko-review.md) remains separate.
+
+Opened Kinokkusu's original cultivation page, nameko product page and log-tool catalogue. Visually inspected the downloaded inoculation diagram. All eight new claims were compared against their exact passages; the N109 statement uses both conflicting pages. The diagram's one-metre caption scopes the count formula. Thickness is not circumference; plug length is not hole depth; loose-spawn bit diameter is not plug diameter. The diagram's labeled spacings were inspected but are not turned into a complete layout or silently scaled to other lengths. No photos or diagrams copied into the bundle.
+
+The previous management guide's seven claims were re-read against sections 4–8: site conditions, temporary/main incubation, airflow, lifting before fruiting, two-summer expectation, closed-cap cluster stage and avoiding movement during fruiting. No statement or identifier changed. The new guide does not import the roughly 50 cm temporary-stack direction because the passage excludes long logs/stumps. The supplier's general wax description is not evidence that every nameko plug needs wax. N109's endpoint disagreement remains explicit; a named strain is not a botanical cultivar.
+
+Reader walk: identify labeled stock and source-specific method; record wood/dimensions/cutting date; distinguish seasonal windows and the one-metre count; match plug and bit; resolve depth/insertion/sealing before drilling; follow the existing seasonal care guide. Failed plug establishment leads to checking actual materials/tool fit/history with the supplier and recording subsequent response. Harvest detachment, cooking/storage and local adaptation remain open. This planning task is usable; the complete Japanese inoculation-to-food route is not claimed complete.
+
+| Entity and assessed scope | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | OKF /20 | Total | Next evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| New planning Guide | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Confirm delivered strain/range, depth, insertion and sealing; obtain matched local layout. |
+| Japanese Source record | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Resolve undated product conflict and complete physical inoculation/harvest evidence. |
+| Existing seasonal-management Guide | 3/4/4/4/3/3/3/4/4/4 | 37.5 | 31.25 | 20 | 88.75 | Obtain physical harvest demonstration and local moisture plan; preserve supplier movement difference. |
+
+Identity deductions reflect supplier-only scope and unresolved local/strain applicability. Task/troubleshooting deductions retain missing physical actions, source-version clarification and incomplete diagnostic evidence. Crop changes are navigation/description only, O/N 4/4 (20 assessed points), other dimensions NR, no normalized total. Prior Field & Forest and Mori claims are not re-audited. Structure/navigation scores depend on checks below. No release blockers in declared partial scopes; no independent field validation or global coverage inferred.
+
+Skill reflection: existing requirements to inspect diagrams, distinguish dimensions and retain source conflicts suffice. No skill change needed. The next useful work is delivered-lot inoculation instruction and Japanese food evidence, not inferring depth from plug length.
+
+Validation: inventory passes with 540 candidates, 528 linked profiles and 22 system queues (administrative integrity only). Regenerated index passes with 3,132 concepts across seven types. Canonical and independently copied standalone bundles both pass with 3,133 documents, 10,085 claims and 19,338 local references. Eight new claim statements match their body text and anchors; review-relative links resolve. `git diff --check` passes. Structural success does not establish source fidelity, field outcomes or global completeness; the passage and reader-task checks above are separate author review.

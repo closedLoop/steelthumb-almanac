@@ -101,7 +101,7 @@ steelthumb:
 
 ## Select a whole method
 
-For [cultivated nameko](../crops/nameko.md), keep spawn supplier, strain, log dimensions, wood identity and inoculation date together. This guide explains Kinokkusu's outdoor long-log management; its seasonal triggers are Japanese supplier context, not a calendar for every region. It does not supply the complete inoculation task or a tool specification.
+For [cultivated nameko](../crops/nameko.md), keep spawn supplier, strain, log dimensions, wood identity and inoculation date together. This guide explains Kinokkusu's outdoor long-log management; its seasonal triggers are Japanese supplier context, not a calendar for every region. Use the [log and plug planning guide](nameko-japanese-log-planning.md) for material and tool distinctions; a complete inoculation instruction is still required.
 
 ## Establish the site and track stages
 

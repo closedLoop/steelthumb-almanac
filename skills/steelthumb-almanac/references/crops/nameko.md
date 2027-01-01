@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Cultivated nameko
-description: Nameko with an initial supplier-specific outdoor plug-spawn log route.
+description: Cultivated nameko with separate supplier log, Japanese planning and prepared-kit routes.
 status: draft
 sources:
 - id: ff-pholiota
@@ -33,6 +33,7 @@ Use labeled cultivated spawn and retain its strain/batch identity. This profile 
 
 | Decision | Supported route |
 | --- | --- |
+| Japanese log planning | [Season, log dimensions, plug/tool distinctions and N109 conflict](../guides/nameko-japanese-log-planning.md); drilling depth and insertion/sealing instructions remain open. |
 | Material | Supplier nameko plugs; [fresh dormant-cut wood and resting](../procedures/grow-nameko-on-logs.md#wood) |
 | Inoculation | [Drilling](../procedures/grow-nameko-on-logs.md#drill), [plugs and wax](../procedures/grow-nameko-on-logs.md#fill) |
 | Site | [Shaded ground contact after inoculation](../procedures/grow-nameko-on-logs.md#incubate) |

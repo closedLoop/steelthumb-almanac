@@ -163,7 +163,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culinary Wheatgrass (Triticum aestivum, Tray Grass Stage)](crops/wheatgrass-culinary.md)
 - [Cultivated edible purslane](crops/purslane.md): Leaf and stem crop with supplier ground routes, atoll context and Cyprus hydroponic evidence limits.
 - [Cultivated enoki](crops/enoki-cultivated.md): Initial Mori prepared-kit route, with culture identity and commercial production still separate.
-- [Cultivated nameko](crops/nameko.md): Nameko with an initial supplier-specific outdoor plug-spawn log route.
+- [Cultivated nameko](crops/nameko.md): Cultivated nameko with separate supplier log, Japanese planning and prepared-kit routes.
 - [Cultivated oyster mushroom](crops/oyster-mushroom.md): Cultivated oyster mushroom with a supplier kit route and separate straw heat-treatment guidance.
 - [Cumin](crops/cumin.md): Seed-spice cumin with separate Canadian supplier, UK garden and Rajasthan field contexts.
 - [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
@@ -2381,6 +2381,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan Brussels sprout nursery, spacing and harvest in Ontario](guides/brussels-sprouts-ontario-harvest-plan.md): Ontario nursery settings and commercial field guidance separating repeated picking from a single harvest.
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
+- [Plan Japanese nameko logs and plug inoculation](guides/nameko-japanese-log-planning.md): Wood, seasonal planning and matched tool distinctions with missing depth and strain-range conflict retained.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
 - [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
