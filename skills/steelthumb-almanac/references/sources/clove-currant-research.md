@@ -31,6 +31,16 @@ sources:
 - id: foodforest-crandall
   title: Food Forest Nursery — Crandall Black Currant, Planting & Care (undated)
   resource: https://www.foodforestnursery.com/product/crandall-black-currant/
+- id: pj-crandall
+  title: Planting Justice — Crandall Clove Currant, pollination requirements (undated)
+  resource: https://plantingjustice.org/collections/currants-ribes-spp-1/products/crandall-clove-currant-organic
+- id: walden-crandall
+  title: Walden Heights Nursery & Orchard — Crandall Currant (undated)
+  resource: https://waldenheightsnursery.com/product/crandall-currant/
+- id: denisow-2003
+  title: Bożena Denisow (2003) — Self-pollination and self-fertility in eight cultivars of black currant
+    (Ribes nigrum L.)
+  resource: https://abcbot.pl/pdf/45_1/Denisow.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -85,3 +95,17 @@ Also inspected NMSU's [H-326 Currants and Gooseberries section](https://pubs.nms
 [^baker-currants]: [Dani Baker — The Captivating Currant: Growing & Pruning, Chelsea Green web excerpt from The Home-Scale Forest Garden (undated webpage)](https://www.chelseagreen.com/blog/the-captivating-currant-growing-pruning/).
 
 [^foodforest-crandall]: [Food Forest Nursery — Crandall Black Currant, Planting & Care (undated)](https://www.foodforestnursery.com/product/crandall-black-currant/).
+
+## Pollination lineage check, 2026-12-31
+
+Read Planting Justice's pollination requirements and Walden Heights' full description. The [pollination guide](../guides/crandall-pollination-evidence.md) attributes their different evidence types; no controlled cultivar pairing is claimed.[^pj-crandall][^walden-crandall]
+
+Read the original [Ask Extension response #862135](https://ask.extension.org/kb/faq.php?id=862135), Erica Chernoh, April 4, 2024. Followed its Denisow link and inspected the four-page original paper, especially title, cultivar list and treatment methods. Adopted only study scope, not numerical outcomes; its figure was not visually audited. The response's other cited study, Kołtowski et al. (1999), was not inspected. No interspecific pairing recommendation is imported from the response.[^denisow-2003]
+
+Fresh-fruit storage remains unresolved: propagation/seedling storage search results are not food-storage evidence. Next evidence is a Crandall compatibility test or identified local record, plus a postharvest protocol specifying temperature, packaging, starting fruit condition and measured endpoint.
+
+[^pj-crandall]: [Planting Justice — Crandall Clove Currant, pollination requirements (undated)](https://plantingjustice.org/collections/currants-ribes-spp-1/products/crandall-clove-currant-organic).
+
+[^walden-crandall]: [Walden Heights Nursery & Orchard — Crandall Currant (undated)](https://waldenheightsnursery.com/product/crandall-currant/).
+
+[^denisow-2003]: [Bożena Denisow (2003) — Self-pollination and self-fertility in eight cultivars of black currant (Ribes nigrum L.)](https://abcbot.pl/pdf/45_1/Denisow.pdf).

@@ -49,7 +49,7 @@ The NRCS var. villosum fact sheet identifies clove currant as an alternate name 
 | Material | Documented var. villosum seed for the seedbed route; [Crandall nursery selection](../cultivars/clove-currant-crandall.md) has a separate scoped entry |
 | Establish | [Autumn seedbed sowing](../procedures/sow-clove-currant.md); local winter and follow-up arrangements required |
 | Transplant | [Crandall container planting](../procedures/plant-crandall-currant.md), with explicit source combination; [row layout](../procedures/lay-out-crandall-currant.md) is a separate supplier branch; bare-root planting unresolved |
-| Maintain | [Crandall pruning conflict](../guides/crandall-pruning-evidence.md); nutrition and pollination unresolved; do not inherit western landscape settings |
+| Maintain | [Crandall pruning conflict](../guides/crandall-pruning-evidence.md); nutrition unresolved; [pollination evidence and partner-selection gaps](../guides/crandall-pollination-evidence.md); do not inherit western landscape settings |
 | Harvest | [Crandall fresh-picking task](../procedures/pick-crandall-currant.md); other selections and food storage unresolved |
 | Investigate | Record plant identity, stage, symptoms and site conditions; seek local diagnostic support before assuming the cause |
 | Systems | Seedbed task only; fruiting containers, greenhouse and recirculating systems unassessed |

@@ -43,6 +43,8 @@ When proposing the next backlog, compare candidates with existing crop and culti
 | What happened for this gardener? | Their original account and supplied records | Firsthand versus relay, conditions, dates, deviations, counts, outcomes, publication agreement, and shared attempt identity |
 | How is a physical technique performed? | An attributable demonstration plus relevant technical guidance | Actual video segment/timestamp; a demonstration shows an action, not its comparative effectiveness |
 
+For pollination claims, check the actual species and cultivar list before transferring a study to a trade-name group. Distinguish compatibility with own pollen from pollen transport: insect-assisted own-pollen treatments, insect exclusion and open pollination answer different questions. Fruiting in a mixed orchard does not by itself establish isolated self-fertility or identify a compatible partner. Retain treatment definitions and untested pairings when tracing extension or supplier advice to its cited experiment.
+
 Peer review, institutional publication, and firsthand experience answer different questions. A single well-matched source can support a narrow assertion; two unrelated URLs do not automatically corroborate it. Seek independent evidence for consequential or contested generalizations rather than impose a universal source quota.
 
 ## Search in passes
