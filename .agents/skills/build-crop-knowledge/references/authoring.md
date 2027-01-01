@@ -70,6 +70,8 @@ A complete procedure answers:
 
 Combine compatible source guidance only when its context warrants it, and label the combination as an editorial synthesis if it has not been evaluated as a whole. Do not imply that a source tested the assembled procedure. Keep materially different methods as explicit branches or separate procedures. Retain exact source wording for uncertain terms in notes rather than silently converting them into a precise schema.
 
+Before combining regional instructions, check the reference point as well as the unit: extra depth below the nursery mark is not soil cover above the uppermost root, and plant spacing is not row spacing. Independently calculate any displayed conversion; overlapping ranges are not equivalent ranges. Read the paragraph heading and continuation when a source changes crop or training form. For regulatory guidance, retain the condition that activates a restriction (such as an authority-designated area), and separate that restriction from a horticultural recommendation. A current source URL or permit fee alone does not establish permission for a particular site.
+
 Use existing relation predicates and readable links for crop/cultivar/system applicability. Do not copy the same procedure for every cultivar; add a scoped variation when evidence supports one. Guides link to the maintained procedure.
 
 ## Seed-packet quick reference

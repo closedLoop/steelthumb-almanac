@@ -227,7 +227,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden oyster mushroom (Pleurotus citrinopileatus)](crops/golden-oyster.md): Cultivated golden oyster with scoped supplier methods, regional decisions and explicit food/disposal gaps.
 - [Golden wattle for seed](crops/golden-wattle.md): Acacia pycnantha identity, regional sowing and seed-crop limitations.
 - [Good King Henry](crops/good-king-henry.md): Perennial leaves and young shoots, with UK supplier guidance and Nordic grower evidence.
-- [Gooseberry (Ribes uva-crispa and Ribes hirtellum)](crops/gooseberry.md): Cultivation hub for European (Ribes uva-crispa), American (Ribes hirtellum), and hybrid gooseberries: WPBR regional permit and buffer rules, open-goblet versus spur-cordon pruning, American powdery mildew triage, sawfly scouting, and green culinary versus ripe dessert picking.
+- [Gooseberry (Ribes uva-crispa and Ribes hirtellum)](crops/gooseberry.md): Cultivated gooseberry navigation with separately scoped regional establishment and remaining lifecycle audits.
 - [Grain amaranth](crops/grain-amaranth.md): Mature-seed amaranth group with an initial Peruvian kiwicha cultivar route.
 - [Grain sorghum](crops/sorghum-grain.md): Mature grain with scoped African field establishment, care and hand-harvest guidance.
 - [Grapefruit](crops/grapefruit.md): High-heat-unit subtropical hybrid citrus (Citrus x paradisi, pomelo x sweet orange) grown on clonal grafted rootstocks with wide spacing, chilling sensitivity below 50 °F, strict HLB quarantine biosecurity, and clinically significant furanocoumarin medication interactions.
@@ -975,6 +975,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Earth up established kolokasi in the Cyprus field branch](procedures/earth-up-kolokasi-cyprus.md): A documented hoe-based operation with local soil and irrigation prerequisites.
 - [Earth up garden taro using Takii guidance](procedures/earth-up-taro-takii.md): Three source-scoped soil-movement stages and mulch-removal cue after establishment.
 - [Establish a climbing black-pepper vine in a pot](procedures/grow-black-pepper-vine-in-a-pot.md): Singapore-informed container route with unresolved mature geometry and feeding.
+- [Establish a gooseberry bush](procedures/establish-gooseberry.md): Separate Ontario and UK planting branches, UK pot inputs and a scoped Idaho layout alternative.
 - [Establish a lotus rhizome in a submerged pot](procedures/establish-lotus-rhizome-pot.md): Supplier-scoped rhizome placement and water adjustment, ending at establishment.
 - [Establish a wine cap bed](procedures/establish-wine-cap-bed.md): Separate supplier methods for a hardwood-chip bed and a fall-planted straw bed.
 - [Establish African Plum Groves and Vegetable Coppice Beds](procedures/establish-african-plum.md): Clean seed extraction and dormancy breaking, vigorous sapling selection (>=30 mm stem diameter), coppice height selection (20-40 cm vs standard timber/fruit trees), and bee-pollinator integration for Vitex doniana.
@@ -1088,7 +1089,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish garlic chives from seed](procedures/plant-garlic-chives.md): Green Road nursery and field-clump route with stage-aware planting.
 - [Establish ginger from planting rhizomes](procedures/establish-ginger.md): Presprout and establish a Florida container crop from prepared healthy planting stock.
 - [Establish goji berry plantings](procedures/establish-goji-berry.md): Site goji in fast-draining neutral-to-alkaline soil to prevent Solanaceae root rots, space and trellis sprawling canes, quarantine arrival stock against gall mites, and feed lightly on drip.
-- [Establish Gooseberry](procedures/establish-gooseberry.md): Gooseberry site, permit, soil chemistry, propagation, and spacing procedure: WPBR legality and pine/sedge buffers, morning-sun/afternoon-shade siting, pH 5.5-7.0 and non-chloride potassium, European mound layering vs hardwood cuttings, and bush/cordon planting.
 - [Establish greater galangal and maintain the rhizome crop](procedures/establish-and-care-for-galangal.md): Warm-season field and nursery-container branches with explicit nutrient and climate limits.
 - [Establish Guarana](procedures/establish-guarana.md)
 - [Establish Guava: Vegetative Stock, Drained Mounds, and Frost/Containment Setup](procedures/establish-guava.md): How to select true-to-type air-layered, rooted-cutting, or grafted guava nursery plants, set drainage mounds in full sun, protect young trees from freezes, and prevent volunteer escape.
@@ -2218,6 +2218,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Celeriac in Poland](guides/celeriac-poland.md): Regional field-transplant and care evidence for an autumn celeriac crop.
 - [Celtuce production evidence and transfer limits](guides/celtuce-production-evidence.md): Hydroponic treatment evidence and seasonal cultivar selection without an invented recipe.
 - [Chaya establishment and harvest evidence](guides/chaya-establishment-and-harvest.md): Source-specific starting and collection guidance, with incomplete rooting and food-preparation decisions.
+- [Check gooseberry planting restrictions](guides/gooseberry-site-rules.md): Rhode Island permit and conditional control-area provisions, with a Maine authority referral.
 - [Check Osaka shirona for striped flea beetle damage](guides/osaka-shirona-flea-beetle.md): A symptom-and-insect comparison, bed-history check and limits of exclusion covers.
 - [Check Sakai Takanotsume stock and harvest scope](guides/sakai-takanotsume-stock.md): Maintainer provenance, a contrasting supplier description and the limits of reported picking guidance.
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
@@ -2720,7 +2721,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden oyster: source inspection and unresolved differences](sources/golden-oyster-research.md): Supplier document disagreement, regional prevention advice and unvalidated disposal suggestions kept distinct.
 - [Golden wattle sources and gaps](sources/golden-wattle-research.md): Regional sowing, age-sensitive frost guidance and historical food-crop evidence.
 - [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
-- [Gooseberry Research Sources](sources/gooseberry-research.md): Verified HTTP 200 primary taxonomic, state WPBR quarantine regulations, North American extension, Cornell Fruit Quarterly, UK RHS, and cold-storage references grounding Gooseberry.
+- [Gooseberry research sources and inspection scope](sources/gooseberry-research.md): Current passage inspection for revised establishment and legal checks; older lifecycle bibliography awaits audit.
 - [Grain amaranth cooking evidence](sources/grain-amaranth-cooking-research.md): Inspected Arizona boiling/popping directions and separate general cooling guidance with explicit transfer limits.
 - [Grain amaranth: inspected sources](sources/grain-amaranth-research.md): Peruvian cultivar and general kiwicha guidance, with a separate attributed food-use reference.
 - [Grain maize: inspected sources](sources/maize-grain-research.md): Initial source scope and unresolved regional, garden and processing decisions.

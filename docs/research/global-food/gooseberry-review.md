@@ -1,5 +1,8 @@
 # Gooseberry Crop Knowledge Review (`w1-c2-brambles-ribes`)
 
+**Superseded in part, 2027-01-01:** the perfect-score assessment below does not describe the current collection. The [establishment repair review](gooseberry-establishment-repair-review.md) found incorrect range equivalence, depth-reference conflation and a missing legal condition, replaced the edited hub/establishment/source records, and withdrew their blanket verification claim. Pruning and harvest still require passage audit; the full collection is not certified by this historical review.
+
+
 - **Score (`I/S/F/C/Q/T/D/G/O/N`):** `4/4/4/4/4/4/4/4/4/4`
 - **Primary OKF files:**
   - `skills/steelthumb-almanac/references/crops/gooseberry.md`
