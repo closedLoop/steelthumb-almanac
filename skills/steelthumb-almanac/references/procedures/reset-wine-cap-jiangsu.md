@@ -47,7 +47,7 @@ steelthumb:
 
 Use this task only after finishing a flush on an established [Jiangsu wine-cap bed](../guides/wine-cap-jiangsu-fruiting.md). Picking a few mushrooms is not automatically completion of a flush. The [crop profile](../crops/wine-cap.md) keeps the regional branches separate. Retain the [harvest record](harvest-wine-cap-jiangsu.md), bed identity, original casing specification and normal water/ventilation plan.
 
-Before starting, have compatible casing material and the ability to manage and measure the growing environment. If the original casing or its preparation is unknown, resolve it with the grower before adding material. This task does not supply a new casing recipe or authorize using arbitrary garden soil.
+Before starting, have compatible casing material and the ability to manage and measure the growing environment. If the original casing or its preparation is unknown, resolve it with the grower before adding material. Consult [initial material/casing planning](../guides/wine-cap-jiangsu-materials.md) for the inspected specifications and sequencing gap. This task does not supply a new casing recipe or authorize using arbitrary garden soil.
 
 ## Surface and rest
 

@@ -2480,6 +2480,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan common thyme from Swedish seed guidance](guides/thyme-sweden.md): K590 sowing and spacing directions, winter planning and unresolved source conflicts.
 - [Plan Hattori shiro-uri moisture and harvest checks](guides/hattori-shiro-uri-planning.md): Two source-supported concerns and explicit diagnostic and harvest gaps.
 - [Plan Japanese nameko logs and plug inoculation](guides/nameko-japanese-log-planning.md): Wood, seasonal planning and matched tool distinctions with missing depth and strain-range conflict retained.
+- [Plan Jiangsu wine-cap materials and casing](guides/wine-cap-jiangsu-materials.md): Referenced handling requirements and initial casing choices with sequencing ambiguity retained.
 - [Plan northeastern-US jute greens for a South Asian market](guides/jute-mallow-northeast-market.md): East New York Farms! context, thinning and weeding, with seed and food-stage gaps retained.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
@@ -2702,6 +2703,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Chia: inspected seed-production sources](sources/chia-research.md): Regional frost/flowering limits, supplier material and small-scale harvest evidence.
 - [Chickpea: inspected sources](sources/chickpea-research.md): Garden establishment, harvest purposes and unresolved soil and regional differences.
 - [Chicory Root Research Sources](sources/chicory-root-research.md)
+- [Chinese mushroom-substrate standard: inspected material requirements](sources/mushroom-substrate-china-research.md): NY/T 1935–2010 original inspection, scope and unresolved referenced documents.
 - [Chinese water chestnut: inspected evidence](sources/chinese-water-chestnut-research.md): Singapore and Australian regional instructions with cooking qualification and explicit route gaps.
 - [Chinese yam: Japanese nagaimo source review](sources/chinese-yam-research.md): Inspected identity, Japanese ground-route guidance and regional invasive-plant limits.
 - [Choy sum: inspected sources](sources/choy-sum-research.md): Identity, regional route differences and unadopted timing and nutrient claims.
