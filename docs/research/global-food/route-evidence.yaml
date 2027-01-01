@@ -65,3 +65,82 @@ records:
     sha256: 2b7bb2b920a8535cb821f00cbf8500ed4278ba75ab68f874112807ee786602e7
   - path: skills/steelthumb-almanac/references/sources/dill-research.md
     sha256: b247b93c7d06f890a0688d77d830f146321e4f5c7127e1b047c67a662c42c3c2
+- id: lettuce-home-aerated-dwc
+  target_ids:
+  - leaf-lettuce
+  systems:
+  - hydroponic-deep-water
+  climates: []
+  regions: []
+  scope: 'Home floating-support lettuce synthesis: system, sowing/transplant, nutrient monitoring, leaf
+    picking and reset. The original review covers 24 claims; cultivar, fertilizer and source-water inputs
+    remain prerequisites.'
+  limits: Named cultivar/product compatibility, pump and oxygen capacity, complete room controls and regional
+    performance. No climate or region is inferred from source institutions.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/hydroponic-lettuce-review.md
+    sha256: 2dcd74e80d4e606218ffbc9bf5cd70799794dd8c03ca01cb67410f7584303ef3
+  concepts:
+  - path: skills/steelthumb-almanac/references/systems/aerated-deep-water-culture.md
+    sha256: 73f247e875eb475f0a76c8dbaa0bc99606323f2f20fd64049de0de9e4cee6f42
+  - path: skills/steelthumb-almanac/references/procedures/grow-lettuce-aerated-dwc.md
+    sha256: d9542cd0c62b1b1aa965559511cba613c2f3abba57c7e078fc6510be485575fd
+  - path: skills/steelthumb-almanac/references/sources/home-hydroponic-lettuce-research.md
+    sha256: 7022e4813c3f8947ad5b32837048bb23316e96301509461ba56f9004f7709096
+  - path: skills/steelthumb-almanac/references/crops/leaf-lettuce.md
+    sha256: 1a4e9bb35fd255f10599e578f30307b1f6bbadfb80bb47eb42ab5e304b2de8ee
+- id: lettuce-established-aquaponic-bed
+  target_ids:
+  - leaf-lettuce
+  systems:
+  - aquaponic-media-bed
+  climates: []
+  regions: []
+  scope: Lettuce care in an established media bed, with readiness assessment. The original 25 claims and
+    six later readiness claims total 31; review supplements retain their separate scope.
+  limits: System construction, complete cycling, fish selection/stocking, species-specific limits, nursery
+    feeding, supplementation and climate control remain unresolved. A checklist does not supply an operating
+    recipe.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/aquaponic-lettuce-review.md
+    sha256: 1022a0234d1a3fd6bdd12e2625e02657f81b5c80b42ac1a4004162f80d939a64
+  concepts:
+  - path: skills/steelthumb-almanac/references/systems/aquaponic-media-beds.md
+    sha256: 1147184bbaeb8ddcce81c67ba9c70ef7bcb031dbb132fbbc635f0d4d3e4bbc00
+  - path: skills/steelthumb-almanac/references/procedures/assess-aquaponic-media-bed-readiness.md
+    sha256: c17478138c67bc1b0433a12097ae748546f2970a1b1ea745bce681c9a6057588
+  - path: skills/steelthumb-almanac/references/procedures/grow-lettuce-aquaponic-media-bed.md
+    sha256: 9db6b0d92bec6988e8ee724f27318c9ac88b62c3aa8b66962387c63305589ec9
+  - path: skills/steelthumb-almanac/references/sources/aquaponic-lettuce-research.md
+    sha256: 15d4e5f3a349e7b8cbeb6c671b3160614906fa62dbe8fad5f59658512dca5e3d
+  - path: skills/steelthumb-almanac/references/crops/leaf-lettuce.md
+    sha256: 1a4e9bb35fd255f10599e578f30307b1f6bbadfb80bb47eb42ab5e304b2de8ee
+- id: lettuce-aeroponic-methods-readiness
+  target_ids:
+  - leaf-lettuce
+  systems:
+  - aeroponic-root-chamber
+  climates: []
+  regions: []
+  scope: 'Published lettuce methods comparison and root-chamber readiness assessment: 23 claims. Continuous-spray
+    and intermittent-mist experiments remain distinct; this is not a complete food-growing route.'
+  limits: Exact crop nutrient recipe, delivery hardware, operating safeguards, harvest/reset and regional
+    transfer remain unresolved. Potato propagation checks are editorial mechanical transfers, not evidence
+    for a food-potato route. No experimental location is mapped as regional growing suitability.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/aeroponic-methods-review.md
+    sha256: a655efae3f3c7cdd508bae9e004289513d4d433cb23a1643e2bc4f6bdf081b72
+  concepts:
+  - path: skills/steelthumb-almanac/references/systems/aeroponic-root-chambers.md
+    sha256: c3aa992340c8944f22cb2a8c0d0eb6859f3ae4e1a5583c1f987ef24d38ae049d
+  - path: skills/steelthumb-almanac/references/procedures/assess-aeroponic-root-chamber.md
+    sha256: 64a2a9862d51036738fa0f402a56f86f309c06d56f775a7fc0426abf66b928e8
+  - path: skills/steelthumb-almanac/references/guides/aeroponic-lettuce-evidence.md
+    sha256: 84ebd622765ce987eb07c94eda70306a5603441265995ad0e4d586a730e96580
+  - path: skills/steelthumb-almanac/references/sources/aeroponic-systems-research.md
+    sha256: 60fe19546c4a5103441faa8530e5eb3278bc3e2aab084d70a6313d2e460e4b55
+  - path: skills/steelthumb-almanac/references/crops/leaf-lettuce.md
+    sha256: 1a4e9bb35fd255f10599e578f30307b1f6bbadfb80bb47eb42ab5e304b2de8ee

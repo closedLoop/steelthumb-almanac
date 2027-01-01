@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-2 map records refer to 2 of 545 candidate names/purposes; 543 have no map record yet. These are mapping counts, not research-quality counts.
+5 map records refer to 3 of 545 candidate names/purposes; 542 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 
@@ -27,6 +27,59 @@ Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: nordic.
 - [care-for-dill](../../../skills/steelthumb-almanac/references/procedures/care-for-dill.md)
 - [dill](../../../skills/steelthumb-almanac/references/crops/dill.md)
 - [dill-research](../../../skills/steelthumb-almanac/references/sources/dill-research.md)
+
+### lettuce-aeroponic-methods-readiness
+
+Targets: leaf-lettuce. Mapped: 2027-01-01.
+
+Published lettuce methods comparison and root-chamber readiness assessment: 23 claims. Continuous-spray and intermittent-mist experiments remain distinct; this is not a complete food-growing route.
+
+**Not established:** Exact crop nutrient recipe, delivery hardware, operating safeguards, harvest/reset and regional transfer remain unresolved. Potato propagation checks are editorial mechanical transfers, not evidence for a food-potato route. No experimental location is mapped as regional growing suitability.
+
+Contexts: systems: aeroponic-root-chamber; climates: not assigned; regions: not assigned.
+
+[Scoped review](../../../docs/research/global-food/aeroponic-methods-review.md). Snapshotted concept files:
+
+- [aeroponic-root-chambers](../../../skills/steelthumb-almanac/references/systems/aeroponic-root-chambers.md)
+- [assess-aeroponic-root-chamber](../../../skills/steelthumb-almanac/references/procedures/assess-aeroponic-root-chamber.md)
+- [aeroponic-lettuce-evidence](../../../skills/steelthumb-almanac/references/guides/aeroponic-lettuce-evidence.md)
+- [aeroponic-systems-research](../../../skills/steelthumb-almanac/references/sources/aeroponic-systems-research.md)
+- [leaf-lettuce](../../../skills/steelthumb-almanac/references/crops/leaf-lettuce.md)
+
+### lettuce-established-aquaponic-bed
+
+Targets: leaf-lettuce. Mapped: 2027-01-01.
+
+Lettuce care in an established media bed, with readiness assessment. The original 25 claims and six later readiness claims total 31; review supplements retain their separate scope.
+
+**Not established:** System construction, complete cycling, fish selection/stocking, species-specific limits, nursery feeding, supplementation and climate control remain unresolved. A checklist does not supply an operating recipe.
+
+Contexts: systems: aquaponic-media-bed; climates: not assigned; regions: not assigned.
+
+[Scoped review](../../../docs/research/global-food/aquaponic-lettuce-review.md). Snapshotted concept files:
+
+- [aquaponic-media-beds](../../../skills/steelthumb-almanac/references/systems/aquaponic-media-beds.md)
+- [assess-aquaponic-media-bed-readiness](../../../skills/steelthumb-almanac/references/procedures/assess-aquaponic-media-bed-readiness.md)
+- [grow-lettuce-aquaponic-media-bed](../../../skills/steelthumb-almanac/references/procedures/grow-lettuce-aquaponic-media-bed.md)
+- [aquaponic-lettuce-research](../../../skills/steelthumb-almanac/references/sources/aquaponic-lettuce-research.md)
+- [leaf-lettuce](../../../skills/steelthumb-almanac/references/crops/leaf-lettuce.md)
+
+### lettuce-home-aerated-dwc
+
+Targets: leaf-lettuce. Mapped: 2027-01-01.
+
+Home floating-support lettuce synthesis: system, sowing/transplant, nutrient monitoring, leaf picking and reset. The original review covers 24 claims; cultivar, fertilizer and source-water inputs remain prerequisites.
+
+**Not established:** Named cultivar/product compatibility, pump and oxygen capacity, complete room controls and regional performance. No climate or region is inferred from source institutions.
+
+Contexts: systems: hydroponic-deep-water; climates: not assigned; regions: not assigned.
+
+[Scoped review](../../../docs/research/global-food/hydroponic-lettuce-review.md). Snapshotted concept files:
+
+- [aerated-deep-water-culture](../../../skills/steelthumb-almanac/references/systems/aerated-deep-water-culture.md)
+- [grow-lettuce-aerated-dwc](../../../skills/steelthumb-almanac/references/procedures/grow-lettuce-aerated-dwc.md)
+- [home-hydroponic-lettuce-research](../../../skills/steelthumb-almanac/references/sources/home-hydroponic-lettuce-research.md)
+- [leaf-lettuce](../../../skills/steelthumb-almanac/references/crops/leaf-lettuce.md)
 
 ### pea-indoor-environment
 
@@ -64,13 +117,13 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | greenhouse-unheated | 0 |
 | greenhouse-heated-cooled | 0 |
 | hydroponic-nutrient-film | 0 |
-| hydroponic-deep-water | 0 |
+| hydroponic-deep-water | 1 |
 | hydroponic-substrate-drip | 0 |
 | hydroponic-noncirculating | 0 |
-| aquaponic-media-bed | 0 |
+| aquaponic-media-bed | 1 |
 | aquaponic-raft | 0 |
 | aquaponic-nutrient-film | 0 |
-| aeroponic-root-chamber | 0 |
+| aeroponic-root-chamber | 1 |
 | microgreen-substrate-tray | 1 |
 | microgreen-mat | 0 |
 | mushroom-indoor-substrate | 0 |

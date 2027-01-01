@@ -25,3 +25,5 @@ Hashes detect local byte changes, not evidence truth, remote changes or complete
 Extended the build-crop-knowledge research reference with the review-backed mapping workflow. Its earlier batch guidance already preserved scoped decisions; the concrete gap at corpus scale was discoverability and stale-reference detection without a second crop-status inventory. The new paragraph links the project convention, requires manual scope inspection, rejects country-to-climate inference, and separates hashes/navigation from fidelity.
 
 Next backfill existing reviews after inspecting each actual route, then use substantive missing decisions to prioritize research while continuing regional crop discovery. Completing map coverage would not complete the original global food-almanac objective. All global coverage states remain unassessed.
+
+Follow-up: [water-system mapping and CISH evidence review](water-route-map-review.md) adds three scoped lettuce mappings and records why a newly retrieved dilution reference does not complete the aeroponic recipe.
