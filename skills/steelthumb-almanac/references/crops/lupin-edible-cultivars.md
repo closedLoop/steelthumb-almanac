@@ -51,6 +51,7 @@ This hub organizes food-purpose selections rather than treating all plants calle
 
 | Decision | Owning guidance |
 | --- | --- |
+| Named stock | [Celina identity and supplier-use distinctions](../cultivars/celina-white-lupin.md); no food-grade batch guaranteed |
 | Food suitability | [Seed choice is not batch assessment](../guides/lupin-food-assessment.md) |
 | Establish white lupin | [Regional depth and viable-seed density](../procedures/plant-white-lupin.md) |
 | Site and inoculation | [Select suitable ground and compatible inoculant](../procedures/plant-white-lupin.md#material) |

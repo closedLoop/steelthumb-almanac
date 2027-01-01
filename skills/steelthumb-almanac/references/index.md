@@ -532,6 +532,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cardon argenté épineux de Plainpalais](cultivars/cardoon-argente-epineux-plainpalais.md): Spiny Geneva cardoon selection described in the regional product specification.
 - [Celeriac Brilliant](cultivars/celeriac-brilliant.md): Named celeriac selection with a supplier maturity estimate.
 - [Celery Tango](cultivars/celery-tango.md): Named open-pollinated stalk celery with supplier seedling instructions and maturity basis.
+- [Celina white lupin](cultivars/celina-white-lupin.md): Named white-lupin identity with supplier-use distinctions and batch-quality limitations.
 - [Celtuce: Summer 38](cultivars/celtuce-summer38.md): Preliminary Davis seasonal observations for a named stem-lettuce cultivar.
 - [Chia: Mexican White (Strictly Medicinal Seeds)](cultivars/chia-mexican-white.md): Supplier-defined white-seeded selection with scoped establishment directions.
 - [Clove currant Crandall](cultivars/clove-currant-crandall.md): Named nursery selection with a Dutch row-layout branch and incomplete fruit-growing guidance.

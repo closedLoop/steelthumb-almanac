@@ -70,6 +70,8 @@ BfR’s 2025 assessment does not recommend a general household method for debitt
 <a id="allergen"></a>
 Lupin can cause allergic reactions, including cross-reactions in people with peanut allergy.[^bfr-lupin]
 
+The [Celina evidence comparison](../cultivars/celina-white-lupin.md) illustrates why named stock still needs lot-specific assessment.
+
 Before planting for food, ask the seed supplier and intended laboratory/processor how the exact species, cultivar and small harvest lot will be assessed. Retain the batch identifier through cleaning, sampling and processing. Obtain the laboratory's sample instructions and a qualified interpretation for the intended finished food; this guide sets no universal legal threshold or safe serving amount.
 
 A visibly mature crop or a “sweet” label does not complete that assessment. Do not use tasting as the analytical release test for an unknown harvest. If the assessment or suitable food-processing route cannot be obtained, keep the batch out of the planned food use rather than substituting an improvised soak or fermentation.
