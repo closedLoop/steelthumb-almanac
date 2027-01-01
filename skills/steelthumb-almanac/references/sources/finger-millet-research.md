@@ -14,6 +14,13 @@ sources:
 - id: tnau-finger
   title: TNAU Agritech — Crop Production, Ragi
   resource: https://agritech.tnau.ac.in/agriculture/millets_ragi.html
+- id: lfsp-small-grains
+  title: LFSP Zimbabwe — Production Guide for Small Grains; publication date unspecified
+  resource: https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf
+- id: agritex-2008
+  title: AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008);
+    compiled by S. Chikobvu, edited by F. Gamu and S. Mangena
+  resource: https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -41,3 +48,12 @@ KALRO's training download failed. The 2025 ICRISAT small-millet GAP record was a
 [^nasarri-finger]: [Wanyera et al. — NaSARRI Finger Millet Production Guide (Zenodo record dated 2021)](https://zenodo.org/records/13889222).
 [^hope-finger]: [Mgonja et al. 2013 — Integrated Blast and Weed Management and Microdosing in Finger Millet](https://oar.icrisat.org/7607/1/A-HOPE-Project.pdf).
 [^tnau-finger]: [TNAU Agritech — Crop Production, Ragi](https://agritech.tnau.ac.in/agriculture/millets_ragi.html).
+
+## Zimbabwe establishment evidence — 2026-12-31
+
+Read LFSP's original PDF and visually inspected rendered printed pages 9, 12 and 13, checking the finger-millet entries in conventional-method columns. The cover identifies LFSP Zimbabwe with government, FAO and UKaid marks; no author/date inferred from the upload path. Three concise claims extend planting and care, with the crop-specific basin exclusion retained.[^lfsp-small-grains]
+
+Read AGRITEX's original finger-millet planting prose on printed page 41 and its April 2008 cover credits. Its surface-sowing statement remains a conflicting account, not a correction asserted without evidence. The [planting owner](../procedures/plant-finger-millet.md#zimbabwe-cover) requires local resolution. No mass-rate conversion, cultivar yield claim, chemical treatment or full storage method imported. Neither source is counted as a new independent experiment. Original summaries only; no PDF, table or image redistributed.
+
+[^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf).
+[^agritex-2008]: [AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008)](https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf), compiled by S. Chikobvu, edited by F. Gamu and S. Mangena.

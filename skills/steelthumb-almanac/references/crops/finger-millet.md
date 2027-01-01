@@ -36,7 +36,8 @@ Scope: mature cultivated grain. This is not the same crop as [pearl millet](pear
 | --- | --- |
 | Material and season | [Identified seed and start of rains](../procedures/plant-finger-millet.md#season) |
 | Layout | [30 cm rows](../procedures/plant-finger-millet.md#rows), later [15 cm between plants](../procedures/care-for-finger-millet.md#thin) |
-| Sowing depth | Cover with loose soil; exact depth unresolved for this Ugandan route |
+| Zimbabwe alternative | [LFSP row geometry](../procedures/plant-finger-millet.md#zimbabwe-layout) and [thinning](../procedures/care-for-finger-millet.md#zimbabwe-thin); [conflicting cover/surface instructions](../procedures/plant-finger-millet.md#zimbabwe-cover) require local resolution. |
+| Ugandan sowing depth | Cover with loose soil; exact depth unresolved for this Ugandan route |
 | Seed rate | [Conflicting mass rates in the same guide](../procedures/plant-finger-millet.md#seed-rate-conflict); confirm the actual lot's instructions |
 | Nutrients | [Named fertilizer-product rate](../procedures/plant-finger-millet.md#fertilizer) needs a locally appropriate product/soil decision |
 | Weeding | [First check two weeks after emergence; second two weeks later](../procedures/care-for-finger-millet.md#weed) |

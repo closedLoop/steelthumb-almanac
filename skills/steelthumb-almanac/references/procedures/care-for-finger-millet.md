@@ -10,6 +10,9 @@ sources:
 - id: hope-finger
   title: Mgonja et al. 2013 — Integrated Blast and Weed Management and Microdosing in Finger Millet
   resource: https://oar.icrisat.org/7607/1/A-HOPE-Project.pdf
+- id: lfsp-small-grains
+  title: LFSP Zimbabwe — Production Guide for Small Grains; publication date unspecified
+  resource: https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -70,6 +73,21 @@ steelthumb:
     - source_id: hope-finger
       relation: supports
       locator: Part 1, Field hygiene, printed page 7 (PDF page 15)
+  - id: zimbabwe-thin
+    kind: descriptive
+    statement: LFSP thins finger millet to 10 cm at 2–3 weeks after germination or the 3–4-leaf stage.
+    applicability:
+      conditions: Zimbabwe finger millet grain guidance; source-specific conventional-row account, not the
+        Ugandan route.
+    evidence:
+    - source_id: lfsp-small-grains
+      relation: supports
+      locator: Printed p. 13, Conventional method column
+    quantity:
+      property: final_in_row_spacing
+      unit: cm
+      value: 10
+      basis: Individual retained plants; timing begins at germination, not sowing.
   relations:
   - predicate: applies_to
     target: /crops/finger-millet.md
@@ -94,6 +112,13 @@ Avoid field work during rain or heavy dew; wash tools after use in blast-affecte
 <a id="diseased-thresh"></a>
 Do not thresh or winnow diseased finger millet plants in the field.[^hope-finger]
 
+## Zimbabwe thinning branch
+
+<a id="zimbabwe-thin"></a>
+LFSP thins finger millet to 10 cm at 2–3 weeks after germination or the 3–4-leaf stage.[^lfsp-small-grains]
+
+Use this with the [Zimbabwe row-method branch](plant-finger-millet.md#zimbabwe-layout), once its depth conflict is resolved. Record emergence and leaf stage, inspect the stand before thinning, and measure the retained plants. Do not impose this spacing on the Uganda branch. If age and leaf stage diverge, obtain local crop-stage guidance; no equivalence is proven. Recheck the surviving stand and moisture afterward. These follow-up steps are editorial implementation, not measured transplant or thinning outcomes.
+
 ## Observe before assigning a cause
 
 Editorial inspection sequence: distinguish a thin stand from a dense weedy stand, and leaf spots from a damaged neck or poorly filled head. Compare affected and nearby unaffected plants, record distribution and recent weather, and photograph lesions and whole heads. Missing grain alone is not a confirmed blast diagnosis; seek local plant-health assessment when the distinction is unclear.
@@ -105,3 +130,5 @@ Water management is still a gap: rain-onset sowing does not specify an irrigatio
 
 [^nasarri-finger]: [Wanyera et al. — NaSARRI Finger Millet Production Guide (Zenodo record dated 2021)](https://zenodo.org/records/13889222).
 [^hope-finger]: [Mgonja et al. 2013 — Integrated Blast and Weed Management and Microdosing in Finger Millet](https://oar.icrisat.org/7607/1/A-HOPE-Project.pdf).
+
+[^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf), printed p. 13.

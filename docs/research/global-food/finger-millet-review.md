@@ -37,3 +37,15 @@ Executed checks are recorded below; full OKF/PROV conformance and field efficacy
 - `git diff --check`: **PASS**.
 
 The global objective remains active. No commit, publication or fabricated field outcome was added.
+
+## Zimbabwe row-method extension and depth conflict — 2026-12-31
+
+Previous goal turn was progress: 9235d72 added pearl-millet care and was pushed. Starting worktree clean. Codex read the LFSP original PDF and re-inspected the previously rendered original pages 9, 12 and 13 for finger-millet-specific conventional columns. Also reopened AGRITEX's finger-millet planting prose on printed page 41; the original cover establishes April 2008 and compiler/editor credit. No pearl-millet crop values were transferred to finger millet.
+
+Four new claims span planting and care: crop-specific geometry, source-reported cover, the conflicting surface-sowing account, and thinning. All claim/body/card links and quantity bases were checked. The numerical covering value is retained as a reported unresolved direction, not promoted to an executable universal recommendation. The basin method is excluded for this crop by the source. Zimbabwe guidance does not repair the separate Ugandan mass-rate conflict by assumption.
+
+Scoped extension I/S/F/C/Q/T/D/G/O/N: **3/3/4/4/3/2/3/4/4/4 = 82.5/100** (research 35, usefulness 27.5, structure/navigation 20 subject to checks below). Named stock, soil context and the depth conflict limit research applicability and task completion. Reader must obtain a local depth decision before sowing, then can mark the selected rows, place seed, monitor emergence/stage and use the matching thinning branch. Failed positions prompt depth/crust/moisture inspection; timing divergence needs local assessment. No release blocker for this explicitly partial draft, but a claim of complete Zimbabwe establishment would be unsupported. Older claims and whole-crop scores are not renewed.
+
+Existing skills require retaining conflicting evidence and respecting crop/table-column scope; no added rule needed. No source asset, trial result or field observation invented. Next: obtain current named-lot depth guidance, resolve Uganda's separate gaps, and research calibrated processing/storage and regional irrigation. Global objective stays active.
+
+Final PASS: repository and standalone-copy validation (2744 documents, 9056 claims, 17055 local references), index generation (2743 concepts, seven types), registry integrity (499 candidates, 487 linked profiles, 22 system queues), and `git diff --check`. Four new claim/source/body comparisons and relevant table columns manually inspected. Full specification conformance, local emergence performance, depth-conflict resolution and comprehensive global coverage remain unverified.

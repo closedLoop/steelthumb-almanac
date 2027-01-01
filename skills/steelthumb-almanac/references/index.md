@@ -1669,7 +1669,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant European hazelnut in a UK garden](procedures/plant-european-hazelnut-uk.md): Establish nursery-prepared bare-root nut-purpose stock using RHS planting guidance.
 - [Plant fava beans for food](procedures/plant-fava-bean.md): Direct sow a selected regional soil route; retain partial dwarf-container coverage.
 - [Plant fenugreek for the chosen harvest](procedures/plant-fenugreek.md): Keep regional seed and leafy establishment decisions separate.
-- [Plant finger millet in rows](procedures/plant-finger-millet.md): Establish a scoped Ugandan grain crop while retaining unresolved seed-rate and depth inputs.
+- [Plant finger millet in rows](procedures/plant-finger-millet.md): Separate Ugandan and Zimbabwe grain-establishment accounts with unresolved seed-rate and depth evidence.
 - [Plant garden nasturtiums](procedures/plant-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
 - [Plant garlic](procedures/plant-garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
 - [Plant golden currant: California supplier branch](procedures/plant-golden-currant.md): Container-stock planting from one nursery, with variety confirmation and disclosed western-currant transfer.
