@@ -2468,6 +2468,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Water spinach in Singapore soil containers](guides/water-spinach-singapore-soil.md): NParks container and care guidance, with remaining sowing and feeding inputs explicit.
 - [What Western Australian burdock trials establish](guides/burdock-western-australia-trials.md): Regional evidence for questioning soaking, bed-shape and spacing assumptions.
 - [Wild rocket soilless evidence: Foggia trial](guides/wild-rocket-soilless-evidence.md): Experimental system and salinity context, scoped yield comparisons and unresolved nutrient-formula mapping.
+- [Wine-cap containers: Johnny’s method and missing inputs](guides/wine-cap-container-planning.md): A top-fruiting container planning branch with species boundaries, bag-unit and drainage gaps retained.
 - [Winged bean in Japan: Okinawa and Nara routes](guides/winged-bean-japan.md): Regional season and training guidance without conflating cultivar or climate.
 - [Wirewood taxonomy and propagation boundaries](guides/wirewood-evidence.md): Current names and the limits of older treatment and performance reports.
 - [Xianyu kale hydroponic depth experiment](guides/kale-xianyu-hydroponic-depth.md): Original plant-factory methods with liquid-depth, circulation and transfer boundaries.
@@ -3153,6 +3154,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Whole-teff cooking evidence](sources/teff-cooking-research.md): Source-specific texture methods, shared OSU lineage and unresolved storage and regional-food questions.
 - [Wild rocket research sources](sources/wild-rocket-research.md): Lifecycle labels, garden versus dense-cutting layouts and retained system gaps.
 - [Wine cap: inspected sources](sources/wine-cap-research.md): Source passages, product scope and unresolved differences for outdoor wine cap beds.
+- [Wine-cap container source inspection](sources/wine-cap-container-research.md): Johnny’s two-species technical sheet, container scope and missing specifications.
 - [Winged bean Japanese research sources](sources/winged-bean-japan-research.md): Original Japanese cultivar and regional evidence, including protected-crop failures.
 - [Winged bean research sources](sources/winged-bean-research.md): Inspected originals, contradictory timelines and separated food purposes.
 - [Winter-squash research sources](sources/winter-squash-research.md): Regional establishment and postharvest evidence with explicit type exceptions.

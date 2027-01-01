@@ -51,3 +51,7 @@ This is a North American supplier route, not evidence for every regional climate
 
 
 [^illinois-beds]: [Bed Farming — Illinois Extension](https://extension.illinois.edu/mushrooms/bed-farming).
+
+## Container planning
+
+[Johnny’s top-fruiting container branch](../guides/wine-cap-container-planning.md) preserves source-specific layering and dose units. Bag size, vessel preparation/drainage, environmental controls and winter persistence remain unresolved.
