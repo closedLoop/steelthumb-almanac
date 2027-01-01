@@ -31,6 +31,8 @@ Inspected 2026-09-28. Original summaries are MIT; the linked publications retain
 
 RHS avoids newly incorporated organic matter immediately before sowing; USU recommends compost incorporation during preparation. These different regional prescriptions remain unresolved rather than averaged. The UK branch uses previously improved soil; local soil assessment supplies the fertility decision. A bed needing immediate amendment needs a deliberate route decision before sowing.[^rhs-parsnip][^usu-parsnip]
 
+Later [storage research](parsnip-storage-research.md) supports a handling task while retaining the duration differences below.
+
 ## Unclosed decisions
 
 Iowa discourages containers for these taproots. That broad statement does not establish impossibility in every container, nor supply a working depth or cultivar. Seek a named short-root selection and direct container instructions before authoring a pot/bag branch.[^isu-parsnip]

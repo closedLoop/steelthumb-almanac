@@ -1932,6 +1932,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
 - [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
 - [Store chicory roots before forcing](procedures/store-chicory-roots.md): A supplier cold-storage branch with humidity, packaging and inspection controls.
+- [Store harvested parsnip roots](procedures/store-parsnip.md): Select, trim and refrigerate roots while monitoring conditions and quality.
 - [Sun-dry and inspect rice paddy: Philippine guidance](procedures/dry-rice-paddy-philippines.md): A threshed-paddy drying and monitoring route with explicit measurement limits.
 - [Sun-dry partially dried shelled maize on a sheet](procedures/sun-dry-shelled-grain-maize.md): FAO smallholder drying actions with local conditions and endpoint requirements left explicit.
 - [Support naranjilla plants and fruiting branches](procedures/support-naranjilla.md): Individual supports for Ecuadorian field-grown juice naranjilla, with a separate branch-propping option.
@@ -2647,6 +2648,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Papaya Indian nursery research sources](sources/papaya-india-research.md): Inspected university and ICAR nursery guidance, with regional conflicts and excluded instructions.
 - [Papaya research sources](sources/papaya-research.md): Florida nursery establishment and Hawaii home-harvest evidence with retained source limitations.
 - [Parsley: inspected sources](sources/parsley-research.md): Source-specific establishment and care guidance for leaf parsley.
+- [Parsnip storage research](sources/parsnip-storage-research.md): Storage handling evidence, distinct duration estimates and household limits.
 - [Parsnip: inspected sources](sources/parsnip-research.md): Regional source scope, soil-preparation differences and unclosed storage/container questions.
 - [Passionfruit Research Notes: Sources, Conflicting Practice, and Knowledge Gaps](sources/passionfruit-research.md): Source ledger for Passiflora edulis covering Hawaii extension circular AEC-345, Florida FSHS horticultural trials, Morton Fruits of Warm Climates, GRIN-Global taxonomy, NParks, and 2026 Mediterranean pathology literature.
 - [Pawpaw Research Sources](sources/pawpaw-research.md)

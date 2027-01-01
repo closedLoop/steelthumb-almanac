@@ -67,7 +67,7 @@ For an overwintered Utah crop, harvest before new leaves grow because root quali
 
 Inspect for cracks, branching, decay and tunnels; refer unexplained damage to [the care checks](care-for-parsnip.md). Do not classify a damaged root as fit to eat from this procedure alone.
 
-The spring endpoint is a boundary for an already overwintered crop, not instructions to overwinter in every climate. Frozen-soil access, mulch specification and waterlogging need local evidence. Refrigerator storage durations differ among the inspected sources; no combined duration is adopted. Obtain a complete preparation/storage route before planning long keeping. Food preservation and seed harvest remain separate tasks. [Crop hub](../crops/parsnip.md).
+The spring endpoint is a boundary for an already overwintered crop, not instructions to overwinter in every climate. Frozen-soil access, mulch specification and waterlogging need local evidence. Refrigerator storage durations differ among the inspected sources; no combined duration is adopted. Use the separately scoped [fresh-root storage task](store-parsnip.md) for handling and condition checks; its unresolved duration is not a long-keeping promise. Food preservation and seed harvest remain separate tasks. [Crop hub](../crops/parsnip.md).
 
 
 [^rhs-parsnip]: [RHS Advice Team — How to grow parsnips](https://www.rhs.org.uk/vegetables/parsnips/grow-your-own).

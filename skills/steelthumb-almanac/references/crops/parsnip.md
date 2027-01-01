@@ -43,6 +43,7 @@ Use labeled cultivated seed; this collection does not identify wild plants. Keep
 | Moisture / weeds | [Care procedure](../procedures/care-for-parsnip.md) |
 | Handling | [Protect skin while working](../procedures/care-for-parsnip.md#handling) |
 | Harvest | [UK readiness and physical lifting](../procedures/harvest-parsnip.md) |
+| Fresh-root storage | [Selection, trimming, perforated bags and condition checks](../procedures/store-parsnip.md); no guaranteed duration. |
 | Pot / bag | Dimensions, cultivar and complete care route unresolved; see [source limitations](../sources/parsnip-research.md). |
 | Greenhouse / hydroponic / aquaponic / aeroponic | No validated root-production settings researched yet. |
 
