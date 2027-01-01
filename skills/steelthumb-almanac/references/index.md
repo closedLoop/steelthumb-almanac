@@ -1435,6 +1435,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest cultivated golden oysters](procedures/harvest-golden-oyster.md): Supplier harvest mechanics and culinary cue, with food-storage and preservation gaps explicit.
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
 - [Harvest cultivated purslane leaves and stems](procedures/harvest-purslane.md): Physical picking with a retained base and separately scoped leaf-age flavour guidance.
+- [Harvest cultivated rampion leaves and roots](procedures/harvest-rampion.md): Pre-flowering root selection and young-leaf collection, with conflicting French harvest advice retained.
 - [Harvest cultivated watercress shoots](procedures/harvest-watercress.md): Keep harvest height, retained stems and food-safety decisions separate.
 - [Harvest cultivated wine caps](procedures/harvest-wine-cap.md): Separate identification from harvest readiness and physical removal.
 - [Harvest curry leaves for fresh use](procedures/harvest-curry-leaf.md): Field timing context and explicitly editorial small-scale leaf picking.

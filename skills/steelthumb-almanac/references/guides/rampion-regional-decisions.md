@@ -53,7 +53,7 @@ The broad window does not guarantee every sowing within it succeeds. The sheet d
 
 The [indoor nursery task](../procedures/sow-rampion-indoors.md) is a UK supplier sequence, not a Florida trial. Outdoor calendar transfer needs local evidence. The [Québec direct-sowing task](../procedures/sow-rampion-quebec.md) now provides a separate supplier layout through thinning. Florida vegetable spacing and Chiltern’s much wider planting-out spacing remain unreconciled; no universal layout is adopted. Select the actual stock, route and aftercare plan before planting.
 
-Next resolve sowing-to-harvest stage cues, physical harvest and food handling for the selected stock. Ornamental flowering directions are not automatically root-crop instructions. [Source notes](../sources/rampion-research.md) retain attribution and exclusions; no regional or climate queue is closed by these accounts.
+The [harvest task](../procedures/harvest-rampion.md) now supplies a French-source pre-flowering root route and young-leaf collection, retaining a conflicting self-seeding account. Next resolve local root size, repeat leaf picking and food handling for the selected stock. Ornamental flowering directions are not automatically root-crop instructions. [Source notes](../sources/rampion-research.md) retain attribution and exclusions; no regional or climate queue is closed by these accounts.
 
 
 [^ifas-rampion]: [James M. Stephens — Rampion—Campanula rapunculus L., UF/IFAS HS655; revised September 2015, reviewed October 2018; Growables mirror](https://www.growables.org/informationVeg/documents/Rampion.pdf).

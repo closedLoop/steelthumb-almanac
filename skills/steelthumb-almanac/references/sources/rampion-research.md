@@ -1,13 +1,13 @@
 ---
 type: Source
 title: Rampion research boundaries
-description: Inspected extension and supplier sources, regional conflicts and incomplete
-  food routes.
+description: Inspected extension and supplier sources, regional conflicts and incomplete food
+  routes.
 status: draft
 sources:
 - id: ifas-rampion
-  title: James M. Stephens — Rampion—Campanula rapunculus L., UF/IFAS HS655; revised
-    September 2015, reviewed October 2018; Growables mirror
+  title: James M. Stephens — Rampion—Campanula rapunculus L., UF/IFAS HS655; revised September
+    2015, reviewed October 2018; Growables mirror
   resource: https://www.growables.org/informationVeg/documents/Rampion.pdf
 - id: chiltern-rampion
   title: Chiltern Seeds — Campanula rapunculus, catalogue 265J; undated
@@ -16,9 +16,20 @@ sources:
   title: Royal Horticultural Society — Campanula rapunculus plant profile; undated
   resource: https://www.rhs.org.uk/plants/41753/campanula-rapunculus/details
 - id: lsdp-rampion
-  title: La Société des Plantes — raiponce bio, Campanula rapunculus; Kamouraska,
-    Québec; undated product page
+  title: La Société des Plantes — raiponce bio, Campanula rapunculus; Kamouraska, Québec;
+    undated product page
   resource: https://www.lasocietedesplantes.com/produits/raiponce/
+- id: aujardin-rampion
+  title: Au Jardin — Raiponce légume, Campanula rapunculus; published 19 March 2020
+  resource: https://www.aujardin.info/plantes/campanula-rapunculus.php
+- id: aromantique-rampion
+  title: Pépinière Arom’Antique — Campanule raiponce Bio; undated product page, Parnans, Drôme,
+    France
+  resource: https://www.plantearomatique.com/nos-plantes/83-155-campanule-raiponce-3.html
+- id: jardiner-rampion
+  title: 'Jardiner Malin — Campanule Raiponce : une fleur pour le jardin et le potager; webpage
+    revision unspecified'
+  resource: https://www.jardiner-malin.fr/fiche/raiponce-fleur.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -32,7 +43,7 @@ Read Chiltern's product identity, classification, Germination, Growing and Culti
 
 Read RHS identity, conditions and cultivation/pest/disease fields.[^rhs-rampion] Only qualitative site guidance is adopted. Winter survival ratings are not food-yield evidence, and listed possible diseases are not diagnoses. No photographs or illustrations are reproduced.
 
-The Missouri Botanical Garden page could not be retrieved. A Québec supplier and historical French vegetable texts remain leads: substantive passages were not inspected, so search snippets supply no claims. The [regional guide](../guides/rampion-regional-decisions.md) and [crop](../crops/rampion.md) distinguish supported nursery work from incomplete outdoor tasks. Next obtain local edible-crop spacing, aftercare, root/leaf harvest cues and storage, plus attributed cultural and controlled-system evidence. This is original synthesis; no outcomes or complete growing route are asserted.
+The Missouri Botanical Garden page could not be retrieved. At the initial inspection, the Québec supplier and historical French vegetable texts were leads only; the supplier follow-up below supersedes that access status. The historical texts remain uninspected, and search snippets supply no claims. The [regional guide](../guides/rampion-regional-decisions.md) and [crop](../crops/rampion.md) distinguish supported nursery work from incomplete outdoor tasks. Next obtain local edible-crop spacing, aftercare, root/leaf harvest cues and storage, plus attributed cultural and controlled-system evidence. This is original synthesis; no outcomes or complete growing route are asserted.
 
 
 [^ifas-rampion]: [James M. Stephens — Rampion—Campanula rapunculus L., UF/IFAS HS655; revised September 2015, reviewed October 2018; Growables mirror](https://www.growables.org/informationVeg/documents/Rampion.pdf).
@@ -51,6 +62,22 @@ The page quotes an older household text for an informal edible-root size cue. Th
 
 Also retrieved and read Isabelle C.'s Gerbeaud article, updated 23 December 2018, including sowing, care and harvest sections. It describes harvesting after self-seeding, which was not reconciled with an annual vegetable route. Its planting calendars, pest-resistance and food-use generalizations were not adopted. Read the Graines Baumaux product description as another seasonal lead; no additional claim adopted. No source is treated as a comparative trial or a community-wide cultural account.
 
-Next resolve the Québec seedbed broadcast/row arrangement with the producer, local water/nutrients and physical harvest/readiness. The new plant and row spacing belong to that supplier route; differences from Florida and Chiltern remain unresolved rather than averaged into one optimum.
+Next resolve the Québec seedbed broadcast/row arrangement with the producer and local water/nutrients. The harvest follow-up below adds a separate French stage/collection route; its local transfer remains unresolved. The new plant and row spacing belong to that supplier route; differences from Florida and Chiltern remain unresolved rather than averaged into one optimum.
 
 [^lsdp-rampion]: [La Société des Plantes — raiponce bio, Campanula rapunculus; Kamouraska, Québec; undated product page](https://www.lasocietedesplantes.com/produits/raiponce/).
+
+<a id="harvest-follow-up"></a>
+
+## Harvest follow-up
+
+On 2027-01-01, read Au Jardin's identity, description, ornamental versus vegetable cultivation and sowing sections, including its publication credit.[^aujardin-rampion] Read Arom’Antique's botanical, cultivation, harvest, culinary and FAQ sections and nursery location.[^aromantique-rampion] Read Jardiner Malin's identity, cultivation, harvest and FAQ sections.[^jardiner-rampion] The [harvest task](../procedures/harvest-rampion.md) adopts five narrow statements; no comparative trial or independent grower outcome is inferred from agreement between webpages.
+
+The pre-flowering and post-self-seeding accounts remain conflicting. Jardiner Malin also calls the plant perennial, unlike the biennial framing in the other accounts; that classification is not adopted. Its lifting method is separated from its timing. Botanical size ranges are not harvest-size thresholds. Nursery hardiness fields differ internally and are not adopted. Medical claims, flower use, native-range generalizations, pest resistance, soil amendments, container sizing and product availability were not added to the crop. No image is reproduced.
+
+Next ask producers for stage-specific root quality, physical harvest demonstrations and the effect of repeated leaf picking, then inspect a suitable fresh-produce handling source. Historical texts remain leads rather than modern operating instructions. French advice does not close the Québec, Florida or global growing routes.
+
+[^aujardin-rampion]: [Au Jardin — Raiponce légume, Campanula rapunculus; published 19 March 2020](https://www.aujardin.info/plantes/campanula-rapunculus.php).
+
+[^aromantique-rampion]: [Pépinière Arom’Antique — Campanule raiponce Bio; undated product page, Parnans, Drôme, France](https://www.plantearomatique.com/nos-plantes/83-155-campanule-raiponce-3.html).
+
+[^jardiner-rampion]: [Jardiner Malin — Campanule Raiponce : une fleur pour le jardin et le potager; webpage revision unspecified](https://www.jardiner-malin.fr/fiche/raiponce-fleur.html).

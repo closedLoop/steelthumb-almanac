@@ -57,7 +57,7 @@ Obtain correctly labeled cultivated seed. This entry concerns the named species,
 | Outdoor season / spacing | [Québec direct-sowing and thinning](../procedures/sow-rampion-quebec.md) and [regional differences](../guides/rampion-regional-decisions.md); choose the applicable stock/route. |
 | Light / soil | [Site guidance](#site); water quantities, nutrients and soil-specific amendments unresolved. |
 | Failure | [Emergence and seedling-collapse checks](../procedures/sow-rampion-indoors.md#follow-up); [regional timing uncertainty](../guides/rampion-regional-decisions.md#failure). |
-| Harvest / handling | Food parts identified above; operational root/leaf readiness, picking, washing and storage need evidence. |
+| Harvest / handling | [Young leaves and pre-flowering roots](../procedures/harvest-rampion.md); local root size, timing conflicts and washing/storage remain unresolved. |
 | Other systems | Mature container, greenhouse, hydroponic, aquaponic and aeroponic food routes unassessed. Indoor propagation alone does not establish them. |
 
 [Source inspection and next research](../sources/rampion-research.md) retain historical and supplier scope. Regional cultural practice and full food-production routes remain incomplete. No measured yield or real garden outcome is asserted.
