@@ -1691,6 +1691,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
+- [Pick kale leaves using Kenyan SHEP guidance](procedures/harvest-kale-kenya.md): Repeated lower-leaf picking with a retained top and partial leaf stalk.
 - [Pick lemon myrtle leaves for culinary use](procedures/pick-lemon-myrtle-leaves.md): Supplier-scoped picking from established culinary stock; drying and storage are unresolved.
 - [Pick mature dried Australian bush tomato](procedures/pick-australian-bush-tomato.md): Physical collection from authenticated Solanum centrale, excluding green fruit and leaving food processing separate.
 - [Pick mustard greens](procedures/harvest-mustard-greens.md): Outer-leaf harvesting with a flowering endpoint for the initial Utah route.
@@ -1919,6 +1920,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise clove seedlings from fresh seed](procedures/raise-clove-seedlings.md): Shaded nursery route, separate from culinary buds and field-stock age.
 - [Raise couve seedlings using Epagri nursery guidance](procedures/raise-couve-seedlings.md): A Brazilian regional adaptation of shared vegetable nursery instructions to seed-grown leaf couve.
 - [Raise endive and escarole transplants](procedures/raise-endive-transplants.md): A supplier flat-sown nursery route with explicit field-establishment gaps.
+- [Raise kale seedlings using Kenyan SHEP nursery guidance](procedures/raise-kale-kenya-nursery.md): Outdoor nursery layout, emergence care and gradual hardening with local inputs still required.
 - [Raise napa cabbage in nursery pots: Japanese alternatives](procedures/raise-napa-cabbage-pots-japan.md): Separate Sakata and JA Kyoto nursery branches with staged thinning and transplant handling.
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
 - [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
@@ -2721,6 +2723,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan amaranth variety-list evidence](sources/kenyan-amaranth-variety-list.md): Inspected register identities with maturity, yield and applicability limits.
 - [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
+- [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
 - [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
 - [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
