@@ -29,6 +29,10 @@ Salsify here is the biennial Tragopogon porrifolius, distinct from black salsify
 
 Use a labeled culinary seed lot. This collection starts with root harvest; shoot blanching, flowers and seed saving are separate research tasks. [Scorzonera](scorzonera.md) has a separate crop profile, so instructions under the ambiguous name black salsify are not imported here.
 
+## Named Swedish stock
+
+[Gammal Gotländsk](../cultivars/salsify-gammal-gotlandsk.md) and [Mammoth Sandwich Island](../cultivars/salsify-mammoth-sandwich-island.md) retain separate supplier evidence. The [Swedish spring-sowing branch](../procedures/sow-salsify-sweden.md) preserves its own layout; [source comparison](../sources/salsify-sweden-research.md).
+
 ## Quick reference
 
 | Decision | Guidance |

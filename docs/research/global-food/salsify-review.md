@@ -26,3 +26,21 @@ The 86.25 entries score research 35/40, usefulness 31.25/40 and structure/naviga
 ## Validation
 
 Repository and standalone-copy checks pass: **1169 documents, 3894 claims, 8251 local references**. Registry integrity passes: **451 candidates, 210 linked profiles, 22 system queues**. Statement/body agreement and review links pass. These checks do not establish full OKF/PROV conformance, independent citation review or observed garden outcomes.
+
+## Swedish stock and spring sowing — 2026-12-31
+
+Codex author review of working-tree additions after `b81b1bd`: two cultivar entries, spring sowing, source ledger, crop navigation and target update. Read original Runåbergs crop/product prose and Impecta heading, description and sowing prose. Five new claims fully checked; source translations preserve scope. Product numerical tables and images were not adopted. Earlier UK claims not recertified.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Gammal Gotländsk | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Mammoth Sandwich Island | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Swedish spring sowing | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Deductions: supplier-only provenance/description, unknown publication dates and trial environments, unresolved lot density/thinning and local water/soil plans. Reader selects actual stock, confirms preparation/water prerequisites, preserves one supplier layout, records emergence and compares placement/moisture before diagnosis. Harvest/storage and severe-winter evidence remain incomplete. Cultivar identity does not imply verified genetic equivalence, comparative yield or universal cold tolerance. The spring task passes its stated sowing scope; full Swedish and global routes remain open.
+
+Skill reflection: existing named-stock, supplier-scope and conflict rules cover this case. Do not silently combine one supplier's moisture advice with another's geometry or count repeated prose as independent trial evidence. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index regeneration (3,031 concepts); canonical and standalone copied-bundle checks (3,032 documents, 9,766 claims, 18,719 local references each); five claim/body/anchor/footnote joins; manual passage, translation, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
