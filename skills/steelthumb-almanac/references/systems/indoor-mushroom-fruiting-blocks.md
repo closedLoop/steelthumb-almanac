@@ -59,3 +59,5 @@ The [lion’s mane kit task](../procedures/fruit-lions-mane-kit.md) adds species
 The [lion’s mane environmental check](../procedures/check-lions-mane-fruiting-environment.md) adds measured temperature/RH comparison and moisture–airflow investigation for identified H. erinaceus. It does not size a fruiting room or provide a complete ventilation recipe.
 
 The [He-2 substrate-study guide](../guides/lions-mane-he2-substrates.md) explains why a research mixture does not yet supply a complete block-production task, and identifies the missing material, container and process inputs.
+
+The [supplier-method pellet-block starting task](../procedures/start-lions-mane-pellet-block.md) now covers preparation and incubation with matching materials. It does not resolve the He-2 recipe or supply a complete DIY fruiting and harvest route.

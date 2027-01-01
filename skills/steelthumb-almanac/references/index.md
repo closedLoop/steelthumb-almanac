@@ -2101,6 +2101,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow white dry beans in Ontario ground rows](procedures/sow-white-dry-beans-ontario.md): Hand-sowing adaptation of the Ontario 53-cm row branch, with seed-quality and local-season prerequisites.
 - [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
 - [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
+- [Start a supplier-method lion’s mane pellet block](procedures/start-lions-mane-pellet-block.md): Prepare and incubate a Field & Forest DIY block, retaining material and fruiting handoff limits.
 - [Start and lift tiger nut: Quebec supplier route](procedures/start-and-lift-tiger-nut-quebec.md): Supplier establishment and physical harvest tasks; intervening care remains incomplete.
 - [Start Brussels sprouts for a Minnesota fall crop](procedures/start-brussels-sprouts-minnesota.md): Indoor sowing and transplanting with stage-specific instructions and fertility inputs.
 - [Start common sage from seed for transplanting](procedures/start-culinary-sage-seed.md): Supplier sowing, thinning and outdoor-spacing route with explicit nursery inputs.
@@ -2915,6 +2916,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lima bean: inspected sources and regional limits](sources/lima-bean-research.md): Temperate and Hawaiian guidance, source inconsistencies and remaining research.
 - [Lime Research Bibliography and Source Gaps](sources/lime-research.md)
 - [Lingonberry research: acid evergreen beds, pollination gain, and two-flush harvests](sources/lingonberry-research.md): Inspected university extension, organic grower, and boreal pollination ecology sources covering Vaccinium vitis-idaea establishment, salt/N sensitivity, diagnostics, and cold benzoic-acid storage.
+- [Lion’s mane DIY pellet-block evidence](sources/lions-mane-diy-research.md): Supplier-method scope, preparation evidence and unresolved timing and material specifications.
 - [Lion’s mane fruiting-environment evidence](sources/lions-mane-environment-research.md): NCAT species-level temperature and general fruiting-humidity guidance with measurement limits.
 - [Lion’s mane outdoor harvest research](sources/lions-mane-outdoor-harvest-research.md): Original site and harvest passages, unresolved forcing disagreement and transfer limits.
 - [Lion’s mane storage research](sources/lions-mane-storage-research.md): Species-scope tracing and separation of experimental equipment from storage advice.
