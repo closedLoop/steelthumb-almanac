@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 15 queued, 186 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 14 queued, 186 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -367,7 +367,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Star anise | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/star-anise.md) | Collect grafted/clonal precocity vs. seedling fruiting comparisons, Zone 7-9 twig-vs-crown freeze data, and modern agroforestry age-class dry pod yields. |
 | Sweet cicely | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/sweet-cicely.md) | Inspect an open-access Myrrhis odorata morphophysiological dormancy kinetics study and expand the Apiaceae lookalike matrix with Anthriscus sylvestris and Aethusa cynapium. |
 | Monk fruit | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/monk-fruit.md) | Collect primary Guangxi/USDA field trellis spacing specs, clonal tuber division storage, morning-vs-afternoon pollination assays, and grower trials. |
-| Lemon Myrtle | queued; australian-native-food-discovery | — | Inspect the linked RIRDC fact sheet and independent horticultural guidance; resolve botanical identity, culinary leaf versus oil purpose, nursery stock, planting, leaf harvest and drying before publishing a home route. See australian-native-food-discovery-review.md. |
+| Lemon Myrtle | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/lemon-myrtle.md) | Recover actual RIRDC 14-117 artifact; resolve propagation disagreement, nursery-specific first harvest/recovery, spacing and container inputs, drying/storage and regional/controlled-system evidence. See lemon-myrtle-review.md. |
 | Anise Myrtle | queued; australian-native-food-discovery | — | Resolve species and leaf-purpose identity; inspect propagation, climate, mature size, harvest and culinary preparation evidence; do not inherit lemon-myrtle settings. See australian-native-food-discovery-review.md. |
 | Mountain Pepper | queued; australian-native-food-discovery | — | Resolve botanical identity and leaf versus fruit purpose; inspect planting material, pollination requirements, climate and harvest/processing evidence for each purpose. See australian-native-food-discovery-review.md. |
 | Wattle Seed | queued; australian-native-food-discovery | — | Resolve food-use species individually and distinguish propagation seed from food seed; research cultivation, seed harvest and species-specific preparation before any instruction. See australian-native-food-discovery-review.md. |

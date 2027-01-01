@@ -35,3 +35,7 @@ The registry had hundreds of linked profiles while this whole thirteen-item sele
 No new OKF concepts or cultivation instructions are authored in this increment. All ten crop-rubric dimensions are **NR** for these candidates; no numeric score, passing crop route or regional completion is claimed. The discovery gate is original-source inspection, explicit entry locators, reviewable mapping decisions and actionable unresolved questions.
 
 Checks passed: registry generation (**528 candidates, 502 linked profiles, 22 system queues**); discovery checker (**14 source-entry joins, all new**); two contributor relative links and the research-skill section anchor; new-record states, blank profile/review links, existing category vocabulary and crosswalk joins. Manually compared the thirteen project labels in source order and the separate ANBG entry with the inspected originals. Corrected an extra trailing blank line before the final `git diff --check`, which passed. No validator changes were needed. Bundle structure was not rerun because installable content is unchanged; citation fidelity for existing growing claims is outside this discovery-only review.
+
+## Lemon-myrtle follow-up
+
+The [lemon-myrtle research review](lemon-myrtle-review.md) now records the first five draft concepts from this queue. Identity and partial nursery/leaf-picking guidance are supported; the original fact-sheet contents, propagation, first harvest and preservation remain unresolved. The other thirteen candidate groups remain queued.

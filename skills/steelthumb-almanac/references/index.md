@@ -278,6 +278,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Leaf lettuce](crops/leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Leek](crops/leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
 - [Lemon balm](crops/lemon-balm.md): Culinary lemon balm with a UK container route and seed-spread management.
+- [Lemon myrtle](crops/lemon-myrtle.md): Culinary-leaf identity and Australian nursery-stock guidance, with propagation and preservation gaps.
 - [Lemon verbena](crops/lemon-verbena.md): Culinary foliage with an Illinois movable-container care route and explicit winter limits.
 - [Lemon: True Lemon (Citrus × limon)](crops/lemon.md)
 - [Lemongrass — West Indian culinary stalks](crops/lemongrass.md): Cymbopogon citratus with divided-stock, container and California field branches.
@@ -843,6 +844,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
+- [Check suspected myrtle rust without moving plant material](procedures/check-suspected-myrtle-rust.md): Look for rust-associated signs and obtain regional diagnostic advice before handling suspect growth.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
 - [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
 - [Clean and boil culinary ulluco](procedures/boil-culinary-ulluco.md): Whole-tuber cooking with an observable texture endpoint.
@@ -927,6 +929,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish and Care for Calamansi (Citrus × microcarpa)](procedures/establish-calamansi.md)
 - [Establish and care for jicama in Singapore](procedures/grow-jicama-singapore.md): A soil-grown tropical route with explicit seed-depth, feeding and container-layout inputs.
 - [Establish and care for luffas](procedures/grow-ridge-gourd.md): Shared Rutgers ground-crop guidance for smooth and ridged luffas, with local cultivar inputs.
+- [Establish and care for nursery lemon myrtle](procedures/establish-lemon-myrtle.md): Australian soil-bed branch from identified nursery stock; local spacing and input selection remain prerequisites.
 - [Establish and care for nutmeg trees](procedures/establish-and-care-for-nutmeg.md): Regional field establishment with documented stock and a pollen plan.
 - [Establish and Care for Persian and Key Lime](procedures/establish-lime.md)
 - [Establish and care for sansho](procedures/establish-and-care-for-sansho.md): Dormant nursery-tree field route with moisture and pollen planning.
@@ -1629,6 +1632,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
+- [Pick lemon myrtle leaves for culinary use](procedures/pick-lemon-myrtle-leaves.md): Supplier-scoped picking from established culinary stock; drying and storage are unresolved.
 - [Pick mustard greens](procedures/harvest-mustard-greens.md): Outer-leaf harvesting with a flowering endpoint for the initial Utah route.
 - [Pick oregano shoots](procedures/harvest-oregano.md): Fresh picking with a distinct Greek oregano leaf-retention branch.
 - [Pick ripe coffee cherries](procedures/pick-coffee-cherries.md): A fresh-cherry collection task before separately controlled processing.
@@ -2600,6 +2604,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
 - [Leaf-amaranth cooking research](sources/leaf-amaranth-cooking-research.md): Pacific preparation evidence and limits of Kenyan and Tanzanian recipe leads.
 - [Lemon balm research sources](sources/lemon-balm-research.md): Inspection scope and limits for the initial container collection.
+- [Lemon myrtle research sources and unresolved decisions](sources/lemon-myrtle-research.md): Inspection scope, propagation disagreement and limits of Australian nursery-stock and leaf-picking guidance.
 - [Lemon Research Bibliography and Source Gaps](sources/lemon-research.md)
 - [Lemon verbena research sources](sources/lemon-verbena-research.md): Identity reconciliation, inspected care passages and regional limits.
 - [Lemongrass: inspected sources](sources/lemongrass-research.md): Regional rooted-stock routes, divergent propagation advice and harvest purposes.
