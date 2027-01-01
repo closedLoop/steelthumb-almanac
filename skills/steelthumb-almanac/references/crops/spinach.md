@@ -58,6 +58,8 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 [寒締め吾郎丸 / Kanjime Goromaru](../cultivars/spinach-kanjime-goromaru.md) adds a named supplier option with separately scoped planter and warm-Kantō guidance; full northern and container validation remains open.
 
+[Named-stock establishment](../procedures/establish-spinach-goromaru.md) and [harvest](../procedures/harvest-spinach-goromaru.md) extend that cultivar’s outdoor branch.
+
 ## Decisions needing more evidence
 
 No cultivar-specific critical day length or heat threshold for bolting is established → use local cultivar/sowing trials before promising summer production. Slow bolting does not mean bolt-proof.

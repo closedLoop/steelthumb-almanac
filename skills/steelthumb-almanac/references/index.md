@@ -1441,6 +1441,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest Jostaberry](procedures/harvest-jostaberry.md): Harvesting thornless Ribes x nidigrolaria: color and softness shift to dark purple-black (2-3x red currant size), 4 to 8 quarts/bush yields, 2 to 4 week bush hang window, sensory contrast vs blackcurrant/gooseberry, and unwashed 31-32 F cold-chain proxy.
 - [Harvest kale](procedures/harvest-kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
 - [Harvest kale microgreens: clean cotyledon-to-first-true-leaf cut and cold storage](procedures/harvest-kale-microgreens.md): Pre-cut mold vs root-hair verification, expanded-cotyledon to emerging first-true-leaf harvest timing (8–15 d), above-substrate dry cutting, and cold storage hygiene for kale microgreens.
+- [Harvest Kanjime Goromaru spinach](procedures/harvest-spinach-goromaru.md): Named-cultivar whole-plant harvest with a pulling-to-cutting branch.
 - [Harvest kodo millet and assess processing needs](procedures/harvest-kodo-millet.md): Observable field cues and cutting, with drying, dehulling and food-lot assessment still unresolved.
 - [Harvest kohlrabi stems](procedures/harvest-kohlrabi.md): Choose an ordinary-size or mini endpoint and remove the plant.
 - [Harvest komatsuna leafy plants](procedures/harvest-komatsuna.md): Whole-plant harvesting with distinct named-cultivar and regional size cues.
@@ -1980,6 +1981,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow and maintain safflower](procedures/sow-and-maintain-safflower.md): Separate Tamil Nadu and Utah field settings with an emergence investigation.
 - [Sow and maintain white fonio](procedures/sow-and-maintain-fonio.md): Rainfed field orientation with separate sowing options and local input gaps.
 - [Sow and plant celeriac](procedures/sow-and-plant-celeriac.md): Raise celeriac seedlings and transplant to a prepared outdoor bed.
+- [Sow and thin Kanjime Goromaru spinach](procedures/establish-spinach-goromaru.md): Named-stock outdoor establishment with source-specific season, depth and thinning stages.
 - [Sow and thin Usui peas](procedures/sow-usui-peas.md): Supplier-scoped ground establishment from prepared bed to thinned seedlings.
 - [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.

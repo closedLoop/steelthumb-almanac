@@ -97,7 +97,7 @@ Keep this layout separate from [Asahikawa establishment](../procedures/establish
 
 For uneven emergence, record seed lot, placement, temperature and medium moisture before attributing the result to cultivar identity. Check whether the local season matched the chosen packet. Persistent failure needs local advice or a documented germination assessment; no universal resowing date is provided.
 
-Choose the existing [older-leaf picking](../procedures/harvest-spinach.md#picking) or [Japanese whole-plant harvest](../procedures/harvest-spinach-japan-whole.md) for the intended outcome, retaining each method’s source scope. Neither supplies independently tested readiness for this cultivar. Named-stock harvest, winter protection and recirculating systems remain open.
+The supplier’s 2023 feature now provides [named-stock sowing and thinning](../procedures/establish-spinach-goromaru.md) and [whole-plant harvest](../procedures/harvest-spinach-goromaru.md). Its layout is separate from the interview above. The [older-leaf picking route](../procedures/harvest-spinach.md#picking) remains a differently scoped option. Winter protection and recirculating systems remain open.
 
 [Source inspection and lineage](../sources/spinach-goromaru-research.md).
 

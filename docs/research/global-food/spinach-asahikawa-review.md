@@ -53,3 +53,22 @@ Deductions: supplier-specific identity without actual user packet, incomplete me
 Skill reflection: existing applicability and source-lineage rules cover interview evidence and physical-dimension ambiguity. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,048 concepts); canonical and standalone copied-bundle checks (3,049 documents, 9,803 claims, 18,815 local references each); five claim/body/anchor matches, source footnotes, contributor links, manual passage/quantity/scope checks and `git diff --check`. Full specification conformance, independent review, cultivar field performance and global completeness remain untested.
+
+## Named-stock establishment and harvest — 2027-01-01
+
+Codex working-tree review after `b194916`. Added two procedures and six claims from the original [Sakata 2023 cultivar feature](https://sakata-tsushin.com/yomimono/tokushu/detail_858/). Read date, seasonal categories, sowing, thinning and harvest prose. Direct shop retrieval returned empty HTTP 202; no packet-image inspection claimed. Corporate product search results were discovery only. The accessible feature supplied the adopted text; no calendar graphic was inferred.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| [Establishment](../../../skills/steelthumb-almanac/references/procedures/establish-spinach-goromaru.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| [Harvest](../../../skills/steelthumb-almanac/references/procedures/harvest-spinach-goromaru.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source addition | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop/cultivar navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+All six translated statements checked against source prose. Initial seed interval, row geometry and staged retained stand stay distinct; height is not days to maturity. Cold-conditioned seasonal categories do not define treatment controls. Reader resolves prepared-bed inputs, selects the local season, sows and follows true-leaf thinning stages, then selects larger plants and uses pulling or cutting according to root release. Poor emergence requires placement/moisture/lot checks; harvest resistance has an explicit cutting branch.
+
+Deductions: supplier advice without independent trial; local fertility, post-emergence water and winter exposure incomplete; container transfer and postharvest handling unvalidated. No nutrient formula adopted from an unspecified organic compound fertilizer. No sugar target, universal germination interval or regional survival promise. Two tasks pass within their conditional scopes; complete global or Japanese container lifecycle remains unproved. Prior claims not recertified.
+
+Skill reflection: existing requirements covered accessible-original substitution, stage separation and supplier discrepancies. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,050 concepts); canonical and standalone copied-bundle checks (3,051 documents, 9,809 claims, 18,835 local references each); six claim/body/anchor matches, source footnotes, review links, manual Japanese passage/quantity/branch checks and `git diff --check`. Full specification conformance, independent review, field outcomes and global completeness remain untested.
