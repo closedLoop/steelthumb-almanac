@@ -918,6 +918,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect, Chill, Evaporate, and Hot-Pack Sugar Maple Sap into Syrup](procedures/harvest-sugar-maple.md): Freeze-thaw daily sap pickup, cold storage <=38 F, two-stage filtration, lead-free boiling to 66-67% Brix (7.1-7.25 F rise), hot-pack at 185 F, and bud-swell spile removal.
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
+- [Cook dehulled pearl millet as rice](procedures/cook-pearl-millet-grain.md): Explicit adaptation of FAO millet cooking, supported by pearl-millet food-use guidance.
 - [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
 - [Cook salsify purée with horseradish](procedures/cook-salsify-puree.md): An attributed white-salsify preparation with a tenderness endpoint, separate from storage guidance.
@@ -2899,6 +2900,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pear: cultivar ripening evidence](sources/pear-ripening-research.md): OSU Table 2 and storage/ripening prose, with absence codes and stage limits preserved.
 - [Pear: ground-establishment evidence](sources/pear-establishment-research.md): UK rootstock layout and pear care combined with disclosed general-tree planting guidance.
 - [Pear: initial selection and harvest research](sources/pear-research.md): Regional guidance, named exceptions and unadopted care and storage claims.
+- [Pearl millet rice-style cooking evidence](sources/pearl-millet-cooking-research.md): Historical millet recipe, crop-specific food use and explicit editorial adaptation.
 - [Pearl millet: inspected sources and regional boundaries](sources/pearl-millet-research.md): Taxonomy, Indian field guidance and separately scoped Georgia grain evidence.
 - [Pecan Research Sources](sources/pecan-research.md)
 - [Pepino Research Notes and Source Registry](sources/pepino-research.md)
