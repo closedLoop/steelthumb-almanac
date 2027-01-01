@@ -98,7 +98,7 @@ Editorial sampling: crack nuts from different parts of the drying batch and insp
 
 This is a quality-handling procedure, not a validated pathogen-kill step or a means of salvaging contaminated nuts. No sensory check proves food safety. Pest damage, unexpected discoloration or uncertain contamination requires separate handling advice. Keep collection and drying records; a shell without a kernel leads to the [blank-nut guide](../guides/hazelnut-pollination-and-empty-nuts.md).
 
-The source's optional light branch shaking is not required by this natural-fall route. UK fresh-cobnut harvest and storage are different endpoints and are not substituted here. Exact cold-storage duration, roasting and quantitative moisture testing need further research. [Crop hub](../crops/european-hazelnut.md) · [Sources](../sources/european-hazelnut-research.md).
+The source's optional light branch shaking is not required by this natural-fall route. [UK fresh-cobnut handling](store-fresh-green-cobnuts.md) has a different endpoint and is not substituted here. Exact cold-storage duration, roasting and quantitative moisture testing need further research. [Crop hub](../crops/european-hazelnut.md) · [Sources](../sources/european-hazelnut-research.md).
 
 
 [^osu-handling]: [J. Olsen and C. Raab — Harvesting, Handling, and Storing Nuts from the Home Orchard, FS 146, revised October 2013](https://extension.oregonstate.edu/sites/extd8/files/documents/12281/harvesting-handling-storing-nuts.pdf).

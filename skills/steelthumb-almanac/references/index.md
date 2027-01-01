@@ -1840,6 +1840,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.
 - [Refrigerate and prepare fresh lion’s mane](procedures/store-lions-mane.md): Breathable packaging, monitored cooling and cleaning; no guaranteed storage duration.
 - [Refrigerate dried English walnuts](procedures/refrigerate-dried-english-walnuts.md): Packaging and refrigerated quality storage after the drying endpoint.
+- [Refrigerate fresh green cobnuts](procedures/store-fresh-green-cobnuts.md): A fresh-product handling branch distinct from ripe-nut drying and long-term storage.
 - [Remove peach bags and manage leaf cover in Nagano](procedures/unbag-kawanakajima-hakuto-peaches.md): Fruit-stage decisions and staged bag removal from the Nagano cultivar manual.
 - [Renew a young Masui Dauphine fig framework](procedures/renew-young-masui-dauphine-fig-framework.md): Separate annual fruiting-branch renewal from continuing permanent-arm extension.
 - [Renew USask dwarf sour-cherry shrubs by pruning](procedures/prune-usask-dwarf-sour-cherry-shrubs.md): Selectively replace old branches while retaining shrub structure.
@@ -2471,6 +2472,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
 - [Forcing chicory research sources](sources/chicory-forcing-research.md): Source inspection and distinct home/supplier forcing branches.
 - [Foxtail millet: inspected sources](sources/foxtail-millet-research.md): Indian production guidance and US identity context with retained regional differences.
+- [Fresh cobnut handling research](sources/fresh-cobnut-handling-research.md): Fresh and dried product boundaries, grower-association guidance and missing endpoints.
 - [Fruit-tree chilling model research](sources/fruit-tree-chilling-model-research.md): Model labels, daily aggregation and explicit limits on numerical implementation.
 - [Fuzzy Kiwi (Actinidia deliciosa and Actinidia chinensis) Research Register](sources/fuzzy-kiwi-research.md)
 - [Gai lan: inspected sources](sources/gai-lan-research.md): Regional scope, harvest differences and unresolved systems for Chinese broccoli.

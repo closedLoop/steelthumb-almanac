@@ -45,6 +45,7 @@ This hub covers labeled nut-producing European hazelnut. American hazel, beaked 
 | Water | [Check soil beside roots](../procedures/plant-european-hazelnut-uk.md#water); no universal dose |
 | Formative training | [Young own-root whips](../procedures/train-young-cobnuts-filberts.md); separate from mature renewal |
 | Harvest | [Oregon natural-fall collection and drying](../procedures/collect-and-dry-hazelnuts.md) |
+| Fresh handling | [Green cobnuts, refrigerated branch](../procedures/store-fresh-green-cobnuts.md); separate from drying |
 | Poor crop | [Empty shell is distinct from absent set](../guides/hazelnut-pollination-and-empty-nuts.md#blanks) |
 | Container and controlled systems | Pot volume, pruning/root restriction, protected cropping, hydroponics, aquaponics and aeroponics unresearched |
 

@@ -57,6 +57,7 @@ Use labeled nut-producing stock. Keep the species, cultivar, propagation method 
 | Season and planting | [Dormant UK planting](../procedures/plant-european-hazelnut-uk.md#season); bare-root preparation and root-flare placement in the same task |
 | Establishment failure | [Check root-zone moisture before adding water](../procedures/plant-european-hazelnut-uk.md#water) |
 | Formative training | [Young own-root whip framework](../procedures/train-young-cobnuts-filberts.md); mature/grafted stock needs separate guidance |
+| Fresh handling | [Refrigerated green-cobnut branch](../procedures/store-fresh-green-cobnuts.md); confirm product/stock suitability |
 | Later care and harvest | Fruiting, physical harvest and measured drying/storage remain incomplete |
 | Containers and controlled systems | No complete protocol; field spacing does not determine container volume or hydroponic settings |
 
