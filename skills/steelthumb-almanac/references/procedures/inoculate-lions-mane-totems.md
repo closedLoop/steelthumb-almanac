@@ -153,7 +153,7 @@ Visible growth alone does not identify the fungus. If growth differs from the su
 <a id="identity-check"></a>
 Confirm mushroom identity before eating; outdoor logs can support multiple fungal species.[^baam-log-cultivation]
 
-This procedure ends at inoculation and colonization assessment. The [indoor kit task](fruit-lions-mane-kit.md) is a separate starting material, not a totem fruiting schedule. [Source distinctions and next work](../sources/lions-mane-totem-research.md).
+This procedure ends at inoculation and colonization assessment. Once fruiting develops, use the separate [outdoor observation and harvest task](harvest-lions-mane-outdoors.md). The [indoor kit task](fruit-lions-mane-kit.md) is a separate starting material, not a totem fruiting schedule. [Source distinctions and next work](../sources/lions-mane-totem-research.md).
 
 [^fedco-mushroom-inoculation]: [Fedco — Mushroom Inoculation Instructions](https://fedcoseeds.com/forms/inoculation.pdf).
 [^ff-lions-mane-logs]: [Field & Forest — Lion’s Mane on Logs](https://www.wisconsinmycologicalsociety.org/uploads/7/1/9/5/71959193/lions_mane__web_.pdf).

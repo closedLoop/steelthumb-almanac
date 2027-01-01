@@ -45,7 +45,7 @@ This collection concerns cultivated edible fruiting bodies. The initial product 
 
 [Full kit task](../procedures/fruit-lions-mane-kit.md) · [Indoor block system](../systems/indoor-mushroom-fruiting-blocks.md) · [Sources and conflicts](../sources/lions-mane-research.md).
 
-[Outdoor totem inoculation](../procedures/inoculate-lions-mane-totems.md) now supplies a separate assembly task; [source limits](../sources/lions-mane-totem-research.md). Its local incubation and complete fruiting cycle remain open.
+[Outdoor totem inoculation](../procedures/inoculate-lions-mane-totems.md) now supplies a separate assembly task; [source limits](../sources/lions-mane-totem-research.md). [Observe and harvest natural outdoor flushes](../procedures/harvest-lions-mane-outdoors.md) provides the next bounded task. Local incubation, measured watering and repeat-flush management remain open.
 
 ## Remaining research
 

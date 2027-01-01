@@ -1604,6 +1604,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Monitor Brule Zones, Harvest with Trained Dogs, and Handle Fresh Truffles](procedures/harvest-truffle-host-systems.md)
 - [Net sweet cherries against birds](procedures/net-sweet-cherries-against-birds.md): Install and maintain supported netting over reachable fruit.
 - [Net, harvest, diagnose, and preserve saskatoon](procedures/harvest-saskatoon.md): Protect ripening clusters with bird netting, pick cool dry morning pomes at dark purple-blue, distinguish Entomosporium, Microsphaeropsis, juniper rust, fire blight, witches broom, brown rot, and pear sawfly, and preserve safely.
+- [Observe and harvest outdoor lion’s mane](procedures/harvest-lions-mane-outdoors.md): A bounded natural-flush observation and harvest task; irrigation and forcing remain unresolved.
 - [Open Japanese plum anthers at room temperature](procedures/open-japanese-plum-anthers-room-temperature.md): Release pollen from previously separated anthers using the Yamanashi room-temperature branch.
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
@@ -2564,6 +2565,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lima bean: inspected sources and regional limits](sources/lima-bean-research.md): Temperate and Hawaiian guidance, source inconsistencies and remaining research.
 - [Lime Research Bibliography and Source Gaps](sources/lime-research.md)
 - [Lingonberry research: acid evergreen beds, pollination gain, and two-flush harvests](sources/lingonberry-research.md): Inspected university extension, organic grower, and boreal pollination ecology sources covering Vaccinium vitis-idaea establishment, salt/N sensitivity, diagnostics, and cold benzoic-acid storage.
+- [Lion’s mane outdoor harvest research](sources/lions-mane-outdoor-harvest-research.md): Original site and harvest passages, unresolved forcing disagreement and transfer limits.
 - [Lion’s mane totem research](sources/lions-mane-totem-research.md): Assembly-method separation, local adaptation limits and original inspection.
 - [Lion’s mane: inspected sources](sources/lions-mane-research.md): Supplier kit route, species scope and unresolved rehydration differences.
 - [Little millet: inspected sources](sources/little-millet-research.md): Indian agronomic guidance and attributed farmer-reported processing constraints.
