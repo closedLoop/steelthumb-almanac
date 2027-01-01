@@ -2648,7 +2648,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Rooibos (Aspalathus linearis) Primary Research Dossier](sources/rooibos-research.md): Source evaluation, primary provenance notes, and verified open gaps for rooibos fynbos cultivation, phosphorus sensitivity, diseases, and tea curing.
 - [Root parsley: inspected sources](sources/root-parsley-research.md): Supplier, RHS and Polish field-production evidence with scope boundaries.
 - [Rose Petals and Hips Research](sources/rose-petals-and-hips-research.md): Primary extension, botanical, and food-safety evidence summary for culinary Rosa petals and rose hips, including unresolved cultivar and yield gaps.
-- [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Eight documentary sources spanning regional cultivation and crop-purpose decisions.
+- [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Inspected regional cultivation sources, crop-purpose decisions and unresolved reporting conflicts.
 - [Rosemary research sources](sources/rosemary-research.md): Original RHS identity and UK cultivation guidance with remaining regional gaps.
 - [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
 - [Rutabaga research sources](sources/rutabaga-research.md): Inspected US, UK, Ontario and Swedish rutabaga guidance with regional differences retained.

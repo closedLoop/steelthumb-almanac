@@ -96,7 +96,7 @@ Use labeled cultivated food roselle, not an unidentified ornamental hibiscus or 
 
 ## Extent of coverage
 
-The [regional guide](../guides/roselle-regional-evidence.md) separates Florida, Virginia, southern New Jersey, Singapore, Hawai‘i and a historical Sudan trial. None establishes global suitability. [Source notes](../sources/roselle-research.md) retain contrary evidence and source errors. Soil-growing directions are a scoped synthesis; no measured Almanac outcome exists. Greenhouse climate control, microgreens, hydroponics, aquaponics, aeroponics, preservation and food-composition profiles remain open. Sudanese current local production guidance and culinary preparation need further primary research.
+The [regional guide](../guides/roselle-regional-evidence.md) separates Florida, Virginia, southern New Jersey, Singapore, Hawai‘i and distinct irrigated and [rainfed Sudan trials](../guides/roselle-regional-evidence.md#damazin-layout). None establishes global suitability. [Source notes](../sources/roselle-research.md) retain contrary evidence and source errors. Soil-growing directions are a scoped synthesis; no measured Almanac outcome exists. Greenhouse climate control, microgreens, hydroponics, aquaponics, aeroponics, preservation and food-composition profiles remain open. Sudanese current local production guidance and culinary preparation need further primary research.
 
 
 [^nparks-roselle]: [Roselle — NParks GardeningSG, 25 April 2025](https://gardeningsg.nparks.gov.sg/gardening-resource-library/roselle/).

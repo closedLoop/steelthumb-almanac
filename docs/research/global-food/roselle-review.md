@@ -57,3 +57,23 @@ Full fidelity ratings apply to the retained assertions and inspected passages, n
 - `git diff --check`: **PASS**.
 
 Checks do not establish full OKF/PROV conformance, independent source review or field efficacy. The full global objective remains incomplete and active.
+
+## Damazin rainfed extension — 2026-12-31
+
+Previous goal turn: **progress**, North Goa content committed/pushed as `744ff5f`; worktree clean before this review. Codex author review of two added descriptive claims in the [regional guide](../../../skills/steelthumb-almanac/references/guides/roselle-regional-evidence.md#damazin-layout), source audit, crop navigation and both overlapping registry rows. Existing regional claims are not re-reviewed here.
+
+Retrieved the original full eleven-page paper through the publisher's full-text link, after distinguishing it from the separate one-page abstract. Read the methods, results and conclusions; rendered and visually inspected printed pp. 79, 84 and 85. Confirmed the adopted layout and thinning descriptions against original methods prose. Inspected tables are not adopted as crop-performance guidance. Remaining table pages were not visually audited, and no numerical result ranking, population target, LER forecast or pesticide recommendation is imported.
+
+The bundled source audit records the reporting discrepancies. Seek author clarification before adopting performance recommendations; no abstract-only superiority claim is used.
+
+Reader task: distinguish the rainfed Damazin evidence from older irrigated Shambat guidance, recognize that a reported experimental geometry is not a recommended optimum, and identify the missing local seed/depth/season/soil/harvest inputs. The crop hub still routes readers to existing scoped planting/care/harvest instructions. This extension does not complete a Sudanese home route, introduce a new soybean procedure, or establish an intercrop benefit for home calyx yield.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next action |
+| --- | --- | --- | --- | --- | --- | --- |
+| Regional guide | 3/3/4/4/3/3/3/4/4/4 | 35 | 31.25 | 20 | 86.25 | Method evidence is usable for comparison; design/result reporting and local recipe remain unresolved. |
+| Crop navigation | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Complete regional growing route still missing; do not substitute trial dates or irrigation. |
+| Source audit | 3/3/4/4/4/3/3/4/4/4 | 35 | 33.75 | 20 | 88.75 | Clarify discrepancies with authors and inspect remaining result tables before any performance claim. |
+
+No release blocker within the declared evidence-comparison scope; useful partial drafts, not field validation. The source-fitness deduction reflects the reporting weaknesses; fidelity scores cover only the narrowly retained statements and explicit limits. No global climate/culture queue is closed. Existing skill requirements for original methods, table inspection and preserved conflicts were sufficient; no skill edit needed.
+
+Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9085 claims, 17107 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Both roselle purpose rows retain the same crop hub. Manual claim/body/source comparisons and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, field efficacy or complete global coverage.

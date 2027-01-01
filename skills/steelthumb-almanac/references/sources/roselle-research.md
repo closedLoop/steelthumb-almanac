@@ -1,7 +1,7 @@
 ---
 type: Source
 title: 'Roselle: inspected sources, conflicts and remaining work'
-description: Eight documentary sources spanning regional cultivation and crop-purpose decisions.
+description: Inspected regional cultivation sources, crop-purpose decisions and unresolved reporting conflicts.
 status: draft
 sources:
 - id: uf-roselle
@@ -32,6 +32,10 @@ sources:
   title: 'ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves
     and Calyces — Richard VanVranken, Rutgers Cooperative Extension'
   resource: https://projects.sare.org/project-reports/one11-151/
+- id: damazin-roselle-2025
+  title: Response of Roselle and Soybean to inter-row spacing — Adlan et al., NJAS
+    10(2), 2025
+  resource: https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -74,3 +78,12 @@ Third-party works retain their rights; these original factual summaries and attr
 [^nparks-roselle]: [Roselle — NParks GardeningSG, 25 April 2025](https://gardeningsg.nparks.gov.sg/gardening-resource-library/roselle/).
 [^rutgers-roselle]: [FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez, October 2018](https://njaes.rutgers.edu/fs1298/).
 [^sare-roselle]: [ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves and Calyces — Richard VanVranken, Rutgers Cooperative Extension](https://projects.sare.org/project-reports/one11-151/).
+
+<a id="damazin-audit"></a>
+## Damazin rainfed study — inspected 2026-12-31
+
+Read the original eleven-page paper's methods, results and conclusions; visually checked printed pp. 79, 84–85. The PDF includes Yasmin A. Aburigal, absent from the landing-page author list. PDF publication date is 23 November 2025; landing metadata says 30 November.[^damazin-roselle-2025]
+
+Reporting conflicts remain: abstract says 2×2, methods 2×3; first-season calyx significance differs between results prose and Table 5. Plot-area reporting needs clarification. Only the two [method descriptions](../guides/roselle-regional-evidence.md#damazin-layout) are adopted. Tables beyond the inspected pages were not visually audited; no yield superiority, LER forecast or pesticide instruction is imported. This is source inspection, not field validation.
+
+[^damazin-roselle-2025]: [Full paper](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/) and [publisher metadata](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/view/242).

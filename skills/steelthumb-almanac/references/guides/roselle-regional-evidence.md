@@ -17,6 +17,10 @@ sources:
   title: 'ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves
     and Calyces — Richard VanVranken, Rutgers Cooperative Extension'
   resource: https://projects.sare.org/project-reports/one11-151/
+- id: damazin-roselle-2025
+  title: Response of Roselle and Soybean to inter-row spacing — Adlan et al., NJAS
+    10(2), 2025
+  resource: https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -83,6 +87,26 @@ steelthumb:
     - source_id: sare-roselle
       relation: supports
       locator: Research results and discussion, 2011
+  - id: damazin-layout
+    kind: descriptive
+    statement: Damazin rainfed trials in 2019–2020 compared 60/80 cm rows for sole and
+      soybean-intercropped roselle.
+    applicability:
+      conditions: Damazin Research Farm, Sudan; cultivars unspecified.
+    evidence:
+    - source_id: damazin-roselle-2025
+      relation: supports
+      locator: Printed p. 79 / PDF p. 3, Materials and method
+  - id: damazin-thinning
+    kind: descriptive
+    statement: Roselle hills 30 cm apart received 3–4 seeds, thinned to two plants two
+      weeks after sowing.
+    applicability:
+      conditions: Damazin trial management; not a home-garden recommendation.
+    evidence:
+    - source_id: damazin-roselle-2025
+      relation: supports
+      locator: Printed p. 79 / PDF p. 3, Materials and method
 ---
 
 # Roselle: select purpose, material and regional season
@@ -110,6 +134,19 @@ The Rutgers and SARE flowering accounts concern different material and condition
 
 For the wet-year case, later seasons used different trial arrangements. The report found no significant season-total leaf/shoot yield difference between systems in 2012, while its 2014 whole-plant harvest comparison was confounded by woody stems in the weighed material and poor reseeding performance.[^sare-roselle] These limitations prevent treating its favorable summary as unconditional support for plastic mulch or counting all harvested biomass as edible leaves.
 
+
+## Rainfed Blue Nile evidence
+
+<a id="damazin-layout"></a>
+Damazin rainfed trials in **2019–2020** compared **60/80 cm rows** for sole and soybean-intercropped roselle.[^damazin-roselle-2025]
+
+<a id="damazin-thinning"></a>
+Roselle hills **30 cm apart** received **3–4 seeds**, thinned to **two plants two weeks after sowing**.[^damazin-roselle-2025]
+
+These are reported experimental operations, not a recommended winning layout. Confirm locally suitable seed, sowing depth, seasonal rain onset, soil inputs and harvest purpose before designing a home plot. Do not transfer the Shambat irrigation schedule to this rainfed setting, or presume that an intercrop benefits calyx production simply because it combines crops.
+
+The [source audit](../sources/roselle-research.md#damazin-audit) retains reporting inconsistencies. No result-table ranking, area-scaled yield or resource-efficiency recommendation is adopted. Resolve the experimental design and result discrepancies with the authors and seek a complete local extension protocol before treating this as a growing route.
+
 ## Reach the appropriate task
 
 - [Plant](../procedures/plant-roselle.md): choose the region/material branch, nursery or direct seed, and intended part.
@@ -122,3 +159,5 @@ Cold-climate calyx feasibility needs flowering and maturity observations before 
 [^sudan-roselle-2013]: [Interrelationships between Yield and its Components in some Roselle Genotypes — Ibrahim, Abdalla, Ibrahim and El Naim, 2013](https://pubs.sciepub.com/wjar/1/6/4/).
 [^rutgers-roselle]: [FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez, October 2018](https://njaes.rutgers.edu/fs1298/).
 [^sare-roselle]: [ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves and Calyces — Richard VanVranken, Rutgers Cooperative Extension](https://projects.sare.org/project-reports/one11-151/).
+
+[^damazin-roselle-2025]: [Adlan et al., original full paper](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/), printed p. 79.
