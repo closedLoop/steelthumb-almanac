@@ -46,3 +46,7 @@ Gunma Prefecture [里山きのこ簡易栽培マニュアル, excerpt pp. 2–4]
 [^kinokkusu-tamogi-logs]: [Kinokkusu — tamogitake log cultivation](https://www.kinokkusu.co.jp/saibai/sa-g-tamo.html).
 [^kinokkusu-other-spawn]: [Kinokkusu — other mushroom spawn, plug specifications](https://www.kinokkusu.co.jp/shouhin/s-k-hoka.html).
 [^kinokkusu-tamogi-identity]: [Kinokkusu — tamogitake identity description](https://www.kinokkusu.co.jp/shouhin/tamogi.html).
+
+## Gunma follow-up — 2027-01-01
+
+The earlier text-only lead above has now received [visual panel inspection and a separate source record](tamogitake-gunma-research.md). Tamogitake uses shelves and top-face opening; the other-species planter instructions are not adopted. The Kinokkusu log claims remain a separate route.

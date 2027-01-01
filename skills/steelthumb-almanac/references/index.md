@@ -1198,6 +1198,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit Field & Forest pink oyster blocks](procedures/establish-pink-oyster.md): Supplier-specific ready-to-fruit setup and monitoring; spawn production and substrate recipes remain separate research tasks.
+- [Fruit tamogitake blocks on Gunma-style shelves](procedures/fruit-tamogitake-blocks-gunma.md): Top-face bag opening and distinct woodland/simple-structure shelf branches with watering-flow gaps retained.
 - [Fruit, Harvest, and Pack Chestnut Mushroom (Pholiota adiposa)](procedures/harvest-chestnut-mushroom-cultivated-pholiota.md)
 - [Fruit, Harvest, and Store Pioppino (Cyclocybe aegerita)](procedures/harvest-pioppino.md)
 - [Germinate naranjilla seed in protected containers](procedures/germinate-naranjilla-seed.md): Supplier-specific sowing with explicit conflicts and an early-seedling endpoint.
@@ -2292,6 +2293,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
 - [Grow sweet potato for leaves](guides/sweet-potato-leaf-production.md): Leaf-purpose decisions and care, linked to the existing species hub and a scoped harvest task.
 - [Growing Capsicum chinense: regional decisions](guides/capsicum-chinense-growing.md): Oregon orientation, site checks and unresolved system decisions.
+- [Gunma tamogitake: block-production prerequisites](guides/tamogitake-gunma-block-preparation.md): Scoped production details and missing measurement/equipment inputs behind Gunma’s regional shelf route.
 - [Hattori shiro-uri container evidence](guides/hattori-shiro-uri-container-evidence.md): A school cultivation account supports limited feasibility, with an incomplete screen and missing care inputs.
 - [Hazelnut pollination and empty nuts](guides/hazelnut-pollination-and-empty-nuts.md): Separate pollen compatibility from later kernel-development failure.
 - [Hazelnut resistance evidence from New Jersey](guides/hazelnut-resistance-trial-new-jersey.md): Interpret regional disease trials before transferring cultivar recommendations.
@@ -2711,6 +2713,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Guar: inspected vegetable-production sources](sources/guar-research.md): Regional packages, botanical synthesis and unresolved support and food-processing details.
 - [Guarana Research Sources](sources/guarana-research.md)
 - [Guayusa research: Amazonian chakra ethnobotany, clonal propagation, and drying](sources/guayusa-research.md): Inspected taxonomic, ecological, clonal propagation, agroforestry chakra, regulatory, and food-safety sources for Ilex guayusa.
+- [Gunma tamogitake manual: inspected diagrams and scope](sources/tamogitake-gunma-research.md): Original Japanese panel mapping, shared production steps and separate shelf branches; no other species’ planter instructions imported.
 - [Hardy Kiwi (Actinidia arguta) Research Register](sources/hardy-kiwi-research.md)
 - [Hawaii coffee research](sources/hawaii-coffee-research.md): Production-manual and moisture-measurement inspection with retained processing limits.
 - [Hazelnut EFB: 2026 evidence update](sources/hazelnut-efb-2026-research.md): Current institutional findings that qualify historical cultivar-resistance descriptions.

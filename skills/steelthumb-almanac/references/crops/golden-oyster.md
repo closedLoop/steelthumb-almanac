@@ -73,6 +73,7 @@ Michael Kuo lists Pleurotus cornucopioides var. citrinopileatus as a synonym of 
 | Decision | Supported guidance / next check |
 | --- | --- |
 | Region and source | [Native-range description, North American prevention advice and policy distinctions](../guides/golden-oyster-regional-planning.md). |
+| Gunma shelf route | [Preparation prerequisites](../guides/tamogitake-gunma-block-preparation.md) and [top-opening shelf method](../procedures/fruit-tamogitake-blocks-gunma.md); named strain, irrigation flow and food handoff remain unresolved. |
 | Starting material | Existing labeled prepared block, or [Japanese short logs and matched plug spawn](../procedures/inoculate-golden-oyster-logs-japan.md); complete substrate manufacture is not supplied. |
 | Bag opening | [Booklet diagonal/X method versus webpage slit/collar method](../procedures/establish-golden-oyster.md#ns-booklet-opening); resolve with the supplier before cutting. |
 | Supplier environment | [65–80°F; stage-specific RH and CO₂](../procedures/establish-golden-oyster.md#ns-stage-settings); do not extend the range with a different strain's description. |

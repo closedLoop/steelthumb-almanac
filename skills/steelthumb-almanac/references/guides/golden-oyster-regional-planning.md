@@ -97,6 +97,8 @@ For a new North American garden project, follow the prevention advice above and 
 
 For an existing kit, resolve [supplier opening differences](../procedures/establish-golden-oyster.md) and a [local disposal route](../procedures/dispose-golden-oyster-blocks.md) before proceeding. Any actual legal restriction must be checked against the relevant jurisdiction's current authoritative rules; this guide does not infer one from a risk assessment or vendor withdrawal.
 
+Gunma also provides a separate [prepared-block shelf route](../procedures/fruit-tamogitake-blocks-gunma.md), with distinct woodland and simple-structure branches. It does not borrow the manual’s planter instructions for other mushrooms.
+
 ## Research still needed
 
 Native-region home cultivation and culinary practice, named-strain production, controlled substrate methods, species-specific food handling, and validated disposal/containment methods remain open. Regional ecological findings cannot be turned into one global percentage loss without inspecting the underlying study's sampling design and endpoints. [Inspected sources and limits](../sources/golden-oyster-research.md).
