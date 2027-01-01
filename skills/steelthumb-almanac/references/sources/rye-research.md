@@ -88,7 +88,7 @@ The moisture calculation on pages 19–20 appears to retain pan mass in its wet-
 
 Inspected Manitoba’s original rye page, Harvesting/Combining and Storage, and the Canadian Grain Commission moisture FAQ, especially item 6, on 2026-09-28. Adopted the scoped storage reference and sample preparation/repeat-reading guidance.[^mb-rye][^cgc-moisture]
 
-Manitoba’s 14% no-drying harvest wording does not explain reaching its below-13.5% storage condition. Duration and moisture basis remain unspecified; the threshold is not a universal food-storage guarantee. No chemical registration, food/feed grade, pest-inactivation temperature or swathing threshold adopted. At that stage, model-specific instructions and conversion tables remained uninspected; the follow-up below adds 919 setup while the PDF conversion cells and complete lot-sampling protocol remain open. The new guidance does not validate the withheld Alaska pan-weight calculation.
+Manitoba’s 14% no-drying harvest wording does not explain reaching its below-13.5% storage condition. Duration and moisture basis remain unspecified; the threshold is not a universal food-storage guarantee. No chemical registration, food/feed grade, pest-inactivation temperature or swathing threshold adopted. At that stage, model-specific instructions and conversion tables remained uninspected; the first follow-up below added 919 setup. The December follow-up inspects the PDF lookup; the complete lot-sampling protocol remains open. The new guidance does not validate the withheld Alaska pan-weight calculation.
 
 [^cgc-919-method]: [Canadian Grain Commission — Guidelines for model 919/3.5 inch or equivalent](https://www.grainscanada.gc.ca/en/grain-quality/grain-grading/grading-factors/moisture-content/moisture-determination-guidelines.html?wbdisable=true).
 
@@ -98,4 +98,9 @@ Manitoba’s 14% no-drying harvest wording does not explain reaching its below-1
 
 Inspected CGC model 919/3.5-inch guidelines, steps 1–5 and maintenance, and the live HTML conversion catalog’s rye row on 2026-09-28. Adopted setup/reading sequence and catalog sample mass/table identity.[^cgc-919-method][^cgc-919-tables]
 
-The linked rye PDF failed to load; its cells have not been inspected or transcribed. Catalog metadata is supported by the HTML row, not an assumed PDF reading. No high-moisture formula, lightweight-grain correction, UGMA calibration or conversion result adopted. Grain sampling across the batch and a duration-specific drying/storage operation still require additional guidance.
+At that review, the linked rye PDF failed to load and its cells were uninspected. The December follow-up below resolves access and inspects the lookup. Catalog metadata is supported by the HTML row, not an assumed PDF reading. That setup review adopted no high-moisture formula, lightweight-grain correction, UGMA calibration or conversion result. Grain sampling across the batch and a duration-specific drying/storage operation still require additional guidance.
+
+
+## Conversion-table follow-up, 2026-12-31
+
+The [original rye table inspection](rye-moisture-table.md) now supports a [worked lookup](../methods/read-rye-919-table.md), with a clearly synthetic example. Added thermometer position and stabilization details to the existing setup. These additions do not establish representative lot sampling, calibrated instrument accuracy or a complete storage method.

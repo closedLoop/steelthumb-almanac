@@ -65,3 +65,7 @@ Added five claims and two principal quantities from CGC’s complete HTML method
 Task walk now reaches instrument setup and points to the required conversion resource. Physical calibration, batch sampling, conversion lookup and drying/storage assessment remain required inputs; retain existing rubric scores until the production route is complete. No new measurement outcome or field validation asserted.
 
 Validation: repository and standalone-copy structural checks passed with **681 documents, 2424 claims, 5053 local references**. All 32 rye statements match their bodies. Inventory integrity and `git diff --check` passed. Full conformance and measured outcomes remain untested.
+
+## Moisture-table follow-up, 2026-12-31
+
+See [rye conversion-table review](rye-moisture-table-review.md) for original PDF recovery, the synthetic lookup and added thermometer details. Other collection claims and regional coverage remain outside that review.

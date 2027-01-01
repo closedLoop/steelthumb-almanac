@@ -268,6 +268,33 @@ steelthumb:
     - source_id: cgc-919-method
       relation: supports
       locator: Steps 4–5
+  - id: thermometer-position
+    kind: recommendation
+    statement: Place the thermometer in the weighed, cleaned grain in the warm-up container or dump cylinder,
+      keeping its bulb off the container walls.
+    applicability:
+      conditions: CGC model 919/3.5-inch or equivalent procedure, inspected 31 December 2026; grain sample
+        temperature, not room air temperature.
+    evidence:
+    - source_id: cgc-919-method
+      relation: supports
+      locator: Step 3, first three bullets
+  - id: thermometer-stabilize
+    kind: recommendation
+    statement: Allow 1–3 minutes for the thermometer to stabilize before recording grain temperature.
+    applicability:
+      conditions: CGC model 919/3.5-inch or equivalent procedure, inspected 31 December 2026; grain sample
+        temperature, not room air temperature.
+    evidence:
+    - source_id: cgc-919-method
+      relation: supports
+      locator: Step 3, thermometer stabilization and recording bullets
+    quantity:
+      property: thermometer_stabilization_time
+      unit: min
+      min: 1
+      max: 3
+      basis: In-grain thermometer stabilization, not bulk-sample equilibration time.
   relations:
   - predicate: applies_to
     target: /crops/rye.md
@@ -356,6 +383,12 @@ Test samples between 11°C and 30°C; hold out-of-range samples airtight until t
 <a id="meter-calibrate"></a>
 For intermittent testing, calibrate before each sample: switch on, select CAL, set the large dial to 53 and adjust the small knob to minimize needle deflection.[^cgc-919-method]
 
+<a id="thermometer-position"></a>
+Place the thermometer in the weighed, cleaned grain in the warm-up container or dump cylinder, keeping its bulb off the container walls.[^cgc-919-method]
+
+<a id="thermometer-stabilize"></a>
+Allow 1–3 minutes for the thermometer to stabilize before recording grain temperature.[^cgc-919-method]
+
 <a id="meter-reading"></a>
 Select OP, release the weighed sample from the dump cylinder into the cell, remove the cylinder and adjust the large dial to minimum needle deflection; record to the nearest half division.[^cgc-919-method]
 
@@ -364,7 +397,7 @@ Return all kernels for repeat readings, then convert the mean dial reading and s
 
 Use the [complete Commission instructions](https://www.grainscanada.gc.ca/en/grain-quality/grain-grading/grading-factors/moisture-content/moisture-determination-guidelines.html?wbdisable=true) alongside the actual instrument manual, including scale/thermometer checks and maintenance. The [three-reading requirement](#moisture-repeat) applies; a dial reading is not itself percentage moisture.
 
-The catalog identifies the rye table, but its PDF could not be inspected during this research. Obtain it or the Commission calculator before converting; no numerical conversion example is supplied here. Do not extrapolate beyond the table or substitute wheat corrections for unusual rye samples. Refer out-of-range or questionable samples to a grain laboratory. This branch supplies equipment setup, not a calibrated instrument, a storage guarantee or an oven reference method.
+The original rye table has now been inspected. Use the [table-reading method and synthetic example](../methods/read-rye-919-table.md) after this setup; it explains the row/temperature-column intersection and preserves the raw inputs. Do not extrapolate beyond the table or substitute wheat corrections for unusual rye samples. Refer out-of-range or questionable samples to a grain laboratory. This branch supplies equipment setup, not a calibrated instrument, a storage guarantee or an oven reference method.
 
 ## Follow-up and gaps
 

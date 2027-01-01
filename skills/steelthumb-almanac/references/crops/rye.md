@@ -53,7 +53,7 @@ Start with labeled cereal-rye seed intended for grain, recording cultivar and wi
 | Site history | [Avoid fields with visible ergot in the previous crop](../procedures/sow-and-maintain-grain-rye.md#ergot-history) |
 | Small-scale sequence | [Hand cut, sack-thresh and screen/fan clean](../procedures/harvest-and-assess-rye-grain.md#home-cut), from Alaska small-grain guidance; measured drying/storage remain open |
 | Grain harvest | [Green stems do not necessarily mean grain is unready](../procedures/harvest-and-assess-rye-grain.md#green-stems); measure grain and arrange operator guidance |
-| Moisture equipment | [919/3.5-inch setup and rye table reference](../procedures/harvest-and-assess-rye-grain.md#meter-mass); conversion PDF remains uninspected |
+| Moisture equipment | [919/3.5-inch setup and rye table reference](../procedures/harvest-and-assess-rye-grain.md#meter-mass); [inspected conversion table and worked lookup](../methods/read-rye-919-table.md) |
 | Storage assessment | [Manitoba moisture reference and meter preparation](../procedures/harvest-and-assess-rye-grain.md#mb-storage); duration and drying method unresolved |
 | Quality check | [Inspect for dark ergot bodies](../procedures/harvest-and-assess-rye-grain.md#ergot); cleaning alone is not food acceptance |
 | Home / protected systems | Local hand-processing assessment, pot dimensions, greenhouse and hydroponic/aquaponic/aeroponic grain methods remain unestablished |

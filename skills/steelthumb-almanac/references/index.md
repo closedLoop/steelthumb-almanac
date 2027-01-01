@@ -2046,6 +2046,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Measure grain moisture with a grain meter](methods/measure-grain-moisture.md): Sampling, repeated readings and reference comparison, with instrument-specific limits.
 - [Measure liquid Brix with ATAGO PAL-3](methods/measure-brix-pal3.md): Model-specific zero check, sample handling and reading workflow for a liquid sample.
 - [Measure long-paddy moisture with Kett PM-450 Version 4501](methods/measure-long-paddy-kett-pm450.md): Manufacturer-scoped loading and measurement workflow, without a storage-safety claim.
+- [Read the rye 919 moisture conversion table](methods/read-rye-919-table.md): Temperature-and-dial lookup with a synthetic arithmetic example and explicit conversion limits.
 
 ## Guides
 
@@ -2775,6 +2776,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
 - [Rutabaga research sources](sources/rutabaga-research.md): Inspected US, UK, Ontario and Swedish rutabaga guidance with regional differences retained.
 - [Rutgers Raritan and Monmouth research](sources/rutgers-hazelnut-pair-research.md): Named selection and pairing evidence with a retained harvest-date discrepancy.
+- [Rye moisture conversion evidence](sources/rye-moisture-table.md): Inspection of CGC rye table 6 and retained model, sample, conversion and storage boundaries.
 - [Rye: inspected sources](sources/rye-research.md): Irish hybrid winter-rye evidence and botanical/food-use context.
 - [Safflower: inspected sources](sources/safflower-research.md): Regional field guidance, scope distinctions and unresolved food processing.
 - [Saffron research sources](sources/saffron-research.md): Inspected regional cultivation and post-harvest evidence, with retained differences.
