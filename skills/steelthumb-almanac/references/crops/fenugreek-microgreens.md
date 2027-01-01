@@ -122,6 +122,8 @@ The [clinical source note](../sources/fenugreek-microgreens-research.md#takei-al
 
 The [controlled-chamber study](../sources/fenugreek-microgreens-research.md#jambor-cultivation-scope) withholds key growing inputs. The [UAE substrate comparison](../sources/fenugreek-microgreens-research.md#nishanth-fenugreek-yield-scope) supplies scoped observations with unresolved yield sampling; neither establishes a universal recipe or forecast.
 
+The [Almería LED study](../guides/fenugreek-almeria-led-study.md) preserves lamp identity and unequal PPFD, rather than treating its results as a color-only recommendation. Its rock-wool and sampling gaps remain distinct from the home route.
+
 ## Related Documents
 
 - [Fenugreek (mature field & spice profile)](../crops/fenugreek.md)

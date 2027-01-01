@@ -2278,6 +2278,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fava beans: regional evidence and purpose](guides/fava-regional-evidence.md): Choose the crop purpose and preserve regional and historical limits.
 - [Feldsalat in Bavarian autumn gardens](guides/mache-bavaria.md): Regional sowing and planting windows with explicit protected-crop gaps.
 - [Fennel microgreens in floating hydroponics](guides/fennel-microgreens-floating-evidence.md): Interpret a Zagreb experiment without transferring its settings to mature bulb production.
+- [Fenugreek microgreens: Almería LED study](guides/fenugreek-almeria-led-study.md): Named lamps, unequal photon flux and cultivation gaps kept separate from home-growing recommendations.
 - [Fenugreek purposes and regional evidence](guides/fenugreek-regional-evidence.md): Separate regional growing guidance from trial results and future system routes.
 - [Fig care and maturity in Japanese advisory guidance](guides/fig-japan-care.md): Regional moisture and ripeness decisions alongside cultivar-specific shoot training.
 - [Fig cold-storage decisions](guides/fig-cold-storage-decisions.md): Distinguishing a reported cooler setting from household shelter and cultivar tolerances.
@@ -2675,6 +2676,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Feijoa material and layout sources](sources/feijoa-layout-research.md): Nursery flowering qualifications and regional geometry, with unadopted secondary estimates.
 - [Feijoa: inspected sources](sources/feijoa-research.md): Florida, New Zealand and general shrub-planting evidence with explicit transfer limits.
 - [Fennel microgreens research source](sources/fennel-microgreens-research.md): Inspection scope, experimental limitations and unresolved harvest timing.
+- [Fenugreek Almería LED research](sources/fenugreek-almeria-led-research.md): Original methods and visually inspected lamp/growth tables, with sampling and transfer limitations.
 - [Fenugreek research sources](sources/fenugreek-research.md): Inspected regional guidance, named selection and limited trial evidence.
 - [Fig high-tunnel research sources](sources/fig-tunnel-research.md): Visually inspected UNH research brief and table, with unavailable full-report details.
 - [Fig Japanese research sources](sources/fig-japan-research.md): JA Kyoto and Saitama prose plus visually inspected mature-arm training diagrams.

@@ -43,7 +43,7 @@ Fenugreek (Trigonella foenum-graecum), called methi in Hindi, is grown for both 
 | Seed purpose | [Yellowing pods, cut/bundle/dry and thresh](../procedures/harvest-fenugreek-seed.md) |
 | Protected production | [Gujarat trial context and limits](../guides/fenugreek-regional-evidence.md#protected-trial) |
 
-The detailed seed route uses PAU regional establishment and an explicitly combined Indian IPM harvest method. Leaf guidance is partial where sowing depth, repeat-cut height or region-specific nutrition is missing. Container dimensions, indoor lighting, hydroponic/aquaponic/aeroponic operation and microgreen/sprout hygiene need separate research. The microgreen target remains queued.
+The detailed seed route uses PAU regional establishment and an explicitly combined Indian IPM harvest method. Leaf guidance is partial where sowing depth, repeat-cut height or region-specific nutrition is missing. Container dimensions, indoor lighting, hydroponic/aquaponic/aeroponic operation and microgreen/sprout hygiene need separate research. The separate [microgreen collection](fenugreek-microgreens.md) provides a named home-tray route with ongoing evidence review.
 
 [Regional evidence](../guides/fenugreek-regional-evidence.md) · [Sources](../sources/fenugreek-research.md). No seedling-density instructions here are a sprouting protocol, and no medicinal use or guaranteed nitrogen contribution is claimed.
 
