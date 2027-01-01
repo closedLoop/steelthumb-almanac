@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-8 map records refer to 6 of 552 candidate names/purposes; 546 have no map record yet. These are mapping counts, not research-quality counts.
+8 map records refer to 6 of 553 candidate names/purposes; 547 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 

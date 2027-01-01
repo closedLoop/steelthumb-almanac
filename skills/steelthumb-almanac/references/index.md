@@ -410,6 +410,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Radish](crops/radish.md): Short-rooted salad radishes for fresh roots; UK ground/container route with Minnesota alternatives. Long daikon and winter types need separate settings.
 - [Rakkyo](crops/rakkyo.md): Allium chinense with a Japanese container route and separate young/mature harvest purposes.
 - [Rambutan (Nephelium lappaceum): Botanical Profile, Irrigation Induction, Diagnostics, and Safety](crops/rambutan.md)
+- [Rampion](crops/rampion.md): Campanula rapunculus leaf/root crop with indoor nursery guidance and regional evidence gaps.
 - [Raspberry](crops/raspberry.md): Cultivated raspberry hub with an initial red/yellow compact-container route.
 - [Redcurrant](crops/redcurrant.md): Fruit-bush identity, Ontario ground route and separately scoped RHS bush/container guidance.
 - [Rhubarb](crops/rhubarb.md): Perennial culinary stalk crop with an initial UK crown route and Minnesota care context.
@@ -2070,6 +2071,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow parsnip: Swedish supplier branch](procedures/sow-parsnip-sweden.md): A row-sown White Gem branch with initial seed rate distinct from final stand.
 - [Sow popcorn outdoors](procedures/sow-popcorn.md): Select a local-season cultivar and pollen context, then direct sow a block.
 - [Sow pápalo using the POR01 supplier route](procedures/sow-papalo.md): Direct sowing with retained product identity and local frost timing.
+- [Sow rampion indoors](procedures/sow-rampion-indoors.md): Supplier seed-to-nursery-pot sequence with explicit readiness and later planting gaps.
 - [Sow root parsley](procedures/sow-root-parsley.md): Direct seed with source-specific final root spacing.
 - [Sow rutabaga for autumn roots](procedures/sow-rutabaga.md): Direct-sown Iowa ground route, with local timing kept explicit.
 - [Sow salsify in Swedish spring soil](procedures/sow-salsify-sweden.md): Runåbergs spring timing and layout, separate from the RHS route.
@@ -2453,6 +2455,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Quince ground care and leaf-spot investigation](guides/quince-ground-care.md): Establishment moisture, mulch and preliminary leaf-blight checks for a UK ground-grown tree.
 - [Quince orchard planning in Turkey](guides/quince-turkey-orchard-planning.md): Yalova guidance on layout, season, pollination, irrigation and cultivar-label ambiguity.
 - [Radicchio: Washington winter trial evidence](guides/radicchio-washington-winter-evidence.md): Historical outdoor trial context and cultivar harvestability, with limits on transfer.
+- [Rampion regional growing decisions](guides/rampion-regional-decisions.md): Florida seasonal advice and negative trial evidence kept separate from the supplier nursery route.
 - [Raritan and Monmouth pollen pairing](guides/raritan-monmouth-pollination.md): A named compatibility example with regional bloom and orchard limits.
 - [Raspberry care and cane-decline checks](guides/raspberry-care-and-cane-decline.md): Container moisture/feed decisions and a first distinction for dying canes.
 - [Raspberry ground water and nutrient decisions](guides/raspberry-ground-water-and-nutrients.md): Use local measurements to choose irrigation and feeding for soil-grown rows.
@@ -3051,6 +3054,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Radicchio research sources](sources/radicchio-research.md): Inspected crop and cultivar passages, alternatives and remaining evidence needs.
 - [Rakkyo research sources](sources/rakkyo-research.md): Japanese-language botanical and cultivation sources with translation and method limits.
 - [Rambutan (Nephelium lappaceum): Verified Research Sources](sources/rambutan-research.md)
+- [Rampion research boundaries](sources/rampion-research.md): Inspected extension and supplier sources, regional conflicts and incomplete food routes.
 - [Raspberry ground-planting research sources](sources/raspberry-ground-research.md): UMN row-establishment and measured water/nutrient decisions, with stock-type distinctions.
 - [Raspberry high-tunnel research source](sources/raspberry-tunnel-research.md): Inspected regional advisory and boundaries on protected-crop transfer.
 - [Raspberry research sources](sources/raspberry-research.md): Inspected RHS, Minnesota and Maryland guidance with bearing-type and regional limits.
