@@ -49,6 +49,6 @@ Editorial diagnostic check: if fruit deteriorates, compare affected and unaffect
 
 The article reports that delayed harvest toughens skin and reduces suitability for sake-lees pickling.[^yamamoto-hattori] It does not provide a complete picking cue and action. Ask a local grower to demonstrate the intended stage before scheduling harvest; compare the next fruit with that demonstration and record quality for the intended use. Do not convert descriptive fruit size into a universal deadline.
 
-Sake-lees use is not a validated home-preservation recipe. Ingredient ratios, process controls and keeping conditions require separate evidence. [Shared source notes](../sources/shiro-uri-research.md).
+Sake-lees use is not a validated home-preservation recipe. Ingredient ratios, process controls and keeping conditions require separate evidence. The [container evidence guide](hattori-shiro-uri-container-evidence.md) separately preserves a school attempt and its limitations. [Shared source notes](../sources/shiro-uri-research.md).
 
 [^yamamoto-hattori]: [Yoko Yamamoto — 服部越瓜 (2019 republication of January 2018 article)](https://www.jeinou.com/technology/2019/05/23/091000.html).

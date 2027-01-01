@@ -50,7 +50,7 @@ Osaka Prefecture describes dark-green cylindrical fruit approximately **30 cm lo
 <a id="revival"></a>
 The shrine reports its return to Tamatsukuri in **2002**.[^tamatsukuri-shrine] This historical account does not authenticate a currently offered seed lot. Ask the maintainer for lot provenance, intended food purpose and current cultivation directions.
 
-Sowing depth, spacing, temperature, container size, watering, feeding, pruning and harvest action remain unresolved. Obtain those inputs before planting; the [Hattori planning guide](../guides/hattori-shiro-uri-planning.md) is not evidence for this selection. Compare unexpected fruit appearance with the lot label and maintainer's description before saving seed; appearance alone cannot certify identity. Record the maintainer's answer and any unresolved mismatch. [Evidence scope](../sources/shiro-uri-research.md).
+Sowing depth, spacing, temperature, container size, watering, feeding, pruning and harvest action remain unresolved. Obtain those inputs before planting; the [Hattori planning guide](../guides/hattori-shiro-uri-planning.md) is not evidence for this selection. Compare unexpected fruit appearance with the lot label and maintainer's description before saving seed; appearance alone cannot certify identity. Record the maintainer's answer and any unresolved mismatch. For already harvested whole fruit, use the [quality-selection and refrigerated-holding task](../procedures/hold-tamatsukuri-shiro-uri.md). [Evidence scope](../sources/shiro-uri-research.md).
 
 [^osaka-shiro-uri]: [Osaka Prefecture — なにわの伝統野菜 (2026-06-26)](https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/dentou.html).
 

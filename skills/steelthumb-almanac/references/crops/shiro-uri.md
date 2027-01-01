@@ -38,11 +38,11 @@ Osaka Prefecture lists **Tamatsukuri Kuromon** (玉造黒門越瓜) and **Hattor
 | Depth, emergence, spacing | Unresolved; obtain current seed instructions before sowing. |
 | Light, soil, water, feed, support | Complete plan unresolved; [Hattori wet-weather concern](../guides/hattori-shiro-uri-planning.md#wet-weather) is not an irrigation recipe. |
 | Harvest | [Selection-specific descriptors](../cultivars/tamatsukuri-kuromon-shiro-uri.md#appearance) and [Hattori quality concern](../guides/hattori-shiro-uri-planning.md#late-harvest); readiness and picking action still need grower guidance. |
-| Food | Pickling use does not establish a preservation process. Obtain a validated recipe appropriate to the named fruit and intended storage. |
-| Pot/bag, greenhouse | Volume, plant count, medium, training and environmental controls unassessed. |
+| Food | [Tamatsukuri whole-fruit selection and holding](../procedures/hold-tamatsukuri-shiro-uri.md). Pickling use does not establish a preservation process. Obtain a validated recipe appropriate to the named fruit and intended storage. |
+| Pot/bag, greenhouse | [Hattori planter evidence and limits](../guides/hattori-shiro-uri-container-evidence.md); complete container setup and care unresolved. Bag and greenhouse routes unassessed. |
 | Hydroponic, aquaponic, aeroponic | Each requires separate establishment, nutrition and root-zone evidence. |
 | Microgreens / other climates | Unassessed; no edible-seedling route is inferred from fruit use. |
 
-Do not substitute a sweet-melon ripeness rule for either selection. These pages support identity and planning, not a complete growing or preserving procedure. [Source scope and unresolved decisions](../sources/shiro-uri-research.md).
+Do not substitute a sweet-melon ripeness rule for either selection. These pages support identity, planning and Tamatsukuri whole-fruit holding, not a complete growing or preserving procedure. [Source scope and unresolved decisions](../sources/shiro-uri-research.md).
 
 [^osaka-shiro-uri]: [Osaka Prefecture — なにわの伝統野菜 (2026-06-26)](https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/dentou.html).

@@ -1838,6 +1838,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Save basil seed and plan seasonal continuity](procedures/save-basil-seed.md): Recognize mature basil seed, clean it and record identity limitations.
 - [Save garden orach seed](procedures/save-orach-seed.md): Separate seed production, staged branch harvest and careful cleaning.
 - [Select and handle rooted yam transplants](procedures/handle-rooted-yam-transplants.md): Readiness and root-ball handling for protected-nursery yam plantlets moving to a prepared field.
+- [Select and hold harvested Tamatsukuri shiro-uri](procedures/hold-tamatsukuri-shiro-uri.md): Local produce-source quality cues and refrigerated holding for whole fruit.
 - [Select and train Masui Dauphine fig fruiting shoots](procedures/train-masui-dauphine-fig-shoots.md): Seasonal shoot selection on existing mature horizontal arms, with diagram-checked spacing and tipping.
 - [Select Cucurbita maxima leaves for harvest](procedures/select-maxima-leaves.md): Leaf-position selection on identified food plants, with unresolved repeat-harvest limits.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
@@ -2114,6 +2115,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
 - [Grow sweet potato for leaves](guides/sweet-potato-leaf-production.md): Leaf-purpose decisions and care, linked to the existing species hub and a scoped harvest task.
 - [Growing Capsicum chinense: regional decisions](guides/capsicum-chinense-growing.md): Oregon orientation, site checks and unresolved system decisions.
+- [Hattori shiro-uri container evidence](guides/hattori-shiro-uri-container-evidence.md): A school cultivation account supports limited feasibility, with an incomplete screen and missing care inputs.
 - [Hazelnut pollination and empty nuts](guides/hazelnut-pollination-and-empty-nuts.md): Separate pollen compatibility from later kernel-development failure.
 - [Hazelnut resistance evidence from New Jersey](guides/hazelnut-resistance-trial-new-jersey.md): Interpret regional disease trials before transferring cultivar recommendations.
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.

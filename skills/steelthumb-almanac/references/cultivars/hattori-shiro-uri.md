@@ -51,7 +51,7 @@ Osaka Prefecture describes pale green-white fruit with faint white stripes, arou
 <a id="calendar"></a>
 Yamamoto reports **sowing around April 20** and **shipping early July through late August** in Tsukawaki, Takatsuki.[^yamamoto-hattori] Shipping dates are not days to maturity, nor a sowing window for other climates.
 
-Before sowing, obtain maintained seed and current depth, spacing, emergence, soil, feeding and support instructions. Use the [planning guide](../guides/hattori-shiro-uri-planning.md) to discuss wet-weather losses and harvest quality with the grower. Harvest readiness and picking action remain unresolved; neither the calendar nor the descriptor supplies them. Pots, bags, greenhouse and water-based systems need separate evidence. [Source scope](../sources/shiro-uri-research.md).
+Before sowing, obtain maintained seed and current depth, spacing, emergence, soil, feeding and support instructions. Use the [planning guide](../guides/hattori-shiro-uri-planning.md) to discuss wet-weather losses and harvest quality with the grower. Harvest readiness and picking action remain unresolved; neither the calendar nor the descriptor supplies them. A [published planter attempt](../guides/hattori-shiro-uri-container-evidence.md) provides limited feasibility evidence but lacks a complete container recipe. Bags, greenhouse and water-based systems remain unassessed. [Source scope](../sources/shiro-uri-research.md).
 
 [^osaka-shiro-uri]: [Osaka Prefecture — なにわの伝統野菜 (2026-06-26)](https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/dentou.html).
 
