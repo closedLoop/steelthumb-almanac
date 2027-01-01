@@ -33,9 +33,23 @@ sources:
 - id: cropking-corn
   title: CropKing — Growing Popcorn Shoots (undated)
   resource: https://cropking.com/blogs/knowledge-center/growing-popcorn-shoots
+- id: sokpo-light-report
+  title: Prince Sokpo — Biochemistry of Microgreens, Milton Hershey School research report (undated)
+  resource: https://www.mhskids.org/wp-content/uploads/Milton-Hershey-School-Prince-Sokpo-Research-Paper.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
+  claims:
+  - id: sokpo-light-scope
+    kind: descriptive
+    statement: Prince Sokpo reports a popcorn-shoot light experiment at Milton Hershey School but
+      acknowledges only one measurement per treatment; it does not establish a replicated light optimum
+      or sensory preference.
+    confidence: medium
+    evidence:
+    - source_id: sokpo-light-report
+      relation: supports
+      note: Original five-page report, methods pp.2–3 and conclusion p.5; no sensory panel described.
 ---
 
 # Corn shoots: inspected supplier evidence
@@ -89,3 +103,14 @@ These are supplier directions, not trials or independent confirmation of the com
 [^flavourfields-corn]: [Flavour Fields — Popcorn Shoots (undated)](https://flavourfields.com/popcorn-shoots/).
 
 [^cropking-corn]: [CropKing — Growing Popcorn Shoots (undated)](https://cropking.com/blogs/knowledge-center/growing-popcorn-shoots).
+
+## Exploratory light comparison
+
+Inspected 2026-12-31.
+
+<a id="sokpo-light-scope"></a>
+Prince Sokpo's undated school report describes popcorn in Pro-Mix BX in a greenhouse, with light treatments applied after leaves appeared. The reported exposure was 12 hours daily for 5–6 days: 140 µmol/m²/s except for lower-light and dark treatments. Exact cultivar, greenhouse conditions and the connection between initial growing groups and analyzed samples are unresolved.[^sokpo-light-report]
+
+Sugar extraction/HPLC and pigment assays are distinct from tasting. The conclusion acknowledges one measurement per treatment, preventing a replicated performance claim. No numerical assay outcome, UV prescription, yield forecast or storage endpoint is adopted. This report is documentary experimental evidence, not an Almanac field report or verification of the assembled home procedure.[^sokpo-light-report]
+
+[^sokpo-light-report]: [Prince Sokpo — Biochemistry of Microgreens](https://www.mhskids.org/wp-content/uploads/Milton-Hershey-School-Prince-Sokpo-Research-Paper.pdf), methods pp.2–3 and conclusion p.5; undated.

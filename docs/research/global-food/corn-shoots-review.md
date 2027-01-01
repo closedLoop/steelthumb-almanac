@@ -78,3 +78,24 @@ Reader walk now selects labeled edible-shoot seed, prepares hygienic draining tr
 Corrected stale crop-card and guide gaps. Registry advances from **researching** to **scoped-draft**: the initial substrate-tray route now has documented growing inputs and explicit adaptations. It is not a reviewed regional or global route. Crop, Procedure and Guide ratings advance to **3/3/4/4/3/3/3/4/4/4 = 86.25/100** (research 35, usefulness 31.25, structure/navigation 20); task score rises for executable selections. Source remains **88.75/100**. Deductions: undated supplier evidence, cross-source method transfers, narrow diagnosis and absent validated shelf life. No release blocker within stated draft scope. Further work includes regional/system routes and combined-method evidence; these do not prevent moving to another queued crop.
 
 Repository and standalone-copy structural checks pass: **407 documents, 1334 claims, 3035 local references**. All 25 corn-guide statements match bodies. Registry generation and `git diff --check` pass. Full OKF/PROV conformance and field outcomes remain untested.
+
+## Exploratory light-report follow-up, 2026-12-31
+
+## Current documents and inspection scope
+
+- [Crop hub](../../../skills/steelthumb-almanac/references/crops/corn-shoots.md)
+- [Growing sequence](../../../skills/steelthumb-almanac/references/procedures/grow-corn-shoots.md)
+- [Claim-owning guide](../../../skills/steelthumb-almanac/references/guides/corn-shoots-production.md)
+- [Source inventory](../../../skills/steelthumb-almanac/references/sources/corn-shoots-research.md)
+
+Read current crop, procedure and source inventory. Prior supplier inspections remain historical records, not newly verified claims. Read Prince Sokpo's original five-page school report through the browser PDF reader, especially methods pp.2–3 and conclusion p.5. Direct download returned a 403 document; it was not mistaken for the research PDF. Added a scoped source claim and crop link. No table outcomes were adopted, so this review does not certify their values or analytical method validity.
+
+## Findings and reader tasks
+
+The existing route is an explicitly disclosed supplier synthesis. Material, establishment, moisture care, harvest and suspect-growth referral are linked, but this turn did not re-inspect all their sources. The new exploratory report cannot establish a replicated light advantage, sensory preference, nutrition benefit or household shelf life. It is not independent confirmation of the existing assembled procedure.
+
+Next actions: re-read current supplier branches and shared handling guidance; verify the reader can execute the selected route without hidden settings. Seek replicated corn-shoot light/harvest and measured package/cold-chain studies. Keep light-grown and dark-grown purposes distinct, and preserve actual cultivar, light exposure, assay basis and replication. Recirculating hydroponic, aquaponic and aeroponic routes remain unassessed.
+
+The existing review was missing from the target registry; its route-review link is now recorded. The September scoped-draft ratings above remain historical assessments of that route, not a certification of current global completeness. This follow-up checks the added source-scope claim only; a fresh full-collection rubric assessment remains pending. No regional or system queue is completed.
+
+Repository and standalone-copy structural checks pass: **2724 documents, 8980 claims, 16901 local references**. Registry generation passes: **497 candidates, 485 linked profiles, 22 system queues**. `git diff --check` passes. Full OKF/PROV conformance, analytical validity, field efficacy and global coverage remain untested.

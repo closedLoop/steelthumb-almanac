@@ -32,5 +32,4 @@ This crop-purpose hub covers the [Zea mays shoot-seed product](../guides/corn-sh
 
 The procedure organizes supported growing steps with required inputs. It does not certify edible output, close the food-handling review or establish a hydroponic/aquaponic/aeroponic route. Exact seed mass per tray is optional if the supported spacing can be implemented and recorded; a universal grams-per-tray setting is not inferred.
 
-
-
+The [exploratory light report](../sources/corn-shoots-research.md#sokpo-light-scope) does not establish a replicated light optimum or a sensory comparison.
