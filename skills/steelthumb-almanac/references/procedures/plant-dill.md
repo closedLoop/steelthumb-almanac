@@ -18,6 +18,9 @@ sources:
   title: How to Grow Dill in Your Garden — Adam Oakley and Dan Drost, Utah State University Extension,
     March 2020
   resource: https://extension.usu.edu/yardandgarden/research/dill-in-the-garden
+- id: nelson-como-85279
+  title: Nelson Garden — Dill Como, article 85279, Swedish product directions
+  resource: https://www.nelsongarden.se/produkter/dill-p-l60630
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -34,7 +37,8 @@ steelthumb:
       locator: Sowing outdoors
   - id: uk-layout
     kind: recommendation
-    statement: Water the drill base, sow 1 cm deep in rows 30 cm apart and cover; thin seedlings to about 20 cm apart.
+    statement: Water the drill base, sow 1 cm deep in rows 30 cm apart and cover; thin seedlings to about
+      20 cm apart.
     applicability:
       conditions: RHS UK home-garden dill guidance; outdoor soil or specified compost-filled container.
     evidence:
@@ -114,11 +118,62 @@ steelthumb:
     - source_id: usu-dill
       relation: supports
       locator: Soils/Soil Preparation
+  - id: como-season
+    kind: recommendation
+    statement: For Como, Nelson Garden lists April–August direct sowing, repeat leaf sowings a few weeks
+      apart, and sowing by May for krondill.
+    applicability:
+      conditions: Nelson Garden Swedish Como article 85279; supplier instructions, not all-Sweden field
+        validation, a Mammuth synonym or seed-tape depth.
+    evidence:
+    - source_id: nelson-como-85279
+      relation: supports
+      locator: Product description; direct-sowing calendar
+  - id: como-depth
+    kind: recommendation
+    statement: The Como product lists a sowing depth of 0.5 cm.
+    applicability:
+      conditions: Nelson Garden Swedish Como article 85279; supplier instructions, not all-Sweden field
+        validation, a Mammuth synonym or seed-tape depth.
+    evidence:
+    - source_id: nelson-como-85279
+      relation: supports
+      locator: Sådjup
+    quantity:
+      property: sowing_depth
+      unit: cm
+      value: 0.5
+      basis: Article 85279 seed depth, not the separate generic seed-tape cover thickness.
+  - id: como-layout
+    kind: recommendation
+    statement: The Como product lists 1 cm plant spacing and 30–50 cm between rows.
+    applicability:
+      conditions: Nelson Garden Swedish Como article 85279; supplier instructions, not all-Sweden field
+        validation, a Mammuth synonym or seed-tape depth.
+    evidence:
+    - source_id: nelson-como-85279
+      relation: supports
+      locator: Plantavstånd; Radavstånd
+    quantity:
+      property: plant_spacing
+      unit: cm
+      value: 1
+      basis: Product field does not separate leaf and head purposes; row distance is a distinct 30–50
+        cm field.
+  - id: como-rotation
+    kind: recommendation
+    statement: Nelson Garden advises changing the Como growing location each year.
+    applicability:
+      conditions: Nelson Garden Swedish Como article 85279; supplier instructions, not all-Sweden field
+        validation, a Mammuth synonym or seed-tape depth.
+    evidence:
+    - source_id: nelson-como-85279
+      relation: supports
+      locator: Product description
   relations:
   - predicate: applies_to
     target: /crops/dill.md
 ---
-
 # Plant dill for a chosen harvest
 
 
@@ -147,6 +202,26 @@ USU gives emergence at 7–21 days after sowing, dependent on soil temperature, 
 <a id="nutrition"></a>
 For Utah soil, assess fertilizer needs with a soil test and follow its recommendations; dill does not need excessively rich soil.[^usu-dill]
 
+## Como supplier branch
+
+Choose [Como article 85279](../cultivars/dill-como.md) and check its current packet before using this branch. Calendar months describe the Swedish supplier's planning window, not frost-free or workable-soil dates for every Swedish location.
+
+<a id="como-season"></a>
+For Como, Nelson Garden lists April–August direct sowing, repeat leaf sowings a few weeks apart, and sowing by May for krondill.[^nelson-como-85279]
+
+<a id="como-depth"></a>
+The Como product lists a sowing depth of 0.5 cm.[^nelson-como-85279]
+
+<a id="como-layout"></a>
+The Como product lists 1 cm plant spacing and 30–50 cm between rows.[^nelson-como-85279]
+
+<a id="como-rotation"></a>
+Nelson Garden advises changing the Como growing location each year.[^nelson-como-85279]
+
+The page does not separate the listed plant distance into leaf and krondill stands or give a thinning stage. Retain it as the supplier field, but confirm a final head-production stand with the supplier before prescribing it for krondill. Do not substitute the Mammuth layout or infer a plants-per-pot count. The annual location-change instruction is not a proven disease-control interval or a guarantee against infection.
+
+For leaves, use the selected depth and row layout with the establishment sequence below. Keep leaf succession and plants reserved for heads separately labeled. This branch does not import another product's seed-tape covering depth. [Evidence limits](../sources/dill-como-research.md).
+
 ## Establish and follow up
 
 Editorial sequence: prepare a fine sowing surface as RHS describes, removing weeds first.[^rhs-dill] Mark the selected layout, sow and cover at that route's depth, label, then check moisture as described in [care](care-for-dill.md). For the compact pot, using the UK ground thinning distance is a disclosed layout adaptation; no optimized pot count or Mammuth pot trial was inspected. Keep drainage outlets functional and avoid leaving the medium saturated.
@@ -162,3 +237,5 @@ This task uses direct seed. Transplanting, autumn overwintering and an indoor pr
 [^runabergs-dill]: [Dill — Runåbergs fröer, sowing, spacing and harvest guidance](https://www.runabergsfroer.se/?sc=78).
 [^runabergs-mammuth]: [Mammuth, ekofrö — Runåbergs fröer, article 2720](https://www.runabergsfroer.se/?p=715).
 [^usu-dill]: [How to Grow Dill in Your Garden — Adam Oakley and Dan Drost, Utah State University Extension, March 2020](https://extension.usu.edu/yardandgarden/research/dill-in-the-garden).
+
+[^nelson-como-85279]: [Nelson Garden — Dill Como, article 85279, Swedish product directions](https://www.nelsongarden.se/produkter/dill-p-l60630).

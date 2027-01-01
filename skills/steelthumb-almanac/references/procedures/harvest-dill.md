@@ -14,6 +14,9 @@ sources:
   title: How to Grow Dill in Your Garden — Adam Oakley and Dan Drost, Utah State University Extension,
     March 2020
   resource: https://extension.usu.edu/yardandgarden/research/dill-in-the-garden
+- id: nelson-como-85279
+  title: Nelson Garden — Dill Como, article 85279, Swedish product directions
+  resource: https://www.nelsongarden.se/produkter/dill-p-l60630
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -72,11 +75,20 @@ steelthumb:
     - source_id: usu-dill
       relation: supports
       locator: How to Harvest and Store Dill
+  - id: como-heads
+    kind: recommendation
+    statement: For Como krondill, Nelson Garden specifies harvest at the end of flowering.
+    applicability:
+      conditions: Nelson Garden Swedish Como article 85279; supplier instructions, not all-Sweden field
+        validation, a Mammuth synonym or seed-tape depth.
+    evidence:
+    - source_id: nelson-como-85279
+      relation: supports
+      locator: Product description
   relations:
   - predicate: applies_to
     target: /crops/dill.md
 ---
-
 # Harvest dill leaves, krondill or ripe seed
 
 
@@ -97,6 +109,13 @@ Runåbergs advises harvesting leaves intended for drying or freezing before flow
 <a id="utah-flavor-stage"></a>
 USU instead identifies the start of flowering as its preferred flavor stage for leaf harvest.[^usu-dill]
 
+## Como culinary heads
+
+<a id="como-heads"></a>
+For Como krondill, Nelson Garden specifies harvest at the end of flowering.[^nelson-como-85279]
+
+Use the existing head-cutting task above with [Como’s sowing plan](plant-dill.md#como-season). This named stage is not the brown, loose-seed endpoint. Reserve head plants from leaf-oriented flower-stem removal; it does not establish a safe pickling process.
+
 ## Choose the endpoint and record it
 
 The two leaf-stage recommendations have different purposes and remain alternatives; there is no taste trial here establishing one universal optimum. Editorial record: note cultivar, leaf tenderness, flowering stage and intended use. For immediate leaves, use the light-cutting branch; for Swedish culinary heads, cut at the head-stage cue; for ripe spice seed, wait for the separate seed cue. These stages must not share a single “days to maturity” field.
@@ -111,3 +130,5 @@ The seed step ends at collection. Final drying conditions, moisture endpoints, s
 [^rhs-dill]: [How to Grow Dill — RHS Advice Team](https://www.rhs.org.uk/herbs/dill/grow-your-own).
 [^runabergs-dill]: [Dill — Runåbergs fröer, sowing, spacing and harvest guidance](https://www.runabergsfroer.se/?sc=78).
 [^usu-dill]: [How to Grow Dill in Your Garden — Adam Oakley and Dan Drost, Utah State University Extension, March 2020](https://extension.usu.edu/yardandgarden/research/dill-in-the-garden).
+
+[^nelson-como-85279]: [Nelson Garden — Dill Como, article 85279, Swedish product directions](https://www.nelsongarden.se/produkter/dill-p-l60630).

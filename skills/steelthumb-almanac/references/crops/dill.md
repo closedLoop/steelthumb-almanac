@@ -59,6 +59,8 @@ Use labeled cultivated seed; this is not a wild-plant identification guide. Choo
 | Harvest | [Leaves, krondill and ripe seed](../procedures/harvest-dill.md); use observed stage rather than one maturity date |
 | Flowering too soon | [Distinguish the purpose and recent moisture conditions](../procedures/care-for-dill.md#investigate) |
 
+[Como, Nelson Garden article 85279](../cultivars/dill-como.md) adds another named Swedish leaf/head branch with supplier calendar and explicit local-season limits.
+
 ## Coverage still needed
 
 [Source notes](../sources/dill-research.md) retain evidence differences. Soil and compact-pot routes are scoped drafts; fabric transfer is untested. Swedish supplier advice and culinary history do not establish suitability throughout Sweden, Poland or Ontario. Exact regional cultivar/season trials, commercial cutting schedules, yield, microgreens, greenhouse light/climate targets, hydroponics, aquaponics and aeroponics remain queued. Indoor sowing alone would not establish those production systems. No food composition, medicinal benefit, preservation safety or field outcome is claimed.

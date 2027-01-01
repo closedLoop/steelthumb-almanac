@@ -580,6 +580,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Curry leaf DWD-1 (Suvasini)](cultivars/curry-leaf-dwd1-suvasini.md): A named clonal selection with a reported winter growth limitation.
 - [Dakota Black popcorn](cultivars/dakota-black-popcorn.md): Named supplier ground route with scoped maturity and container limits.
 - [Desert Ice desert lime](cultivars/desert-ice-desert-lime.md): Named Citrus glauca selection with source-attributed origin, habit and fruit description.
+- [Dill Como — Nelson Garden selection](cultivars/dill-como.md): Named Swedish supplier leaf/head selection, with a calendar kept distinct from local field validation.
 - [Dill Mammuth — Runåbergs selection](cultivars/dill-mammuth.md): Named Swedish supplier selection with purpose-specific ground layout.
 - [Duborskian upland rice](cultivars/rice-duborskian.md): Named northern-growing example with attributed seed lineage and limited Maine observations.
 - [Dwarf Grey Sugar pea for shoots](cultivars/dwarf-grey-sugar-pea-shoots.md): Named supplier material for the green tray-shoot route.
@@ -2629,6 +2630,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Common Juniper Research Synthesis: Botany, Lookalikes, Diagnostics, and Toxicology](sources/juniper-berry-research.md): Evidence audit and open gaps across USDA, RHS, Extension pathology, EMA HMPC monographs, FDA GRAS regulations, and peer-reviewed Cupressaceae literature for Juniperus communis.
 - [Common mallow research sources](sources/common-mallow-research.md): Regional propagation, food-purpose and attribution boundaries.
 - [Common thyme research sources](sources/thyme-research.md): Inspection scope and limits for the initial common thyme collection.
+- [Como dill Swedish supplier research](sources/dill-como-research.md): Named leaf/head timing and layout, with seed-tape and regional applicability boundaries.
 - [Compact nectarine and pollen-transfer research](sources/nectarine-container-research.md): RHS Nectarella identity and crop-level container and pollination directions.
 - [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
 - [Container pear: inspected guidance and limits](sources/pear-container-research.md): Pear-specific dimensions and care compared with general container-fruit guidance.
