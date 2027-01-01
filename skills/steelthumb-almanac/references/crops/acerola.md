@@ -52,7 +52,7 @@ This profile covers cultivated **Malpighia emarginata** DC., commonly called ace
 | Establishment | [Brazilian ground transplant task](../procedures/establish-acerola.md): nursery plants 25–40 cm high, acclimated to direct sun. Obtain local soil, spacing and amendment plans first. |
 | Planting season | [Warm-season ground route](../procedures/establish-acerola.md#brazil-planting-weather); this is not a global calendar or cold-tolerance limit. |
 | Depth and initial water | [Collar position](../procedures/establish-acerola.md#brazil-collar-position) and [10–20 L initial water per plant](../procedures/establish-acerola.md#brazil-initial-water); not pot or daily irrigation rates. |
-| Ongoing care | Site-specific irrigation, nutrient doses, pruning and compatible pollination plan remain open; ask the nursery/local extension service for a plan tied to the cultivar and soil. |
+| Ongoing care | [Low canopy training](../procedures/train-acerola-low-canopy.md) is available for established young plants. Site-specific irrigation, nutrition, mature pruning and compatible pollination still need local plans. |
 | Harvest | [Almost-red picking, shallow packs and immediate field cooling](../procedures/harvest-acerola.md); storage and preservation remain separate work. |
 | Investigate | First distinguish [identity mismatch](../guides/acerola-identity-and-propagation.md#leaf-pattern-check) and [planting-depth/compaction problems](../procedures/establish-acerola.md#diagnostics-nematodes-flies). Neither check diagnoses nematode species. |
 | Containers and controlled systems | Container geometry, overwintering, greenhouse, hydroponic, aquaponic and aeroponic methods remain unestablished. Ground instructions do not supply their settings. |

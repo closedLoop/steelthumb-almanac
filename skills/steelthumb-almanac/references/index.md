@@ -1226,6 +1226,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Force and harvest chicory chicons](procedures/force-chicory-chicons.md): Dark pot forcing of prepared roots using the RHS home-garden branch.
 - [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
 - [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
+- [Form a low open canopy on young acerola](procedures/train-acerola-low-canopy.md): Select and shorten a low framework using the Brazilian manual; keep training geometry separate from fruiting-prune claims.
 - [Form raised nursery beds for finger millet](procedures/form-finger-millet-nursery-beds.md): TNAU nursery-bed geometry and inlet arrangement, separate from fertility and sowing.
 - [Freeze gooseberries without added sugar](procedures/freeze-gooseberry.md): Purpose-specific maturity and preparation, linked to a shared direct or tray freezing task.
 - [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Redcurrant-specific preparation followed by the shared direct or tray packing procedure.
@@ -2246,6 +2247,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 ## Guides
 
 - [Acerola identity and propagation evidence](guides/acerola-identity-and-propagation.md): Distinguish cultivated acerola from similarly labeled Malpighia and check what a propagation source actually establishes.
+- [Acerola nursery continuation: medium, potting and training](guides/acerola-nursery-continuation.md): Separate reported growth-media formulations and seedling container guidance from a complete mini-cutting potting protocol.
 - [Adzuki establishment: Kyoto, Ontario and the Columbia Basin](guides/adzuki-regional-establishment.md): Compare regional calendars, cultivar identities and stand targets before sowing.
 - [Aeroponic lettuce: what the published systems establish](guides/aeroponic-lettuce-evidence.md): Compare actual research methods and identify the missing inputs before choosing a home-growing protocol.
 - [African eggplant establishment evidence](guides/african-eggplant-establishment-evidence.md): Interpret a Tanzanian transplant study without turning experimental inputs into universal advice.

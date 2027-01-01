@@ -65,9 +65,9 @@ Inspected 2027-01-01. Supports the [covered-tray starting task](../procedures/st
 
 ## Sources and lineage
 
-**Ritzinger and coauthors (2018):** read the HTML propagation sections, substrate discussion and references. Inspected the full-resolution Figure 4 showing cultivated *M. emarginata*, rather than transferring the adjacent *M. coccigera* method. This is a review, and its mini-cutting passage attributes the method to Ritzinger and Grazziotti (2005). The original two-page *Acerola em Foco* 10 leaflet was located bibliographically but not retrieved and inspected; the 2018 review is the actual supporting source.[^ritzinger-2018]
+**Ritzinger and coauthors (2018):** read the HTML propagation sections, substrate discussion and references. Inspected the full-resolution Figure 4 showing cultivated *M. emarginata*, rather than transferring the adjacent *M. coccigera* method. This is a review, and its mini-cutting passage attributes the method to Ritzinger and Grazziotti (2005). A later inspection read the publicly displayed document transcript of the 2005 leaflet on [Scribd](https://pt.scribd.com/document/1007166352/Mini-Estaquia-Em-Acerola), including its title, authors, sections and edition footer. The publisher copy and original page images remain uninspected; the 2018 review remains the actual supporting source for the starting task.[^ritzinger-2018]
 
-**Borges (technical editor) and coauthors (2022):** read nursery pp. 16–23 and the relevant references; visually inspected pp. 22–23 with their nursery photographs. This overlaps the older research tradition and is not independent replication.[^embrapa-doc253]
+**Borges (technical editor) and coauthors (2022):** read nursery pp. 16–23 and the relevant references; visually inspected pp. 22–23 with their nursery photographs. Further inspection covered p. 17 and pp. 53–56; p. 17 and pp. 53–54 were also inspected visually. This overlaps the older research tradition and is not independent replication.[^embrapa-doc253]
 
 <a id="reported-rooting-window"></a>
 The manual's **40–60 days** is a reported, variety-dependent rooting interval, not a guaranteed potting deadline.[^embrapa-doc253] Confirm actual roots and obtain the next-stage nursery inputs.
@@ -82,8 +82,10 @@ The cited seaweed example is **Hyptis**, not acerola.[^embrapa-doc253] The under
 
 - Numerical insertion depth, density, temperature and humidity controls are not supplied by the covered-tray task. Local nursery commissioning and observations are needed before scale-up.
 - Substrate sanitation, water quality, rooting hormone choice and product instructions require a matched protocol; no sterilization endpoint or pooled hormone range is prescribed.
-- Potting medium, container size, watering, cover removal and readiness for sun acclimation remain to be connected as one cultivar-specific continuation. The [field task](../procedures/establish-acerola.md) starts later.
+- The [nursery-continuation guide](../guides/acerola-nursery-continuation.md) now distinguishes growth-media formulations and container scope. Potting, watering and cover removal still need a matched continuation; [canopy training](../procedures/train-acerola-low-canopy.md) and the [field task](../procedures/establish-acerola.md) occur later.
 - A functioning nursery is not evidence for greenhouse fruit yield, hydroponic fruiting or a global climate claim.
+
+The mirrored 2005 transcript describes a nursery topping method; its original page images and publisher edition remain to be checked before operational adoption. It is not silently merged with the 2022 open-canopy geometry. The 2003 substrate leaflet remains a bibliographic lead, not an inspected original.
 
 Original summaries only; no source images or long passages are redistributed. No field result or verification event is created.
 

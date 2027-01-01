@@ -162,6 +162,6 @@ Editorial follow-up: inspect collar position after settling. If it has sunk, com
 
 Persistent wilting, yellowing, root lesions or galls need a diagnostic assessment. These observations do not identify a nematode species, and a grafted plant is not automatically resistant. Obtain a local nursery/diagnostic-laboratory sampling plan before choosing treatment or replacement material.
 
-Continue with the site's irrigation, nutrient and pruning plans. This source excerpt does not specify their complete operating inputs. Later picking links to the [separate harvest task](harvest-acerola.md); the two regional references are an editorial connection, not one validated growing trial.
+Continue with the site's irrigation and nutrient plans. The [low-canopy training task](train-acerola-low-canopy.md) adds one framework option for established young plants; mature pruning remains separate work. This source excerpt does not specify their complete operating inputs. Later picking links to the [separate harvest task](harvest-acerola.md); the two regional references are an editorial connection, not one validated growing trial.
 
 [^embrapa-doc253]: [Ana Lúcia Borges (technical editor) and coauthors — Boas práticas agrícolas para produção orgânica de acerola, Documentos 253 (June 2022)](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144495/1/Documento253-AnaLucia-2022-AINFO-1-1.pdf).

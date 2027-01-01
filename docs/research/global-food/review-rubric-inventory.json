@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "7303ce00628ca941840bf4fa60d38ebb2bc21cf686310e08453c15cbf827a486",
+  "registry_sha256": "e31ecc9e37132ae42636fefca49157d7600ab300eb495768ffc1994dbd162711",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -22,19 +22,19 @@
       "findings": []
     },
     {
-      "path": "docs/research/global-food/acerola-nursery-review.md",
-      "sha256": "a7ca239a94fa9e43dd4b99326bd258ae58d33c5c33908a819d433ca7e6037c3a",
+      "path": "docs/research/global-food/acerola-nursery-continuation-review.md",
+      "sha256": "fb2b566b77a212678b2275671c32ddae960446553b2ec2acf7d5d9e554a4fab4",
       "target_ids": [
         "acerola"
       ],
       "records": [
         {
-          "line": 25,
-          "notation": "3/3/4/4/3/3/3/4/4/4",
+          "line": 27,
+          "notation": "4/4/4/4/3/3/3/4/4/4",
           "kind": "raw-range"
         },
         {
-          "line": 26,
+          "line": 28,
           "notation": "4/3/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         }
