@@ -26,6 +26,12 @@ sources:
 - id: osaka-kurona-qa
   title: Osaka City — traditional vegetable event questions and answers
   resource: https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000619/619606/qa.pdf
+- id: hamada-kurona-interview
+  title: Sayoko Matsui / Omou Bench Project — visit to Osaka kurona grower Hamada
+  resource: https://omoubench.jp/articles/post-1973/
+- id: doppo-seasonal-kurona
+  title: Hirakata Doppo Farm — seasonal vegetables, Osaka kurona
+  resource: https://www.doppo-farm.com/%E9%87%8E%E8%8F%9C/%E6%97%AC%E3%81%AE%E9%87%8E%E8%8F%9C/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -79,3 +85,18 @@ Obtain current instructions from the maintained seed source for depth, emergence
 [^oshima-kurona-interview]: [Kansai Food Culture Study Group — Osaka kurona interview](https://food-culture.jp/kenkyu/348/).
 
 [^osaka-kurona-qa]: [Osaka City — event Q&A](https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000619/619606/qa.pdf).
+
+<a id="grower-follow-up"></a>
+## Grower follow-up, 2026-12-31
+
+Read Sayoko Matsui's original Omou Bench Project interview with Sumiyoshi grower Hamada.[^hamada-kurona-interview] Publication and visit dates were not established; relative phrases in the text were not converted into dates. The [planning guide](../guides/osaka-kurona-planning.md#soil-context) retains two attributed qualitative claims. The source's broad time-to-harvest range, writer's causal interpretations and description of incorporating old foliage are not adopted as universal maturity, soil-health or sanitation recommendations. No seed-spacing or irrigation-rate settings are supplied.
+
+Read Hirakata Doppo Farm's original seasonal-vegetables page, specifically the Osaka kurona section.[^doppo-seasonal-kurona] Its product-purpose distinction is the third new claim. No numerical size was inferred from its photograph. The page's old count of recognized traditional vegetables is not treated as current; no publication date was established. The compost mention is not a complete production formula or independent verification of the earlier interview's performance claims.
+
+The web tool returned extracted text for a municipal six-slide lecture, but direct retrieval returned HTTP 404 and a screenshot request failed. Its smaller-versus-larger food-purpose wording remains an unverified lead, not an adopted claim; the linked farm page provides the narrower processing claim used here. An institute's food-technology newsletter was also read as extracted text; it concerns producer/product development rather than a cultivation recipe and supplies no growing claim here.
+
+Searches did not resolve modern sowing depth, spacing, feeding doses or physical harvest. The original historical works remain uninspected. Next obtain current maintainer instructions or an accessible, adequately specified local cultivation account. The partial collection stays researching rather than treating interview detail as a complete route.
+
+[^hamada-kurona-interview]: [Sayoko Matsui / Omou Bench Project — kurona grower Hamada](https://omoubench.jp/articles/post-1973/).
+
+[^doppo-seasonal-kurona]: [Hirakata Doppo Farm — seasonal vegetables](https://www.doppo-farm.com/%E9%87%8E%E8%8F%9C/%E6%97%AC%E3%81%AE%E9%87%8E%E8%8F%9C/).

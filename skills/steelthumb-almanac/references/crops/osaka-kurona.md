@@ -69,9 +69,9 @@ The prefecture lists **late October to mid-March** for local harvest.[^osaka-tra
 | Botanical identity | Named food-crop identity supported; accession and formal taxonomic placement still need a maintained record. |
 | Sowing season | [Local school calendar](../guides/osaka-kurona-planning.md#calendar); no universal sowing date. |
 | Depth, germination and spacing | Obtain current stock instructions; historical secondary quotations are not adopted settings. |
-| Soil, light, water and nutrition | No complete supported setup yet; request bed-specific guidance from the stock maintainer. |
-| Harvest readiness and picking | Seasonal context only; size/stage and physical method still need evidence. |
-| Failure checks | [Postharvest yellowing report](../guides/osaka-kurona-planning.md#quality); cause and storage response unresolved. |
+| Soil, light, water and nutrition | [Qualitative soil context](../guides/osaka-kurona-planning.md#soil-context); obtain site-specific water and nutrient instructions. |
+| Harvest readiness and picking | [Purpose and bolting considerations](../guides/osaka-kurona-planning.md#bolting); exact stage and physical method remain unresolved. |
+| Failure checks | [Bolting report](../guides/osaka-kurona-planning.md#bolting) and [postharvest yellowing](../guides/osaka-kurona-planning.md#quality); no validated recovery/storage treatment. |
 | Pots and bags | Mentioned in an event Q&A, without dimensions, medium, drainage or feeding. |
 | Greenhouse and water-based systems | No complete greenhouse, hydroponic, aquaponic or aeroponic route established. |
 | Microgreens | Unassessed; do not infer tray production from leaf-crop use. |
