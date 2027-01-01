@@ -41,7 +41,7 @@ Scope: mature cultivated grain. This is not the same crop as [pearl millet](pear
 | Material and season | [Identified seed and start of rains](../procedures/plant-finger-millet.md#season) |
 | Layout | [30 cm rows](../procedures/plant-finger-millet.md#rows), later [15 cm between plants](../procedures/care-for-finger-millet.md#thin) |
 | Indian direct sowing | [Drill layout/rate and separately sourced depth](../procedures/plant-finger-millet.md#india-layout), with [Indian care](../procedures/care-for-finger-millet.md#india-weed); editorial combination is explicit. |
-| Tamil Nadu transplanting | [Nursery sowing](../procedures/sow-finger-millet-tnau-nursery.md) → [transplant task](../procedures/transplant-finger-millet-tnau.md); preparation and irrigation prerequisites remain explicit. |
+| Tamil Nadu transplanting | [Form beds](../procedures/form-finger-millet-nursery-beds.md) → [nursery sowing](../procedures/sow-finger-millet-tnau-nursery.md) → [transplant task](../procedures/transplant-finger-millet-tnau.md); preparation and irrigation prerequisites remain explicit. |
 | Zimbabwe alternative | [LFSP row geometry](../procedures/plant-finger-millet.md#zimbabwe-layout) and [thinning](../procedures/care-for-finger-millet.md#zimbabwe-thin); [conflicting cover/surface instructions](../procedures/plant-finger-millet.md#zimbabwe-cover) require local resolution. |
 | Ugandan sowing depth | Cover with loose soil; exact depth unresolved for this Ugandan route |
 | Seed rate | [Conflicting mass rates in the same guide](../procedures/plant-finger-millet.md#seed-rate-conflict); confirm the actual lot's instructions |

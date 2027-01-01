@@ -1174,6 +1174,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Force and harvest chicory chicons](procedures/force-chicory-chicons.md): Dark pot forcing of prepared roots using the RHS home-garden branch.
 - [Force rhubarb in place](procedures/force-rhubarb-in-place.md): UK light-exclusion harvest with explicit crown recovery after the first flush.
 - [Force shiitake logs to fruit](procedures/force-shiitake-logs.md): Induce a flush from colonized, forcing-suitable shiitake logs.
+- [Form raised nursery beds for finger millet](procedures/form-finger-millet-nursery-beds.md): TNAU nursery-bed geometry and inlet arrangement, separate from fertility and sowing.
 - [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Direct dry-pack preparation, container headspace, freezing and refrigerator thawing.
 - [Fruit a purchased shiitake block](procedures/fruit-purchased-shiitake-block.md): Field & Forest first-flush setup, dry-condition response and harvest handling.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.

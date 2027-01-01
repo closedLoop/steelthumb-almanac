@@ -86,3 +86,7 @@ Reopened TNAU's original HTML and inspected III.1, the main-field transplanting 
 ## Tamil Nadu nursery sowing — 2026-12-31
 
 Inspected original HTML I.1, I.4 and I.5. The [nursery task](../procedures/sow-finger-millet-tnau-nursery.md) owns four claims; small-area quantities are arithmetic conversions. Irrigation tables, seed treatments and nursery fertility were not adopted. No images or tables reproduced.
+
+## Nursery layout inspection — 2026-12-31
+
+Read original HTML I.1–2 and I.5; viewed its bed photograph. Dimensions come from prose, not image measurement. The [bed task](../procedures/form-finger-millet-nursery-beds.md) owns four claims. No photograph redistributed. Nursery footprint versus net-bed area remains unresolved for scaling sowing rates.

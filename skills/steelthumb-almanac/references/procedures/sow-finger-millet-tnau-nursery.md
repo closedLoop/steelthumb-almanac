@@ -61,7 +61,7 @@ This task establishes a nursery for the [TNAU transplanting method](transplant-f
 
 ## Prerequisites
 
-Have nursery soil preparation, fertility, drainage, manure suitability and any locally required seed treatment resolved before sowing. This procedure does not reproduce the undated source's chemical or microbial treatment instructions. Measure the actual nursery area rather than the future main-field area, and obtain a local watering plan for the soil and weather. Bed construction and treatment selection remain separate research tasks.
+Have nursery soil preparation, fertility, drainage, manure suitability and any locally required seed treatment resolved before sowing. This procedure does not reproduce the undated source's chemical or microbial treatment instructions. Measure the actual nursery area rather than the future main-field area, and obtain a local watering plan for the soil and weather. Use the [bed-forming task](form-finger-millet-nursery-beds.md) for the physical layout; fertility and treatment selection remain unresolved.
 
 ## Sow and water
 
@@ -81,7 +81,7 @@ Have nursery soil preparation, fertility, drainage, manure suitability and any l
 
 4. Water through surrounding channels until beds are wet, then stop inflow.[^tnau-finger]
 
-Arithmetic for measuring a smaller prepared nursery: the rates above equal 10 g seed and 1 kg covering manure per m². This is an area conversion, not a trial establishing performance at household scale. Keep the source nursery-area basis when scaling, and distinguish the covering material from basal fertility.
+Arithmetic for measuring a smaller prepared nursery: the rates above equal 10 g seed and 1 kg covering manure per m². This is an area conversion, not a trial establishing performance at household scale. Keep the source nursery-area basis when scaling, and distinguish the covering material from basal fertility. The source does not explicitly separate gross nursery footprint from net sown-bed area in its rate denominator; confirm that basis locally before applying the conversion to a new layout.
 
 ## Inspect and follow up
 

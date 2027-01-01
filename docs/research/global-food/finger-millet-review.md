@@ -129,3 +129,19 @@ Reader walk: identify stock, obtain prepared nursery and local treatment/water d
 Skill reflection: existing denominator, task-boundary and arithmetic-adaptation rules cover this case. Keep nursery area distinct from the future field and covering manure distinct from basal fertility. No skill amendment needed.
 
 Validation PASS after correcting a missing readable crop-relation link: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,026 concepts); canonical and standalone copied-bundle checks (3,027 documents, 9,754 claims, 18,682 local references each); four claim/body/anchor joins; two arithmetic conversions; manual passage and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Tamil Nadu nursery layout extension — 2026-12-31
+
+Codex author review of working-tree additions after `4729dd0`: [bed formation](../../../skills/steelthumb-almanac/references/procedures/form-finger-millet-nursery-beds.md), linked sowing/transplant/crop navigation, source note and target update. Four new claims checked against original TNAU HTML I.1–2 and I.5. Viewed the actual linked bed photograph; no measurements inferred from it and no image reproduced. Nursery-rate arithmetic remains correct but its gross/net area applicability is now expressly unresolved. Earlier source assertions are not otherwise recertified.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Bed-forming task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source note | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation and sowing qualification | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader walk: choose a suitable site and prepared soil, form measured plots/channels and inlet, inspect connectivity, then proceed to sowing after its prerequisites are resolved. Deductions cover local soil/fertility decisions, undated regional guidance, untested household adaptation and incomplete water-delivery design. Failure check distinguishes discontinuous channels and low areas from later seedling problems. Physical layout task passes its scope; the entire nursery-to-harvest route remains incomplete. No field validation or global coverage pass claimed.
+
+Skill reflection: existing quantity-basis and image-inspection rules suffice. Excavation depth does not establish finished bed height. Nursery allocation must not silently become net bed area during scaling. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,027 concepts); canonical and standalone copied-bundle checks (3,028 documents, 9,758 claims, 18,690 local references each); four claim/body/anchor joins; manual passage, image and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
