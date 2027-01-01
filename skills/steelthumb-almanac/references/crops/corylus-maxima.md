@@ -56,7 +56,8 @@ Use labeled nut-producing stock. Keep the species, cultivar, propagation method 
 | Site and layout | [RHS sheltered-site task](../procedures/plant-european-hazelnut-uk.md#site), with [grouped layout](../procedures/plant-european-hazelnut-uk.md#layout) |
 | Season and planting | [Dormant UK planting](../procedures/plant-european-hazelnut-uk.md#season); bare-root preparation and root-flare placement in the same task |
 | Establishment failure | [Check root-zone moisture before adding water](../procedures/plant-european-hazelnut-uk.md#water) |
-| Later care and harvest | Species/stock-specific training, fruiting, physical harvest and measured drying/storage remain incomplete |
+| Formative training | [Young own-root whip framework](../procedures/train-young-cobnuts-filberts.md); mature/grafted stock needs separate guidance |
+| Later care and harvest | Fruiting, physical harvest and measured drying/storage remain incomplete |
 | Containers and controlled systems | No complete protocol; field spacing does not determine container volume or hydroponic settings |
 
 The planting task’s RHS source explicitly covers both cobnuts and filberts; the shared task’s general tree-planting steps remain an editorial combination, not an independently validated species trial.

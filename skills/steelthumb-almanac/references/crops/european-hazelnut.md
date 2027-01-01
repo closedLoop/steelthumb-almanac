@@ -43,6 +43,7 @@ This hub covers labeled nut-producing European hazelnut. American hazel, beaked 
 | Depth | [First root flare at final soil level in the RHS route](../procedures/plant-european-hazelnut-uk.md#position); Oregon directions differ |
 | Pollination | [Compatible donor plus matching bloom](../guides/hazelnut-pollination-and-empty-nuts.md#pollen); no named pair established here |
 | Water | [Check soil beside roots](../procedures/plant-european-hazelnut-uk.md#water); no universal dose |
+| Formative training | [Young own-root whips](../procedures/train-young-cobnuts-filberts.md); separate from mature renewal |
 | Harvest | [Oregon natural-fall collection and drying](../procedures/collect-and-dry-hazelnuts.md) |
 | Poor crop | [Empty shell is distinct from absent set](../guides/hazelnut-pollination-and-empty-nuts.md#blanks) |
 | Container and controlled systems | Pot volume, pruning/root restriction, protected cropping, hydroponics, aquaponics and aeroponics unresearched |
@@ -55,7 +56,7 @@ This hub covers labeled nut-producing European hazelnut. American hazel, beaked 
 
 ## Coverage still needed
 
-Named cultivar trials, current eastern filbert blight resistance, local pollen calendars, complete training and nutrient management are unresolved. Obtain regional recommendations for intended stock; this collection does not promise Oregon cultivar performance in Ontario, Turkey, East Asia or the tropics. No global yield or bearing-age forecast is established. The UK establishment and Oregon handling pages are regional references; their combination is not a tested complete production package. [Inspected sources](../sources/european-hazelnut-research.md).
+Named cultivar trials, current eastern filbert blight resistance, local pollen calendars, mature-bush training and nutrient management are unresolved. Obtain regional recommendations for intended stock; this collection does not promise Oregon cultivar performance in Ontario, Turkey, East Asia or the tropics. No global yield or bearing-age forecast is established. The UK establishment and Oregon handling pages are regional references; their combination is not a tested complete production package. [Inspected sources](../sources/european-hazelnut-research.md).
 
 
 [^osu-intro]: [Jeff L. Olsen — Growing Hazelnuts in the Pacific Northwest: Introduction, EM 9072](https://extension.oregonstate.edu/catalog/em-9072-growing-hazelnuts-pacific-northwest-introduction).

@@ -38,3 +38,9 @@ Next: verify Cypriot makroula identity and local pollen calendars, examine named
 [^kew-corylus-maxima]: [Kew accepted-name record](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295467-1).
 [^rhs-hazel]: [RHS nut guide](https://www.rhs.org.uk/nuts/cobnuts-filberts).
 [^rhs-maxima-details]: [RHS species profile](https://www.rhs.org.uk/plants/30710/corylus-maxima-f/details).
+
+
+<a id="formative-training"></a>
+## Formative-training follow-up
+
+Re-read the RHS new-plant pruning sequence on 2026-12-31 and checked four claims in the [training task](../procedures/train-young-cobnuts-filberts.md). Stock and seasonal boundaries remain explicit. The source’s separate commercial-grafting discussion prevents assuming every purchased plant is own-root. The mature-bush section was inspected but is not combined with this sequence. No field validation or regional performance is claimed.[^rhs-hazel]

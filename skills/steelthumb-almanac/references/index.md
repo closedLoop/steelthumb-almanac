@@ -1984,6 +1984,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Train a young pear bush framework](procedures/train-pear-bush-framework.md): Successive dormant stages for branched pear stock and previously headed maidens.
 - [Train established white-yam vines and repair mounds](procedures/train-white-yam-vines.md): Limited field-care task adapted from IITA trial management.
 - [Train first-year Masui Dauphine fig arms](procedures/train-first-year-masui-dauphine-fig.md): Select and guide two young framework candidates in the Saitama horizontal-arm system.
+- [Train young cobnut and filbert bushes](procedures/train-young-cobnuts-filberts.md): RHS UK formative pruning from a young whip, with separate seasonal steps and stock boundaries.
 - [Train, Prune, Irrigate, and Diagnose Amla](procedures/care-for-amla.md)
 - [Transplant African leafy vegetables into soil beds](procedures/transplant-african-leafy-vegetables.md): Separate South African and Kenyan root-handling guidance for identified leafy-vegetable seedlings.
 - [Transplant and care for arracacha in Brazilian field beds](procedures/transplant-care-arracacha-brazil.md): Initial pre-rooted transplant route with placement, moisture and ridge-care distinctions.

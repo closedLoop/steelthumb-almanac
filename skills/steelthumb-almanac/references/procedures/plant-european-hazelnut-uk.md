@@ -130,7 +130,7 @@ Check soil beside the roots before watering when uncertain: wet-root stress can 
 
 ## Follow-up and limits
 
-Inspect moisture below the surface and record new growth. If foliage declines, compare root-zone wetness, planting depth and physical damage before adding water or nutrients. Seek nursery diagnosis when decline persists, and record subsequent growth after any advised correction. Obtain a formative-training plan for the actual stock and a site-specific nutrient recommendation; this page does not provide a complete annual care calendar.
+Inspect moisture below the surface and record new growth. If foliage declines, compare root-zone wetness, planting depth and physical damage before adding water or nutrients. Seek nursery diagnosis when decline persists, and record subsequent growth after any advised correction. For suitable young own-root whips, continue with [formative training](train-young-cobnuts-filberts.md); obtain a different plan for other stock and a site-specific nutrient recommendation; this page does not provide a complete annual care calendar.
 
 This is an editorial application of general RHS tree planting to its hazelnut site/season guidance. OSU's orchard method uses a different top-root depth plus a settling allowance; it is not blended into the flare-level method. See [source differences](../sources/european-hazelnut-research.md). [Crop hub](../crops/european-hazelnut.md).
 
