@@ -10,6 +10,9 @@ sources:
 - id: nrc-bambara
   title: National Research Council — Lost Crops of Africa II, Bambara Bean, 2006
   resource: https://www.nationalacademies.org/read/11763/chapter/4
+- id: mpumalanga-bambara-2012
+  title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
+  resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -42,6 +45,15 @@ steelthumb:
     - source_id: nrc-bambara
       relation: supports
       locator: Printed p.62, Harvesting and handling
+  - id: mpumalanga-delay
+    kind: descriptive
+    statement: Delayed harvest under moist, humid conditions can lead to pod rot.
+    applicability:
+      conditions: Mpumalanga regional guidance, 2012.
+    evidence:
+    - source_id: mpumalanga-bambara-2012
+      relation: supports
+      locator: PDF p. 2, Harvesting, final sentence
   relations:
   - predicate: applies_to
     target: /crops/bambara-groundnut.md
@@ -60,6 +72,12 @@ Lift Bambara plants by hand or with a hoe to collect mature pods.[^prota-bambara
 <a id="humid-delay"></a>
 The NRC warns that delayed harvest in warm, damp soil can allow seed rotting or germination.[^nrc-bambara]
 
+
+<a id="mpumalanga-delay"></a>
+The Mpumalanga leaflet warns that delayed harvest in **moist, humid conditions can lead to pod rot**.[^mpumalanga-bambara-2012]
+
+Use this as a reason to inspect actual mature pods and recent soil conditions, not as a fixed harvest deadline or proof that all discolored pods have the same cause. Follow the maturity and lifting checks above; the source does not validate a household salvage or storage treatment.
+
 Editorial physical handling: loosen the soil around the selected plant, lift it and collect attached pods, then inspect the disturbed soil for detached pods. Keep damaged or deteriorated material separate while checking the rest of the harvest. Retain landrace and harvest-stage identity.
 
 For immature seeds intended for cooked food, obtain a local tenderness/readiness criterion and picking method that match the dish. This collection does not supply a validated repeated-picking method that preserves the rest of the plant. The mature lifting task is destructive and is not presented as that method.
@@ -69,3 +87,5 @@ Clean recovered pods and plan appropriate postharvest handling. Final moisture m
 
 [^prota-bambara]: [PROTA — Vigna subterranea, species account](https://prota.prota4u.org/protav8.asp?g=pe&p=Vigna+subterranea).
 [^nrc-bambara]: [National Research Council — Lost Crops of Africa II, Bambara Bean, 2006](https://www.nationalacademies.org/read/11763/chapter/4).
+
+[^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).

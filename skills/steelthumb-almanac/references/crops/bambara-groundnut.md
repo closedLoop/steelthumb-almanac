@@ -64,7 +64,7 @@ Choose the seed source, landrace or named selection, local season and fresh-vers
 | Site | [Sun and drained sandy loam](../procedures/plant-bambara-groundnut.md#site); allow access to soil around developing pods |
 | Starting material | Labeled food-crop seed with origin and local performance information; seed color is not a complete cultivar identity |
 | Sowing depth | [Historical 5 cm example](../procedures/plant-bambara-groundnut.md#depth); soil-specific alternatives remain distinct |
-| Density | Local landrace, cropping system and rainfall decision; published patterns are not a universal optimum |
+| Density / regional season | [Mpumalanga layout and planting window](../procedures/plant-bambara-groundnut.md#mpumalanga-layout); local landrace, seed depth and station count still need confirmation |
 | Season | [Day length can delay pod formation](../procedures/care-for-bambara-groundnut.md#photoperiod); flowering alone does not prove seed maturity |
 | Maintenance | [Pod-zone soil, weeds and symptom checks](../procedures/care-for-bambara-groundnut.md) |
 | Harvest | [Lift mature plants and recover pods](../procedures/harvest-bambara-groundnut.md); fresh and dry purposes differ |

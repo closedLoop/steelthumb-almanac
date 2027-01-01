@@ -7,6 +7,9 @@ sources:
 - id: prota-bambara
   title: PROTA — Vigna subterranea, species account
   resource: https://prota.prota4u.org/protav8.asp?g=pe&p=Vigna+subterranea
+- id: mpumalanga-bambara-2012
+  title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
+  resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -49,6 +52,24 @@ steelthumb:
     - source_id: prota-bambara
       relation: supports
       locator: Diseases and pests
+  - id: mpumalanga-hoe
+    kind: recommendation
+    statement: Hoe twice, taking care not to damage flower stalks.
+    applicability:
+      conditions: Mpumalanga regional guidance, 2012.
+    evidence:
+    - source_id: mpumalanga-bambara-2012
+      relation: supports
+      locator: PDF p. 2, Lowveld Research Unit recommendations, hoeing bullet
+  - id: mpumalanga-earth
+    kind: recommendation
+    statement: Earth up after flowers develop.
+    applicability:
+      conditions: Mpumalanga regional guidance, 2012.
+    evidence:
+    - source_id: mpumalanga-bambara-2012
+      relation: supports
+      locator: PDF p. 2, Lowveld Research Unit recommendations, earthing-up bullet
   relations:
   - predicate: applies_to
     target: /crops/bambara-groundnut.md
@@ -70,6 +91,17 @@ PROTA describes reddish-brown circular leaf spots and potentially merging lesion
 <a id="wilt"></a>
 PROTA describes vascular discoloration, yellowing and wilting in its Fusarium account.[^prota-bambara]
 
+
+## Mpumalanga care branch
+
+<a id="mpumalanga-hoe"></a>
+Hoe **twice**, taking care not to damage flower stalks.[^mpumalanga-bambara-2012]
+
+<a id="mpumalanga-earth"></a>
+Earth up **after flowers develop**.[^mpumalanga-bambara-2012]
+
+These are the leaflet's regional operations, not a quantified yield guarantee. It does not specify exact hoeing dates, mound height or soil amount. Confirm those operational details locally before covering the crop. Record weed stage, flowering and any disturbance; revisit plants to observe pod development. The general pod-zone cautions below still apply. No chemical option from the leaflet is imported.
+
 Distinguish no flowers, flowers without developing underground pods, and pods that formed but deteriorated. Record season, seed origin, soil condition and recent moisture. Inspect a small sample without treating the whole planting as a destructive test. Do not diagnose poor podding from the absence of aboveground bean pods.
 
 Keep access to the pod zone when managing weeds. If using a locally supported earthing-up method, confirm its timing and amount before covering plants; the broad report above does not justify burying foliage or disturbing developing fruits. Observe later pod development after any management change.
@@ -80,3 +112,5 @@ A flowering plant that fails to fill pods may need a better-adapted landrace or 
 
 
 [^prota-bambara]: [PROTA — Vigna subterranea, species account](https://prota.prota4u.org/protav8.asp?g=pe&p=Vigna+subterranea).
+
+[^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).

@@ -24,6 +24,9 @@ sources:
   title: Esan, Oke, Ogunbode and Obisesan — AMMI and GGE biplot analyses of Bambara groundnut, 20 January
     2023
   resource: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.997429/full
+- id: mpumalanga-bambara-2012
+  title: Bambara Groundnut — Mpumalanga DARDLA, January 2012
+  resource: https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -53,3 +56,11 @@ The South African government production PDF timed out via web and direct retriev
 [^csir-bambara]: [CSIR–PGRRI — Farmer varieties of Bambara groundnuts for trials in Upper East, 22 September 2022](https://pgrri.csir.org.gh/media/CSIR%E2%80%93PGRRI_introduces_farmer_varieties_of_Bambara_groundnuts_for_trials_by_farmers_in_Upper_East.php).
 [^fao-bambara]: [Azam-Ali, Aguilar-Manjarrez and Bannayan-Avval — A Global Mapping System for Bambara Groundnut Production, Introduction, 2001](https://www.fao.org/4/y0494e/Y0494e04.htm).
 [^esan-bambara]: [Esan, Oke, Ogunbode and Obisesan — AMMI and GGE biplot analyses of Bambara groundnut, 20 January 2023](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.997429/full).
+
+## Mpumalanga extension — inspected 2026-12-31
+
+Read both original PDF pages and visually checked their panels. DARDLA Sub-Directorate Technology Development, January 2012; Cherian Mathews is listed as the contact, not explicitly as author. Adopted operations come from its Lowveld recommendations and harvest section.[^mpumalanga-bambara-2012]
+
+The language panels' depth wording requires reconciliation before adopting a single instruction. Numerical depth is withheld. Original trials behind the leaflet, named-selection yield/tolerance claims and chemical recommendations were not independently assessed or adopted. The [planting branch](../procedures/plant-bambara-groundnut.md#mpumalanga-layout) remains incomplete for depth, station count, water and nutrient inputs. This regional leaflet is distinct from the national production PDF whose retrieval remains unresolved; it is not a current label or universal production protocol.
+
+[^mpumalanga-bambara-2012]: [Mpumalanga DARDLA leaflet](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).

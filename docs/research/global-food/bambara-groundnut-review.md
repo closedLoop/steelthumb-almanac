@@ -46,3 +46,23 @@ Repository and standalone copied-bundle checks pass: **1371 documents, 4594 clai
 All six new concepts are drafts; all 19 claim statements match their readable bodies, with three principal quantities. Six relative review links resolve. `git diff --check` passes.
 
 These are project structure and author-review checks, not complete OKF/PROV conformance, independent assessment, field verification or global coverage validation. The goal remains active.
+
+## Mpumalanga regional extension — 2026-12-31
+
+Previous turn: **progress**, `b43f729` committed/pushed; clean worktree verified. Codex author review of four added claims in planting, care and harvest, plus crop navigation and source notes. Read the original regional two-page PDF and rendered both pages to inspect the folded layout, English recommendations, parallel-language panel and publication credits. National production PDF retrieval still failed; no national-guide snippet supplies claims.
+
+All adopted quantities, stages and applicability were checked against the original prose. The contact credit is not promoted to an author byline. Depth wording across panels remains a verification task, so this extension adopts no seed-depth number. The recommendation is dated regional guidance, not a current pesticide label or replicated global protocol. Underlying regional trials and cultivar-performance claims were not reviewed. No yield, maturity-day, chemical, dietary-completeness or cultivar ranking is imported.
+
+Reader task: choose locally suitable seed, distinguish final plant spacing from seed count per station, establish the local seasonal/soil inputs and resolve depth before sowing. The existing sow/cover/observe sequence is reachable. Care now has regional operations and a growth-stage cue, while exact hoeing dates and mound quantity remain missing. Readers must not infer that twice hoeing is a universal calendar or that flowers alone prove successful pod set. Harvest guidance connects wet-condition inspection to the existing mature-pod and lifting sequence; it does not provide a salvage or storage method. Poor emergence or pod formation retains observation/referral steps instead of invented chemical remedies.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next action |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop navigation | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Landrace and complete local route remain open. |
+| Planting addition | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Verify depth across panels, seed/station count and local moisture/nutrition. |
+| Care addition | 3/3/4/4/3/2/3/4/4/4 | 35 | 27.5 | 20 | 82.5 | Obtain mound quantity and field-stage timing; no efficacy trial reviewed. |
+| Harvest addition | 3/3/4/4/3/3/3/4/4/4 | 35 | 31.25 | 20 | 86.25 | Existing lifting task usable; fresh picking and calibrated storage remain incomplete. |
+| Source addition | 3/3/4/4/4/3/3/4/4/4 | 35 | 33.75 | 20 | 88.75 | Confirm ambiguous language detail and recover current regional/national methods. |
+
+Usable scoped drafts, with no release blocker within their explicitly incomplete scope. Source-fitness deductions preserve the dated leaflet's limits. Prior claims are not re-reviewed by these scores. No field attempt or outcome is created and no global region/system queue is closed. Existing skills already require regional scope, units, passage inspection and explicit unresolved inputs; no skill edit was necessary.
+
+Validation: repository and standalone copied-bundle checks passed (**2749 documents, 9093 claims, 17115 local references**). Index generation passed (**2748 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual source/claim/body comparisons and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, field efficacy or complete global coverage.
