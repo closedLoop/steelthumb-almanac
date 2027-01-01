@@ -333,6 +333,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mungbean (green gram)](crops/mungbean.md): Grain-purpose mungbean with distinct regional establishment and harvest evidence.
 - [Muntries](crops/muntries.md): Fruit-crop identity, supplier care and trellis guidance, with evidence on pollination limitations.
 - [Murnong yam daisy](crops/murnong-yam-daisy.md): Microseris walteri identity, seasonal growth and unresolved tuber-production methods.
+- [Murray's wattle for seed](crops/murrays-wattle.md): Acacia murrayana identity and seed-crop research with propagation alternatives and food-use gaps.
 - [Mushroom plant (Rungia klossii)](crops/mushroom-plant-rungia.md): Herbaceous perennial leafy vegetable in Acanthaceae from Papua New Guinea whose crisp glossy leaves taste mildly of button mushrooms; not a fungus.
 - [Mustard greens](crops/mustard-greens.md): Leaf-purpose mustards, initially Brassica juncea, with a scoped Utah garden route.
 - [Mustard microgreens](crops/mustard-microgreens.md): Taxonomic overview, growing stage separation, substrate and blackout management, diagnostics, and food-safety profile for Brassiceae mustard microgreens harvested cleanly above the substrate at cotyledon to emerging first true leaf.
@@ -2256,6 +2257,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
 - [Muntries pollination: why stock identity matters](guides/muntries-pollination.md): Controlled-cross evidence and a cautious diagnostic path for poor fruit set.
 - [Murnong establishment evidence](guides/murnong-establishment-evidence.md): Distinguish dormant-tuber findings from complete nursery and food-production protocols.
+- [Murray's wattle propagation and site evidence](guides/murrays-wattle-growing.md): Distinct seed-treatment accounts, supplier sowing scope and unresolved nursery and food routes.
 - [Myanmar tea: beverage and edible products](guides/myanmar-tea-products.md): Regional product distinctions and the evidence needed for processing instructions.
 - [Nameko long logs: Japanese seasonal management](guides/nameko-japanese-log-management.md): Kinokkusu incubation and harvest decisions, with cross-supplier differences retained.
 - [Naranjilla greenhouse reproduction decisions](guides/naranjilla-greenhouse-pollination.md): Pollination and seasonal-light evidence, with boundaries for planning protected fruit production.
@@ -2711,6 +2713,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Muntries propagation research inspection](sources/muntries-propagation-research.md): Original cutting-trial methods and independent nursery seed evidence, with endpoint and denominator limitations.
 - [Muntries research sources and gaps](sources/muntries-research.md): Identity, supplier trellis instructions and controlled-pollination evidence with retained uncertainties.
 - [Murnong research sources and gaps](sources/murnong-research.md): Botanical concepts, attributed restoration evidence and unresolved harvest methods.
+- [Murray's wattle sources and gaps](sources/murrays-wattle-research.md): Botanical concept, historical food candidate, regional account and supplier directions with explicit limits.
 - [Mushroom plant (Rungia klossii) — Source Research](sources/mushroom-plant-rungia-research.md): Primary ethnobotanical, agronomic, botanical, and nursery literature dossier for Rungia klossii, contrasting PNG highland cropping with temperate/subtropical garden practice.
 - [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.
 - [Mustard microgreens: research sources and evidence gaps](sources/mustard-microgreens-research.md): Source registry and evidence assessment for Brassica juncea and Sinapis alba mustard microgreens across extension food safety, seeding density trials, diagnostics, and controlled-environment lighting studies.
