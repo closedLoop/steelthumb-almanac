@@ -135,6 +135,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Common chives](crops/chives.md): Allium schoenoprasum for repeated leaf harvest from rooted clumps.
 - [Common Juniper (Juniperus communis)](crops/juniper-berry.md): Dioecious evergreen conifer producing aromatic seed cones (galbuli) over a 2–3 year ripening cycle; strict exclusion of toxic ornamental Savin juniper (Juniperus sabina) and therapeutic renal/pregnancy dosing bounds.
 - [Common thyme](crops/thyme.md): Common culinary thyme with an initial UK purchased-plant route.
+- [Coonavittra wattle — Acacia jennerae](crops/coonavittra-wattle.md): Food-seed research candidate with a scoped propagation collection task.
 - [Coriander seed spice](crops/coriander-seed.md): Seed-purpose Coriandrum sativum with a Utah garden route.
 - [Corn shoots](crops/corn-shoots.md): Young corn shoots grown in substrate trays, distinct from mature grain.
 - [Cornelian Cherry](crops/cornelian-cherry.md)
@@ -882,6 +883,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect anise seed-spice harvest](procedures/harvest-anise.md): Keep differing maturity cues explicit and collect mature heads.
 - [Collect black-pepper spikes by intended use](procedures/harvest-black-pepper-spikes.md): Fresh green and black-pepper processing endpoints kept separate.
 - [Collect coffee cherries for Hawaiian wet processing](procedures/collect-coffee-cherries-hawaii.md): Cultivar-aware selection and prompt delivery to the chosen pulping operation.
+- [Collect Coonavittra wattle propagation seed](procedures/collect-coonavittra-wattle-seed.md): Pod maturity and seed separation, ending before storage or sowing.
 - [Collect dry-bean tissue for nutrient investigation](procedures/sample-dry-bean-tissue-ontario.md): Separate affected and comparison areas, collect stage-matched leaves and companion soil, and submit for contextual interpretation.
 - [Collect epazote seasoning leaves](procedures/harvest-epazote-leaves.md): Physical repeated harvest with explicit food-purpose limits.
 - [Collect grape leaves for culinary preparation](procedures/harvest-grape-leaves.md): Tender-leaf picking and initial cleaning, with vine and preservation limits.
@@ -2176,6 +2178,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
 - [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
 - [Container nectarine care: UK guidance](guides/nectarine-container-care-uk.md): Position, moisture and one labeled feeding branch for compact nectarines.
+- [Coonavittra wattle growing evidence](guides/coonavittra-wattle-growing.md): Dormancy and regeneration evidence with nursery and food-production gaps.
 - [Corn shoots: substrate-tray evidence](guides/corn-shoots-production.md): Blanching, substrate and cutting guidance with unresolved soak and food-handling decisions.
 - [Crandall currant: conflicting pruning guidance](guides/crandall-pruning-evidence.md): Compare two supplier prescriptions before selecting a fruit-pruning system.
 - [Crandall currant: pollination evidence and plant choice](guides/crandall-pollination-evidence.md): Separate supplier expectations, open-orchard observations and experiments on other currants.
@@ -2502,6 +2505,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Compact nectarine and pollen-transfer research](sources/nectarine-container-research.md): RHS Nectarella identity and crop-level container and pollination directions.
 - [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
 - [Container pear: inspected guidance and limits](sources/pear-container-research.md): Pear-specific dimensions and care compared with general container-fruit guidance.
+- [Coonavittra wattle sources and research gaps](sources/coonavittra-wattle-research.md): Botanical, historical food-candidate and seed-bank guidance with inspection limits.
 - [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
 - [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.
 - [Cornelian Cherry Research Sources](sources/cornelian-cherry-research.md)
