@@ -1,8 +1,7 @@
 ---
 type: Source
 title: Osaka shirona research notes
-description: Identity, product scope and original trial boundaries for a partial regional
-  collection.
+description: Identity, product scope and original trial boundaries for a partial regional collection.
 status: draft
 sources:
 - id: kyoto-shirona
@@ -15,8 +14,8 @@ sources:
   title: Sakata — ツケナ 早生大阪しろな
   resource: https://sakata-netshop.com/shop/g/g11100098/
 - id: yamasaki-2001
-  title: Motoyoshi Yamasaki — Effect of Seed Sizes on Germination and Growth of a
-    Leaf Vegetable (2001)
+  title: Motoyoshi Yamasaki — Effect of Seed Sizes on Germination and Growth of a Leaf Vegetable
+    (2001)
   resource: https://www.knsk-osaka.jp/_files/00020145/vol37.pdf
 - id: tsurushin-late-shirona
   title: Tsurushin — 晩生大阪しろな
@@ -36,6 +35,12 @@ sources:
 - id: maff-shirona-karashi
   title: MAFF / Yumiko Yamanaka — 大阪しろ菜の辛子和え 大阪府
   resource: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_27_osaka.html
+- id: hanahiroba-shirona
+  title: 高井尽 / Hanahiroba Online — しろ菜の特徴と育て方
+  resource: https://naegibu.com/qrc/tanez181/
+- id: marutane-shirona
+  title: Marutane — シロナ栽培マニュアル
+  resource: https://gigaplus.makeshop.jp/marutane/pdf/green/shirona_howto.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -62,7 +67,7 @@ The [early product](../cultivars/sakata-early-osaka-shirona.md) owns its own num
 
 ## Research still needed
 
-For the [crop](../crops/osaka-shirona.md), use the scoped autumn soil task below, then resolve light, ongoing irrigation/feeding, pest diagnosis, physical picking and keeping duration; the food follow-up below adds basic preparation. The Hattori article supplies useful thinning and maturity cues but does not close all inputs. No fertilizer rate is transferred to a container.
+For the [crop](../crops/osaka-shirona.md), use the scoped autumn soil task below, then use the care/harvest follow-up below; quantified irrigation, continued feeding, pest diagnosis and keeping duration still need work; the food follow-up below adds basic preparation. The Hattori article supplies useful thinning and maturity cues but does not close all inputs. No fertilizer rate is transferred to a container.
 
 The [emergence guide](../guides/osaka-shirona-emergence.md) preserves the paper's qualification about cover and drying. The study's methods, tables and figures were read; no trial yield, germination percentage, fertilizer amount or seed-grading threshold is adopted here. Do not merge the laboratory, planter, field and separate small-container settings. Container and greenhouse reports establish research contexts, not complete protocols for every requested system.
 
@@ -107,3 +112,16 @@ These food sources do not resolve physical picking, continued crop care or the s
 [^ja-sakai-shirona]: [JA Sakai City — シロナ](https://www.ja-sakai.or.jp/agri-post/shirona/).
 
 [^maff-shirona-karashi]: [MAFF / Yumiko Yamanaka — 大阪しろ菜の辛子和え 大阪府](https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_27_osaka.html).
+
+<a id="care-harvest"></a>
+## Care and harvest follow-up, 2026-12-31
+
+Read Hanahiroba's original crop article, credited to 高井尽; the page displays 2001-01-01 and 2026-03-16 without an inspected revision history.[^hanahiroba-shirona] It explicitly describes a non-heading crop and close spacing, making it a better fit for physical harvest than the earlier partly-heading account. Its identity does not authenticate the gardener's seed lot. The [harvest task](../procedures/thin-harvest-osaka-shirona.md#lift) declares its editorial combination of sources. The [care guide](../guides/osaka-shirona-care.md) owns the light and watering claims. The retailer's fertilizer passage has no dose or product; no executable feeding program is inferred. Its general trait labels and botanical rank are not adopted.
+
+Read both original Marutane manual pages, including visual inspection of page layout, seasonal chart and headings.[^marutane-shirona] Publication date was not established. Only ventilation and residue/weed removal are adopted as claims. The manual's commercial greenhouse soil program is kept distinct from the home-bed route. Its nutrition, irrigation, seasonal dates and harvest specifications were inspected but not transferred. No pesticide, disinfection, yield or universal calendar recommendation is authored. No figures or tables are reproduced.
+
+Remaining priorities: fit outdoor irrigation to actual soil; establish continued feeding from soil fertility and a specified product; obtain distinguishing pest/disease checks; specify a complete protected or container setup. The greenhouse manual is a useful next source for that separate route, not proof that it is already complete. The attempted Osaka prefectural netting PDF could not be opened through the web tool this turn; its search extract is not adopted as evidence.
+
+[^hanahiroba-shirona]: [高井尽 / Hanahiroba Online — しろ菜の特徴と育て方](https://naegibu.com/qrc/tanez181/).
+
+[^marutane-shirona]: [Marutane — シロナ栽培マニュアル](https://gigaplus.makeshop.jp/marutane/pdf/green/shirona_howto.pdf).

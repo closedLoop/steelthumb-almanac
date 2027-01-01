@@ -1939,7 +1939,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tend Japanese bucket rice through heading](procedures/tend-japanese-bucket-rice.md): Stage-specific water management and kit-feeding limits in JA’s soil-container route.
 - [Tend rosemary and investigate decline](procedures/tend-rosemary.md): Scoped watering, feeding, trimming and wet-winter checks.
 - [Tend seed-spice anise](procedures/tend-anise.md): Maintain the chosen site and investigate lodging and uneven development.
-- [Thin and select Osaka shirona for harvest](procedures/thin-harvest-osaka-shirona.md): Leaf-stage guidance for an existing identified soil bed; establishment and physical harvest details remain partial.
+- [Thin and select Osaka shirona for harvest](procedures/thin-harvest-osaka-shirona.md): Thinning, maturity selection and whole-plant lifting for identified Osaka shirona in soil.
 - [Thin excess Asian pear fruit](procedures/thin-asian-pear-fruit.md): Penn State cluster thinning with an explicit clipping method distinct from ripe harvest.
 - [Thin excess European pear fruit](procedures/thin-european-pear-fruit.md): A UK crop-load route with form-specific counts and an explicitly adapted hand-removal method.
 - [Thin heavily set apricots: UK route](procedures/thin-apricot-fruit-uk.md): Select and remove excess young fruit using the RHS stage, spacing and cutting method.
@@ -2033,6 +2033,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Buckwheat: grain, processing and regional choices](guides/buckwheat-grain-and-regions.md): Connect Ontario and Polish production evidence to the separate harvest and food-processing tasks.
 - [Bulb fennel in Italy](guides/bulb-fennel-italy.md): Italian supplier planting windows, water and harvest references with regional limits.
 - [Cacao regional production systems](guides/cacao-regional-production-systems.md): Attributed regional examples that guide further cultivation and processing research.
+- [Care decisions for Osaka shirona](guides/osaka-shirona-care.md): Home-soil light and watering cues, with separate greenhouse ventilation and sanitation guidance.
 - [Care decisions for Turkish hazelnut ocak plantings](guides/hazelnut-ocak-care-turkey.md): Maintain the grouped structure while separating replacement shoots from unwanted growth.
 - [Care for newly planted Asian pears](guides/asian-pear-establishment-care.md): Maryland moisture, mulch and nutrient decisions with young-tree crop-load boundaries.
 - [Cassava leaves: harvest and processing boundaries](guides/cassava-leaf-use.md): Young-leaf purpose, regional use and separate evidence requirements for safe preparation.

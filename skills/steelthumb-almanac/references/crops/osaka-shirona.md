@@ -55,11 +55,11 @@ Early, middle and late selections differ: the Hattoris choose early or middle ty
 | Seed temperature and spacing | [Sakata product values](../cultivars/sakata-early-osaka-shirona.md); do not generalize to every selection. |
 | Sowing depth, soil, light and water | [Kansai autumn soil sowing](../procedures/sow-osaka-shirona-autumn.md); no universal numerical depth or light setting. |
 | Thinning | [Existing-bed task](../procedures/thin-harvest-osaka-shirona.md#thin). |
-| Harvest stage | [Leaf count and height](../procedures/thin-harvest-osaka-shirona.md#harvest); no universal maturity interval. |
-| Nutrition and care | [Initial soil-bed amendment](../procedures/sow-osaka-shirona-autumn.md#prepare-bed); post-emergence water and feeding remain unresolved. |
+| Harvest | [Leaf count and height](../procedures/thin-harvest-osaka-shirona.md#harvest), then [whole-plant lifting](../procedures/thin-harvest-osaka-shirona.md#lift); an explicit combination of sources. |
+| Nutrition and care | [Initial soil-bed amendment](../procedures/sow-osaka-shirona-autumn.md#prepare-bed); [light and watering cues](../guides/osaka-shirona-care.md); quantified water and continued feeding remain unresolved. |
 | Food handling | [Freshness, refrigerated holding and cooked preparation](../procedures/prepare-osaka-shirona.md); no keeping duration or preservation process. |
 | Containers and bags | Container research exists, but no complete household setup is established here. |
-| Greenhouse and water-based systems | Trial context is not a full greenhouse protocol; hydroponic, aquaponic and aeroponic routes unassessed. |
+| Greenhouse and water-based systems | [Protected-soil care boundaries](../guides/osaka-shirona-care.md#ventilate); complete greenhouse, hydroponic, aquaponic and aeroponic routes unassessed. |
 
 ## Route still incomplete
 

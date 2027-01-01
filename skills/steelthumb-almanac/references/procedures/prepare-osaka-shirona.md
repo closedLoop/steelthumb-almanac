@@ -56,7 +56,7 @@ steelthumb:
 
 # Handle and prepare harvested Osaka shirona
 
-Begin with identified, food-purpose [Osaka shirona](../crops/osaka-shirona.md) already harvested or obtained from a known supplier. The [harvest-stage task](thin-harvest-osaka-shirona.md) does not yet establish the physical picking method. Keep that growing question separate from this kitchen task.
+Begin with identified, food-purpose [Osaka shirona](../crops/osaka-shirona.md) already harvested or obtained from a known supplier. The [harvest task](thin-harvest-osaka-shirona.md) supplies stage selection and a separately sourced whole-plant method. Begin this kitchen task after harvesting.
 
 Have a clean food bag, a refrigerator if holding the greens, potable water, a saucepan, salt, a knife and a colander. Decide which meal will use the prepared greens before cooking. This task supplies basic handling; it does not reproduce a complete dressed-dish recipe.
 
