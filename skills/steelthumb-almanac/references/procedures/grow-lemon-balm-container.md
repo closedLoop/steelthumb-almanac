@@ -111,7 +111,7 @@ Editorial containment check: a container does not catch all shed seed. Inspect f
 
 Distinguish normal seasonal dieback from decline while the plant should be growing, especially where medium stays wet or leaves show lesions. Inspect drainage and recent care; obtain local diagnosis for unexplained losses rather than treating every yellow leaf as winter dormancy. Record any change and subsequent growth. Winter rain shelter alone does not establish frost protection in Ontario or Sweden.
 
-Use [harvest guidance](harvest-lemon-balm.md) when leafy growth is present. Renewal cutting, division and pest treatment need separate complete procedures; no drastic cut is prescribed merely because the plant looks untidy. [Sources](../sources/lemon-balm-research.md).
+Use [harvest guidance](harvest-lemon-balm.md) when leafy growth is present. Use the separate [division task](divide-lemon-balm.md) for clump multiplication. Renewal cutting and pest treatment still need separate complete procedures; no drastic cut is prescribed merely because the plant looks untidy. [Sources](../sources/lemon-balm-research.md).
 
 
 [^rhs-lemon-balm]: [RHS Advice Team — How to Grow Lemon Balm; date unspecified](https://www.rhs.org.uk/herbs/lemon-balm/grow-your-own).

@@ -33,7 +33,7 @@ Scope: labeled cultivated lemon balm for fresh leafy shoots. Lemon verbena and l
 
 | Decision | Guidance |
 | --- | --- |
-| Starting material | Outdoor-ready labeled plant or [indoor seed starts](../procedures/start-lemon-balm-seed.md); cutting and division methods unresolved |
+| Starting material | Outdoor-ready labeled plant or [indoor seed starts](../procedures/start-lemon-balm-seed.md); [division and replanting](../procedures/divide-lemon-balm.md); stem-cutting method unresolved |
 | Site / time | [UK spring, sun or partial shade](../procedures/grow-lemon-balm-container.md#site) |
 | Container / medium | [Minimum dimensions and potting medium](../procedures/grow-lemon-balm-container.md#pot) |
 | Water | [Evenly moist medium](../procedures/grow-lemon-balm-container.md#water) |
@@ -45,7 +45,7 @@ Scope: labeled cultivated lemon balm for fresh leafy shoots. Lemon verbena and l
 
 ## Remaining coverage
 
-Ground planting geometry, named cultivars, direct sowing/cuttings/division, feed dose, renewal/division technique and local winter survival remain open. UK seasonal directions do not establish tropical wet-season performance or cold-region pot survival. African, Asian, Mediterranean and continental regional originals, greenhouse/indoor production, hydroponic/aquaponic/aeroponic settings, yield and preservation need further work. No field outcomes or fabric-bag comparison supplied.
+Ground planting geometry, named cultivars, direct sowing/cuttings, feed dose, renewal cutting and local winter survival remain open. Division is now documented, with stock-specific piece size and recovery inputs unresolved. UK seasonal directions do not establish tropical wet-season performance or cold-region pot survival. African, Asian, Mediterranean and continental regional originals, greenhouse/indoor production, hydroponic/aquaponic/aeroponic settings, yield and preservation need further work. No field outcomes or fabric-bag comparison supplied.
 
 
 [^illinois-lemon-balm]: [Illinois Extension — Lemon Balm; date unspecified](https://extension.illinois.edu/herbs/lemon-balm).

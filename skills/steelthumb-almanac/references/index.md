@@ -969,6 +969,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Direct-sow sweet marjoram in Poland](procedures/direct-sow-marjoram-poland.md): Field seed placement and early care from a Polish institute report.
 - [Direct-sow Swiss chard in South African beds](procedures/sow-swiss-chard-south-africa.md): Conditional outdoor sowing task from the 2012 WRC training manual.
 - [Direct-sow Veronica Romanesco](procedures/sow-veronica-romanesco.md): Named field spacing with direct-sowing settings and colored-head care boundary.
+- [Divide and replant lemon balm](procedures/divide-lemon-balm.md): UK seasonal division with explicitly adapted perennial lifting and establishment care.
 - [Divide and replant myoga: Saku Asama spring branch](procedures/divide-myoga-saku.md): Pre-bud-growth rhizome division and a separately scoped single-row bed layout.
 - [Dry and refrigerate home-grown almonds](procedures/dry-and-refrigerate-almonds.md): Air-drying endpoint and cold storage for hulled sweet almonds.
 - [Dry and store saffron stigmas](procedures/dry-saffron.md): A monitored dehydrator route with separate ambient-air advice and quality limitations.
@@ -2835,6 +2836,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
 - [Leaf-amaranth cooking research](sources/leaf-amaranth-cooking-research.md): Pacific preparation evidence and limits of Kenyan and Tanzanian recipe leads.
 - [Lemon aspen research sources and gaps](sources/lemon-aspen-research.md): Original horticultural and produce-quality evidence with species and cold-chain distinctions.
+- [Lemon balm division evidence](sources/lemon-balm-division-research.md): Crop-specific division timing and explicit general-perennial implementation boundaries.
 - [Lemon balm research sources](sources/lemon-balm-research.md): Inspection scope and limits for the initial container collection.
 - [Lemon myrtle research sources and unresolved decisions](sources/lemon-myrtle-research.md): Inspection scope, propagation disagreement and limits of Australian nursery-stock and leaf-picking guidance.
 - [Lemon Research Bibliography and Source Gaps](sources/lemon-research.md)
