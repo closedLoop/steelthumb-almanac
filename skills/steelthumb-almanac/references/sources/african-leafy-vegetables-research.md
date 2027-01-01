@@ -121,3 +121,11 @@ Reopened BvAT/EOA's original two-page leaflet, sections 7–8. Two claims extend
 The leaflet describes cooked leaves, sometimes combined with other vegetables or milk, but does not identify particular communities or supply a complete cooking protocol. Its sour-milk account lacks controlled preparation/storage conditions. Neither that account nor its medicinal assertions becomes an Almanac recipe or health recommendation. Seek a locally attributed recipe with quantities, cooking endpoint and handling instructions before closing food preparation. No raw-food, soaking or shelf-life protocol is established here.[^bvat-spider-guide]
 
 WorldVeg's 2024 PDF could not be reopened in this follow-up; no new claim depends on that failed retrieval. Regional harvest evidence improves this route without validating other climates, cultivars or systems. Original summaries only; no source images or full passages bundled.
+
+## Spider-plant selective harvest and moisture follow-up, 2026-12-31
+
+WorldVeg retrieval succeeded on this follow-up. Read printed pp. 18–19, adopting only the qualitative soil-moisture instruction. Its harvest calendar does not specify whether planting means sowing or transplanting, and its broader edible-part assertions do not establish a preparation route. No fertilizer rate, raw-food claim or harvest date adopted.[^worldveg-kenya2024]
+
+Read Infonet's Harvesting and complementary-recipe sections. Two brief claims supply [selective-harvest cues](../procedures/grow-spider-plant.md#infonet-first-harvest). The height-based thinning account is not silently reconciled with BvAT's age-based instruction. Infonet cites AVRDC/IPGRI 2006 and Chweya/Mnzava 1997 for harvest guidance; those originals remain uninspected. Repeated cutback wording is not counted as independent experimental confirmation.[^infonet-spider]
+
+The page's Kisii and Tanzanian recipes are attributed to an unpublished IPGRI 2006 cookbook. The fried omonyenye entry differs internally on stalk removal versus use; its other recipes retain uncalibrated household measures. Locate the attributed original and clarify preparation inputs before promoting a complete cooking route. No recipe or image reproduced. These are documentary accounts, not Almanac field reports or claims to represent all Kenyan food practices.

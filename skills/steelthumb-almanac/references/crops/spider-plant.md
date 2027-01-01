@@ -38,7 +38,9 @@ The leafy vegetable in the manual is Cleome gynandra.[^wrc-alv-2012]
 | Season / soil | [Warm season; poor growth below 15 °C](../procedures/grow-spider-plant.md#season); [organic-rich soil](../procedures/grow-spider-plant.md#soil). |
 | South African transplant layout | [15 cm between plants, 25–50 cm between rows](../procedures/grow-spider-plant.md#spacing). |
 | South African transplant care | [Wet soil at transplanting; water through growth](../procedures/grow-spider-plant.md#moisture). |
-| Harvest | South Africa: [leaves/tips or 10–40 cm cutback](../procedures/grow-spider-plant.md#harvest). Kenyan monocrop: [10 cm cutback](../procedures/grow-spider-plant.md#kenya-cutback); first-cut readiness and repeat interval remain unresolved. |
+| Selective harvest | [Height-based thinning and tender leaf/shoot picking](../procedures/grow-spider-plant.md#infonet-first-harvest); distinct from BvAT’s age-based thinning. |
+| Kenyan bed moisture | [Moist, not soggy](../procedures/grow-spider-plant.md#kenya-moisture); local irrigation dose unresolved. |
+| Cutback harvest | South Africa: [leaves/tips or 10–40 cm cutback](../procedures/grow-spider-plant.md#harvest). Kenyan monocrop: [10 cm cutback](../procedures/grow-spider-plant.md#kenya-cutback); first-cut readiness and repeat interval remain unresolved. |
 | Investigate | [Look for actual bagrada bugs with leaf-edge puncture patches](../procedures/grow-spider-plant.md#bagrada). |
 | Timing and systems | The Kenyan guide reports [6–8 days to emergence](../procedures/grow-spider-plant.md#kenya-emergence), not a seed-lot guarantee; use the [delayed-emergence investigation](../guides/spider-plant-seed-emergence.md). Maturity remains unresolved. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
 

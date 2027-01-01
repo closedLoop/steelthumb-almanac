@@ -13,6 +13,13 @@ sources:
   title: Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide;
     publication date unspecified
   resource: https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf
+- id: infonet-spider
+  title: Infonet Biovision — Spider plant (revised); publication date unspecified
+  resource: https://infonet-biovision.org/indigenous-plants/spider-plant-revised
+- id: worldveg-kenya2024
+  title: Rapando, Pawera, Barare, Wangungu and Ramasamy — Agroecological vegetable production;
+    A field manual for Kenya (June 2024)
+  resource: https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -192,6 +199,38 @@ steelthumb:
     - source_id: bvat-spider-guide
       relation: supports
       locator: PDF page 1, section 7 Harvesting and Post-harvest Management
+  - id: kenya-moisture
+    kind: recommendation
+    statement: Keep soil moist without making it soggy, watering especially during dry periods.
+    applicability:
+      conditions: WorldVeg 2024 Kenyan Cleome gynandra soil-grown vegetable guidance; not a measured irrigation dose.
+    evidence:
+    - source_id: worldveg-kenya2024
+      relation: supports
+      locator: Printed p. 18, Soil, nutrient, and water management
+  - id: infonet-first-harvest
+    kind: descriptive
+    statement: Infonet describes thinning at 15 cm plant height as a first harvest.
+    applicability:
+      conditions: Infonet cultivated Cleome gynandra leaf-vegetable guidance; cultivar and seed-lot age unspecified.
+    evidence:
+    - source_id: infonet-spider
+      relation: supports
+      locator: Harvest, post-harvest practices and markets — Harvesting, first paragraph
+    quantity:
+      property: thinning_harvest_plant_height
+      unit: cm
+      value: 15
+      basis: Plant height before thinning; not remaining stem height after cutting.
+  - id: infonet-pick
+    kind: descriptive
+    statement: After thinning, Infonet describes top-shoot picking and harvesting tender leaves and young shoots.
+    applicability:
+      conditions: Infonet cultivated Cleome gynandra leaf-vegetable guidance; selective harvest alternative, not a cutback-height rule.
+    evidence:
+    - source_id: infonet-spider
+      relation: supports
+      locator: Harvest, post-harvest practices and markets — Harvesting, first paragraph
   relations:
   - predicate: applies_to
     target: /crops/spider-plant.md
@@ -242,6 +281,19 @@ Editorial sequence: mark the rows, sow and cover, record the sowing date and see
 
 Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Use the Kenyan cutback branch below for its separately sourced harvest setting. The bagrada investigation remains South African guidance; its performance in this Kenyan seed-grown route has not been verified. This is not a cooked-food preparation method.
 
+<a id="kenya-moisture"></a>
+Keep soil moist without making it soggy, watering especially during dry periods.[^worldveg-kenya2024] This adds a qualitative target to the rain-dependent branch, not a universal frequency or volume. Inspect the actual bed before watering; local soil and weather still determine delivery.
+
+## Selective harvest alternative
+
+<a id="infonet-first-harvest"></a>
+Infonet describes thinning at 15 cm plant height as a first harvest.[^infonet-spider]
+
+<a id="infonet-pick"></a>
+After thinning, Infonet describes top-shoot picking and harvesting tender leaves and young shoots.[^infonet-spider]
+
+Editorial sequence: retain planting-material identity, observe plant height and tenderness, and choose thinning or selective picking according to the stand's stage. The height-based thinning account is separate from BvAT's three-weeks-after-emergence instruction; the sources do not establish that those endpoints coincide. Do not thin an already adequately spaced stand just to repeat a harvest. Observe new shoot growth before picking again. These cues support selective harvesting, not a maturity date or first-cut stage for the cutback branch below. Prepare harvested leaves using a separately supported food method.
+
 ## Kenyan cutback harvest
 
 Use this branch for an established, identified vegetable stand; obtain local first-cut readiness guidance because this source does not define plant size or age for the initial cut. Have a cutting tool and collection container ready.
@@ -271,3 +323,7 @@ Before planting, resolve nutrient inputs through soil assessment and local veget
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
 
 [^bvat-spider-guide]: [Biovision Africa Trust and Ecological Organic Agriculture Initiative — Spider Plant Growing Guide](https://eoai-africa.org/wp-content/uploads/2020/03/Spider-plant.pdf).
+
+[^infonet-spider]: [Infonet Biovision — Spider plant (revised)](https://infonet-biovision.org/indigenous-plants/spider-plant-revised). Harvesting section; underlying AVRDC/IPGRI and Chweya/Mnzava references not independently inspected here.
+
+[^worldveg-kenya2024]: [Rapando, Pawera, Barare, Wangungu and Ramasamy (June 2024) — Agroecological vegetable production: A field manual for Kenya](https://www.worldveg.org/wp-content/uploads/2024/06/24-1077_Agroecology-Kenya_compressed-82.pdf), printed p. 18.
