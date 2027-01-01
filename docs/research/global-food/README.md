@@ -234,3 +234,7 @@ The [anise-myrtle review](anise-myrtle-review.md) adds four draft concepts and n
 ## Riberry research increment, 2026-12-31
 
 The [riberry review](riberry-review.md) adds four draft concepts and nine claims for species identity, regional care, fruit-damage checks and physical hand harvesting. The registry now links **508 profiles across 528 candidates**. Nursery selection, propagation/establishment and food handling remain incomplete; container and protected/water-based routes are unassessed. No global coverage queue closes, and no additional skill rule was needed.
+
+## Davidson plum research increment, 2026-12-31
+
+The [Davidson-plum review](davidson-plum-review.md) adds four concepts and eight claims: a species-group hub plus D. jerseyana care and physical picking guidance. The registry now links **509 profiles across 528 candidates**; one group profile does not count as three completed species routes. Propagation, establishment, conflicting phenology and food handling remain open, as do the separate D. johnsonii and D. pruriens routes. No global coverage queue closes.

@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-528 candidate names/purposes; 9 queued, 189 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+528 candidate names/purposes; 8 queued, 190 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -503,7 +503,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
 | Ziziphus spina-christi | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/christ-thorn-jujube.md) | Complete local nursery depth/medium/water/transplant protocol without merging experimental branches; recover 2020 climate study, named fruit stock/pollination and local harvest/processing. Assess mature containers and protected/soilless systems. |
 | Corylus maxima filbert | researching; Cyprus Department of Agriculture gastronomical map PIO 40/2022 | [Page](../../../skills/steelthumb-almanac/references/crops/corylus-maxima.md) | Fresh green-cobnut refrigeration branch added with stock/endpoint limits. Verify Cypriot makroula identity and pollen compatibility, physical picking, measured fresh storage/drying, regional disease/space inputs and mature care. Containers/controlled systems and global transfer unassessed. |
-| Davidson Plum | queued; australian-native-food-discovery | — | Resolve species grouped under Davidson plum and local food purposes; inspect nursery identity, mature space, climate, fruit readiness and handling before choosing a home route. See australian-native-food-discovery-review.md. |
+| Davidson Plum | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/davidson-plum.md) | Resolve three-species taxonomy/propagation and nursery provenance; complete D. jerseyana establishment and food handling, reconcile phenology, then research separate D. johnsonii and D. pruriens routes. See davidson-plum-review.md. |
 | Riberry | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/riberry.md) | Resolve nursery selection versus hybrid/seedling identity, complete establishment and pruning inputs, then postharvest handling and regional/system routes. See riberry-review.md. |
 | Kakadu Plum | queued; australian-native-food-discovery | — | Resolve botanical identity and nursery-grown home feasibility separately from wild collection; research climate, establishment, fruit harvest and preparation using locally attributed sources. See australian-native-food-discovery-review.md. |
 | Muntries | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/muntries.md) | Cutting preparation and trial interpretation added; resolve full rooting/hardening, seed sowing inputs, nursery donor plan, planting/container care and physical harvest/storage. See muntries-propagation-review.md. |

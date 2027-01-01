@@ -164,6 +164,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
 - [Daikon](crops/daikon.md): Long-rooted culinary radish with a named fall-harvest growing branch.
 - [Date Palm](crops/date-palm.md): Dioecious desert monocot fruit palm (Phoenix dactylifera L.) requiring clonal offshoot or tissue-culture propagation for known sex and cultivar identity, high summer heat, manual spathe pollination, bunch thinning/bagging against rain spoilage, and khalal/rutab/tamr stage-matched harvest.
+- [Davidson plums](crops/davidson-plum.md): A species-group navigation hub with a first cultivated Davidsonia jerseyana route.
 - [Desert date](crops/desert-date.md): Balanites aegyptiaca fruit-purpose identity and dryland nursery, care and food boundaries.
 - [Dill — leaves, krondill and seed](crops/dill.md): Culinary dill with separate leaf, Swedish flower-head and ripe-seed harvest purposes.
 - [Dragon Fruit (Pitaya): Selenicereus undatus, S. costaricensis, and S. megalanthus Cultivation, Supports, Nocturnal Pollination, and Harvest](crops/dragon-fruit.md): Evidence-backed cultivation overview for climbing epiphytic pitaya cacti covering cured cladode propagation, stout 5-6 ft concrete/wood umbrella posts, sharp drainage, nocturnal cross-pollination of self-incompatible lines, anthracnose/sunburn diagnostics, and non-climacteric harvest.
@@ -1637,6 +1638,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
+- [Pick cultivated Davidsonia jerseyana fruit](procedures/pick-davidson-jerseyana-fruit.md): A community-garden ripeness and picking route with botanical handling limits.
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
@@ -2100,6 +2102,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Buckwheat: grain, processing and regional choices](guides/buckwheat-grain-and-regions.md): Connect Ontario and Polish production evidence to the separate harvest and food-processing tasks.
 - [Bulb fennel in Italy](guides/bulb-fennel-italy.md): Italian supplier planting windows, water and harvest references with regional limits.
 - [Cacao regional production systems](guides/cacao-regional-production-systems.md): Attributed regional examples that guide further cultivation and processing research.
+- [Care checks for cultivated Davidsonia jerseyana](guides/davidson-jerseyana-care.md): Stage-specific shelter and moisture guidance with a young-tree leaf-burn investigation.
 - [Care decisions for Osaka shirona](guides/osaka-shirona-care.md): Home-soil light and watering cues, with separate greenhouse ventilation and sanitation guidance.
 - [Care decisions for Turkish hazelnut ocak plantings](guides/hazelnut-ocak-care-turkey.md): Maintain the grouped structure while separating replacement shoots from unwanted growth.
 - [Care for newly planted Asian pears](guides/asian-pear-establishment-care.md): Maryland moisture, mulch and nutrient decisions with young-tree crop-load boundaries.
@@ -2479,6 +2482,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
+- [Davidson plum research sources and gaps](sources/davidson-plum-research.md): Species distinctions, conflicting phenology and incomplete cultivation and food-handling evidence.
 - [Desert-date research sources](sources/desert-date-research.md): Inspected taxonomy, regional synthesis and original germination methods with remaining evidence gaps.
 - [Dessert banana source research and evidence synthesis](sources/banana-dessert-research.md): Source dossier for Musa acuminata dessert bananas covering AA/AAA taxonomy vs AAB plantains, wind/temperature physiology, high-K/early-water bunch fixation, 3-sucker mat thinning, BBTV aphid-first roguing, Fusarium TR4 containment, and mature-green off-plant ripening.
 - [Dill: inspected sources and applicability](sources/dill-research.md): Swedish cultivar and culinary context alongside UK and Utah growing guidance.
