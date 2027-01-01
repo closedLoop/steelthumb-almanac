@@ -177,7 +177,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Root chicory | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/chicory-root.md) | Add heritage garden-scale Magdeburg/Brunswick dry-to-roast recovery yields and Belgian/Dutch commercial cold-storage RH% thresholds for winter Sclerotinia and Phoma rot control. |
 | Konjac | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/konjac.md) | Locate household-scale Ca(OH)2 alkaline coagulation stoichiometry for fresh grated corm vs flour, dormant chilling-injury curves across 40-50 F (reconciling UW 42-50 F vs subtropical >=45-50 F), and corm-size NPK/spacing rates. |
 | Enset | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/enset.md) | Synthesize controlled hot-water thermal disinfestation thresholds for Pratylenchus goodeyi elimination across enset sucker sizes and quantitative soil pH boundary responses beyond fertile Nitisols. |
-| Suita kuwai | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/suita-kuwai.md) | Resolve authenticated stock and complete bucket/medium/fertilizer specification; retain watering alternatives; inspect local cooking and seed-tuber storage guidance before extending systems or climates. |
+| Suita kuwai | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/suita-kuwai.md) | Complete fertilizer specification for the selected local container setup; resolve current stock access, cooking and seed-tuber storage; keep source-specific watering alternatives separate. |
 
 ## pulse-and-seed
 

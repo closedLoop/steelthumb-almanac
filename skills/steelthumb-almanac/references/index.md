@@ -2038,6 +2038,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
 - [Choose a peach training system before combining instructions](guides/peach-training-system-decisions.md): Separates standard-spacing open-centre establishment from UGA perpendicular-V planning.
+- [Choose a Suita kuwai container setup](guides/suita-kuwai-container-choice.md): Keep local container specifications and supplied-material contexts together.
 - [Choose a tomato growing route](guides/tomato-growing-routes.md): Habit, container and protected-crop decisions with explicit unfinished production routes.
 - [Choose a water-spinach sowing branch](guides/water-spinach-sowing-branches.md): Separate product and field-guide layouts instead of mixing depths and plant populations.
 - [Choose a yam food or seed-production route](guides/yam-food-and-seed-production.md): Distinguish table-yam cultivation from nursery multiplication before using instructions.

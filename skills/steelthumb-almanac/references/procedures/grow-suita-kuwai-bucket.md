@@ -80,7 +80,7 @@ Use this partial route for [identified Suita kuwai](../crops/suita-kuwai.md) in 
 
 ## Before planting
 
-Have named planting tubers, a water-retaining container and a local provider's specification for container dimensions, plant count, medium and fertilizer product/dose. These inputs remain missing here: ask the supplier or municipal agricultural contact for the complete setup, rather than substituting an arbitrary pot size or handful of fertilizer. Record the chosen specification with the stock identity. Do not start an improvised fertilizer trial under this procedure's name.
+Have named planting tubers and a complete setup specification. The [container-choice guide](../guides/suita-kuwai-container-choice.md) supplies two local container contexts and an agricultural material-enquiry route. Plant count and medium are partly specified for the booklet example; fertilizer product/dose remains unresolved. Ask the provider for the complete matching setup rather than substituting an arbitrary handful of fertilizer. Record the chosen specification with the stock identity. Do not start an improvised fertilizer trial under this procedure's name.
 
 <a id="establish"></a>
 ## Establish
