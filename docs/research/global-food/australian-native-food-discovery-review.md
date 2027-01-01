@@ -43,3 +43,7 @@ The [lemon-myrtle research review](lemon-myrtle-review.md) now records the first
 ## Finger-lime follow-up
 
 The [finger-lime review](finger-lime-review.md) adds the next four scoped concepts from this queue. On-tree readiness and physical picking are supported; a complete establishment and food-storage route remains unresolved. Twelve of the fourteen new candidate groups still have no crop profile after the lemon-myrtle and finger-lime increments.
+
+## Muntries follow-up
+
+The [muntries review](muntries-review.md) adds the third crop collection from this discovery queue, including a low-trellis procedure and pollination-evidence guide. Eleven of the fourteen candidate groups still lack a crop profile. Each of the three new collections remains partial.

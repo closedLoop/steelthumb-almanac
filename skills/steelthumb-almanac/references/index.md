@@ -322,6 +322,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moth bean](crops/moth-bean.md): Matki or moth bean for mature grain, with initial western Indian dryland guidance.
 - [Mulberry](crops/mulberry.md)
 - [Mungbean (green gram)](crops/mungbean.md): Grain-purpose mungbean with distinct regional establishment and harvest evidence.
+- [Muntries](crops/muntries.md): Fruit-crop identity, supplier care and trellis guidance, with evidence on pollination limitations.
 - [Mushroom plant (Rungia klossii)](crops/mushroom-plant-rungia.md): Herbaceous perennial leafy vegetable in Acanthaceae from Papua New Guinea whose crisp glossy leaves taste mildly of button mushrooms; not a fungus.
 - [Mustard greens](crops/mustard-greens.md): Leaf-purpose mustards, initially Brassica juncea, with a scoped Utah garden route.
 - [Mustard microgreens](crops/mustard-microgreens.md): Taxonomic overview, growing stage separation, substrate and blackout management, diagnostics, and food-safety profile for Brassiceae mustard microgreens harvested cleanly above the substrate at cotyledon to emerging first true leaf.
@@ -2011,6 +2012,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Train a young apple bush framework](procedures/train-apple-bush-framework.md): Staged UK framework selection for branched nursery apples and previously headed maidens.
 - [Train a young peach to an open centre in Georgia](procedures/train-peach-open-centre-georgia.md): Initial heading, scaffold selection and second-season crop removal in the UGA standard-spacing route.
 - [Train a young pear bush framework](procedures/train-pear-bush-framework.md): Successive dormant stages for branched pear stock and previously headed maidens.
+- [Train established muntries on a low trellis](procedures/train-muntries-trellis.md): Supplier-scoped vertical support and careful branch training, with follow-up for crowding.
 - [Train established white-yam vines and repair mounds](procedures/train-white-yam-vines.md): Limited field-care task adapted from IITA trial management.
 - [Train first-year Masui Dauphine fig arms](procedures/train-first-year-masui-dauphine-fig.md): Select and guide two young framework candidates in the Saitama horizontal-arm system.
 - [Train young cobnut and filbert bushes](procedures/train-young-cobnuts-filberts.md): RHS UK formative pruning from a young whip, with separate seasonal steps and stock boundaries.
@@ -2214,6 +2216,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moringa leaf beds in Senegal](guides/moringa-senegal-leaf-beds.md): Published grower experience with explicit input, season and transfer limits.
 - [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
 - [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
+- [Muntries pollination: why stock identity matters](guides/muntries-pollination.md): Controlled-cross evidence and a cautious diagnostic path for poor fruit set.
 - [Myanmar tea: beverage and edible products](guides/myanmar-tea-products.md): Regional product distinctions and the evidence needed for processing instructions.
 - [Nameko long logs: Japanese seasonal management](guides/nameko-japanese-log-management.md): Kinokkusu incubation and harvest decisions, with cross-supplier differences retained.
 - [Naranjilla greenhouse reproduction decisions](guides/naranjilla-greenhouse-pollination.md): Pollination and seasonal-light evidence, with boundaries for planning protected fruit production.
@@ -2656,6 +2659,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moth bean: inspected dryland sources](sources/moth-bean-research.md): Historical CAZRI cultivation, later Rajasthan demonstrations and a national synthesis.
 - [Mulberry Research Sources](sources/mulberry-research.md)
 - [Mungbean: inspected sources](sources/mungbean-research.md): Regional evidence, historical limits and next research for grain mungbean.
+- [Muntries research sources and gaps](sources/muntries-research.md): Identity, supplier trellis instructions and controlled-pollination evidence with retained uncertainties.
 - [Mushroom plant (Rungia klossii) — Source Research](sources/mushroom-plant-rungia-research.md): Primary ethnobotanical, agronomic, botanical, and nursery literature dossier for Rungia klossii, contrasting PNG highland cropping with temperate/subtropical garden practice.
 - [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.
 - [Mustard microgreens: research sources and evidence gaps](sources/mustard-microgreens-research.md): Source registry and evidence assessment for Brassica juncea and Sinapis alba mustard microgreens across extension food safety, seeding density trials, diagnostics, and controlled-environment lighting studies.

@@ -214,3 +214,7 @@ The [lemon-myrtle review](lemon-myrtle-review.md) adds five draft OKF concepts a
 ## Finger lime research increment, 2026-12-31
 
 The [finger-lime review](finger-lime-review.md) adds four draft concepts and twelve claims for identity, regional establishment decisions and ripe-fruit picking. The registry now contains **528 candidates and 504 linked profiles**. Stock-specific planting/input details, cultivar/rootstock evidence, containers and food handling/storage remain open; no global or regional queue closes.
+
+## Muntries research increment, 2026-12-31
+
+The [muntries review](muntries-review.md) adds four scoped concepts and ten claims covering identity, supplier care/trellis guidance and controlled-pollination evidence. The registry now links **505 profiles across 528 candidates**. Nursery clone/donor selection, complete establishment, physical harvest and storage remain unresolved. The recovered RIRDC report supplies the next propagation-research lead; global and regional coverage remain unassessed.
