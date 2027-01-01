@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-506 candidate names/purposes; 6 queued, 175 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
+506 candidate names/purposes; 5 queued, 176 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -486,7 +486,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Stone pine | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/stone-pine.md) | Author individual European registered grafted clone sheets (e.g. Spanish/Portuguese elite material) and add quantified North American orchard trials and Leptoglossus occidentalis (Dry Cone Syndrome) exclusion/management thresholds. |
 | Western golden currant | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/golden-currant.md) | Scoped Alberta ripeness cues, Utah landscape-pruning limits and rust-host conflict added. Obtain identified-stock fruit-pruning and food-storage guidance, validate harvest cues and inspect full compatibility methods; regional/system transfer remains unresolved. |
 | Clove currant | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/clove-currant.md) | Pollination guide separates supplier expectations from open-orchard observations and Ribes nigrum studies. Obtain Crandall-specific compatibility evidence, resolve pruning, add bare-root handling and specified food storage; regional/system transfer remains unresolved. |
-| Balanites aegyptiaca | queued; east-sudan-fps-2025 | — | Research fruit-purpose identity, nursery/direct sowing, mature tree space and dryland water needs; distinguish seed/leaf processing from fruit use. |
+| Balanites aegyptiaca | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/desert-date.md) | Resolve seed/stone terminology and source-specific orientation; obtain complete nursery water/medium/transplant and mature fruit-production inputs. Resolve local ripe-fruit stage, picking and part-specific processing; assess containers and protected/soilless systems. |
 | Grewia tenax | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-tenax.md) | Complete local seed-to-transplant depth, medium, water volumes and shade; inspect fruit-production spacing, inputs and processing; assess mature containers and protected/soilless systems. Identified-stock seed cleaning is supported; full route remains partial. |
 | Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
 | Ziziphus spina-christi | queued; east-sudan-fps-2025 | — | Distinguish from existing jujube species and unrelated crown-of-thorns plants; research food stock, propagation, orchard/home space and edible-part handling. |

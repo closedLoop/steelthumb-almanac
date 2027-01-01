@@ -157,6 +157,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Curry leaf](crops/curry-leaf.md): Culinary Bergera koenigii with Tamil Nadu field establishment and separate protected-culture guidance.
 - [Daikon](crops/daikon.md): Long-rooted culinary radish with a named fall-harvest growing branch.
 - [Date Palm](crops/date-palm.md): Dioecious desert monocot fruit palm (Phoenix dactylifera L.) requiring clonal offshoot or tissue-culture propagation for known sex and cultivar identity, high summer heat, manual spathe pollination, bunch thinning/bagging against rain spoilage, and khalal/rutab/tamr stage-matched harvest.
+- [Desert date](crops/desert-date.md): Balanites aegyptiaca fruit-purpose identity and dryland nursery, care and food boundaries.
 - [Dill — leaves, krondill and seed](crops/dill.md): Culinary dill with separate leaf, Swedish flower-head and ripe-seed harvest purposes.
 - [Dragon Fruit (Pitaya): Selenicereus undatus, S. costaricensis, and S. megalanthus Cultivation, Supports, Nocturnal Pollination, and Harvest](crops/dragon-fruit.md): Evidence-backed cultivation overview for climbing epiphytic pitaya cacti covering cured cladode propagation, stout 5-6 ft concrete/wood umbrella posts, sharp drainage, nocturnal cross-pollination of self-incompatible lines, anthracnose/sunburn diagnostics, and non-climacteric harvest.
 - [Dry common bean](crops/dry-common-bean.md): Common beans for mature seed, including ground production, hand harvest and kidney-bean cooking boundaries.
@@ -741,6 +742,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care for culantro and investigate declining leaves](procedures/care-for-culantro.md): Shade, root-zone moisture, flower removal and preliminary leaf-damage investigation.
 - [Care for culinary sorrel](procedures/care-for-sorrel.md): Stage-specific moisture care and a flowering-versus-water-stress investigation.
 - [Care for cumin and collect seed heads](procedures/care-and-harvest-cumin.md): Historical Rajasthan field care, symptom investigation and a Canadian supplier seed-head harvest route.
+- [Care for desert date grown for fruit](procedures/care-for-desert-date.md): Stage-specific light, young-tree protection and fruit-purpose pruning boundaries.
 - [Care for dill and investigate early flowering](procedures/care-for-dill.md): Maintain the selected harvest purpose while checking moisture, weeds and changing growth stage.
 - [Care for edamame and investigate yellowing or poor pod fill](procedures/care-for-edamame.md): Stage-aware watering and distinguishing nutrient/season checks.
 - [Care for egusi melon and investigate decline](procedures/care-for-egusi-melon.md): Ground-vine care with explicit weather and fruit-condition observations.
@@ -1742,6 +1744,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
 - [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
+- [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Prepare oyster paddy-straw bags using North Goa guidance](procedures/prepare-oyster-paddy-straw-goa.md): Regional thermal preparation, wet-mass spawning inputs and incubation conditions; unresolved operational details retained.
@@ -2050,6 +2053,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Crandall currant: pollination evidence and plant choice](guides/crandall-pollination-evidence.md): Separate supplier expectations, open-orchard observations and experiments on other currants.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
+- [Desert-date nursery evidence and food decisions](guides/desert-date-nursery-and-food.md): Ethiopian research settings and source-specific fruit descriptions without implied universal protocols.
 - [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
 - [Dry pea storage: evidence and unresolved endpoints](guides/dry-pea-storage.md): Distinguish harvest moisture, drying and storage monitoring without inventing shelf life.
 - [Early care of USask dwarf sour cherries](guides/usask-sour-cherry-early-care.md): Manage moisture and competing vegetation after own-root shrub planting.
@@ -2358,6 +2362,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
+- [Desert-date research sources](sources/desert-date-research.md): Inspected taxonomy, regional synthesis and original germination methods with remaining evidence gaps.
 - [Dessert banana source research and evidence synthesis](sources/banana-dessert-research.md): Source dossier for Musa acuminata dessert bananas covering AA/AAA taxonomy vs AAB plantains, wind/temperature physiology, high-K/early-water bunch fixation, 3-sucker mat thinning, BBTV aphid-first roguing, Fusarium TR4 containment, and mature-green off-plant ripening.
 - [Dill: inspected sources and applicability](sources/dill-research.md): Swedish cultivar and culinary context alongside UK and Utah growing guidance.
 - [Dragon Fruit (Pitaya) Research Notes: Sources, Maturity & Storage Contrasts, and Knowledge Gaps](sources/dragon-fruit-research.md): Source ledger for Selenicereus undatus, S. costaricensis, and S. megalanthus synthesizing UH-CTAHR guides, Florida FSHS postharvest/anthracnose papers, GRIN-Global taxonomy, NParks, and 2026 Frontiers trials.

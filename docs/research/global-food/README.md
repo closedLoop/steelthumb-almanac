@@ -180,3 +180,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Grewia villosa research increment, 2026-12-31
 
 [Grewia villosa review](grewia-villosa-review.md) adds four draft concepts and six inspected claims, keeping the Ethiopian presowing task, genus-level protection statement and fruit cues within their source scopes. A commercial identity discrepancy and inaccessible SANBI guidance remain explicit. The registry now links **489 profiles across 506 candidates**. Complete nursery, production and processing routes remain unresolved; global coverage is unassessed. Continue regional operational evidence work and the remaining dryland fruit candidates, including desert date.
+
+## Desert-date research increment, 2026-12-31
+
+[Desert-date review](desert-date-review.md) adds five draft concepts and ten inspected claims. Handbook preparation, experimental nursery settings and fruit-purpose care remain separate; source-specific ripeness descriptions and part-specific food-processing gaps are explicit. The registry now links **490 profiles across 506 candidates**. No global coverage axis closes. Continue regional operational evidence and the remaining East Sudan candidates, including Christ-thorn jujube.
