@@ -42,3 +42,7 @@ The source PDF limits reproduction to credited noncommercial educational use. Th
 ## Subsequent nursery-to-field inspection
 
 On 2027-01-01, inspected printed pages 7–8 from Time to outplanting through Guidelines for outplanting. The [transition guide](../guides/tahitian-chestnut-outplanting.md) preserves six additional claims, separating a reported boundary arrangement from an orchard suggestion. Physical planting remains unresolved because root-ball and hole dimensions are not reconciled; no unstated planting depth, trimming amount or daily light schedule was invented. Cutting propagation on the following pages remains outside this review.
+
+## Field-management and yield inspection
+
+On 2027-01-01, read printed pages 15–16 from Commercial products through Interplanting/farm applications, visually checking both pages and the continued Yields paragraph. The [field-planning guide](../guides/tahitian-chestnut-field-planning.md) owns four new claims. Its numerical example is an arithmetic audit, not a corrected harvest estimate. Historical economics, pest-treatment text, processing/storage descriptions and uninspected bibliography studies were not adopted as operating instructions. No complete harvest, nutrient or preservation method is established.

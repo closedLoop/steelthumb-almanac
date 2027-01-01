@@ -53,7 +53,8 @@ steelthumb:
 | Sowing / medium / nursery shade | [Seed-sowing task](../procedures/sow-tahitian-chestnut.md); preserve its specific depth convention and shaded nursery context. |
 | Season / containers / nutrients | Obtain local calendar, nursery-container geometry and nutrition guidance before starting. |
 | Field site / planting depth / spacing | [Readiness, hardening and contextual layouts](../guides/tahitian-chestnut-outplanting.md) are supported; site suitability and root-ball-matched physical planting remain open. |
-| Water / ongoing care | Nursery water guidance is in the sowing task; field irrigation and maintenance remain open. |
+| Water / ongoing care | Nursery water guidance is in the sowing task; [Field management considerations](../guides/tahitian-chestnut-field-planning.md) are available; irrigation and a complete maintenance method remain open. |
+| Yield | [Arithmetic conflict](../guides/tahitian-chestnut-field-planning.md#yield-evidence-boundary) prevents adopting the historical young-tree production forecast. |
 | Harvest / food | Physical harvest, preparation endpoints and storage remain open; a [named Team Fiji recipe](../guides/aibika-fiji-culinary-uses.md) provides attributed culinary context. |
 | Failure | Use the [nursery follow-up](../procedures/sow-tahitian-chestnut.md#follow-up); no fixed germination-failure deadline. |
 | Containers / greenhouse / water systems | Nursery containers are not a validated mature food-production system; all complete controlled-system routes remain unassessed. |
