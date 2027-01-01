@@ -47,6 +47,7 @@ This harvest-purpose profile shares its species with [snow peas](snow-pea.md), [
 | --- | --- |
 | Tray material | [Dwarf Grey Sugar](../cultivars/dwarf-grey-sugar-pea-shoots.md) |
 | Tray sowing | [8-hour soak](../procedures/grow-dwarf-grey-sugar-pea-shoots.md#soak), [shallow medium](../procedures/grow-dwarf-grey-sugar-pea-shoots.md#medium), [spacing](../procedures/grow-dwarf-grey-sugar-pea-shoots.md#spacing) |
+| Indoor environment | [General light cycle and phase-specific temperatures](../procedures/manage-pea-tray-environment.md); cultivar intensity/nutrition still unresolved |
 | Tray endpoint | [3–5-inch shoots](../procedures/grow-dwarf-grey-sugar-pea-shoots.md#size), cut above medium; one harvest in this route |
 | Field establishment | [Pacific Northwest row route](../procedures/grow-pea-shoots-in-beds.md) |
 | Field repeat picking | [Retain a leaf node](../procedures/harvest-field-pea-shoots.md#regrowth) and inspect new branches |

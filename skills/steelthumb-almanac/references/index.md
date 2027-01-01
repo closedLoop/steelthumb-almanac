@@ -1701,6 +1701,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Manage and Contain Garlic Mustard (Alliaria petiolata)](procedures/manage-and-contain-garlic-mustard.md): Non-planting North American biosecurity rule, 6–8 week pre-shatter spring pulling protocol, clean taproot extraction, and seed-safe bagging or solarization.
 - [Manage Climate, Blossom Set, Pests, and Viral Hygiene in Pepino](procedures/care-for-pepino.md)
 - [Manage Fertility, Staking, Pests, and Rotation in Cape Gooseberry](procedures/care-for-cape-gooseberry.md)
+- [Manage the environment around indoor pea-shoot trays](procedures/manage-pea-tray-environment.md): General extension light and temperature settings, with a supplier light-deficiency check and explicit cultivar limits.
 - [Manage water and weeds in Tamil Nadu SRI rice](procedures/tend-tamil-nadu-sri-rice.md): Stage-dependent irrigation and physical weeding, without imported nutrient doses.
 - [Manual Spathe Pollination and Bunch Thinning in Date Palm](procedures/pollinate-date-palm.md): Pollination and fruit-load management procedure for dioecious date palm (Phoenix dactylifera): male pollen collection/drying/cold storage, cultivar stigma receptivity timing, strand or dried-pollen application, metaxenia maturity adjustment, and post-set bunch thinning.
 - [Measure a pearl millet portion with a PM-650](procedures/measure-pearl-millet-pm650.md): Manufacturer-specific moisture measurement with separate lot-sampling and storage boundaries.
@@ -2948,6 +2949,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pawpaw Research Sources](sources/pawpaw-research.md)
 - [Pea eggplant research sources](sources/pea-eggplant-research.md): Singapore horticultural orientation and an explicit food-selection evidence gap.
 - [Pea shoot research: trays and field tips](sources/pea-shoots-research.md): Separate source-backed harvest purposes, cover choices and regrowth conditions.
+- [Pea tray environment research](sources/pea-tray-environment-research.md): USU phase-specific settings and supplier light observations, with alternatives kept separate.
 - [Peach research sources](sources/peach-research.md): Georgia and UK source inspection with unresolved regional differences and production gaps.
 - [Peach training research sources](sources/peach-training-research.md): Inspected UGA open-centre and perpendicular-V instructions with system and version boundaries.
 - [Peanut research sources](sources/peanut-research.md): Inspected Japanese and US sources, retained branch differences and unassessed postharvest evidence.
