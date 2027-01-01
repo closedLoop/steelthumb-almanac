@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-540 candidate names/purposes; 1 queued, 211 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+542 candidate names/purposes; 2 queued, 212 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -82,6 +82,8 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Osaka kurona | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-kurona.md) | Obtain maintained-stock sowing depth/spacing, quantified care and physical harvest; qualitative soil, bolting and processing-purpose evidence added. Current original growing directions, complete pot/protected/soilless routes and food handling remain unresolved. |
 | Osaka shirona | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-shirona.md) | Specify soil-based irrigation and continued feeding, disease checks, container/protected setup and food keeping duration; flea-beetle candidate check and bed-netting prevention now linked. |
 | Takayama mana | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/takayama-mana.md) | Obtain maintained-stock establishment and care directions; leaf-only and repeat shoot harvest, pest diagnosis, storage/preservation and container/protected/soilless routes remain unresolved. Bud-stage hand harvest and basic cooked preparation linked. |
+| Common mallow (Malva sylvestris) | researching; cyprus-mallow-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/common-mallow.md) | Complete species-specific food picking/recovery and preparation; resolve nursery/direct-sowing inputs, local water/nutrients, Cyprus regional cultivation and controlled-system routes. Seed collection is a separate purpose. |
+| Small-flowered mallow (Malva parviflora) | queued; cyprus-mallow-discovery | — | Resolve Cyprus museum species attribution with botanical evidence, food eligibility/parts and complete cultivation/processing before authoring a crop; do not merge with M. sylvestris or jute mallow. |
 
 ## fruiting-vegetable
 

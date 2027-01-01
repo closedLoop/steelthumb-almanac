@@ -134,6 +134,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Common buckwheat for grain](crops/buckwheat.md): Common buckwheat soil production with harvest, drying and processing boundaries.
 - [Common chives](crops/chives.md): Allium schoenoprasum for repeated leaf harvest from rooted clumps.
 - [Common Juniper (Juniperus communis)](crops/juniper-berry.md): Dioecious evergreen conifer producing aromatic seed cones (galbuli) over a 2–3 year ripening cycle; strict exclusion of toxic ornamental Savin juniper (Juniperus sabina) and therapeutic renal/pregnancy dosing bounds.
+- [Common mallow](crops/common-mallow.md): Malva sylvestris with Nordic/Baltic propagation, UK garden guidance and separately attributed Cyprus food history.
 - [Common thyme](crops/thyme.md): Common culinary thyme with an initial UK purchased-plant route.
 - [Coojong — Acacia saligna](crops/coojong.md): Food-seed research candidate with a supplier nursery route and regional spread limits.
 - [Coonavittra wattle — Acacia jennerae](crops/coonavittra-wattle.md): Food-seed research candidate with a scoped propagation collection task.
@@ -1059,6 +1060,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish cilantro microgreens in a home tray](procedures/establish-cilantro-microgreens.md)
 - [Establish claytonia for leaves or rosettes](procedures/establish-claytonia.md): Separate direct rosette sowing from a partial module route and local winter timing.
 - [Establish coffee in a Florida landscape](procedures/establish-coffee-florida.md): Nursery-stock selection, rootball placement and establishment observations.
+- [Establish common mallow from labeled seed](procedures/establish-common-mallow.md): Separate NordGen nursery and UK direct-sowing branches, with rust inspection and unresolved operational inputs.
 - [Establish culantro from nursery plugs](procedures/establish-culantro.md): Puerto Rican seedling and field branches, with explicit nursery inputs still to resolve.
 - [Establish Culinary Barleygrass (Hull Choice, Sprout-Tail & Cool Airflow vs Fusarium)](procedures/establish-barleygrass-culinary.md)
 - [Establish culinary seaweeds in land tanks & marine nurseries](procedures/establish-culinary-seaweeds-controlled-culture.md): Step-by-step establishment distinguishing land-based aerated tumble/recirculating Ulva and Palmaria seawater tanks from kelp spool nurseries, Pyropia conchocelis conditioning, and permitted coastal longlines.
@@ -2247,6 +2249,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coffee wet-processing decisions](guides/coffee-wet-processing-decisions.md): Stages, equipment and measurements to resolve before authoring a complete bean-processing procedure.
 - [Cole's wattle growing context](guides/coles-wattle-growing.md): Niger nursery and competition evidence with household and other-climate adaptations unresolved.
 - [Collards in a Washington winter trial](guides/collards-washington-winter.md): Historical field evidence with a uniformity endpoint and unresolved evaluation-date discrepancy.
+- [Common mallow: propagation-seed purpose](guides/common-mallow-seed-purpose.md): Mature seed cues kept separate from edible-leaf harvest and incomplete storage instructions.
 - [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
 - [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
 - [Container nectarine care: UK guidance](guides/nectarine-container-care-uk.md): Position, moisture and one labeled feeding branch for compact nectarines.
@@ -2606,6 +2609,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collard research sources](sources/collard-research.md): Inspected regional evidence, depth disagreement and missing growing-system coverage.
 - [Common chive research sources](sources/chives-research.md): Rooted-clump establishment, system-specific care and repeated harvest.
 - [Common Juniper Research Synthesis: Botany, Lookalikes, Diagnostics, and Toxicology](sources/juniper-berry-research.md): Evidence audit and open gaps across USDA, RHS, Extension pathology, EMA HMPC monographs, FDA GRAS regulations, and peer-reviewed Cupressaceae literature for Juniperus communis.
+- [Common mallow research sources](sources/common-mallow-research.md): Regional propagation, food-purpose and attribution boundaries.
 - [Common thyme research sources](sources/thyme-research.md): Inspection scope and limits for the initial common thyme collection.
 - [Compact nectarine and pollen-transfer research](sources/nectarine-container-research.md): RHS Nectarella identity and crop-level container and pollination directions.
 - [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
