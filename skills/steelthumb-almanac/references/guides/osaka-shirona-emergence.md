@@ -44,6 +44,6 @@ Record any supported correction and compare subsequent emergence with the earlie
 
 ## Trial boundaries
 
-The paper separates germination, planter/field growth, seed-cover and plants-per-sowing-point experiments. Their settings cannot be assembled into a tested universal recipe. Full container substrate, water, feeding and climate transfer still need evidence. [Source scope](../sources/osaka-shirona-research.md).
+The paper separates germination, planter/field growth, seed-cover and plants-per-sowing-point experiments. Their settings cannot be assembled into a tested universal recipe. The [autumn soil task](../procedures/sow-osaka-shirona-autumn.md) provides a separate public gardening method, not an assembly of trial settings. Full container substrate, water, feeding and climate transfer still need evidence. [Source scope](../sources/osaka-shirona-research.md).
 
 [^yamasaki-2001]: [Motoyoshi Yamasaki — Effect of Seed Sizes on Germination and Growth of a Leaf Vegetable (2001)](https://www.knsk-osaka.jp/_files/00020145/vol37.pdf).

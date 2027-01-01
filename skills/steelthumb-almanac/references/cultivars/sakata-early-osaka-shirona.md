@@ -46,6 +46,6 @@ Sakata gives **20–30 °C soil temperature** for germination.[^sakata-early-shi
 <a id="spacing"></a>
 Its listed plant spacing is **5 cm**.[^sakata-early-shirona] Row layout, sowing depth, medium, watering, feeding and container dimensions still need the packet or supplier's complete instructions. Plant spacing alone cannot establish plants per square metre.
 
-For uneven emergence, use the [evidence review](../guides/osaka-shirona-emergence.md) to separate temperature, seed-lot and covering questions. The crop's [thinning and harvest task](../procedures/thin-harvest-osaka-shirona.md) is general home-garden guidance, not a performance trial of this product. No yield, resistance advantage or global season is claimed. Current availability must be checked separately.
+For uneven emergence, use the [evidence review](../guides/osaka-shirona-emergence.md) to separate temperature, seed-lot and covering questions. The crop's [thinning and harvest task](../procedures/thin-harvest-osaka-shirona.md) is general home-garden guidance, not a performance trial of this product. No yield, resistance advantage or global season is claimed. The [autumn soil method](../procedures/sow-osaka-shirona-autumn.md) is Hattori guidance, not Sakata product testing; confirm compatibility with the packet before adopting it. Current availability must be checked separately.
 
 [^sakata-early-shirona]: [Sakata — ツケナ 早生大阪しろな](https://sakata-netshop.com/shop/g/g11100098/).

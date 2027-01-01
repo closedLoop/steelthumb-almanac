@@ -53,16 +53,16 @@ Early, middle and late selections differ: the Hattoris choose early or middle ty
 | --- | --- |
 | Planting material | Named seed selection; retain packet and lot. |
 | Seed temperature and spacing | [Sakata product values](../cultivars/sakata-early-osaka-shirona.md); do not generalize to every selection. |
-| Sowing depth, soil, light and water | Complete local establishment instructions still needed; [emergence review](../guides/osaka-shirona-emergence.md) explains why a trial depth is not a recipe. |
+| Sowing depth, soil, light and water | [Kansai autumn soil sowing](../procedures/sow-osaka-shirona-autumn.md); no universal numerical depth or light setting. |
 | Thinning | [Existing-bed task](../procedures/thin-harvest-osaka-shirona.md#thin). |
 | Harvest stage | [Leaf count and height](../procedures/thin-harvest-osaka-shirona.md#harvest); no universal maturity interval. |
-| Nutrition and care | Product-specific feeding and irrigation remain unresolved. |
+| Nutrition and care | [Initial soil-bed amendment](../procedures/sow-osaka-shirona-autumn.md#prepare-bed); post-emergence water and feeding remain unresolved. |
 | Containers and bags | Container research exists, but no complete household setup is established here. |
 | Greenhouse and water-based systems | Trial context is not a full greenhouse protocol; hydroponic, aquaponic and aeroponic routes unassessed. |
 
 ## Route still incomplete
 
-Start with a local provider's full establishment and maintenance instructions before sowing. The linked tasks support selection of material, review of uneven emergence and thinning/harvest decisions on an established bed. They do not yet complete a seed-to-food route. Food preparation, keeping, seed saving, disease diagnosis, microgreens and climate transfer require separate evidence.
+Confirm local seed and soil applicability before using the autumn sowing task. The linked tasks support material selection, soil sowing, review of uneven emergence and thinning/harvest decisions. They do not yet complete a seed-to-food route. Food preparation, keeping, seed saving, disease diagnosis, microgreens and climate transfer require separate evidence.
 
 [Source notes](../sources/osaka-shirona-research.md) distinguish inspected passages, incompatible crop labels and the next research questions.
 

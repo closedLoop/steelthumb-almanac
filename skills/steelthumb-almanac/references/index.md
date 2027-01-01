@@ -1882,6 +1882,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow mâche](procedures/sow-mache.md): Cool-season direct sowing with source-specific calendar and density branches.
 - [Sow New Zealand spinach](procedures/sow-new-zealand-spinach.md): Choose a complete direct-sowing layout and record emergence.
 - [Sow or plant leaf parsley](procedures/sow-parsley.md): Distinct supplier ground, RHS pot and nursery-plant routes.
+- [Sow Osaka shirona in an autumn soil bed](procedures/sow-osaka-shirona-autumn.md): Kansai home-garden sowing guidance with conditional shade and explicit source combination.
 - [Sow pak choi for the intended harvest](procedures/sow-pak-choi.md): Separate RHS baby/full-rosette establishment from the Joi Choi supplier route.
 - [Sow papaya in a Kerala raised seedbed](procedures/sow-papaya-kerala-seedbed.md): KAU raised-bed sowing settings, with nursery preparation and regional limits.
 - [Sow parsnip](procedures/sow-parsnip.md): Establish a UK outdoor root crop from fresh direct-sown seed.
