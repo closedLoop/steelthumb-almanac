@@ -78,7 +78,7 @@ Editorial observation plan: distinguish a tree that never flowered from flowers 
 
 <a id="propagation"></a>RHS lists seed, early-summer greenwood cuttings and late-autumn hardwood cuttings as propagation options.[^rhs-hovenia]
 
-Select the route with the nursery, then obtain its complete material selection, preparation, medium, moisture, environment, readiness and aftercare instructions. A list of propagation methods cannot supply those missing settings. Do not transpose calendar seasons to another hemisphere without local evidence.
+For seeds, first compare the [treatment and test-basis evidence](japanese-raisin-tree-seed-evidence.md). Select the route with the nursery, then obtain its complete material selection, preparation, medium, moisture, environment, readiness and aftercare instructions. A list of propagation methods cannot supply those missing settings. Do not transpose calendar seasons to another hemisphere without local evidence.
 
 [Source notes](../sources/japanese-raisin-tree-research.md) retain inspection boundaries. Harvest and established controlled-system production are still unresolved.
 

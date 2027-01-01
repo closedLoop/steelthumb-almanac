@@ -37,3 +37,7 @@ No community account or real FieldReport was supplied. East Asian food tradition
 [^osu-hovenia]: [Oregon State University — Hovenia dulcis, Landscape Plants; undated](https://landscapeplants.oregonstate.edu/plants/hovenia-dulcis).
 
 [^rhs-hovenia]: [Royal Horticultural Society — Hovenia dulcis plant profile; undated](https://www.rhs.org.uk/plants/8843/hovenia-dulcis/details).
+
+## Seed-research follow-up
+
+The [seed-source review](japanese-raisin-tree-seed-research.md) now records inspection of the agroforestry compilation, a supplier listing and a Korean laboratory study. Complete nursery propagation remains unresolved; the earlier inspection account above is retained as history.

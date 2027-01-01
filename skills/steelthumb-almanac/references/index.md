@@ -2368,6 +2368,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum care and fruit-set investigation](guides/japanese-plum-care.md): Separate moisture, inadequate set and excessive fruit load.
 - [Japanese plum pollination: Japanese source context](guides/japanese-plum-pollination-japan.md): Directed donor matches and handling prerequisites from a regional advisory.
 - [Japanese plum pruning: Yamanashi cultivar distinctions](guides/japanese-plum-pruning-yamanashi.md): Assess cultivar and vigor before choosing cuts or framework changes.
+- [Japanese raisin tree seed-treatment decisions](guides/japanese-raisin-tree-seed-evidence.md): Supplier scarification options and laboratory result interpretation with unresolved nursery inputs.
 - [Japanese raisin tree site and propagation decisions](guides/japanese-raisin-tree-site.md): Scoped landscape guidance and propagation leads without a complete production route.
 - [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
@@ -2840,6 +2841,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum research: Yilan red-fleshed plum](sources/japanese-plum-yilan-research.md): Ministry-hosted regional thinning guidance with explicit material and harvest-purpose scope.
 - [Japanese Quince (Chaenomeles spp.) Research Register](sources/japanese-quince-research.md)
 - [Japanese raisin tree research boundaries](sources/japanese-raisin-tree-research.md): Inspected identity and landscape sources, conflicts, exclusions and next evidence.
+- [Japanese raisin tree seed research boundaries](sources/japanese-raisin-tree-seed-research.md): Original source inspection, denominator and figure conflicts, and missing nursery decisions.
 - [Japanese spinach harvest and container evidence](sources/spinach-japan-harvest-research.md): Separate harvest cues, a supported whole-plant cut and unresolved product-specific container inputs.
 - [Japanese tamogitake log sources](sources/golden-oyster-japan-research.md): Kinokkusu short-log instructions, product wording and translation boundaries; regional block-study leads remain separate.
 - [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md): Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.

@@ -50,7 +50,7 @@ Use identified nursery material; Chinese raisin tree is another name used by the
 | Decision | Evidence and next step |
 | --- | --- |
 | Site / light / soil | Compare the [regional site guidance](../guides/japanese-raisin-tree-site.md#rhs-site) with the actual garden and stock. |
-| Planting material / sowing | [Propagation options](../guides/japanese-raisin-tree-site.md#propagation) are documented; obtain a complete stock-specific nursery protocol. |
+| Planting material / sowing | [Propagation options](../guides/japanese-raisin-tree-site.md#propagation) and [seed-treatment evidence](../guides/japanese-raisin-tree-seed-evidence.md) are documented; complete lot-specific sowing and aftercare remain unresolved. |
 | Mature space / planting depth / spacing | Obtain local mature dimensions and physical planting instructions before allocating a site. |
 | Water / nutrition / pruning | Local establishment and maintenance guidance remains unresolved. |
 | Flowering failure | Use the [wood-ripening check](../guides/japanese-raisin-tree-site.md#wood); do not infer a cause from absent food production alone. |
