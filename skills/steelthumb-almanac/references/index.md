@@ -711,6 +711,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Terere Smart](cultivars/amaranth-terere-smart.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [Tiny Shushu napa cabbage](cultivars/napa-tiny-shushu.md): Named mini napa with system-specific transplant stages and field layout.
 - [TNAU Coccinia CO 1](cultivars/tnau-coccinia-co1.md): Named culinary ivy-gourd selection documented by TNAU.
+- [Tobago Pigeon Peas](cultivars/pigeon-pea-tobago.md): Named ministry seed-drive selection and regional flowering context, with establishment gaps.
 - [UCU-Nakati 1](cultivars/ucu-nakati-1.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
 - [UCU-Nakati 2](cultivars/ucu-nakati-2.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
 - [UCU-Nakati 3](cultivars/ucu-nakati-3.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
@@ -2488,6 +2489,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan northeastern-US jute greens for a South Asian market](guides/jute-mallow-northeast-market.md): East New York Farms! context, thinning and weeding, with seed and food-stage gaps retained.
 - [Plan Osaka kurona stock and growing scope](guides/osaka-kurona-planning.md): Seed provenance and local calendar evidence, with explicit missing establishment and handling decisions.
 - [Plan Swedish redcurrant establishment and pruning](guides/redcurrant-swedish-planning.md): Regional layout alternatives, nursery-stock exception and unresolved pruning differences.
+- [Plan Tobago pigeon-pea establishment and care](guides/pigeon-pea-tobago-planning.md): Caribbean home-garden guidance with unresolved depth/layout and photoperiod wording kept visible.
 - [Plan winter harvest and storage for salsify](guides/salsify-winter-harvest-storage.md): Regional spring cutoffs, storage targets and kitchen-preparation limits for cultivated roots.
 - [Planning a UK winter savoy crop](guides/savoy-winter-crop.md): Season, winter drainage and protection choices linked to shared cabbage tasks.
 - [Pointed-gourd planting material and protected-culture evidence](guides/pointed-gourd-planting-and-protected-evidence.md): Distinguish conventional pollination needs, special germplasm and a regional polyhouse study.
@@ -3276,6 +3278,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Thai basil: Siam Queen and shared basil evidence](sources/thai-basil-research.md): Original source inspections and deliberate reuse of maintained basil procedures.
 - [Tibish accession and flower research](sources/tibish-flower-research.md): Inspection record for the 2012 breeding paper and the operational decisions it does not resolve.
 - [Tiger nut: inspected sources](sources/tiger-nut-research.md): Original passages, regional distinctions and unresolved production inputs.
+- [Tobago pigeon-pea ministry evidence](sources/pigeon-pea-tobago-research.md): Direct leaflet/table inspection, shared source lineage and unresolved establishment contradictions.
 - [Tomatillo research sources](sources/tomatillo-research.md): Regional transplant methods, pollination and cultivar-specific harvest.
 - [Tomato research expansion sources](sources/tomato-research.md): Species navigation, seedling stages and habit-specific support beyond the cherry route.
 - [Tondabayashi ebiimo: inspected sources](sources/ebiimo-research.md): Regional specification evidence and a missing operational manual.

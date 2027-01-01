@@ -59,3 +59,7 @@ Next research: recover the dedicated Kenya manual, resolve depth/stand and nutri
 ## Kenyan sowing follow-up
 
 [Recovered training and trial sources](pigeon-pea-kenyan-sowing-research.md) add separately scoped depth and stand evidence, inspected 2026-12-31. The dedicated KCEP-CRAL manual remains inaccessible; this follow-up does not claim it was recovered. Current local selection and the nutrition conflict remain open.
+
+## Caribbean follow-up and Kenya access
+
+[Trinidad and Tobago ministry originals](pigeon-pea-tobago-research.md) were inspected on 2027-01-01 for a named selection and scoped home-garden guidance. The Kenya KCEP-CRAL manual remains uninspected: a fresh ministry-host download timed out and the alternate KALRO URL failed DNS resolution. Search snippets and references to the Almanac itself were not used as supporting originals. Earlier Kenyan and Tamil Nadu claims were not re-audited; remaining depth, nutrition, pruning and storage gaps stay open.

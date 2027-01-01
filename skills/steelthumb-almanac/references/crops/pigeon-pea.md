@@ -76,3 +76,7 @@ Kenyan semi-arid production is not a Nairobi-wide calendar; Tamil Nadu's seasons
 
 [^np-pigeon]: [NParks — Cajanus cajan, record updated 20 August 2021](https://www.nparks.gov.sg/florafaunaweb/flora/6/9/6971).
 [^kalro-timps]: [KALRO TIMPs — Pigeonpea, undated HTML](https://kalrotimps.com/timps/17).
+
+## Trinidad and Tobago home-garden branch
+
+[Tobago Pigeon Peas](../cultivars/pigeon-pea-tobago.md) has a named ministry reference and regional flowering context. [Establishment planning, care and pod collection](../guides/pigeon-pea-tobago-planning.md) retain unresolved source depths and layout; this is partial Caribbean coverage, not a complete planting protocol.
