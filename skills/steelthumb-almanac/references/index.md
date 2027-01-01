@@ -895,6 +895,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check retinodes-labelled stock identity](procedures/check-retinodes-stock-identity.md): Document and resolve a nursery label before selecting species-specific growing guidance.
 - [Check suspected myrtle rust without moving plant material](procedures/check-suspected-myrtle-rust.md): Look for rust-associated signs and obtain regional diagnostic advice before handling suspect growth.
 - [Check wirewood planting material](procedures/check-wirewood-material.md): A documentation task linking provenance, current identity and intended use.
+- [Choose and cut a Cyprus sweet-marjoram crop](procedures/cut-marjoram-cyprus.md): Fresh-product readiness versus retained height for a crop intended for drying.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
 - [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
 - [Clean and boil culinary ulluco](procedures/boil-culinary-ulluco.md): Whole-tuber cooking with an observable texture endpoint.
@@ -1873,7 +1874,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant stalk-celery transplants](procedures/plant-celery.md): Establish labeled self-blanching or green celery in outdoor prepared ground.
 - [Plant strawberry](procedures/plant-strawberry.md): Garden strawberries from nursery plants/runners; bearing-type branches, UK ground route, and Iowa annual containers.
 - [Plant sugar snap peas](procedures/plant-sugar-snap-pea.md): Sugar snap peas for tender edible pods; outdoor beds and provisional bag culture, cultivar unspecified.
-- [Plant sweet marjoram](procedures/plant-sweet-marjoram.md): Outdoor placement from young plants, with a movable container option.
+- [Plant sweet marjoram](procedures/plant-sweet-marjoram.md): Young-plant placement with separate UK container and Cyprus field branches.
 - [Plant sweet pepper transplants](procedures/plant-sweet-pepper.md): Separate Minnesota bed and RHS UK pot branches for hardened own-root stock.
 - [Plant sweet-potato slips](procedures/plant-sweet-potato.md): Ipomoea batatas for storage roots in warm-season beds or outdoor grow bags; cultivar unspecified.
 - [Plant swiss chard](procedures/plant-swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
@@ -2662,6 +2663,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
 - [Cyprus caper cultivation source](sources/capers-cyprus-research.md): Original Greek department guidance, translation decisions and unresolved stock/product inputs.
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
+- [Cyprus sweet-marjoram field evidence](sources/marjoram-cyprus-research.md): Original Greek transplant and product-specific cutting guidance, kept separate from other regional routes.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
 - [Davidson plum research sources and gaps](sources/davidson-plum-research.md): Species distinctions, conflicting phenology and incomplete cultivation and food-handling evidence.

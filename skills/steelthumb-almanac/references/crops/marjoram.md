@@ -41,6 +41,7 @@ Scope: labeled sweet marjoram for culinary leafy shoots. This profile does not c
 | Pot / medium | [Single young plant layout](../procedures/plant-sweet-marjoram.md#pot) |
 | Water / feed | [Establishment and container care](../procedures/tend-sweet-marjoram.md) |
 | Winter | [Indoor protection planning](../procedures/tend-sweet-marjoram.md#winter) |
+| Cyprus field branch | [Planting layout/calendar](../procedures/plant-sweet-marjoram.md#cyprus-season) and [fresh versus drying-crop cutting](../procedures/cut-marjoram-cyprus.md) |
 | Polish field cutting | [First/later height and retained leaves](../procedures/cut-marjoram-poland.md) |
 | Picking | [Fresh shoots and separate Illinois bud cue](../procedures/harvest-sweet-marjoram.md) |
 
@@ -50,7 +51,7 @@ Scope: labeled sweet marjoram for culinary leafy shoots. This profile does not c
 
 ## Remaining coverage
 
-No named cultivar, local frost date, numeric indoor climate, feed dose, yield or mature container size established. Regional originals from Mediterranean/Cypriot, African, Asian and colder continental production remain needed. Seed/vegetative propagation, complete disease diagnosis, preservation, greenhouse forcing and hydroponic/aquaponic/aeroponic production are open. No field outcomes or fabric-bag performance claimed.
+No named cultivar, local frost date, numeric indoor climate, feed dose, yield or mature container size established. Cyprus field guidance is now linked; named-stock and complete local care remain unresolved. Further Mediterranean, African, Asian and colder continental originals remain needed. Seed/vegetative propagation, complete disease diagnosis, preservation, greenhouse forcing and hydroponic/aquaponic/aeroponic production are open. No field outcomes or fabric-bag performance claimed.
 
 
 [^illinois-marjoram]: [Illinois Extension — Marjoram: Sweet; date unspecified](https://extension.illinois.edu/herbs/marjoram-sweet).
