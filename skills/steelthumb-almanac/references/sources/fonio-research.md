@@ -33,7 +33,7 @@ Accessed 2026-09-28. English text is an original summary of the cited French man
 
 ## Limits and next research
 
-This training synthesis supports its scoped instructions, not universal field efficacy. Original trials cited by it were not read. For unidentified seed lots, cultivar selection, seed rate, numerical depth, water/nutrients and maturity cues remain unresolved. The separate CVF 109 branch supplies some of these inputs only for that named cultivar. The manual’s descriptive storage statements do not supply a complete measured storage protocol here. Household separation/cleaning needs a demonstrated method and endpoint.
+This training synthesis supports its scoped instructions, not universal field efficacy. Original trials cited by it were not read. For unidentified seed lots, cultivar selection, seed rate, numerical depth, water/nutrients and maturity cues remain unresolved. The separate CVF 109 branch supplies some of these inputs only for that named cultivar. The manual’s descriptive storage statements do not supply a complete measured storage protocol here. The [manual-cleaning extension](fonio-cleaning-research.md) now documents washing and grit separation after whitening; a demonstrated local technique and measured acceptance endpoints remain unresolved.
 
 Black fonio has its own research queue. Extend country/community and cultivar evidence before assigning local food traditions or geographic calendars. Current seed and equipment availability, controlled-system suitability and field outcomes remain unknown. No new firsthand observation or verification event created.
 

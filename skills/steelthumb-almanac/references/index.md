@@ -2185,6 +2185,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant tea in a Myanmar field](procedures/transplant-tea-myanmar.md): Regional nursery-stock readiness, contour layout and post-planting checks.
 - [Transplant water chestnut in the Hubei field route](procedures/transplant-water-chestnut-hubei.md): Select nursery tillers, prepare final field layout and transition to established-field care.
 - [Treat and inoculate prepared paddy-straw mushroom compost](procedures/treat-paddy-straw-mushroom-compost.md): Historical indoor thermal-treatment sequence with operational prerequisites retained.
+- [Wash and remove grit from whitened fonio](procedures/wash-and-degrit-fonio.md): Separate floating debris and heavier grit before cooking already processed grain.
 
 ## Growing systems
 
@@ -2782,6 +2783,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Finnish supplier whitecurrant planting evidence](sources/whitecurrant-finnish-planting-research.md): Original Lepaan Valkea product-care instructions and limits on transferring their depth.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
 - [Fonio cooking evidence](sources/fonio-cooking-research.md): Attributed steaming method and limits of product-specific cooking instructions.
+- [Fonio manual-cleaning evidence](sources/fonio-cleaning-research.md): CIRAD processing account, practical separation scope and unresolved quality endpoints.
 - [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
 - [Food thermometer ice-check evidence](sources/food-thermometer-check-research.md): Original source inspection and limits of a household equipment check.
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.

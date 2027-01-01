@@ -133,3 +133,5 @@ The route remains partial until a processor supplies measured drying, cleaning a
 [^av-cvf109]: [Fiche technique: production conventionnelle du fonio CVF 109 — Afrique Verte, January 2011](https://www.afriqueverte.org/r2_public/media/fck/File/Documentation/Semences/production-conventionnelle-fonio-cvf-109.pdf).
 
 For an accepted, cleaned culinary lot, see [steaming fonio](steam-fonio.md). That cooking method does not close the upstream drying, dehulling or food-quality gaps above.
+
+For already hulled and whitened grain, [manual washing and grit separation](wash-and-degrit-fonio.md) now supplies a scoped physical-cleaning task. It does not supply the missing hulling setup, storage endpoint or food-safety assessment.

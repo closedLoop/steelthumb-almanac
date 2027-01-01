@@ -108,6 +108,8 @@ steelthumb:
 
 Use cleaned culinary grain with an identified food supply chain. This task is linked from [white fonio](../crops/fonio.md); the recipe itself says fonio without a botanical identification. It is not evidence for using wild grasses, treated sowing seed or black fonio interchangeably. For a home harvest, complete the separate [processing and food-lot assessment](harvest-and-process-fonio.md) first; washing here does not replace dehulling or certify a questionable lot.
 
+For physical debris remaining in already whitened grain, see [washing and grit separation](wash-and-degrit-fonio.md). This is separate from accepting the lot as food.
+
 Have a covered steamer, damp cheesecloth suitable for cooking, a bowl, measuring cup, fork, water and salt ready. Follow the steamer’s instructions for water clearance and replenishment. Keep the cloth clear of heat sources and use heat protection when lifting the lid or basket. Salt concentration and exact sprinkle volume are not standardized by the source; do not invent a mass-based formula.
 
 ## Wash and steam
