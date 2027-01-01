@@ -34,3 +34,7 @@ The existing skill guidance on authority-specific names, source scope, species/c
 ## Checks
 
 Passed: inventory regeneration (528 candidates, 509 linked profiles, 22 system queues); index regeneration (2,921 concepts); canonical and standalone copied-bundle checks (2,922 documents, 9,543 claims, 18,154 local references each); eight claim anchors/evidence footnotes and five review-relative links; `git diff --check`. Manually compared the eight claims and card links with the original passages and owning concepts. No numeric operating setting was added. This review is not independent replication or full specification certification.
+
+## Reproductive-evidence follow-up
+
+The [follow-up review](davidson-reproductive-review.md) inspects the original D. jerseyana recovery plan's reproductive sections. Three attributed claims strengthen calendar, seed-tray and pollination interpretation; complete nursery and growing routes remain unresolved.

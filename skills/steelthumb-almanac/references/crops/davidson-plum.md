@@ -65,12 +65,12 @@ steelthumb:
 
 | Decision | Evidence or next check |
 | --- | --- |
-| Material | Identified nursery stock; cultivar, propagation method and provenance unresolved. |
+| Material | Identified nursery stock; [seed evidence and missing inputs](../guides/davidson-jerseyana-reproductive-evidence.md). Cultivar, propagation method and provenance unresolved. |
 | Planting season / depth / spacing | Obtain regional, stock-specific planting instructions. |
 | Site / water | [Young versus mature care](../guides/davidson-jerseyana-care.md); irrigation amounts and drainage design unresolved. |
 | Size / pruning / fertiliser | Request a managed-size and input plan; no numeric operating settings adopted. |
 | Flowering / harvest calendar | Source calendars disagree; [readiness and limits](../procedures/pick-davidson-jerseyana-fruit.md) take precedence over an invented global month. |
-| First harvest / yield / pollination | No universal age, amount or partner requirement established. |
+| First harvest / yield / pollination | [Recovery-plan evidence](../guides/davidson-jerseyana-reproductive-evidence.md) now qualifies pollination and timing; no universal age, amount or partner requirement established. |
 | Food handling / storage | Picking does not complete cleaning, seed removal, processing or preservation. |
 | Pots / bags | Mature root volume, substrate and inputs unassessed. |
 | Greenhouse / hydroponics / aquaponics / aeroponics | No complete species-specific operating route. |

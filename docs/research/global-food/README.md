@@ -238,3 +238,7 @@ The [riberry review](riberry-review.md) adds four draft concepts and nine claims
 ## Davidson plum research increment, 2026-12-31
 
 The [Davidson-plum review](davidson-plum-review.md) adds four concepts and eight claims: a species-group hub plus D. jerseyana care and physical picking guidance. The registry now links **509 profiles across 528 candidates**; one group profile does not count as three completed species routes. Propagation, establishment, conflicting phenology and food handling remain open, as do the separate D. johnsonii and D. pruriens routes. No global coverage queue closes.
+
+## Davidsonia jerseyana reproductive follow-up, 2026-12-31
+
+The [reproductive-evidence review](davidson-reproductive-review.md) adds one Guide and three claims from the original 2004 recovery plan, qualifying season, germination and pollination assumptions. Counts remain **528 candidates and 509 linked profiles**. Original trial methods, complete nursery inputs and the other species' routes remain open; no global coverage queue closes.

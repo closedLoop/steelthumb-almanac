@@ -2152,6 +2152,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Crandall currant: conflicting pruning guidance](guides/crandall-pruning-evidence.md): Compare two supplier prescriptions before selecting a fruit-pruning system.
 - [Crandall currant: pollination evidence and plant choice](guides/crandall-pollination-evidence.md): Separate supplier expectations, open-orchard observations and experiments on other currants.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
+- [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Desert-date nursery evidence and food decisions](guides/desert-date-nursery-and-food.md): Ethiopian research settings and source-specific fruit descriptions without implied universal protocols.
 - [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
