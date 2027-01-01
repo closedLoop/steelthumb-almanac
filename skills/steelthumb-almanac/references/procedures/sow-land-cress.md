@@ -99,3 +99,5 @@ The sources supply no crop-specific fertilizer amount. Resolve prepared-soil fer
 [^rhs-land-cress]: [RHS — Barbarea verna](https://www.rhs.org.uk/plants/73341/barbarea-verna/details).
 [^uf-land-cress]: [James M. Stephens — Upland Cress, UF/IFAS HS681, reviewed October 2018; Growables-hosted copy](https://www.growables.org/informationVeg/documents/CressUpland.pdf).
 [^johnny-cress]: [Johnny’s Selected Seeds — Cress Key Growing Information](https://www.johnnyseeds.com/growers-library/vegetables/greens/cress-key-growing-information.html).
+
+For a separate UK baby-leaf branch with a numeric emergence window, see [Fothergill’s sowing task](sow-land-cress-uk-baby-leaves.md). Its settings do not fill the nursery or rosette gaps above.

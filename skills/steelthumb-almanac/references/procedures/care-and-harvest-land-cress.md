@@ -113,7 +113,7 @@ The [RHS crop profile](../sources/land-cress-research.md) lists flea-beetle susc
 
 For repeated picking, snip selected sound leaves at their stalks while retaining the central growing region and stem/root system. The snipping action and taking only a few leaves at a time are editorial implementation of UF/IFAS selective picking, not a measured removal fraction. Observe fresh growth before repeating. Pause if the retained plants are declining or not replacing foliage.
 
-For whole rosettes, hold leaves clear and cut below the basal plate. Treat that as a terminal harvest of that plant; do not promise repeat production from a removed growing base. The baby-leaf cut is a separate dense-crop route whose complete sowing and nutrition inputs are not authored here.
+For whole rosettes, hold leaves clear and cut below the basal plate. Treat that as a terminal harvest of that plant; do not promise repeat production from a removed growing base. The Johnny’s baby-leaf cut remains a separate dense-crop route with unresolved sowing and nutrition inputs. A distinct [UK selective baby-leaf task](pick-land-cress-uk-baby-leaves.md) now links to its own sowing route; do not combine their cutting methods.
 
 Flowering in a retained second-year plant can match the documented lifecycle; distinguish that from insect holes or wilting. Plan new labeled sowings for continued leaf production rather than infer disease from a flower stalk. No fixed repeat interval, yield, storage life or microgreen sanitation protocol is established. [Crop](../crops/land-cress.md) · [Sources and gaps](../sources/land-cress-research.md).
 

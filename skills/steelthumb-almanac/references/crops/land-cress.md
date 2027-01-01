@@ -50,6 +50,7 @@ Choose labeled culinary B. verna seed. This is distinct from [garden cress](gard
 | Site | [Moist soil in sun or partial shade](../procedures/sow-land-cress.md#site) |
 | Florida sowing | [September–December, regional depth and layout](../procedures/sow-land-cress.md#florida-sow) |
 | Supplier rosette sowing | [Separate seed rate, depth and thinning](../procedures/sow-land-cress.md#supplier-sow) |
+| UK baby leaves | [Named supplier sowing and emergence](../procedures/sow-land-cress-uk-baby-leaves.md), then [selective picking](../procedures/pick-land-cress-uk-baby-leaves.md); calendar conflicts retained |
 | Moisture / weed care | [Maintain moisture and keep seedlings weed-free](../procedures/care-and-harvest-land-cress.md#care) |
 | Pest check | [Holes plus jumping beetles; exclusion option](../procedures/care-and-harvest-land-cress.md#flea-signs) |
 | Repeated harvest | [Established plants, leaves retained for regrowth](../procedures/care-and-harvest-land-cress.md#leaf-picking) |
@@ -62,3 +63,5 @@ A botanical biennial description does not require waiting two years to pick leav
 
 
 [^rhs-land-cress]: [RHS — Barbarea verna](https://www.rhs.org.uk/plants/73341/barbarea-verna/details).
+
+[Welsh seed history and season choice](../guides/land-cress-welsh-seed-context.md) · [UK follow-up evidence](../sources/land-cress-uk-research.md).

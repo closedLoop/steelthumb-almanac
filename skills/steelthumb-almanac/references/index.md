@@ -1776,6 +1776,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick ripe coffee cherries](procedures/pick-coffee-cherries.md): A fresh-cherry collection task before separately controlled processing.
 - [Pick small-cardamom capsules for spice processing](procedures/harvest-small-cardamom-capsules.md): Readiness-based repeat collection with separate curing requirements.
 - [Pick sweet marjoram leaves](procedures/harvest-sweet-marjoram.md): Fresh shoot picking and a separate regional maturity cue.
+- [Pick UK land-cress baby leaves](procedures/pick-land-cress-uk-baby-leaves.md): Selective leaf harvest for the named UK supplier branch.
 - [Pick wild rocket leaves repeatedly](procedures/harvest-wild-rocket.md): Distributed leaf picking and a perennial-specific flowering response.
 - [Pick young tea shoots](procedures/pick-tea-shoots.md): Selective tip picking while preserving supporting foliage; processing follows separately.
 - [Pinch and harvest Burgundy broccoli](procedures/harvest-burgundy-broccoli.md): Named pinching decision and repeated physical shoot harvest.
@@ -2120,6 +2121,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow Takinogawa Long burdock and maintain the young crop](procedures/sow-care-takinogawa-burdock.md): One supplier sowing branch with disclosed supplemental care.
 - [Sow tatsoi for baby leaves](procedures/sow-tatsoi.md): Prepare a soil bed and choose a harvest-purpose-specific seed layout.
 - [Sow turnips for roots](procedures/sow-turnip.md): A UK direct-sown ground route with harvest-purpose spacing.
+- [Sow UK land cress for baby leaves](procedures/sow-land-cress-uk-baby-leaves.md): Supplier-scoped outdoor sowing with distinct calendar and seed-depth caveats.
 - [Sow white dry beans in Ontario ground rows](procedures/sow-white-dry-beans-ontario.md): Hand-sowing adaptation of the Ontario 53-cm row branch, with seed-quality and local-season prerequisites.
 - [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
 - [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
@@ -2442,6 +2444,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [King oyster Fengyuan No.2: research-method boundaries](guides/king-oyster-fengyuan-research.md): Named Chinese strain and experimental environment kept separate from prepared-block supplier instructions.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
+- [Land cress: Welsh seed context and route choice](guides/land-cress-welsh-seed-context.md): Retain grower credit and distinguish a regional seed account from a complete protocol.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
 - [Lemon aspen postharvest evidence](guides/lemon-aspen-postharvest-evidence.md): Two historical sources assign a similar interval to different cold-handling operations.
 - [Lemon verbena propagation evidence from Chile](guides/lemon-verbena-chile.md): A Chilean project summary, its rooting limits and seasonal context.
@@ -2968,6 +2971,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Konjac (Amorphophallus konjac) Research Notes and Source Assessment](sources/konjac-research.md)
 - [Kumquat Research Bibliography and Source Gaps](sources/kumquat-research.md)
 - [Land cress: inspected sources and route limits](sources/land-cress-research.md): Florida archival production, current supplier instructions and UK botanical/salad guidance.
+- [Land cress: UK supplier routes and Welsh seed history](sources/land-cress-uk-research.md): Inspection boundaries, conflicting fields and unresolved nursery/container decisions.
 - [Land seaweed Salsola research sources](sources/land-seaweed-salsola-research.md): Verified botanical, horticultural, hydroponic, aquaponic, and food-safety sources inspected for Salsola komarovii (okahijiki) with provenance notes and evidence gaps.
 - [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
 - [Leaf-amaranth cooking research](sources/leaf-amaranth-cooking-research.md): Pacific preparation evidence and limits of Kenyan and Tanzanian recipe leads.

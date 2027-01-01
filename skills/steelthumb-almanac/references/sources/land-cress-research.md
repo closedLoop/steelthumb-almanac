@@ -44,3 +44,5 @@ Next: current Florida/local stock instructions and germination, clarified nurser
 [^johnny-cress]: [Johnny’s Selected Seeds — Cress Key Growing Information](https://www.johnnyseeds.com/growers-library/vegetables/greens/cress-key-growing-information.html).
 [^rhs-salads]: [RHS Advice Team — Cut and come again salads](https://www.rhs.org.uk/vegetables/cut-come-again-salads).
 [^rhs-flea]: [RHS Advice Team — Flea beetles on brassicas and allied plants](https://www.rhs.org.uk/biodiversity/flea-beetles-on-brassicas-and-allied-plants).
+
+Follow-up: [UK supplier evidence and Welsh seed history](land-cress-uk-research.md) adds a scoped baby-leaf branch and attributed grower context. The older inspection record above remains historical; unresolved nursery, container and controlled-system inputs still need research.

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "e31ecc9e37132ae42636fefca49157d7600ab300eb495768ffc1994dbd162711",
+  "registry_sha256": "872247640e0f8a9e70d6514a3369d2d7c6c3f47ae0b4a9caf38e431797422f5e",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -9008,30 +9008,30 @@
       ]
     },
     {
-      "path": "docs/research/global-food/land-cress-review.md",
-      "sha256": "7bc0bc8c6733e6a9b4a1a15fab06e0d55bd8bb2e83a9293103aba9ed3d1d61ab",
+      "path": "docs/research/global-food/land-cress-uk-review.md",
+      "sha256": "01cb1edd8a94166e748cfc0eb2a65e723a3d2052aa77b761c614bdecb9fce68b",
       "target_ids": [
         "land-cress"
       ],
       "records": [
         {
-          "line": 21,
-          "notation": "3/4/4/4/3/2/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 22,
-          "notation": "3/4/4/4/3/2/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
           "line": 23,
-          "notation": "3/4/4/4/3/3/3/4/4/4",
+          "notation": "4/4/4/4/3/3/3/4/4/4",
           "kind": "raw-range"
         },
         {
           "line": 24,
-          "notation": "4/4/4/4/3/3/3/4/4/4",
+          "notation": "4/4/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 25,
+          "notation": "4/3/4/4/4/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 26,
+          "notation": "4/4/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         }
       ],
