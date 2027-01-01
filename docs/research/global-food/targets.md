@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-553 candidate names/purposes; 225 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+554 candidate names/purposes; 226 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -185,6 +185,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Suita kuwai | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/suita-kuwai.md) | Resolve product-specific feeding for one local container setup, current stock access, food keeping and seed-tuber storage; basic peeled-tuber cooking is now linked. |
 | Yam Daisy / Murnong | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/murnong-yam-daisy.md) | Microseris walteri scoped; obtain full nursery/storage trial methods, harvest and renewal protocol, food handling and locally attributed cultural sources. Other Microseris species and regional/system routes remain open. See murnong-review.md. |
 | Rampion (Campanula rapunculus) | researching; cultivated-root-leaf-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/rampion.md) | French pre-flowering harvest task added with timing conflict retained. Resolve local root-size and post-flowering quality, repeated leaf picking, food handling, Québec layout and aftercare; extend cultural and controlled-system evidence. |
+| Prairie turnip (Pediomelum esculentum) | researching; great-plains-root-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/prairie-turnip.md) | Resolve local spring water/aftercare, maturity versus root quality and physical harvest/food handling; seek community-authored cultivation and regional/container/controlled-system evidence. |
 
 ## pulse-and-seed
 

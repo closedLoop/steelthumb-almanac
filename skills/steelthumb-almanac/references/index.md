@@ -400,6 +400,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomelo](crops/pomelo.md): Largest ancestral citrus (Citrus maxima), strictly monoembryonic and frost-tender, grown for massive thick-rinded fruit requiring long warm seasons, clonal propagation on non-granulating rootstocks, structural limb support, dry curing storage, and grapefruit-like drug-interaction precautions.
 - [Popcorn](crops/popcorn.md): Mature-kernel corn with scoped outdoor establishment and drying guidance.
 - [Potatoes](crops/potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
+- [Prairie turnip](crops/prairie-turnip.md): Pediomelum esculentum root-food crop with Great Plains propagation evidence and incomplete harvest routes.
 - [Prickly Pear (Opuntia ficus-indica Fruit)](crops/prickly-pear.md): Arid-adapted CAM cactus crop grown specifically for sweet, low-acid tunas (cactus pears); separates fruiting orchard nutrition and twist-harvesting from vegetable nopalitos while enforcing cladode curing, chilling-injury limits, and glochid safety.
 - [Proso millet for grain](crops/proso-millet.md): Panicum miliaceum with Indian establishment and Great Plains harvest/emergence evidence.
 - [Pápalo](crops/papalo.md): Fresh-leaf Porophyllum ruderale with supplier sowing and scoped garden care.
@@ -2072,6 +2073,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow parsnip](procedures/sow-parsnip.md): Establish a UK outdoor root crop from fresh direct-sown seed.
 - [Sow parsnip: Swedish supplier branch](procedures/sow-parsnip-sweden.md): A row-sown White Gem branch with initial seed rate distinct from final stand.
 - [Sow popcorn outdoors](procedures/sow-popcorn.md): Select a local-season cultivar and pollen context, then direct sow a block.
+- [Sow prairie turnip in a garden bed](procedures/sow-prairie-turnip.md): Spring seed treatment and outdoor placement from NRCS guidance, with local water and aftercare gaps.
 - [Sow pápalo using the POR01 supplier route](procedures/sow-papalo.md): Direct sowing with retained product identity and local frost timing.
 - [Sow rampion indoors](procedures/sow-rampion-indoors.md): Supplier seed-to-nursery-pot sequence with explicit readiness and later planting gaps.
 - [Sow root parsley](procedures/sow-root-parsley.md): Direct seed with source-specific final root spacing.
@@ -2450,6 +2452,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomegranate ground care and investigation](guides/pomegranate-ground-care.md): Moisture, split-fruit and young-fruit-drop decisions with regional boundaries.
 - [Pomegranate growing decisions in Turkish guidance](guides/pomegranate-turkey-growing-decisions.md): Cultivar purpose, seasonal planting, moisture and training-form choices from Alata.
 - [Pomegranate planting material and seasons in India](guides/pomegranate-india-material-and-seasons.md): Nursery evidence and regional timing before choosing a propagation or pruning route.
+- [Prairie turnip production decisions](guides/prairie-turnip-decisions.md): Harvest-age differences, indoor limitations and an attributed published Lakota food account.
 - [Protected winged bean: Japanese trial evidence](guides/winged-bean-protected-japan.md): Ogasawara protected production and an unsuccessful shade treatment, with replication limits.
 - [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Cyprus NFT study designs, nursery stages and nutrient-comparison limits before home adaptation.
 - [Pápalo: interpreting germination evidence](guides/papalo-germination-evidence.md): Mexican accession evidence for investigating variable seed establishment.
@@ -3043,6 +3046,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomelo Research Synthesis](sources/pomelo-research.md): Curated taxonomic, reproductive self-incompatibility, tropical and subtropical cultivation, granulation-rootstock exclusion, postharvest curing, and furanocoumarin safety references for pomelo (Citrus maxima).
 - [Popcorn: inspected sources](sources/popcorn-research.md): Upper Midwest guidance with separate planting and drying contexts.
 - [Prairie cabbage source comparison](sources/cabbage-prairie-research.md): USask route scope, direct-sowing disagreement and linked nursery differences.
+- [Prairie turnip research boundaries](sources/prairie-turnip-research.md): Inspected Great Plains propagation, nursery and published food sources with unresolved production decisions.
 - [Prickly Pear Research Notes: Non-Climacteric Fruit vs. Vegetable Timing, Chilling Floors, and Knowledge Gaps](sources/prickly-pear-research.md): Source ledger for Opuntia ficus-indica fruit crops (tunas) synthesizing FAO/ICARDA 2017 Cactus Pear manual, UCANR, UA Campus Arboretum, UF/IFAS Gardening Solutions, NCSU, ICRAF, Tropical Forages, GRIN-Global, and PMC10096643.
 - [Productive-rootstock cherry pruning: research](sources/sweet-cherry-productive-rootstock-pruning-research.md): Inspection of PNW 592, with age, cut-type and seasonal limits.
 - [Proso millet: inspected sources](sources/proso-millet-research.md): Indian and Great Plains field guidance with historical food-use context.
