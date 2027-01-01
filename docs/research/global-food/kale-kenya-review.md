@@ -76,3 +76,15 @@ Deductions: controlled single-selection scope, incomplete reproduction details a
 Skill reflection: original papers still need operational and experimental-unit review. Existing rules handled depth/air-gap distinctions and ambiguous pump intervals. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,058 concepts); canonical and standalone copied-bundle checks (3,059 documents, 9,832 claims, 18,884 local references each); six claim/body/anchor joins, source footnotes, review links, manual method/quantity/schematic inspection and `git diff --check`. Full specification conformance, independent review, experimental reproduction, production validation and global completeness remain untested.
+
+## Xianyu environment and supplement follow-up — 2027-01-01
+
+Codex working-tree review after `bb6bdf6`. Re-read original methods 2.1–2.2 and added four descriptive claims to the existing guide. Original nursery PPFD and photoperiod stay distinct from experimental-shelf PPFD. Cube dimensions are not sowing depth, chamber air is not nutrient-solution temperature, and CO₂ concentration is not an enrichment operating procedure. No DLI or lamp power inferred.
+
+Retrieved publisher ZIP after the landing link failed. Sole file `horticulturae-2105214-supplementary.pdf` is one page, Figure S1 with caption; read text and viewed rendered figure. No hydraulic recipe or nutrient composition in it. No plotted result adopted and raw data not retrieved. Article data-availability statement is “Not applicable.” This changes the next evidence task: another appendix in this ZIP will not resolve the operating gaps.
+
+Guide changed scope rubric I/S/F/C/Q/T/D/G/O/N **3/3/4/4/3/2/3/4/4/4 = 82.5** (35 + 27.5 + 20); source addition **3/3/4/4/3/3/3/4/4/4 = 86.25** (35 + 31.25 + 20). Deductions remain incomplete hardware, nutrient recipe, pump-interval semantics and treatment photoperiod. Reader can now distinguish propagation and growth environments but still cannot reproduce a complete production route. No original result or field validation claimed. Earlier six methods claims not recertified except where re-reading overlaps.
+
+Skill reflection: negative inspection results should name the actual artifact and contents; an unread supplement must not be assumed to contain a missing recipe. Existing instructions suffice; no amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,058 concepts); canonical and standalone copied-bundle checks (3,059 documents, 9,836 claims, 18,884 local references each); all ten method claim/body/anchor joins, four new passage/quantity checks, supplement listing/text/visual inspection, source footnotes and `git diff --check`. Full specification conformance, independent review, experimental reproduction and global completeness remain untested.

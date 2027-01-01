@@ -75,6 +75,49 @@ steelthumb:
     - source_id: tan-kale-depth-2023
       relation: supports
       locator: 2.2 Experimental Designs
+  - id: germination
+    kind: descriptive
+    statement: Seeds were sown in 2 × 2 × 2 cm polyurethane foam cubes and germinated in darkness at 25°C
+      and 75% relative humidity.
+    applicability:
+      conditions: Tan et al. 2023 Xianyu experiment; stage-specific reported methods, not minimum requirements
+        or regional outdoor conditions.
+    evidence:
+    - source_id: tan-kale-depth-2023
+      relation: supports
+      locator: 2.1 Plant Materials and Growth Condition
+  - id: nursery-light
+    kind: descriptive
+    statement: After two days, germinated seedlings entered the nursery DFT system under white LEDs at
+      PPFD 300 µmol/m²/s for 10 hours daily.
+    applicability:
+      conditions: Tan et al. 2023 Xianyu experiment; stage-specific reported methods, not minimum requirements
+        or regional outdoor conditions.
+    evidence:
+    - source_id: tan-kale-depth-2023
+      relation: supports
+      locator: 2.1 Plant Materials and Growth Condition
+  - id: room
+    kind: descriptive
+    statement: The plant-factory growth environment was maintained at 19–23°C, 65–75% relative humidity
+      and CO₂ 500 µmol/mol.
+    applicability:
+      conditions: Tan et al. 2023 Xianyu experiment; stage-specific reported methods, not minimum requirements
+        or regional outdoor conditions.
+    evidence:
+    - source_id: tan-kale-depth-2023
+      relation: supports
+      locator: 2.1 Plant Materials and Growth Condition
+  - id: treatment-light
+    kind: descriptive
+    statement: The experimental shelves used white and red LEDs at PPFD 250 µmol/m²/s.
+    applicability:
+      conditions: Tan et al. 2023 Xianyu experiment; stage-specific reported methods, not minimum requirements
+        or regional outdoor conditions.
+    evidence:
+    - source_id: tan-kale-depth-2023
+      relation: supports
+      locator: 2.2 Experimental Designs
 ---
 
 # Xianyu kale hydroponic depth experiment
@@ -103,6 +146,24 @@ Seedlings with two expanded true leaves were placed eight per planting plate aft
 
 Retain the full plant identity and setting. A controlled plant factory in Guangzhou is not evidence of outdoor Guangzhou performance, Kenyan heat tolerance, aquaponic compatibility or aeroponic suitability. Likewise, this selection is not the UK Dwarf Green Curled material.
 
+## Reported propagation and environment
+
+<a id="germination"></a>
+Seeds were sown in 2 × 2 × 2 cm polyurethane foam cubes and germinated in darkness at 25°C and 75% relative humidity.[^tan-kale-depth-2023]
+
+<a id="nursery-light"></a>
+After two days, germinated seedlings entered the nursery DFT system under white LEDs at PPFD 300 µmol/m²/s for 10 hours daily.[^tan-kale-depth-2023]
+
+<a id="room"></a>
+The plant-factory growth environment was maintained at 19–23°C, 65–75% relative humidity and CO₂ 500 µmol/mol.[^tan-kale-depth-2023]
+
+<a id="treatment-light"></a>
+The experimental shelves used white and red LEDs at PPFD 250 µmol/m²/s.[^tan-kale-depth-2023]
+
+Cube dimensions are not sowing depth. The two-day transfer is this experiment’s action, not a germination guarantee. The room temperature is an air-environment setting, not a measured root-zone solution temperature. PPFD is photon flux per area; it does not specify lamp electrical power.
+
+The nursery photoperiod is explicit; the experimental-shelf paragraph does not separately repeat the later photoperiod. Confirm its intended continuation before calculating a treatment daily light integral. Do not average nursery and treatment PPFD or silently impose one on the other stage. Environmental targets do not supply equipment sizing or a gas-enrichment procedure.
+
 ## Measurements that must remain distinct
 
 The paper’s Figure 2 distinguishes liquid depth from the air space below the planting plate. Do not convert a treatment depth into an air-gap specification or a suspended-pot refill rule. The presence of a circulation pump also prevents calling this a passive, non-circulating method.
@@ -111,7 +172,7 @@ The reported timing is retained as written. Clarify whether the interval is star
 
 ## Remaining operational decisions
 
-A reproducible growing task still needs reservoir volume and plumbing, per-trough flow, level-setting procedure, full nutrient ingredients and mixing basis, source-water analysis, replacement/top-up rules, light program and environmental control, seedling support, sanitation and outage response. Obtain these from the actual methods package or authors rather than borrow them from unrelated lettuce systems.
+A reproducible growing task still needs reservoir volume and plumbing, per-trough flow, level-setting procedure, full nutrient ingredients and mixing basis, source-water analysis, replacement/top-up rules, confirmation of treatment photoperiod and environmental-control implementation, seedling support, sanitation and outage response. Obtain these from the actual methods package or authors rather than borrow them from unrelated lettuce systems.
 
 If growth declines, record actual solution depth, circulation delivery, chemistry and root condition before assigning a cause. This is an editorial investigation plan, not a diagnostic result from the study. No treatment is selected as universally optimal here, and experimental sampling is not a repeat-harvest schedule.
 
