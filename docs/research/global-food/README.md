@@ -165,3 +165,10 @@ The target registry expanded from 458 to **497 candidate rows** (+39 additional 
 The bundle index is generated from concept frontmatter by `python scripts/bundle_index.py --write`. It preserves index metadata and lists every concept under its declared type, sorted by title; crop pages remain the task-oriented entry points. Run `python scripts/bundle_index.py` without `--write` to detect stale titles, missing entries, misplaced sections or other differences from the complete catalog. Unknown concept types fail until an explicit section is added. This navigation check does not establish citation fidelity, route usability or global research completion.
 
 After adding or renaming concepts, regenerate the index and run the bundle checker as usual. Generated descriptions come from each concept; improve the source page rather than hand-editing the catalog. See the [navigation audit](index-navigation-review.md) for the repair baseline and validation scope.
+
+
+## East Sudan discovery reconciliation, 2026-12-31
+
+[Regional inventory review](east-sudan-discovery-review.md) and [source-to-target crosswalk](east-sudan-discovery.csv) add seven previously unlisted candidates and flag three food-purpose gaps in existing targets. The registry now contains **506 candidates and 487 linked profiles**; new candidates remain queued and all global coverage remains unassessed. This is discovery progress, not a crop-route or regional completion claim.
+
+Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/research/global-food/east-sudan-discovery.csv`, then regenerate the target view with `python scripts/global_food_inventory.py`. Source inspection and identity/purpose decisions remain manual. Begin the new research queue with `grewia-tenax` as described in the review; preserve the remaining regional and system queues.

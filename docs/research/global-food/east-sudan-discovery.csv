@@ -1,0 +1,35 @@
+source_id,pdf_page,printed_page,source_taxon,target_id,mapping_status
+east-sudan-fps-2025,16,10,Pennisetum glaucum,pearl-millet,existing
+east-sudan-fps-2025,17,11,Sorghum bicolor,sorghum-grain,existing
+east-sudan-fps-2025,18,12,Zea mays,maize-grain,existing
+east-sudan-fps-2025,19,13,Arachis hypogaea,peanut,existing
+east-sudan-fps-2025,21,15,Cajanus cajan,pigeon-pea,existing
+east-sudan-fps-2025,22,16,Glycine max,soybean-grain,existing
+east-sudan-fps-2025,23,17,Lupinus albus,lupin-edible-cultivars,purpose-review
+east-sudan-fps-2025,24,18,Vigna unguiculata,cowpea,existing
+east-sudan-fps-2025,25,19,Abelmoschus esculentus,okra,purpose-review
+east-sudan-fps-2025,26,20,Brassica carinata,ethiopian-kale,existing
+east-sudan-fps-2025,27,21,Corchorus olitorius,jute-mallow,existing
+east-sudan-fps-2025,28,22,Cucurbita maxima,winter-squash,purpose-review
+east-sudan-fps-2025,29,23,Eruca vesicaria subsp. sativa,arugula,existing
+east-sudan-fps-2025,30,24,Hibiscus sabdariffa,roselle-leaves-and-calyces,existing
+east-sudan-fps-2025,31,25,Moringa oleifera,moringa-leaves,existing
+east-sudan-fps-2025,32,26,Balanites aegyptiaca,desert-date,new
+east-sudan-fps-2025,34,28,Citrullus lanatus,watermelon,existing
+east-sudan-fps-2025,35,29,Grewia tenax,grewia-tenax,new
+east-sudan-fps-2025,36,30,Grewia villosa,grewia-villosa,new
+east-sudan-fps-2025,37,31,Mangifera indica,mango,existing
+east-sudan-fps-2025,39,33,Psidium guajava,guava,existing
+east-sudan-fps-2025,40,34,Solanum lycopersicum,tomato,existing
+east-sudan-fps-2025,41,35,Tamarindus indica,tamarind,existing
+east-sudan-fps-2025,42,36,Ziziphus spina-christi,christ-thorn-jujube,new
+east-sudan-fps-2025,43,37,Capsicum annuum,sweet-pepper,existing
+east-sudan-fps-2025,44,38,Coccinia adoensis,coccinia-adoensis,new
+east-sudan-fps-2025,45,39,Cucumis prophetarum,cucumis-prophetarum,new
+east-sudan-fps-2025,46,40,Ipomoea batatas,sweet-potato,existing
+east-sudan-fps-2025,48,42,Portulaca oleracea,purslane,existing
+east-sudan-fps-2025,49,43,Solanum melongena,eggplant,existing
+east-sudan-fps-2025,50,44,Capsicum frutescens,capsicum-frutescens-peppers,new
+east-sudan-fps-2025,51,45,Helianthus annuus,sunflower,existing
+east-sudan-fps-2025,52,46,Mentha piperita,mint,existing
+east-sudan-fps-2025,53,47,Sesamum indicum,sesame,existing
