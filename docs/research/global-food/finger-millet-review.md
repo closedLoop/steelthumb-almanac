@@ -97,3 +97,19 @@ Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22
 ### Shared leftover task follow-up — 2026-12-31
 
 [Cooked-leftover review](cooked-leftover-use-review.md) records the added general storage/reheating task and its source-specific limits. Millet cooking and source pages now link to it; this does not establish a porridge-specific shelf life or finish raw-grain handling.
+
+## Tamil Nadu transplanting extension — 2026-12-31
+
+Codex author review of working-tree additions after `9d6d8cd`: [transplant task](../../../skills/steelthumb-almanac/references/procedures/transplant-finger-millet-tnau.md), crop navigation, source inspection note and target update. Inspected original TNAU HTML section III.1. All three new assertions checked against the prose. No numerical table or source image adopted. Earlier evidence is not recertified.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Transplant task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source note | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+The reader starts with identified seedlings, dates, prepared soil and an irrigation plan, performs placement and checks the stand. Failure inspection distinguishes placement and water distribution before diagnosis. Deductions cover undated regional advice, prerequisite nursery work, unresolved local water delivery and aftercare. Direct-sown timing/spacing does not transfer automatically. The named transplant task is usable within its prerequisites; a complete transplanted growing route remains open. No field validation or global coverage pass claimed.
+
+Skill reflection: existing task-boundary and source-conflict rules suffice. Preserve separate seedling-age and post-transplant clocks; the original transplant passage controls this task rather than averaging it with nursery pulling advice. No skill amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues); index regeneration (3,025 concepts); canonical and standalone copied-bundle checks (3,026 documents, 9,750 claims, 18,674 local references each); three claim/body/anchor joins; manual passage, numeric agreement and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.

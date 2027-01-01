@@ -2078,6 +2078,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant basil](procedures/transplant-basil.md): Pot and acclimate basil using a scoped RHS container route.
 - [Transplant bulb fennel to a bed](procedures/transplant-bulb-fennel.md): Italian supplier layout with disclosed RHS hardening and planting-depth instructions.
 - [Transplant endive soil blocks](procedures/transplant-endive-blocks.md): Supplier-specific planting depth, spacing and establishment care for Italian endive transplants.
+- [Transplant finger millet using the TNAU field method](procedures/transplant-finger-millet-tnau.md): A Tamil Nadu irrigated-field transplanting task, with nursery and water-management prerequisites.
 - [Transplant gboma: GBioS Benin branch](procedures/transplant-gboma-gbios.md): Regional transplant stage, layout and watering with explicit local handling inputs.
 - [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
 - [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
