@@ -39,3 +39,7 @@ No field attempt or outcome was supplied. No new FieldReport, food-preparation m
 [^nparks-tava]: [NParks — Pometia pinnata J.R.Forst. & G.Forst., Flora & Fauna Web, species 3084; revision unspecified](https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3084).
 [^thomson-thaman-tava2006]: [Lex A. J. Thomson and Randolph R. Thaman — Pometia pinnata (tava), version 2.1, April 2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry, Permanent Agriculture Resources](https://raskisimani.com/wp-content/uploads/2013/01/pometia-pinnata-tava-soapberry-family.pdf).
 [^forru-tava]: [FORRU-CMU — Pometia pinnata J.R. Forst. & G. Forst (SAPINDACEAE); undated restoration species page](https://www.forru.org/species/pometia-pinnata-j-r-forst-g-forst-sapindaceae).
+
+## Subsequent fruit-production inspection
+
+On 2027-01-01, read printed pages 12–13 from Commercial cultivation through Markets, including the fruit/timber subheadings and the detailed yield qualifier. The [fruit-production guide](../guides/tava-fruit-production.md) owns four additional claims. Headline yield figures were checked against the detailed passage and retained as estimates. Timber-specific pruning, undefined fertilizer inputs, historical prices and implied preservation methods were not adopted. This does not extend the inspection claim to all cultural-use accounts or underlying trials.

@@ -47,9 +47,9 @@ steelthumb:
 | Planting material | Obtain correctly identified stock with documented food-quality selection; a restoration lot is not necessarily a selected fruit cultivar. |
 | Seed preparation / prompt sowing | [Original nursery evidence](../guides/tava-nursery-evidence.md) supports preparation direction; depth, medium specification and full controls remain open. |
 | Season / nursery success | Preserve local collection season and seed history; [viability and germination figures are not interchangeable](../guides/tava-nursery-evidence.md#compare-the-right-measure). |
-| Site / planting depth / spacing | Obtain a local plan for mature space, rooting volume and food production. Restoration density does not establish orchard layout. |
-| Water / nutrition / pruning | Complete local care inputs remain unresolved. |
-| Harvest / storage | Physical collection, readiness for the supplied selection and postharvest handling still need applicable evidence. |
+| Site / planting depth / spacing | [Tentative fruit-orchard layout](../guides/tava-fruit-production.md#layout-and-establishment-care); local suitability and physical planting remain open. |
+| Water / nutrition / pruning | [Early weed-control guidance](../guides/tava-fruit-production.md#layout-and-establishment-care); water, fertilizer and fruit-pruning methods remain unresolved. |
+| Harvest / storage | [Sort damaged fruit](../guides/tava-fruit-production.md#sort-collected-fruit); physical harvest, maturity and storage endpoints remain open. |
 | Failure | Follow the [batch-investigation questions](../guides/tava-nursery-evidence.md#investigate-a-poor-batch); no universal failure deadline. |
 | Container / protected / water-based systems | All full food-production routes unassessed; nursery or landscape use alone is insufficient. |
 

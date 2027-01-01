@@ -2484,6 +2484,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tahitian chestnut: plan the nursery-to-field transition](guides/tahitian-chestnut-outplanting.md): Readiness, gradual light exposure and context-specific layout alternatives with physical planting gaps retained.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
+- [Tava fruit production: layout, care and evidence limits](guides/tava-fruit-production.md): Fruit-oriented planning and sorting guidance with the original yield estimate explicitly distinguished from measurements.
 - [Tava nursery evidence: preserve source and seed-lot context](guides/tava-nursery-evidence.md): Preparation direction and non-equivalent nursery metrics from Pacific agroforestry and Thai restoration sources.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
 - [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
