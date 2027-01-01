@@ -905,6 +905,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Direct-sow seeded watermelon in Iowa gardens](procedures/sow-watermelon-iowa.md): One regional hill-sowing branch with temperature, depth, layout and thinning.
 - [Direct-sow sweet marjoram in Poland](procedures/direct-sow-marjoram-poland.md): Field seed placement and early care from a Polish institute report.
 - [Direct-sow Veronica Romanesco](procedures/sow-veronica-romanesco.md): Named field spacing with direct-sowing settings and colored-head care boundary.
+- [Divide and replant myoga: Saku Asama spring branch](procedures/divide-myoga-saku.md): Pre-bud-growth rhizome division and a separately scoped single-row bed layout.
 - [Dry and refrigerate home-grown almonds](procedures/dry-and-refrigerate-almonds.md): Air-drying endpoint and cold storage for hulled sweet almonds.
 - [Dry and store saffron stigmas](procedures/dry-saffron.md): A monitored dehydrator route with separate ambient-air advice and quality limitations.
 - [Dry buckwheat grain and choose storage conditions](procedures/dry-buckwheat-grain.md): Monitor actual grain moisture and preserve differing regional storage recommendations.
@@ -2641,6 +2642,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.
 - [Mustard microgreens: research sources and evidence gaps](sources/mustard-microgreens-research.md): Source registry and evidence assessment for Brassica juncea and Sinapis alba mustard microgreens across extension food safety, seeding density trials, diagnostics, and controlled-environment lighting studies.
 - [Myanmar tea research](sources/myanmar-tea-research.md): ILO regional guide inspection with separated cultivation and processing claims.
+- [Myoga division and renewal evidence](sources/myoga-renewal-research.md): Saku Asama spring division and distinct Gunma renewal stages; unresolved nutrient and thinning details.
 - [Myoga research sources](sources/myoga-research.md): Japanese planter and bud-harvest references with translated scope and source differences.
 - [Mâche research sources](sources/mache-research.md): Inspected supplier routes, differences and system coverage limits.
 - [Nagano peach bag-removal research](sources/peach-colour-research.md): Inspected colour-management manual with diagram, timing and transfer limits.

@@ -56,7 +56,7 @@ This collection concerns labeled cultivated myoga, ミョウガ. It does not tra
 | Moisture | [Straw mulch and watering](../procedures/plant-myoga-planter.md#moisture) |
 | Young shoots | [Myoga-take light exclusion and cutting](../procedures/harvest-myoga-take-sapporo.md); established clumps only |
 | Harvest | [Tight buds before flowering; cut at soil level](../procedures/harvest-myoga-buds.md#cut) |
-| Low production | [First-year limitation](../procedures/harvest-myoga-buds.md#establishment), then inspect crowding and conditions |
+| Low production | [First-year limitation](../procedures/harvest-myoga-buds.md#establishment), then inspect crowding and conditions; [Saku division branch](../procedures/divide-myoga-saku.md) is separate from in-place thinning |
 | Other systems | Bed route partly documented; protected production, hydroponics, aquaponics and aeroponics unassessed |
 
 [Plant and tend a planter](../procedures/plant-myoga-planter.md) · [Harvest buds](../procedures/harvest-myoga-buds.md) · [Sources and limitations](../sources/myoga-research.md).
@@ -66,3 +66,7 @@ Resolve a labeled fertilizer and local winter protection before relying on susta
 
 [^rhs-myoga]: [Royal Horticultural Society — Zingiber mioga, Japanese ginger; date unspecified](https://www.rhs.org.uk/plants/134575/zingiber-mioga/details).
 [^atsugi-myoga2019]: [Hisashi Fujimaki (藤巻久志), JA Atsugi — ミョウガ（ショウガ科ショウガ属）, updated December 15, 2019](https://www.ja-atsugi.or.jp/learn/garden/balcony/2019/12.html).
+
+## Division and renewal
+
+[Divide and replant dormant rhizomes](../procedures/divide-myoga-saku.md) follows Saku Asama’s spring, single-row branch. [Source comparison](../sources/myoga-renewal-research.md) separates Gunma’s leaf-stage and gradual-renewal guidance and retains conflicting thinning details. No Osaka-specific calendar is established.

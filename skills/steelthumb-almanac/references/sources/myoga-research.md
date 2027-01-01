@@ -67,3 +67,7 @@ Oita and Saga share an agricultural-cooperative publication context; no independ
 - Toyohira Park Green Center newsletter No. 144: original PDF title/date/publisher and page 2 myoga section read. Printed issue date is March 1, 2011 despite the web search title suggesting June. Section 6 prose supports covering, shoot stage, weak-light duration and physical cutting. No diagram values adopted. Historical chemical treatments, blanket lime/fertilizer rates, thinning density and cultivation-distribution claims not imported. Japanese 軟白 refers to light exclusion in cultivation; not culinary hot-water blanching.[^sapporo-myoga2011]
 
 The two shoot routes differ in target size and detail; neither source establishes comparative superiority. They do not quantify the tradeoff between removing vegetative shoots and later bud production. Household cover controls, eligible clump vigor and harvest fraction remain required further decisions. Original factual paraphrases only; no images, full translations or chemical-treatment recipe redistributed.
+
+## Division follow-up
+
+The [Saku/Gunma renewal review](myoga-renewal-research.md) adds a separate spring division/replanting task and source-scope comparison. Earlier Saga/Atsugi renewal references remain separately scoped and were not fully re-reviewed in that addition.

@@ -33,3 +33,8 @@ Task walk: distinguish vegetative shoot from inflorescence; protect first-year g
 Rubric I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/3/2/4/4/4 = 86.25/100**. Deductions reflect regional/material transfer, missing cover/harvest controls and preliminary diagnosis. Task credit reflects explicit sequence and physical harvest, not complete production-system validation. No full conformance, independent review, fabricated observation or food-safety claim.
 
 Validation: repository and standalone-copy structural checks passed at **766 documents, 2801 claims, 5622 local references**. Six statement/body matches and two principal quantities checked. Registry integrity passed: 448 candidates, 138 linked profiles, 22 system queues. `git diff --check` passed.
+
+
+## Spring division follow-up, 2026-12-31
+
+See [division and renewal review](myoga-division-review.md) for the separately scoped Saku Asama task, Gunma evidence, conflicts and current checks. Earlier collection ratings are not a re-review of all existing claims.
