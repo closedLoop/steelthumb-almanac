@@ -104,7 +104,7 @@ The source does not specify when to start timing after loading, a core-temperatu
 
 The two heat schedules have different temperature bases and durations. Do not average them or present them as demonstrated equivalents. No comparative contamination trial was inspected.
 
-Before starting a growing batch, obtain the actual spawn dose and its wet/dry mass basis, container/ventilation specification, incubation conditions, contamination response and fruiting transition for the chosen strain. This page does not supply those missing inputs, and the [purchased-kit procedure](fruit-oyster-mushroom-kit.md) cannot fill them. Record deviations and subsequent colonization separately from source recommendations. No attempt or outcome is reported here.
+Before starting a growing batch, obtain the actual spawn dose and its wet/dry mass basis, container/ventilation specification, incubation conditions, contamination response and fruiting transition for the chosen strain. [General bag-care stages](incubate-oyster-straw-bags.md) are now available, conditional on compatible preparation; the strain-specific handoff still needs confirmation. This page does not supply the missing inputs, and the [purchased-kit procedure](fruit-oyster-mushroom-kit.md) cannot fill them. Record deviations and subsequent colonization separately from source recommendations. No attempt or outcome is reported here.
 
 [Crop hub](../crops/oyster-mushroom.md) · [Source scope](../sources/oyster-mushroom-research.md).
 

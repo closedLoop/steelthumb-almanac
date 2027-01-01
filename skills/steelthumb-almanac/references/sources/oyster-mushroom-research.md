@@ -22,6 +22,9 @@ sources:
 - id: nama-straw
   title: Preparation of Mushroom Growing Substrates — North American Mycological Association
   resource: https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/
+- id: ufifas-funguide-2025
+  title: 'D.I.Y. FunGuide: Grow Your Own Oyster Mushrooms at Home — UF/IFAS SL448'
+  resource: https://ask.ifas.ufl.edu/publication/SS662/pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -52,3 +55,11 @@ The [preparation procedure](../procedures/heat-treat-oyster-straw.md) retains th
 
 [^cornell-straw]: [Four Methods of Commercial Cultivation — Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/).
 [^nama-straw]: [Preparation of Mushroom Growing Substrates — NAMA](https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/).
+
+## UF/IFAS care-stage extension — 2026-12-31
+
+Retrieved the original five-page SL448 PDF: Hui-Ling Liao, Chih-Ming Hsu, Khalid Hameed and Van T. Cotter; January 2018, revised April 2025. Read its protocol and publication note. Adopted claims use prose, not figures.[^ufifas-funguide-2025]
+
+[Bag care](../procedures/incubate-oyster-straw-bags.md) remains conditional on complete preparation. The spawn-rate wet/dry basis is unresolved; no dose conversion is adopted. Photographs, underlying cited studies and the companion spawn-making publication were not inspected. These are extension instructions, not field validation.
+
+[^ufifas-funguide-2025]: [UF/IFAS SL448](https://ask.ifas.ufl.edu/publication/SS662/pdf).

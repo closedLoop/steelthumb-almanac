@@ -57,3 +57,24 @@ No release blocker in the explicitly partial draft. Full source/fidelity scores 
 Skill feedback: the existing requirement to retain temperature type and starting event caught a consequential water-versus-substrate distinction. No skill edit is needed for this increment; the existing rule applies directly.
 
 Validation: repository and standalone copied-bundle checks passed with **2746 documents, 9069 claims and 17077 local references**. Index: **2745 concepts / 7 types**. Registry: **499 candidates, 487 linked profiles, 22 system queues**. Manual claim/body quantities and source locators were checked; `git diff --check` passed. Structural success does not establish complete OKF conformance, field efficacy or global coverage. The next retrieval lead is [UF/IFAS SS662](https://ask.ifas.ufl.edu/publication/SS662); its original remains uninspected.
+
+## Inoculated-bag care extension — 2026-12-31
+
+Previous turn: **progress**, committed/pushed `1792ff0`; clean worktree verified before this extension. Codex author review of the working tree; four new claims in [bag care](../../../skills/steelthumb-almanac/references/procedures/incubate-oyster-straw-bags.md), linked from crop and heat-treatment pages. The full global objective remains active.
+
+The original [UF/IFAS PDF](https://ask.ifas.ufl.edu/publication/SS662/pdf) was retrieved and its protocol prose and publication note read. This resolves the preceding retrieval gap; the earlier failed HTML request remains historical. All adopted settings and actions were compared with their actual passages. No figure supplies an adopted claim, and no photograph inspection is claimed. The companion spawn-making paper and underlying studies remain unreviewed.
+
+Task walk: begin with identified, already inoculated bags under a compatible complete protocol; monitor the incubation room, observe colonization before transition, establish fruiting conditions, inspect suspected contamination and remove affected bags. The source supplies general oyster instructions, not a named-strain trial. The editorial handoff requires provider confirmation before use. Room versus substrate temperature remains explicit. A stalled batch requires checking its records and preparation, not a fabricated rescue dose. This care page does not supply inoculation mass calculations or certify salvaged food.
+
+Material gaps: the preparation dose lacks an explicit wet/dry mass definition; obtain that from the authors or spawn supplier before calculating a batch. Quantitative ventilation, light, strain suitability and harvest/food-handling routes remain unfinished. No average of the preceding thermal methods is created. No kit-only procedure is inherited by straw bags. No global, greenhouse or regional completion claim is made.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop navigation | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Complete named-strain route remains open. |
+| Bag-care procedure | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Confirm strain inputs, environmental control details and harvest handoff. |
+| Heat-treatment handoff | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Linked care stages do not resolve preparation uncertainties. Prior thermal claims unchanged. |
+| Source-catalog addition | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Inspect companion methods and resolve dose basis; no independent replication. |
+
+Usable partial drafts; no release blocker within declared scope. Scores concern these changes only and are not a complete renewal of historical supplier/thermal evidence reviews. No field attempt, outcome or revision-qualified verification event is invented. Existing skill rules cover the denominator and temperature distinctions; no skill change was needed.
+
+Validation: repository and standalone copied-bundle checks passed (**2747 documents, 9073 claims, 17085 local references**). Index generation passed (**2746 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual source/prose/claim quantity comparison and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, global coverage, food safety or field efficacy.

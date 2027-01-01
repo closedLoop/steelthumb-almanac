@@ -1533,6 +1533,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvesting, Off-Tree Ripening, and Safety Screening of Black Sapote (Diospyros nigra)](procedures/harvest-black-sapote.md): Identify olive-green color and upward-reflexed calyx sepals to clip full-size black sapote fruit safely, soften fruit off-tree to chocolate-pudding texture without drop bruising, and exclude toxic unripe fruit and poisonous Diospyros revoluta lookalikes.
 - [Head Soldam long fruiting shoots: Yamanashi branch](procedures/head-soldam-fruiting-shoots-yamanashi.md): A scoped cut-selection task with cultivar and vigor prerequisites.
 - [Heat-treat straw for cultivated oyster mushrooms](procedures/heat-treat-oyster-straw.md): Separate Cornell and NAMA hot-water preparation methods, with inoculation prerequisites still required.
+- [Incubate and fruit inoculated oyster straw bags](procedures/incubate-oyster-straw-bags.md): UF/IFAS environmental stages for prepared bags, with strain and inoculation prerequisites.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
 - [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
 - [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
