@@ -27,6 +27,8 @@ steelthumb:
 
 # Blackcurrant
 
+For delayed delivery-to-planting, see [Ontario dormant bare-root holding](../procedures/hold-dormant-currant-gooseberry-stock.md); permanent establishment remains separately scoped.
+
 <a id="identity"></a>
 Blackcurrant Ben Sarek is a cultivar of Ribes nigrum.[^rhs-sarek]
 

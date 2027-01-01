@@ -1658,6 +1658,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvesting, Off-Tree Ripening, and Safety Screening of Black Sapote (Diospyros nigra)](procedures/harvest-black-sapote.md): Identify olive-green color and upward-reflexed calyx sepals to clip full-size black sapote fruit safely, soften fruit off-tree to chocolate-pudding texture without drop bruising, and exclude toxic unripe fruit and poisonous Diospyros revoluta lookalikes.
 - [Head Soldam long fruiting shoots: Yamanashi branch](procedures/head-soldam-fruiting-shoots-yamanashi.md): A scoped cut-selection task with cultivar and vigor prerequisites.
 - [Heat-treat straw for cultivated oyster mushrooms](procedures/heat-treat-oyster-straw.md): Separate Cornell and NAMA hot-water preparation methods, with inoculation prerequisites still required.
+- [Hold dormant currant and gooseberry nursery stock](procedures/hold-dormant-currant-gooseberry-stock.md): Ontario short-delay and trench-holding branches with explicit timing and temperature gaps.
 - [Incubate and fruit inoculated oyster straw bags](procedures/incubate-oyster-straw-bags.md): UF/IFAS environmental stages for prepared bags, with strain and inoculation prerequisites.
 - [Incubate and fruit Japanese tamogitake short logs](procedures/care-for-golden-oyster-logs-japan.md): Covered incubation, shaded burial and rain protection in Kinokkusu’s Japanese log route.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
@@ -2222,6 +2223,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
 - [Choose a cowpea leaf-harvest strategy](guides/cowpea-leaf-harvest-strategy.md): Separate leaf and grain goals, harvest operations and evidence limits.
+- [Choose a currant research route](guides/currant-route-map.md): Navigation among existing currant identities, regional branches and unfinished growing systems.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
 - [Choose a peach training system before combining instructions](guides/peach-training-system-decisions.md): Separates standard-spacing open-centre establishment from UGA perpendicular-V planning.
 - [Choose a Pistacia atlantica seed-treatment route](guides/pistacia-atlantica-seed-routes.md): Compare supplier seed states and pretreatments before selecting an establishment protocol.
@@ -2643,6 +2645,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culinary sumac research](sources/sumac-research.md): Lebanese identity and propagation sources, with unresolved nursery efficacy and production gaps.
 - [Cultivated enoki research](sources/enoki-research.md): Mori kit evidence, instruction-version differences and FDA cooking context.
 - [Cumin: inspected sources](sources/cumin-research.md): Source locators, regional limits and unresolved production inputs for cumin.
+- [Currant nursery-stock holding research](sources/currant-holding-research.md): Original Ontario passage inspection and limits of the shared holding task.
 - [Curry leaf research sources](sources/curry-leaf-research.md): Identity, Tamil Nadu language differences and protected-culture limits.
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.

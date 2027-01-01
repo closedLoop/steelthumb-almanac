@@ -24,6 +24,8 @@ steelthumb:
 
 # Redcurrant
 
+For delayed delivery-to-planting, see [Ontario dormant bare-root holding](../procedures/hold-dormant-currant-gooseberry-stock.md); permanent establishment remains separately scoped.
+
 <a id="identity"></a>
 RHS identifies cultivated redcurrants as Ribes rubrum.[^rhs-red]
 

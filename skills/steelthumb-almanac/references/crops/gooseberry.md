@@ -141,6 +141,8 @@ steelthumb:
 
 # Gooseberry (*Ribes uva-crispa* & *Ribes hirtellum*)
 
+For delayed delivery-to-planting, see [Ontario dormant bare-root holding](../procedures/hold-dormant-currant-gooseberry-stock.md); permanent establishment remains separately scoped.
+
 ## At a Glance & Quick Reference
 
 <a id="gsb-species-split"></a>Cultivated gooseberries span two distinct botanical lineages plus modern hybrids: **European gooseberries (*Ribes uva-crispa* L.)**, celebrated in the UK for large, intensely aromatic red, yellow, green, or white dessert berries (`5–10+ g` / up to `1 oz`), and **American gooseberries (*Ribes hirtellum* Michx.)** alongside **European × American hybrids** (`'Captivator'`, `'Poorman'`, `'Pixwell'`, `'Hinnomaki Red'`, `'Jeanne'`, `'Jahn''s Prairie'`), prized across continental North America for strong hardiness (`Zones 3–8`) and tolerance of American powdery mildew[^grin_uva_crispa][^grin_hirtellum][^ui_bul855][^omafra_22_033][^cornell_fq06]. Unlike [blackcurrants](./blackcurrant.md) (`1-yr` wood cropping, unspined), gooseberries carry sharp nodal spines (`though a few selections such as 'Captivator' and 'Stanbridge' have reduced/sparse spines`), bear on `1-yr` shoots plus spurs on `2- and 3-yr` wood, and tolerate tighter open-goblet or espalier cordon training than vigorous [jostaberries](./jostaberry.md)[^ui_bul855][^rhs_gooseberry_prune][^omafra_22_033].
