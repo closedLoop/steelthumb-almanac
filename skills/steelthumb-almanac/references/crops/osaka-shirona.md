@@ -57,6 +57,7 @@ Early, middle and late selections differ: the Hattoris choose early or middle ty
 | Thinning | [Existing-bed task](../procedures/thin-harvest-osaka-shirona.md#thin). |
 | Harvest | [Leaf count and height](../procedures/thin-harvest-osaka-shirona.md#harvest), then [whole-plant lifting](../procedures/thin-harvest-osaka-shirona.md#lift); an explicit combination of sources. |
 | Nutrition and care | [Initial soil-bed amendment](../procedures/sow-osaka-shirona-autumn.md#prepare-bed); [light and watering cues](../guides/osaka-shirona-care.md); quantified water and continued feeding remain unresolved. |
+| Pest checks | [Striped flea beetle candidate and bed history](../guides/osaka-shirona-flea-beetle.md); [net-tunnel prevention](../procedures/cover-osaka-shirona.md). |
 | Food handling | [Freshness, refrigerated holding and cooked preparation](../procedures/prepare-osaka-shirona.md); no keeping duration or preservation process. |
 | Containers and bags | Container research exists, but no complete household setup is established here. |
 | Greenhouse and water-based systems | [Protected-soil care boundaries](../guides/osaka-shirona-care.md#ventilate); complete greenhouse, hydroponic, aquaponic and aeroponic routes unassessed. |

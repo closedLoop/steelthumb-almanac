@@ -1,7 +1,8 @@
 ---
 type: Source
 title: Osaka shirona research notes
-description: Identity, product scope and original trial boundaries for a partial regional collection.
+description: Identity, product scope and original trial boundaries for a partial regional
+  collection.
 status: draft
 sources:
 - id: kyoto-shirona
@@ -14,8 +15,8 @@ sources:
   title: Sakata — ツケナ 早生大阪しろな
   resource: https://sakata-netshop.com/shop/g/g11100098/
 - id: yamasaki-2001
-  title: Motoyoshi Yamasaki — Effect of Seed Sizes on Germination and Growth of a Leaf Vegetable
-    (2001)
+  title: Motoyoshi Yamasaki — Effect of Seed Sizes on Germination and Growth of a
+    Leaf Vegetable (2001)
   resource: https://www.knsk-osaka.jp/_files/00020145/vol37.pdf
 - id: tsurushin-late-shirona
   title: Tsurushin — 晩生大阪しろな
@@ -41,6 +42,18 @@ sources:
 - id: marutane-shirona
   title: Marutane — シロナ栽培マニュアル
   resource: https://gigaplus.makeshop.jp/marutane/pdf/green/shirona_howto.pdf
+- id: osaka-netting-2026
+  title: Osaka Prefecture — 2026 pest-control guidance, netting section (2026-03-31)
+  resource: https://www.pref.osaka.lg.jp/documents/84837/2603_17_03_net.pdf
+- id: osaka-brassica-atlas
+  title: Osaka Plant Protection Association — Brassica leafy crops, including shirona
+  resource: https://www.tenteki.org/OsakaZukan/119.htm
+- id: takii-flea-beetle
+  title: Takii — Brassica striped flea beetle diagnosis
+  resource: https://www.takii.co.jp/tsk/byogai/bugs/aburana/kisujinomihamusi.html
+- id: osaka-guidance-index
+  title: Osaka Prefecture — 2026 pest-control guidance index (updated 2026-11-17)
+  resource: https://www.pref.osaka.lg.jp/o120090/nosei/byogaicyu/boujo_shishin.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -125,3 +138,20 @@ Remaining priorities: fit outdoor irrigation to actual soil; establish continued
 [^hanahiroba-shirona]: [高井尽 / Hanahiroba Online — しろ菜の特徴と育て方](https://naegibu.com/qrc/tanez181/).
 
 [^marutane-shirona]: [Marutane — シロナ栽培マニュアル](https://gigaplus.makeshop.jp/marutane/pdf/green/shirona_howto.pdf).
+
+<a id="pest-follow-up"></a>
+## Pest follow-up, 2026-12-31
+
+The old 2025 netting URL returned HTTP 404 on direct retrieval. Read the current Osaka landing page, updated 2026-11-17, and followed its 2026 edition links.[^osaka-guidance-index] Read all extracted text of the five-page netting PDF; visually inspected PDF pages 4–5, including the crop/pest table, diagrams and qualifications.[^osaka-netting-2026] The document itself is dated 2026-03-31. The [cover task](../procedures/cover-osaka-shirona.md) owns its four claims. Opening screens, perimeter barriers and bed tunnels are different arrangements; only the bed task is authored here. No source diagrams or complete tables are reproduced.
+
+Read the original Osaka atlas's brassica-leaf-crop entry, which explicitly includes shirona,[^osaka-brassica-atlas] and Takii's original brassica flea-beetle diagnostic text.[^takii-flea-beetle] The [candidate guide](../guides/osaka-shirona-flea-beetle.md) owns two claims and retains the stripe-color wording difference. The atlas's 2003 copyright footer is not a verified revision date. Takii's publication date was not established. Neither page's photograph was used to identify a supplied specimen; no specimen was supplied.
+
+Also read extracted text of the current crop-specific prefectural section (2026-11-04) and the guidance's introductory use notes. Their chemical schedules, disease-control doses and charts were not adopted. This increment resolves a scoped pest investigation and prevention task, not a full diagnosis/treatment service. Feeding remains open: the previously inspected supplier and retailer programs still lack a justified combined home-bed dose. Next obtain a soil-fertility basis and named input, then complete disease checks and protected/container setup.
+
+[^osaka-netting-2026]: [Osaka Prefecture — 2026 netting guidance](https://www.pref.osaka.lg.jp/documents/84837/2603_17_03_net.pdf).
+
+[^osaka-brassica-atlas]: [Osaka Plant Protection Association — brassica leafy crops](https://www.tenteki.org/OsakaZukan/119.htm).
+
+[^takii-flea-beetle]: [Takii — brassica striped flea beetle diagnosis](https://www.takii.co.jp/tsk/byogai/bugs/aburana/kisujinomihamusi.html).
+
+[^osaka-guidance-index]: [Osaka Prefecture — current pest-control guidance index](https://www.pref.osaka.lg.jp/o120090/nosei/byogaicyu/boujo_shishin.html).

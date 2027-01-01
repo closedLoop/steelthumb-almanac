@@ -1561,6 +1561,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Inspect purchased paddy straw mushroom spawn](procedures/inspect-paddy-straw-mushroom-spawn.md): Thai extension quality checks before using a labeled cultivated spawn batch.
 - [Inspect, Harvest, and Prepare Culinary Scented Geranium Leaves](procedures/harvest-scented-geranium.md): Food-safe clean foliage and flower harvest for scented Pelargonium spp., four-way disease/oedema diagnostic separation prior to picking, zero systemic pesticide check, infusion/shade-drying preparation, and toxicity safeguards.
 - [Inspect, Harvest, Store, and Safely Cook Morels (Morchella spp.)](procedures/harvest-morel-cultivation.md)
+- [Install and inspect an Osaka shirona insect-net tunnel](procedures/cover-osaka-shirona.md): Scoped soil-bed exclusion task with checks for pests already inside and a harvest handoff.
 - [Investigate basil symptoms](procedures/investigate-basil-symptoms.md): Check for basil downy mildew while distinguishing symptoms from diagnosis.
 - [Investigate curled bay leaves for bay sucker](procedures/investigate-bay-sucker.md): Inspect characteristic leaf-edge changes and insects before choosing a response.
 - [Investigate Ethiopian kale leaf damage](procedures/investigate-ethiopian-kale-leaf-damage.md): Distinguish lesion, mosaic and insect-feeding patterns before choosing a response.
@@ -2041,6 +2042,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Celeriac in Poland](guides/celeriac-poland.md): Regional field-transplant and care evidence for an autumn celeriac crop.
 - [Celtuce production evidence and transfer limits](guides/celtuce-production-evidence.md): Hydroponic treatment evidence and seasonal cultivar selection without an invented recipe.
 - [Chaya establishment and harvest evidence](guides/chaya-establishment-and-harvest.md): Source-specific starting and collection guidance, with incomplete rooting and food-preparation decisions.
+- [Check Osaka shirona for striped flea beetle damage](guides/osaka-shirona-flea-beetle.md): A symptom-and-insect comparison, bed-history check and limits of exclusion covers.
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.

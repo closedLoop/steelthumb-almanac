@@ -83,7 +83,7 @@ The manual also recommends early removal of previous-crop residues and weeds ins
 
 For outdoor crops, use observed soil conditions and the linked stage-based tasks. For protected production, obtain a locally fitted irrigation and nutrition plan. Marutane's manual describes a distinct commercial soil-production program; its numerical schedule is not adopted here. Do not attach it to the home-bed amendment as extra feeding or transfer it to pots or recirculating systems.
 
-A complete container, hydroponic, aquaponic or aeroponic route remains unassessed. Pest identification, treatment selection and measured moisture/light thresholds need further evidence. See [source applicability and follow-up](../sources/osaka-shirona-research.md#care-harvest).
+A complete container, hydroponic, aquaponic or aeroponic route remains unassessed. The [striped flea beetle guide](osaka-shirona-flea-beetle.md) adds a candidate check and links a prevention task. Other pest identification, treatment selection and measured moisture/light thresholds need further evidence. See [source applicability and follow-up](../sources/osaka-shirona-research.md#care-harvest).
 
 [^hanahiroba-shirona]: [高井尽 / Hanahiroba Online — しろ菜の特徴と育て方](https://naegibu.com/qrc/tanez181/).
 
