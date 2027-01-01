@@ -18,6 +18,14 @@ sources:
     sex specific marker development of a Sarawak’s specialty fruit species Canarium
     odontophyllum, IJDS 6(11):1621–1637
   resource: https://isdsnet.com/ijds-v6n11-9.pdf
+- id: sarawak-dabai-package
+  title: Department of Agriculture Sarawak — Dabai Technology Package; publication
+    date unspecified
+  resource: https://doa.sarawak.gov.my/web/attachment/show/?docid=UHlZSGViL2tCT3Z6S2doMHFPRVgrUT09OjrnVUoRHjYdTFW2D9HnNkXj
+- id: lau-brooke-dabai-maturation
+  title: Lau Cheng Yuon and Pearlycia Brooke — Changes to Dabai Fruit during Maturation
+    Process, Agriculture Research Centre, Semongok; publication date unspecified
+  resource: https://doa.sarawak.gov.my/web/attachment/show/?docid=Sytnc1hqNmVkNmMyamtibkJWK3dCZz09OjopNYNxzzJLLOcTkA9wbeUz
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -40,3 +48,15 @@ No FieldReport or real outcome is supplied. This bundle contains original synthe
 [^sarawak-dabai-propagation]: [Pearlycia Brooke and Lau Cheng Yuon — Dabai Planting Material and Propagation Technique, Agriculture Research Centre, Semongok; publication date unspecified](https://doa.sarawak.gov.my/web/attachment/show/?docid=ZWpqR3I0aEkxOUQxem04c1lIQ1Rldz09OjrAZH0m8C5y5dIRW6fGIAqo).
 
 [^ting-dabai2017]: [Jen-Ching Ting, Wei-Seng Ho and Cheksum Tawan (2017) — Flora morphology and sex specific marker development of a Sarawak’s specialty fruit species Canarium odontophyllum, IJDS 6(11):1621–1637](https://isdsnet.com/ijds-v6n11-9.pdf).
+
+## Field and maturation follow-up
+
+On 2027-01-01, read the complete two-page department Technology Package.[^sarawak-dabai-package] Adopted site and layout prose only. Fertilizer-table cells were not visually audited or converted into a local nutrient plan; yield/economic-life figures and male-tree removal instructions were not adopted. The website crop page returned an access error and direct retrieval returned HTTP 403; no unseen page content is claimed.
+
+Read all three pages of Lau and Brooke's original maturation report.[^lau-brooke-dabai-maturation] Its preliminary observations concern a single Tarat tree at Semongok in one fruit season. The [field/fruit guide](../guides/dabai-field-harvest-evidence.md) retains three qualitative stage observations. The timeline graphic and photographs were not independently assessed; no chart-derived value is adopted. Composition percentages, holding durations and a proposed harvest delay were not converted into a food profile, validated storage period or universal harvest schedule. Publication date remains unknown; experiment timing is not the publication year.
+
+Next obtain replicated/local selection evidence and complete physical planting, ongoing water/nutrient management and harvest handling. Preserve this study's attribution and narrow scope rather than treating summaries of it as independent trials.
+
+[^sarawak-dabai-package]: [Department of Agriculture Sarawak — Dabai Technology Package; publication date unspecified](https://doa.sarawak.gov.my/web/attachment/show/?docid=UHlZSGViL2tCT3Z6S2doMHFPRVgrUT09OjrnVUoRHjYdTFW2D9HnNkXj).
+
+[^lau-brooke-dabai-maturation]: [Lau Cheng Yuon and Pearlycia Brooke — Changes to Dabai Fruit during Maturation Process, Agriculture Research Centre, Semongok; publication date unspecified](https://doa.sarawak.gov.my/web/attachment/show/?docid=Sytnc1hqNmVkNmMyamtibkJWK3dCZz09OjopNYNxzzJLLOcTkA9wbeUz).

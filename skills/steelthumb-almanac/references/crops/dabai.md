@@ -46,9 +46,9 @@ steelthumb:
 | --- | --- |
 | Planting material / fruiting type | [Material-selection guide](../guides/dabai-planting-material.md); obtain donor and nursery records. |
 | Propagation | Rootstock readiness evidence is available; full seed, budding and aftercare routes remain incomplete. |
-| Layout / planting / nutrition / water | Obtain a coherent local orchard or garden protocol matched to stock and soil. |
+| Layout / planting / nutrition / water | [Regional site and layout evidence](../guides/dabai-field-harvest-evidence.md) is available; physical planting, irrigation and soil-specific nutrients remain unresolved. |
 | Pollination | Source terminology differs; confirm actual flowering behaviour and pollination requirements before fixing the layout. |
-| Harvest / food | Food purpose is documented; maturity, collection, preparation endpoints and storage need further evidence. |
+| Harvest / food | [Scoped fruit-stage observations](../guides/dabai-field-harvest-evidence.md#observe-fruit-stage) are documented; collection, preparation endpoints and storage need further evidence. |
 | Failure | Distinguish a nonflowering plant from flowers without fruit; record material identity and flowering observations before attributing the cause to sex or nutrition. |
 | Other systems and climates | Greenhouse, container, hydroponic, aquaponic and aeroponic food production remain unassessed. |
 

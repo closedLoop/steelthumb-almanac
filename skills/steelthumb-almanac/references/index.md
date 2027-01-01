@@ -2290,6 +2290,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Cyprus caper planting and harvest decisions](guides/capers-cyprus-field.md): Regional field layout and product-specific harvest cues, with nursery and processing gaps.
 - [Cyprus lemon-balm field planning](guides/lemon-balm-cyprus-field.md): Regional soil, season and row layout with links to distinct harvest products.
+- [Dabai field layout and fruit-stage evidence](guides/dabai-field-harvest-evidence.md): Regional site/layout guidance and a narrowly scoped maturation study with unresolved harvest handling.
 - [Dabai planting-material decisions](guides/dabai-planting-material.md): Regional stock-selection and budding-readiness evidence without a complete propagation recipe.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
