@@ -32,3 +32,5 @@ Inventory passed: 512 candidates, 500 linked profiles, 22 system queues. Index p
 ## Separate Osaka follow-up
 
 The [Tondabayashi ebiimo review](ebiimo-review.md) covers regional stock/shaping context separately; it does not extend or recertify the Cyprus procedure.
+
+The [Ishikawa Wase review](ishikawa-wase-review.md) adds separately scoped Japanese stock/stage evidence; planting-depth transfer remains unresolved.

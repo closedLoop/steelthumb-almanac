@@ -607,6 +607,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Imperial Star globe artichoke](cultivars/artichoke-imperial-star.md): Named green selection for a first-year flower-bud production branch.
 - [Indian Flour Corn — Hoss selection](cultivars/maize-indian-flour-hoss.md): Supplier-specific flour-corn identity and navigation to its garden layout.
 - [Invernale Mantovano savoy cabbage](cultivars/cabbage-invernale-mantovano.md): Named large winter selection with supplier layout and harvest, retaining seasonal uncertainty.
+- [Ishikawa Wase taro](cultivars/taro-ishikawa-wase.md): Osaka regional name with separately scoped JA Shimizu stock and establishment evidence.
 - [Jade Gem lettuce](cultivars/lettuce-jade-gem.md): Named supplier selection for small whole-head harvest, with unresolved container layout.
 - [Joi Choi F1 pak choi](cultivars/pak-choi-joi-choi.md): Supplier-scoped full-rosette selection with an explicit maturity-clock qualification.
 - [Jubileum European plum](cultivars/jubileum-european-plum.md): Swedish-origin plum with Nordic pollination and fruit-cluster guidance.
@@ -2662,6 +2663,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Indoor culinary herb research](sources/indoor-culinary-herbs-research.md): Scope and limitations of shared indoor maintenance guidance.
 - [Indoor microgreens: inspected sources](sources/indoor-microgreens-research.md): Source scope and conflicting feeding/harvest-stage guidance for indoor microgreen trays.
 - [IRTA almond cultivar and pollination research](sources/irta-almond-research.md): Original breeder evidence and an unresolved overview discrepancy.
+- [Ishikawa Wase: inspected sources](sources/ishikawa-wase-research.md): Regional identity, selected diagram measurements and unresolved planting-depth basis.
 - [Ivy-gourd research sources](sources/ivy-gourd-research.md): Regional suitability, culinary stock and incomplete propagation evidence.
 - [Jaboticaba: inspected sources](sources/jaboticaba-research.md): Verified botanical, UF/IFAS Extension, UH-CTAHR postharvest, Singapore NParks, and peer-reviewed cultivar-volatile evidence for Plinia cauliflora and sibling jaboticabas.
 - [Jack bean and sword bean: inspected sources](sources/canavalia-research.md): Species/cultivar scope, conflicting food framing and incomplete cultivation routes.

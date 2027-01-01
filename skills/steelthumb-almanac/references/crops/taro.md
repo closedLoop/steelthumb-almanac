@@ -63,7 +63,7 @@ Use labeled food-crop planting stock and retain its cultivar and source. Common 
 
 | Decision | Guidance |
 | --- | --- |
-| Starting material | [Healthy hulis](../procedures/plant-care-upland-taro-hawaii.md#stock) |
+| Starting material | [Healthy hulis](../procedures/plant-care-upland-taro-hawaii.md#stock); [Ishikawa Wase seed-corm evidence](../cultivars/taro-ishikawa-wase.md), a separate partial route |
 | Soil and water | [Deep drained soil](../procedures/plant-care-upland-taro-hawaii.md#soil), [moisture throughout growth](../procedures/plant-care-upland-taro-hawaii.md#water) |
 | Layout / depth | [HGV-18 spacing and planting depth](../procedures/plant-care-upland-taro-hawaii.md#layout) |
 | Nutrients | [Soil-specific recommendations](../procedures/plant-care-upland-taro-hawaii.md#nutrition) |
