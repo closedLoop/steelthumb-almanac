@@ -1666,6 +1666,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant finger millet in rows](procedures/plant-finger-millet.md): Establish a scoped Ugandan grain crop while retaining unresolved seed-rate and depth inputs.
 - [Plant garden nasturtiums](procedures/plant-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
 - [Plant garlic](procedures/plant-garlic.md): Planting cloves for bulbs; UK ground/pot route with distinct Minnesota depth and harvest cues.
+- [Plant golden currant: California supplier branch](procedures/plant-golden-currant.md): Container-stock planting from one nursery, with variety confirmation and disclosed western-currant transfer.
 - [Plant grain sorghum](procedures/plant-sorghum-grain.md): Select a regional field route and retain depth and density differences.
 - [Plant heading broccoli](procedures/plant-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
 - [Plant heading cabbage](procedures/plant-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.

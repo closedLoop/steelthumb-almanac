@@ -49,7 +49,7 @@ steelthumb:
 
 ## Scope and prerequisites
 
-Start with an identified [western golden currant](../crops/golden-currant.md) already planted under local nursery guidance. Record the planting date, stock identity, root-ball condition, soil, rainfall and irrigation. This task does not set planting depth, spacing or season; obtain those decisions before planting. It applies Each Green Corner's named-plant guidance without claiming an independent trial.
+Start with an identified [western golden currant](../crops/golden-currant.md) already planted under local nursery guidance. Record the planting date, stock identity, root-ball condition, soil, rainfall and irrigation. This task does not set planting depth, spacing or season; obtain those decisions before planting. The [California supplier branch](plant-golden-currant.md) now supplies them within its stated material and regional scope. It applies Each Green Corner's named-plant guidance without claiming an independent trial.
 
 ## Aftercare
 

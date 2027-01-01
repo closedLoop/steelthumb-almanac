@@ -24,6 +24,12 @@ sources:
 - id: egc-golden
   title: Each Green Corner — Golden Currant Plant Guide (undated two-page PDF)
   resource: https://www.eachgreencorner.org/wp-content/uploads/2023/07/Golden-Currant-Plant-Guide.pdf
+- id: moosa-golden
+  title: Moosa Creek Shop — Golden Currant (Ribes aureum), undated product instructions
+  resource: https://www.moosacreek.shop/product-page/golden-currant-ribes-aureum
+- id: nrcs-golden-2000
+  title: Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)
+  resource: https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -37,7 +43,7 @@ Inspected 2026-12-31. Original summaries are MIT; external texts and images reta
 - Oregon State: read the profile and variety/name-warning bullets. Source-specific taxonomy was retained in the initial review; the Kew follow-up below now adds a current name mapping. Nursery stock was not inspected.[^osu-golden]
 - UC Sonoma: read the full September 2023 article. Its stated ornamental scope prevents using it as a fruit-production protocol.[^uc-sonoma-ribes]
 
-Unadopted leads: USDA golden-currant guides and FEIS appeared in discovery results but were not opened; their seed treatments and historical cultural uses are not established here. Love's underlying propagation references were not inspected. No chemical cutting treatment, seed-storage specification or comparative cultivar recommendation is supplied.
+Initial unadopted leads: USDA golden-currant guides and FEIS appeared in discovery results but were not opened at that stage; their seed treatments and historical cultural uses are not established here. Love's underlying propagation references were not inspected. No chemical cutting treatment, seed-storage specification or comparative cultivar recommendation is supplied.
 
 Next work: use the Kew mapping below while confirming identified nursery material; obtain a complete fruit-garden establishment/harvest source; inspect local pollination, pruning and rust-site guidance. Investigate named communities' food practices only through attributable sources, without turning a native-range map into cultural-use evidence. [Crop hub](../crops/golden-currant.md).
 
@@ -53,3 +59,11 @@ Read both pages of Each Green Corner's PDF, particularly the Planting Guide. Ado
 [^kew-aureum-var]: [Royal Botanic Gardens, Kew — POWO, Ribes aureum var. aureum (WCVP 2026; accessed 2026-12-31)](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77223918-1).
 [^kew-odoratum]: [Royal Botanic Gardens, Kew — POWO, Ribes odoratum H.L.Wendl. (WCVP 2026; accessed 2026-12-31)](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792883-1).
 [^egc-golden]: [Each Green Corner — Golden Currant Plant Guide (undated two-page PDF)](https://www.eachgreencorner.org/wp-content/uploads/2023/07/Golden-Currant-Plant-Guide.pdf).
+
+## California supplier planting and NRCS host check, 2026-12-31
+
+Read Moosa Creek's original product page, especially Planting Instructions. The [planting task](../procedures/plant-golden-currant.md) adopts four instructions with supplier/California scope; variety is absent from the listing. No independently tested fruit yield, pollination claim, availability or price is inferred.[^moosa-golden]
+
+Read the three-page NRCS golden-currant PDF, including identity, Establishment, Management, references and authorship footer. It names Guy Nesom and an edit date of 20 September 2000. Adopted only the host relationship for a site check. Underlying seed-stratification research, ethnobotanical references and cultivar trials were not inspected. The general fruit-colour sequence is not substituted for provenance-specific harvest cues; no universal first-fruit timing is imported.[^nrcs-golden-2000]
+[^moosa-golden]: [Moosa Creek Shop — Golden Currant (Ribes aureum), undated product instructions](https://www.moosacreek.shop/product-page/golden-currant-ribes-aureum).
+[^nrcs-golden-2000]: [Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf).

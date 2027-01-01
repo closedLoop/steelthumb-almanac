@@ -9,6 +9,9 @@ sources:
   title: UC Master Gardener Program of Sonoma County — Ribes spp. (Currants and Gooseberries), September
     2023
   resource: https://www.ucanr.edu/site/mg-sonoma/ribes-spp-currants-and-gooseberries
+- id: nrcs-golden-2000
+  title: Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)
+  resource: https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -24,6 +27,17 @@ steelthumb:
     - source_id: uc-sonoma-ribes
       relation: supports
       locator: Currants, golden currant paragraph
+  - id: white-pine-host
+    kind: descriptive
+    statement: The USDA NRCS golden-currant guide identifies the plant as an alternate host of white pine
+      blister rust.
+    applicability:
+      conditions: Historical NRCS plant guide edited 2000; ecological host statement, not current local
+        law, a cultivar resistance result or a setback distance.
+    evidence:
+    - source_id: nrcs-golden-2000
+      relation: supports
+      locator: PDF p.2, Management
 ---
 
 # Golden currant: identity and regional boundaries
@@ -35,8 +49,13 @@ UC Sonoma discusses Ribes aureum var. gracillimum as an ornamental shrub, recomm
 
 The article explicitly excludes fruiting-currant production. Its flowering and shaping advice therefore does not establish fruit-yield pruning or a harvest calendar. It is a California discovery context, not an Oakland garden trial, nor evidence for Osaka, Nairobi, Ontario, Sweden, Sudan, Poland or Cyprus.
 
-For an already planted young shrub, use the separately scoped [aftercare task](../procedures/tend-new-golden-currant.md); it does not supply planting depth or spacing. For an established western plant, use the [limited maintenance task](../procedures/care-for-golden-currant.md). Before planting for food, obtain a locally appropriate nursery/extension route covering planting season/depth/spacing, establishment water, pollination, fruit-focused pruning and ripe-fruit cues. Ribes/white-pine site considerations also need a local assessment; this page makes no legal or current restriction determination.
+The [California supplier planting branch](../procedures/plant-golden-currant.md) now supplies planting geometry and season within its stock-confirmation limits. Follow with the separate [new-shrub aftercare task](../procedures/tend-new-golden-currant.md), then use [established landscape care](../procedures/care-for-golden-currant.md) within its stated scope. Confirm the actual plant and site before combining these sources. Pollination, fruit-focused pruning and ripe-fruit cues still need evidence.
 
 Container suitability for nursery or ornamental growth does not establish a durable fruiting-container specification. Protected growing, hydroponics, aquaponics and aeroponics remain unassessed. [Source review and next evidence](../sources/golden-currant-research.md).
 
 [^uc-sonoma-ribes]: [UC Master Gardener Program of Sonoma County — Ribes spp. (Currants and Gooseberries), September 2023](https://www.ucanr.edu/site/mg-sonoma/ribes-spp-currants-and-gooseberries).
+
+<a id="white-pine-host"></a>
+The USDA NRCS golden-currant guide identifies the plant as an alternate host of white pine blister rust.[^nrcs-golden-2000] Check the planting site with local extension or forestry support where susceptible pines matter. No universal separation distance, prohibition or exemption follows from this historical guide.
+
+[^nrcs-golden-2000]: [Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf).
