@@ -35,13 +35,13 @@ steelthumb:
 
 ## Inspected evidence
 
-- WATTLE: complete text for subsp. coriacea, subsp. pendens and A. sericophylla, retrieved directly after browser opens failed.[^wattle-coriacea][^wattle-pendens][^wattle-sericophylla] Maps and photographs were not assessed. These botanical accounts do not establish a food-processing method. The underlying 2008 taxonomic paper was not inspected.
+- WATTLE: complete text for subsp. coriacea, subsp. pendens and A. sericophylla, retrieved directly after browser opens failed.[^wattle-coriacea][^wattle-pendens][^wattle-sericophylla] Maps and photographs were not assessed. These botanical accounts do not establish a food-processing method. The original 2008 account has now been inspected; see the [taxonomic inspection record](desert-dogwood-research.md).
 - ACIAR Monograph 24: original title, copyright and printed pages 132–133 read.[^aciar1997-coriacea] Numerical germination, flowering, growth and food-composition reports were not adopted because their material and evidence need further reconciliation. Historical cultural references and personal communications were not independently inspected. Wood performance is not food yield.
 - Coastal manual: original title/copyright and section 9.22 text inspected; PDF page 198 visually checked to confirm species-block boundaries and propagation row.[^wapc2003-coriacea] No neighbouring species' seeding rate or light advice transferred. Source credits G.F. Craig / Department of Agriculture beside the coriacea entry; photos and map contents are not used as evidence.
 
 ## Next work
 
-Resolve modern planting material and the identity of historical trial lots. Obtain coherent nursery instructions, local establishment and care, then material-specific harvest and current food handling/storage. Seek original community-authored or authorized cultural accounts. Assess A. sericophylla separately rather than merging its reports into this crop.
+Resolve modern planting material and the identity of historical trial lots. Obtain coherent nursery instructions, local establishment and care, then material-specific harvest and current food handling/storage. Seek original community-authored or authorized cultural accounts. Use the separate [A. sericophylla hub](../crops/desert-dogwood.md) rather than merging its reports into this crop.
 
 Ground coverage remains partial. Mature pots, greenhouse and water-based systems are unassessed. No global cultivation envelope or universal food-use claim is established.
 

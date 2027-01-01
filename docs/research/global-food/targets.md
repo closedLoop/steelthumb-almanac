@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-540 candidate names/purposes; 5 queued, 205 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+540 candidate names/purposes; 4 queued, 206 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -382,7 +382,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Acacia colei wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/coles-wattle.md) | Complete nursery, local establishment and care; resolve production timing and food processing. Variety-specific collection is partial; all global system adaptations remain open. See coles-wattle-review.md. |
 | Acacia provincialis seed-use identity | queued; retinodes-taxonomy-discovery | — | Resolve current species-specific food seed evidence, preparation and home cultivation; do not inherit broad retinodes claims. See retinodes-discovery.csv and retinodes-review.md. |
 | Acacia uncifolia seed-use identity | queued; retinodes-taxonomy-discovery | — | Resolve current species-specific food seed evidence, preparation and home cultivation; do not inherit broad retinodes claims. See retinodes-discovery.csv and retinodes-review.md. |
-| Acacia sericophylla wattleseed | queued; wirewood-taxonomy-discovery | — | Resolve current species-specific food material, nursery and complete cultivation/processing route; historical coriacea usage is broader. See wirewood-discovery.csv and wirewood-review.md. |
+| Acacia sericophylla wattleseed | researching; wirewood-taxonomy-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/desert-dogwood.md) | Complete lot-specific nursery protocol, local care and physical harvest/current food handling. Swelling endpoint is not a complete method; global routes open. See desert-dogwood-review.md. |
 
 ## fruit-and-nut
 

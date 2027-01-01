@@ -12,6 +12,11 @@ sources:
   title: Western Australian Planning Commission — Coastal Planning and Management
     Manual, August 2003, section 9.22
   resource: https://www.wa.gov.au/system/files/2021-06/ML_Coastal_Planning_and_Mng_Manual.pdf
+- id: maslin-leeuwen2008
+  title: B.R. Maslin and S. van Leeuwen — New taxa of Acacia and notes on other species
+    from the Pilbara and adjacent desert regions of Western Australia, Nuytsia 18:139–188,
+    2008
+  resource: https://library.dbca.wa.gov.au/static/FullTextFiles/059793/059793.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -21,12 +26,15 @@ steelthumb:
     statement: WATTLE treats former A. coriacea subsp. sericophylla as the separate
       species Acacia sericophylla.
     applicability:
-      conditions: Reinstatement attributed to Maslin and van Leeuwen 2008; original
-        taxonomic paper not inspected.
+      conditions: Reinstatement in Maslin and van Leeuwen 2008; original taxonomic
+        account inspected.
     evidence:
     - source_id: wattle-sericophylla
       relation: supports
       locator: Notes, first paragraph
+    - source_id: maslin-leeuwen2008
+      relation: supports
+      locator: Printed pages 149–150, Acacia coriacea and A. sericophylla
   - id: propagation
     kind: descriptive
     statement: The coastal manual lists scarified or hot-water-treated seed and provenance
@@ -42,7 +50,7 @@ steelthumb:
 
 # Wirewood taxonomy and propagation boundaries
 
-<a id="name-boundary"></a>*Acacia sericophylla* is treated as a separate species in WATTLE, rather than as *A. coriacea* subsp. *sericophylla*.[^wattle-sericophylla] Keep historical names with their sources; they do not identify a modern seed lot automatically.
+<a id="name-boundary"></a>*Acacia sericophylla* is treated as a separate species in WATTLE, rather than as *A. coriacea* subsp. *sericophylla*.[^wattle-sericophylla][^maslin-leeuwen2008] Keep historical names with their sources; they do not identify a modern seed lot automatically.
 
 <a id="propagation"></a>The coastal manual lists scarification or hot-water treatment for subsp. *coriacea* and calls for provenance selection.[^wapc2003-coriacea] It does not specify a complete treatment or nursery method. Advice in neighbouring species blocks is not part of this entry.
 
@@ -57,3 +65,5 @@ Use the [material check](../procedures/check-wirewood-material.md) before nurser
 [^wattle-sericophylla]: [R.S. Cowan and B.R. Maslin, revised B.R. Maslin and J. Reid — WATTLE Acacia sericophylla, 2018](https://apps.lucidcentral.org/wattle/text/entities/acacia_sericophylla.htm).
 
 [^wapc2003-coriacea]: [Western Australian Planning Commission — Coastal Planning and Management Manual, August 2003, section 9.22](https://www.wa.gov.au/system/files/2021-06/ML_Coastal_Planning_and_Mng_Manual.pdf).
+
+[^maslin-leeuwen2008]: [B.R. Maslin and S. van Leeuwen — New taxa of Acacia and notes on other species from the Pilbara and adjacent desert regions of Western Australia, Nuytsia 18:139–188, 2008](https://library.dbca.wa.gov.au/static/FullTextFiles/059793/059793.pdf).

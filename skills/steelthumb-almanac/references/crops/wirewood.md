@@ -77,7 +77,7 @@ steelthumb:
 | Mature pots / greenhouse | Food-seed production unassessed. |
 | Hydroponics / aquaponics / aeroponics | Complete routes unassessed. |
 
-[Source ledger](../sources/wirewood-research.md). Global climate and cultural coverage remain open.
+[Separate A. sericophylla crop](desert-dogwood.md) · [Source ledger](../sources/wirewood-research.md). Global climate and cultural coverage remain open.
 
 [^wattle-coriacea]: [R.S. Cowan and B.R. Maslin, revised B.R. Maslin and J. Reid — WATTLE Acacia coriacea subsp. coriacea, 2018](https://apps.lucidcentral.org/wattle/text/entities/acacia_coriacea_subsp._coriacea.htm).
 
