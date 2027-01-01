@@ -55,6 +55,8 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Raise seedlings](../procedures/raise-cabbage-kyoto-nursery.md) and [transplant into beds](../procedures/transplant-cabbage-kyoto.md) preserve JA Kyoto’s own stages and layout. [Source scope](../sources/cabbage-kyoto-research.md) records missing local inputs and a seed/tray discrepancy. These tasks do not replace the UK/Utah branch above.
 
+[Japanese head harvest](../procedures/harvest-cabbage-japan.md) combines the Kyoto readiness cue with Takii cutting guidance; [seasonal head habit](../sources/cabbage-japan-harvest-research.md#head-habit) limits a universal firmness rule.
+
 ## Remaining decisions
 
 RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.

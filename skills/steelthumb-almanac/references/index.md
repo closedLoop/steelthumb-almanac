@@ -1431,6 +1431,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest head lettuce](procedures/harvest-head-lettuce.md): Recognize the selected head type and cut the whole plant.
 - [Harvest heading broccoli](procedures/harvest-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
 - [Harvest heading cabbage](procedures/harvest-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
+- [Harvest heading cabbage using Japanese guidance](procedures/harvest-cabbage-japan.md): Head assessment and cutting from JA Kyoto and Takii, with cultivar limits.
 - [Harvest herb fennel leaves or seed](procedures/harvest-herb-fennel.md): Separate repeated foliage picking from retained flowering stems.
 - [Harvest horned melon without spine damage](procedures/harvest-horned-melon.md): Selection-specific maturity and careful cutting and placement.
 - [Harvest Hot Paper Lantern peppers](procedures/harvest-hot-paper-lantern.md): Choose named maturity stage and remove fruit without tearing branches.
@@ -2707,6 +2708,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jackfruit Research Summary](sources/jackfruit-research.md): Synthesized botanical, tropical extension, Rhizopus artocarpi pathology, latex handling, and maturity-cues literature supporting Artocarpus heterophyllus cultivation and processing guidance.
 - [Japanese apricot cultivar and regional research](sources/apricot-japan-research.md): Original breeder evidence and Nagano advisory context for material selection.
 - [Japanese bucket-rice research sources](sources/japanese-bucket-rice-research.md): JA Group original Japanese guidance and unresolved kit/lifecycle inputs.
+- [Japanese cabbage harvest evidence](sources/cabbage-japan-harvest-research.md): Readiness, cutting and seasonal head habit from original Japanese sources.
 - [Japanese jute-mallow establishment research](sources/jute-mallow-japan-research.md): Supplier direct-sowing instructions and prefectural moisture guidance, with unresolved food-use differences.
 - [Japanese nameko log guidance: inspected evidence](sources/nameko-japanese-research.md): Kinokkusu source scope and unresolved differences from the North American supplier route.
 - [Japanese peach hand-pollination sources](sources/peach-pollination-research.md): Fresh donor transfer from a dated JA bulletin and scoped weather advice from Yamanashi.

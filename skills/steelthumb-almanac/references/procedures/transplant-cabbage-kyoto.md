@@ -83,6 +83,6 @@ Until heads are about softball-sized, irrigate according to field dryness, payin
 
 Check establishment and root-ball placement, then watch soil moisture and leaf condition. Softball size is a qualitative stage cue, not a measured head diameter or permission to stop watering afterward. Later irrigation, feeding and pest management need a local plan. Investigate poor establishment by checking root contact and moisture before assuming a nutrient deficiency.
 
-Use the [existing harvest reference](harvest-cabbage.md) only as a disclosed transfer; it is not a validated part of this Kyoto sequence. This bed layout does not establish fabric-container, protected, hydroponic, aquaponic or aeroponic suitability. [Source scope](../sources/cabbage-kyoto-research.md).
+Continue with [Japanese head harvest](harvest-cabbage-japan.md), an editorial combination of Kyoto readiness and Takii cutting guidance; the combined lifecycle has not been field-validated. This bed layout does not establish fabric-container, protected, hydroponic, aquaponic or aeroponic suitability. [Source scope](../sources/cabbage-kyoto-research.md).
 
 [^ja-kyoto-cabbage-256]: [JA Kyoto — 「キャベツ」の栽培について, July 2023, Vol. 256](https://jakyoto.com/garden/256-kyabetsu/).

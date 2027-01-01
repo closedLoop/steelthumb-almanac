@@ -16,3 +16,15 @@ Deductions: no named cultivar/calendar, complete nursery nutrition, hardening or
 Skill reflection: existing rules adequately handle stage separation, source arithmetic and qualitative size cues. No amendment needed. Next evidence should identify local named material, operational nursery inputs and a complete Kyoto harvest method before expanding this route.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,072 concepts); canonical and standalone copied-bundle checks (3,073 documents, 9,878 claims, 18,954 local references each); eight claim/body/anchor joins, manual Japanese passage/stage/units review, review links and `git diff --check`. Independent review, full specification conformance, field performance and global completeness remain untested.
+
+## Japanese harvest follow-up — 2027-01-01
+
+Codex working-tree author review after `fa57e4b`. Added [harvest task](../../../skills/steelthumb-almanac/references/procedures/harvest-cabbage-japan.md) and [source comparison](../../../skills/steelthumb-almanac/references/sources/cabbage-japan-harvest-research.md), four claims, crop/establishment links and target update. Read original Takii manual harvest and seasonal head-habit prose; JA Kyoto readiness passage was inspected in the preceding review and retained with its attribution. Takii bag page also read as a separate source lead, not adopted as a complete bag route.
+
+Harvest and source each score I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/3/3/4/4/4, groups 35 + 31.25 + 20 = 86.25. Navigation only: O/N 4/4, 20 assessed points each without normalized totals. Deductions: unnamed material, undated supplier manual, no numeric firmness or storage program and no combined-route validation.
+
+Reader checks intended head habit, assesses readiness, exposes the stem with the head tilted, cuts while retaining wrapper leaves, then checks cut damage. Retained leaves are attached to the harvested head, not a repeat-cut recipe for the stump. Looser spring types are not required to acquire winter-type firmness. No source illustration or calendar graphic supplied a new setting. Scoped task passes; a complete Japanese crop lifecycle remains unproved. Prior claims not recertified.
+
+Skill reflection: existing stage, applicability and source-separation rules adequately handle head-type differences and wrapper-leaf interpretation. No amendment needed. Next inspect named material and bag setup without silently overriding RHS’s container limitation.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,074 concepts); canonical and standalone copied-bundle checks (3,075 documents, 9,882 claims, 18,964 local references each); four claim/body/anchor joins, manual Japanese harvest/head-type review, source and navigation links and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.
