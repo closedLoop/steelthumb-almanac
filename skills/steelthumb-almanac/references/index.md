@@ -2318,7 +2318,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pomegranate growing decisions in Turkish guidance](guides/pomegranate-turkey-growing-decisions.md): Cultivar purpose, seasonal planting, moisture and training-form choices from Alata.
 - [Pomegranate planting material and seasons in India](guides/pomegranate-india-material-and-seasons.md): Nursery evidence and regional timing before choosing a propagation or pruning route.
 - [Protected winged bean: Japanese trial evidence](guides/winged-bean-protected-japan.md): Ogasawara protected production and an unsuccessful shade treatment, with replication limits.
-- [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Study context and nutrient-comparison limits before designing a home hydroponic route.
+- [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Cyprus NFT study designs, nursery stages and nutrient-comparison limits before home adaptation.
 - [Pápalo: interpreting germination evidence](guides/papalo-germination-evidence.md): Mexican accession evidence for investigating variable seed establishment.
 - [Quandong hosts and establishment](guides/quandong-host-and-establishment.md): Select a host arrangement and avoid transferring mature-tree drought assumptions to nursery stock.
 - [Quince ground care and leaf-spot investigation](guides/quince-ground-care.md): Establishment moisture, mulch and preliminary leaf-blight checks for a UK ground-grown tree.
