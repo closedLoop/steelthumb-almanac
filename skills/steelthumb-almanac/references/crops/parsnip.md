@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Parsnip
-description: Cultivated parsnip roots with UK direct-sowing guidance and scoped US evidence.
+description: Cultivated parsnip roots with distinct UK and Swedish supplier sowing branches.
 status: draft
 sources:
 - id: rhs-parsnip
@@ -28,6 +28,8 @@ steelthumb:
 Parsnip is Pastinaca sativa, grown here for its roots.[^rhs-parsnip]
 
 Use labeled cultivated seed; this collection does not identify wild plants. Keep parsnip separate from [root parsley](root-parsley.md), despite their similar harvested appearance. Retain cultivar, seed year and intended root size in your planting record.
+
+[White Gem](../cultivars/parsnip-white-gem.md) has a separate [Swedish row-sowing branch](../procedures/sow-parsnip-sweden.md); [source comparison](../sources/parsnip-sweden-research.md).
 
 ## Quick reference
 

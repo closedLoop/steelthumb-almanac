@@ -348,7 +348,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pansy edible flowers](crops/pansy-edible-flowers.md): Garden pansy flowers, initially using a named supplier mix and transplant route.
 - [Papaya](crops/papaya.md): Carica papaya fruit with Florida nursery establishment and Hawaii home-harvest guidance.
 - [Parsley for leaves](crops/parsley.md): Leaf-purpose parsley with ground and container routes and flowering-stage investigation.
-- [Parsnip](crops/parsnip.md): Cultivated parsnip roots with UK direct-sowing guidance and scoped US evidence.
+- [Parsnip](crops/parsnip.md): Cultivated parsnip roots with distinct UK and Swedish supplier sowing branches.
 - [Passionfruit: Purple vs. Yellow Passiflora edulis Selection, Trellising, Pollination, and Drop Harvest](crops/passionfruit.md): Evidence-backed cultivation overview for Passiflora edulis covering purple (f. edulis) vs. yellow (f. flavicarpa) botanical forms, grafted rootstock establishment, heavy 8-10 ft trellising, carpenter-bee/hand cross-pollination, pruning trade-offs, diagnostics, and fallen-fruit safety.
 - [Pawpaw](crops/pawpaw.md)
 - [Pea eggplant / turkey berry](crops/pea-eggplant.md): Solanum torvum identity and cultivation orientation with unresolved food-selection evidence.
@@ -614,6 +614,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ohisamacot apricot](cultivars/ohisamacot-apricot.md): Japanese fresh-fruit selection with explicit identity and regional limits.
 - [On Deck Hybrid sweet corn](cultivars/on-deck-sweet-corn.md): Supplier-specific container dimensions and distinct seed versus plant counts.
 - [Panchami black pepper](cultivars/panchami-black-pepper.md): Named regional selection with clonal and drought constraints.
+- [Parsnip White Gem](cultivars/parsnip-white-gem.md): Supplier-described root form and a separately maintained Swedish sowing route.
 - [Peanut Oomasari Neo (おおまさりネオ)](cultivars/peanut-oomasari-neo.md): A Chiba selection for boiled peanuts, kept distinct from original Oomasari.
 - [Pigeon pea BSR 1](cultivars/pigeon-pea-bsr-1.md): TNAU perennial kitchen-garden selection; cultivar and seasonal applicability remain explicit.
 - [Plein Blanc Inerme cardoon — Vilmorin](cultivars/cardoon-plein-blanc-inerme.md): Named French selection with tied-stalk blanching and moisture-care evidence.
@@ -1903,6 +1904,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow pak choi for the intended harvest](procedures/sow-pak-choi.md): Separate RHS baby/full-rosette establishment from the Joi Choi supplier route.
 - [Sow papaya in a Kerala raised seedbed](procedures/sow-papaya-kerala-seedbed.md): KAU raised-bed sowing settings, with nursery preparation and regional limits.
 - [Sow parsnip](procedures/sow-parsnip.md): Establish a UK outdoor root crop from fresh direct-sown seed.
+- [Sow parsnip: Swedish supplier branch](procedures/sow-parsnip-sweden.md): A row-sown White Gem branch with initial seed rate distinct from final stand.
 - [Sow popcorn outdoors](procedures/sow-popcorn.md): Select a local-season cultivar and pollen context, then direct sow a block.
 - [Sow pápalo using the POR01 supplier route](procedures/sow-papalo.md): Direct sowing with retained product identity and local frost timing.
 - [Sow root parsley](procedures/sow-root-parsley.md): Direct seed with source-specific final root spacing.
@@ -2785,6 +2787,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sumac primary studies and Iranian food context](sources/sumac-primary-studies.md): Inspected phenology, selection research and an Iranian cultural nomination, with unresolved data conflicts.
 - [Sunflower shoot research](sources/sunflower-shoots-research.md): Product-specific harvest and hull handling with bounded hydroponic evidence.
 - [Surinam cherry: inspected sources](sources/surinam-cherry-research.md): Synthesized botanical, extension, agroforestry, and Florida invasive-assessment evidence for Eugenia uniflora.
+- [Swedish parsnip research](sources/parsnip-sweden-research.md): Supplier-specific layouts, cultivar limits and explicitly adapted care links.
 - [Swedish protected raspberry research source](sources/raspberry-sweden-research.md): Historical SLU advisory on tunnels, greenhouse pots and climate observation.
 - [Sweet cherry initial research](sources/sweet-cherry-research.md): RHS and UC originals with climate, planting and pruning distinctions.
 - [Sweet cherry selection in Iowa: research](sources/sweet-cherry-iowa-research.md): Regional extension evidence and cultivar-promoter claims, with boundary differences.
