@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-542 candidate names/purposes; 1 queued, 213 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+545 candidate names/purposes; 4 queued, 213 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -126,6 +126,8 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Shiro-uri pickling melons | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/shiro-uri.md) | Obtain separate maintained-stock sowing and care instructions for Tamatsukuri Kuromon and Hattori; resolve harvest cues and picking action before any complete route. |
 | Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Resolve Sakai accession lineage and establishment/care/harvest readiness. General dehydrator method available; Sakai-specific quality and complete growing routes remain unassessed. |
 | Bush Tomato | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/australian-bush-tomato.md) | Resolve lot-specific nursery preparation and transfer, root-cutting methods and accessible handbook; continue irrigation, fruiting and food handling. See australian-bush-tomato-propagation-review.md; global systems coverage remains open. |
+| Tibish salad melon (Cucumis melo) | queued; sudan-cbd-2014-melons | — | Resolve maintained-stock identity versus flexuosus naming; complete local sowing/stand, care, immature picking and preparation. |
+| Snake melon (Cucumis melo Flexuosus Group) | queued; sudan-cbd-2014-melons | — | Obtain named regional stock and full hole spacing/depth/stand, water and harvest protocol; separate from snake gourd, Tibish and sweet-fruit melons. |
 
 ## root-and-allium
 
@@ -264,6 +266,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Black fonio (Digitaria iburua) | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/black-fonio.md) | Obtain authenticated lot depth/seedbed and local inputs; operational maturity cue; measured grain processing/storage; Atakora and protected-system evidence |
 | Egusi-itoo (Melothria sphaerocarpa; synonym Cucumeropsis mannii) | researching; Achigan-Dako et al. 2008 Benin egusi study | [Page](../../../skills/steelthumb-almanac/references/crops/egusi-itoo.md) | Resolve verified seed lot, thinning/support geometry and local inputs; complete seed-food processing; assess wider regions and systems |
 | Aklamkpa seed-purpose bottle gourd | researching; Achigan-Dako et al. 2008 Benin egusi study | [Page](../../../skills/steelthumb-almanac/references/crops/seed-bottle-gourd.md) | Resolve named seed lot, depth/retained count and local inputs; verify selection-specific maturity and complete food processing; assess other systems |
+| Seinat edible-seed melon (Cucumis melo) | queued; sudan-cbd-2014-melons | — | Resolve maintained stock and seed-food route: mature fruit, extraction, drying, roasting and storage; preserve possible Tibish subtype relationship. |
 
 ## herb-spice-flower
 

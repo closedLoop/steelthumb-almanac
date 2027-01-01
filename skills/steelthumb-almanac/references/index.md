@@ -2439,6 +2439,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Starting Millennium asparagus from seed](guides/asparagus-millennium-seed-start.md): Supplier nursery timing, cell sowing and day/night settings with an unresolved field handoff.
 - [Stevia recirculating trial: methods and limits](guides/stevia-recirculating-trial.md): Taiwan study conditions and the decisions still needed for a reproducible growing route.
 - [Stevia regional evidence decisions](guides/stevia-regional-evidence.md): How Ontario observations change cold, pest, harvest and nutrient assumptions.
+- [Sudanese melons: salad fruit and edible-seed purposes](guides/sudan-melon-food-purposes.md): Tibish, Seinat and snake melon kept distinct from sweet-fruit harvest and from each other’s operating methods.
 - [Sumac fruiting and selection evidence](guides/sumac-fruiting-and-selection.md): Primary studies clarify pollinizer planning while leaving maturity and cultivar performance unresolved.
 - [Sunflower shoot hull-removal evidence](guides/sunflower-shoot-hull-evidence.md): A limited hydroponic study and the decisions it does not resolve.
 - [Swamp wirilda site and regeneration evidence](guides/swamp-wirilda-growing.md): Dry-site failures and regeneration boundaries for confirmed Acacia provincialis.
@@ -3077,6 +3078,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Stevia research](sources/stevia-research.md): Supplier and extension source inspection with retained harvest, cold and product distinctions.
 - [Stone Pine Research Sources](sources/stone-pine-research.md)
 - [Sudachi Research Summary](sources/sudachi-research.md): Synthesized genomic, UCR germplasm evaluation, green-only harvest timing, and postharvest LDPE cold-storage evidence supporting Citrus × sudachi documents.
+- [Sudanese melon purpose research](sources/sudan-melon-purpose-research.md): National inventory and original botanical reporting, including a missing HTML paragraph and unresolved vernacular-name conflict.
 - [Sudanese sorghum trial research](sources/sorghum-sudan-trial-research.md): Sudanese sorghum trial research; interpretation and transfer limits.
 - [Sudanese spate sorghum research](sources/sorghum-sudan-spate-research.md): Sudanese spate sorghum research with evidence boundaries and next decisions.
 - [Sugar Apple Research & Source Verification Ledger](sources/sugar-apple-research.md): Verified HTTP 200 taxonomic, university extension, IPM entomology, germplasm, and acetogenin toxicology sources supporting the Annona squamosa OKF collection.

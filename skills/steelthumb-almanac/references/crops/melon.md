@@ -31,6 +31,8 @@ Cantaloupe-style and honeydew melons belong to Cucumis melo; watermelon belongs 
 
 Choose a labeled cultivar suited to the available season and growing structure. This profile starts with sweet mature fruit; pickling and other immature-fruit types are not silently included. [Watermelon](watermelon.md) has a separate crop profile. [Cucamelon](cucamelon.md) and [wax gourd](wax-gourd.md) are separate crops too.
 
+For Sudanese salad and seed-food types, see the [Tibish, Seinat and snake-melon purpose guide](../guides/sudan-melon-food-purposes.md). It preserves separate harvest stages and incomplete growing inputs.
+
 ## Quick reference
 
 | Decision | Owner |
