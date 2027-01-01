@@ -78,3 +78,9 @@ The Zimbabwe Super Seeds page returned an application shell without readable pro
 Read the original AGRITEX handbook cover and PMV-3 prose on printed page 38. Cover date is April 2008, not the hosting site's upload-path date. Compiler S. Chikobvu; editors F. Gamu and S. Mangena; Department of Agricultural Technical and Extension Services. Its timing remains separate from the supplier's estimate. No quantitative table or figure result adopted in this review, and no historic pesticide or current comparative ranking imported. Mukushi's product page failed browser retrieval and supports no new claim.
 
 Original summaries only; external materials retain their rights. No source asset bundled, seed purchase made or local trial outcome invented. Other listed cultivars and Dube's cultivar table need separate inspection; they are not covered by this review.
+
+## Zimbabwe care and cultivar-table audit follow-up — 2026-12-31
+
+Opened the original author-uploaded PDF through ResearchGate's download link. Its text was available, including printed pages 7 and 9–11. Four prose-supported claims extend the [care owner](../procedures/care-for-pearl-millet.md#zimbabwe-soil). No numeric yield, photograph-derived diagnosis, blanket nutrient dose, herbicide or stage-to-calendar conversion adopted.[^dube-zimbabwe-2023]
+
+Table 1 on printed page 3 requires visual reconciliation before adding its maturity data to PMV-3. Direct download returned HTTP 403; the browser screenshot call supplied a reference but no viewable image in this tool output. This is not a completed visual audit. The cultivar page now explicitly says the comparison is not exhaustive. No table quantity added from extraction alone. Obtain a viewable original table and establish timing definitions before reconciling accounts; do not average conflicting ranges. Source prose and table inspection remain separate review scopes.

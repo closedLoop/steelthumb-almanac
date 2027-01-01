@@ -59,7 +59,7 @@ The older production references use Pennisetum glaucum for pearl millet.[^icrisa
 | Layout | [45 cm rows, 10–15 cm plants for ICAR zones A/B above 450 mm rainfall](../procedures/plant-pearl-millet.md#layout); not arid-zone geometry |
 | Zimbabwe establishment | [Dube station method](../procedures/plant-pearl-millet.md#zimbabwe-layout) lacks covering depth; separate [LFSP conventional-row method](../procedures/plant-pearl-millet.md#lfsp-rows) includes [2–3 cm soil cover](../procedures/plant-pearl-millet.md#lfsp-cover). Keep layouts separate. |
 | Nutrients | [Soil/product plan and ICAR nitrogen timing](../procedures/care-for-pearl-millet.md#nitrogen-timing) |
-| Weeds / dry spells | [Hoeing and stage-specific water decisions](../procedures/care-for-pearl-millet.md) |
+| Weeds / dry spells | [Indian care](../procedures/care-for-pearl-millet.md) or [Zimbabwe soil, moisture and weed checks](../procedures/care-for-pearl-millet.md#zimbabwe-soil). |
 | Harvest | [Maturity and mechanical handling](../procedures/harvest-pearl-millet.md), or [Zimbabwe hand threshing and winnowing](../procedures/harvest-pearl-millet.md#zimbabwe-maturity). Threshing readiness does not verify storage moisture. |
 | Storage | [Measured moisture and unresolved measurement protocol](../procedures/harvest-pearl-millet.md#storage-boundary) |
 | Time / yield | No cultivar-specific global maturity interval or yield promise established here. |

@@ -74,7 +74,7 @@ AGRITEX's 2008 PMV-3 account gives 85–90 days to maturity.[^agritex-2008]
 
 ## Use the estimates carefully
 
-These ranges overlap but are not identical. Neither passage defines the timing origin or operational maturity endpoint. Do not average them, silently label them “days from sowing,” or substitute them for the [grain maturity and drying checks](../procedures/harvest-pearl-millet.md). Supplier stock and local performance require current confirmation; a catalog entry is not a promise of availability.
+These two inspected estimates overlap but are not identical. A further cultivar table in Dube et al. still requires visual verification; this comparison is not exhaustive. Neither passage defines the timing origin or operational maturity endpoint. Do not average them, silently label them “days from sowing,” or substitute them for the [grain maturity and drying checks](../procedures/harvest-pearl-millet.md). Supplier stock and local performance require current confirmation; a catalog entry is not a promise of availability.
 
 | Decision | Next step |
 | --- | --- |
