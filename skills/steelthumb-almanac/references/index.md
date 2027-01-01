@@ -240,6 +240,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Heading broccoli](crops/broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
 - [Heading cabbage](crops/cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
 - [Herb fennel: leaves and seed](crops/herb-fennel.md): A shared herb-fennel hub with separate leaf and seed harvest choices.
+- [Hills wirilda — Acacia retinodes](crops/hills-wirilda.md): A narrowly identified seed-crop research hub separated from older swamp-wattle usage.
 - [Holy basil (Ocimum tenuiflorum)](crops/holy-basil.md): Culinary leaf reference with named Rama propagation and explicit tulsi identity boundaries.
 - [Honeyberry](crops/honeyberry.md): Cold-hardy edible Lonicera caerulea (haskap / blue honeysuckle) requiring genetically compatible cross-pollinators, overlapping bloom windows, and post-blue ripening checks.
 - [Honeybush (Cyclopia spp.)](crops/honeybush.md): Cape Floristic Region endemic fynbos legume shrubs (Cyclopia intermedia, C. genistoides, C. subternata) adapted to acidic low-phosphorus sandstone and coastal sands, processed by chopping and high-temperature oxidation for caffeine-free honey-scented herbal tea.
@@ -861,6 +862,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
+- [Check retinodes-labelled stock identity](procedures/check-retinodes-stock-identity.md): Document and resolve a nursery label before selecting species-specific growing guidance.
 - [Check suspected myrtle rust without moving plant material](procedures/check-suspected-myrtle-rust.md): Look for rust-associated signs and obtain regional diagnostic advice before handling suspect growth.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
 - [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
@@ -2320,6 +2322,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Select sweet-cherry rootstocks: Pacific Northwest evidence](guides/sweet-cherry-rootstock-selection-pnw.md): Resolve soil, support and scion interactions before choosing nursery stock.
 - [Selecting black-walnut pollen sources](guides/black-walnut-pollen-selection.md): Interpret flowering records before choosing orchard partners.
 - [Selecting Shum material: preference evidence](guides/shum-variety-selection.md): Distinguish local farmer priorities, consumer taste and experimental establishment settings.
+- [Separate the retinodes-group names](guides/retinodes-name-boundaries.md): Taxonomic boundaries needed before reusing cultivation, pollination or food evidence.
 - [Sesame in Sudan: regional establishment](guides/sesame-sudan.md): Irrigated and rainfed branches with explicit limits on transferring field settings.
 - [Sesame postharvest moisture: evidence and limits](guides/sesame-postharvest-evidence.md): Distinguish commercial cutting and storage targets from a complete household protocol.
 - [Shiitake log moisture: distinguish the mass bases](guides/shiitake-log-moisture-basis.md): Interpret disk moisture, estimated dry mass and baseline weight loss without mixing their denominators.
@@ -2843,6 +2846,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Research Synthesis: Culinary Lavender (Lavandula angustifolia)](sources/lavender-culinary-research.md): Evidence audit covering verified GC-MS camphor chemotype comparisons, RHS/university extension drainage and green-wood pruning consensus, retained clay-amendment disagreements, and open sensory gaps for culinary lavender.
 - [Research Synthesis: Linden Flower (Tilia cordata & Tilia platyphyllos)](sources/linden-flower-research.md): Evidence audit uniting EMA pharmacopoeial identity/adulterant controls, Oregon/UMass/Portland neonicotinoid and honeydew arboriculture warnings, modern LC-MS chemistry, and remaining food-grade pesticide residue gaps for linden flower harvest.
 - [Research Synthesis: Scented Geranium (Pelargonium spp.)](sources/scented-geranium-research.md): Evidence synthesis across RHS botanical collections, US university extension bulletins, USDA GRIN taxonomy, and RHS pathology guides covering tender Pelargonium overwintering routes, physiological oedema management, and clean culinary harvesting.
+- [Retinodes-group research sources and gaps](sources/retinodes-research.md): Name reconciliation and inspection limits for historical food and cultivation accounts.
 - [Rhubarb research sources](sources/rhubarb-research.md): Inspected UK and Minnesota guidance, retained differences and further research decisions.
 - [Riberry research sources and gaps](sources/riberry-research.md): Inspected botanical and regional horticultural evidence with retained production limitations.
 - [Rice bean: inspected Nepal source](sources/rice-bean-research.md): Original source scope and unresolved establishment evidence.

@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-537 candidate names/purposes; 7 queued, 200 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+539 candidate names/purposes; 8 queued, 201 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -373,13 +373,15 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Wattle Seed | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/elegant-wattle.md) | Acacia victoriae pilot added; obtain complete nursery, seed harvest and species-specific food handling. Nine additional species queued separately. Regional/system coverage remains open. See wattleseed-review.md. |
 | Acacia murrayana wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/murrays-wattle.md) | Resolve seed-lot treatment alternatives, nursery environment and transfer; complete local care, harvest and current food-processing evidence. All full growing routes remain open. See murrays-wattle-review.md. |
 | Acacia pycnantha wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/golden-wattle.md) | Complete local transplant and seed-production care, harvest and food-processing methods; retain seedling frost and ecological suitability limits. Protected/container/water-based routes open. See golden-wattle-review.md. |
-| Acacia retinodes wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia retinodes wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/hills-wirilda.md) | Resolve food and cultivation material under current narrow taxon; complete all growing routes. Keep provincialis and uncifolia separate. See retinodes-review.md. |
 | Acacia rivalis wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia saligna wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia microbotrya wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia jennerae wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia coriacea wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia colei wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/coles-wattle.md) | Complete nursery, local establishment and care; resolve production timing and food processing. Variety-specific collection is partial; all global system adaptations remain open. See coles-wattle-review.md. |
+| Acacia provincialis seed-use identity | queued; retinodes-taxonomy-discovery | — | Resolve current species-specific food seed evidence, preparation and home cultivation; do not inherit broad retinodes claims. See retinodes-discovery.csv and retinodes-review.md. |
+| Acacia uncifolia seed-use identity | queued; retinodes-taxonomy-discovery | — | Resolve current species-specific food seed evidence, preparation and home cultivation; do not inherit broad retinodes claims. See retinodes-discovery.csv and retinodes-review.md. |
 
 ## fruit-and-nut
 
