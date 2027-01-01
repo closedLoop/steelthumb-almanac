@@ -2371,6 +2371,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret gooseberry storage and affected-fruit evidence](guides/gooseberry-storage-evidence.md): Historical cultivar observations, commercial-quality context and limits of mildew-specific food advice.
+- [Interpret Kenyan teff trial methods](guides/teff-kenya-trial-methods.md): Plot geometry, flowering and moisture-sampling conventions with unresolved maturity and measurement inputs.
 - [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
 - [Interpret muntries cutting and seed propagation evidence](guides/muntries-propagation-evidence.md): Separate trial branches, rooting endpoints and seed denominators before choosing a nursery protocol.
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.
@@ -2900,6 +2901,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [Kenyan SHEP cabbage evidence](sources/cabbage-kenya-research.md): Inspected 2019 nursery, establishment and harvest guidance with a fertilizer-basis conflict.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
+- [Kenyan teff trial-method evidence](sources/teff-kenya-npt-research.md): Original operations-manual inspection and remaining links to cultivar evaluation and moisture measurement.
 - [Kenyan teff variety-list evidence](sources/teff-kenya-varieties-research.md): Three named releases in the 2025 KEPHIS list, with measurement and availability limits.
 - [Khartoum Galia research source](sources/khartoum-galia-research.md): Arabic source attribution, historical scope and explicit translation of layout and maturity cues.
 - [King oyster: inspected sources, differences and research gaps](sources/king-oyster-research.md): Source-specific instructions and study boundaries, with unresolved claims and research leads distinguished.

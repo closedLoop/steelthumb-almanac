@@ -71,3 +71,5 @@ Current Ethiopian regional manuals and named cultivars are a priority; the older
 [^fao-teff]: [TEF: Post-harvest Operations — Alemayehu Refera, IARO/FAO, reviewed May 2001](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_TEF.pdf).
 
 Kenyan named-release selection now has [official-list evidence](../sources/teff-kenya-varieties-research.md). Local seed availability, trial methods and cultivar-specific management remain unresolved.
+
+The [Kenyan trial-method guide](../guides/teff-kenya-trial-methods.md) now distinguishes specified plot inputs, flowering observation and post-threshing sampling from the still-missing cultivar evaluation results and calibrated moisture method.

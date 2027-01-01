@@ -24,3 +24,5 @@ The maturity column does not define the clock origin or physical endpoint. Grain
 This extends regional selection, not the existing Quncho experiment or A. L. White supplier route. The Ethiopian Ministry manual remained inaccessible in this attempt; it has not been reviewed through a search result. Original factual summaries only, with no table image reproduced. No FieldReport, current-stock assertion or horticultural verification event is created.
 
 [^kephis-teff2025]: [KEPHIS — National Crop Variety List, Kenya, version 5-2-2025; section 59, National Teff Variety List, page 232](https://www.kephis.go.ke/sites/default/files/2025-02/NATIONAL%20CROP%20VARIETY%20LIST-%202025%20EDITION.pdf).
+
+The [Kenyan trial-method guide](../guides/teff-kenya-trial-methods.md) now distinguishes specified plot inputs, flowering observation and post-threshing sampling from the still-missing cultivar evaluation results and calibrated moisture method.

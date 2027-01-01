@@ -195,3 +195,5 @@ If emergence fails, check actual burial depth, measured soil temperature and sur
 [^osu-teff]: [Teff grass for forage: Nitrogen and irrigation requirements — Roseberg, Norberg and Charlton, PNW 709, 2018](https://extension.oregonstate.edu/catalog/pnw-709-teff-grass-forage-nitrogen-irrigation-requirements).
 
 [^adet-teff]: [Sowing methods and seeding rates effects on yield and yield components of Tef at Adet — Mengie, Assefa and Jenber, Heliyon 7, e06519, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8020411/).
+
+For a separate national trial benchmark, see [Kenyan teff trial methods](../guides/teff-kenya-trial-methods.md). Those plot inputs are not a replacement home-plot recommendation.
