@@ -31,3 +31,7 @@ Local timing, planting-material health, soil preparation, mulch installation and
 ## Whole-clump harvest follow-up — 2026-12-31
 
 Reopened original article and downloaded the harvest illustration after browser image retrieval failed. Visually inspected both harvest branches and the bottom handling note. The [lifting task](../procedures/harvest-taro-takii.md) owns three new claims; the early small-corm branch, calendar months and cooking suggestion were not adopted. No fixed digging radius inferred from the drawing. Storage guidance was used only for attached-clump handling, not pit design or shelf life.[^takii-itagi-taro]
+
+## Earthing-up follow-up — 2026-12-31
+
+Reopened the original article and downloaded all three care illustrations after browser image failures. Visually inspected their labels, arrows and operation order. The [earthing-up task](../procedures/earth-up-taro-takii.md) owns four added claims. Calendar months, fertilizer doses, daughter-shoot burial and specialized ebiimo treatment were not adopted. Local fertility remains separate; the task labels that adaptation. Stated intervals retain the preceding operation as their reference event.[^takii-itagi-taro]

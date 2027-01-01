@@ -47,3 +47,19 @@ Reader walk establishes cultivar-specific local readiness first, clears foliage,
 Skill reflection: existing task-boundary and original-image rules handled early-versus-main harvest and storage wording; no amendment needed.
 
 Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,021 concepts), canonical and standalone copied-bundle checks (3,022 documents, 9,736 claims, 18,651 local references each), three claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual image/prose and navigation checks completed. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Takii earthing-up follow-up — 2026-12-31
+
+Codex author review after `326eac7`. Added [earthing-up task](../../../skills/steelthumb-almanac/references/procedures/earth-up-taro-takii.md), four claims, source inspection and crop/planting navigation. Reopened original article and downloaded the actual three care illustrations after browser image failures. Visually compared each claim to labels and panels. Preserved true-leaf stage, soil thickness, interval starting events and mulch-removal leaf stage. No calendar universalization, fertilizer dose, shoot-burial or specialized ebiimo operation adopted.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Earthing-up task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger additions | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and planting navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Reader walk starts with established plants, leaf-stage assessment and separately resolved fertility/water; records each soil movement, monitors the independent film-removal cue, and inspects root damage and drainage before further work. Deductions reflect the editorial separation from source feeding, local inputs and absence of a field trial. Added layers are not a second planting-depth prescription. Symptoms prompt investigation rather than an automatic diagnosis. No blocker for the scoped soil-management task; full nutrition, season, harvest readiness and storage are not closed. Existing evidence not recertified.
+
+Skill reflection: event-relative intervals and original-image inspection were handled by existing rules; no amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,022 concepts), canonical and standalone copied-bundle checks (3,023 documents, 9,740 claims, 18,661 local references each), four claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual graphic-label and navigation review completed. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.

@@ -70,7 +70,7 @@ Use the soil-cover measurement for covering the corm; do not substitute a trench
 
 After planting, record stock, layout, actual soil cover and film installation. Inspect for emerging shoots and carry out the opening step as growth reaches the film; no fixed day count is supplied. The task ends when emerging shoots are exposed and ready for later care. For presprouted corms, obtain the corresponding method rather than burying exposed growth under this unsprouted branch.
 
-If emergence is uneven, inspect failed positions for absent or decayed corms and record soil moisture, cover depth and whether shoots were trapped below film. These are proposed observations, not a disease diagnosis. Seek local advice for repeated loss before replanting. Use the [taro hub](../crops/taro.md) for later care, retaining each route's regional limits; Japanese fertilization, irrigation and earthing-up still need a complete local plan.
+If emergence is uneven, inspect failed positions for absent or decayed corms and record soil moisture, cover depth and whether shoots were trapped below film. These are proposed observations, not a disease diagnosis. Seek local advice for repeated loss before replanting. Use the [taro hub](../crops/taro.md) for later care, retaining each route's regional limits; [Takii earthing-up and mulch removal](earth-up-taro-takii.md) now supplies a care task; fertilization and irrigation still need a local plan.
 
 For a later whole-clump harvest, use [Takii lifting guidance](harvest-taro-takii.md) after confirming local readiness.
 

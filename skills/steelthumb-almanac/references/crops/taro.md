@@ -66,6 +66,7 @@ Use labeled food-crop planting stock and retain its cultivar and source. Common 
 | Starting material | [Healthy hulis](../procedures/plant-care-upland-taro-hawaii.md#stock); [Ishikawa Wase seed-corm evidence](../cultivars/taro-ishikawa-wase.md), a separate partial route |
 | Soil and water | [Deep drained soil](../procedures/plant-care-upland-taro-hawaii.md#soil), [moisture throughout growth](../procedures/plant-care-upland-taro-hawaii.md#water) |
 | Layout / depth | [HGV-18 spacing and planting depth](../procedures/plant-care-upland-taro-hawaii.md#layout); [separate Takii unsprouted-corm route](../procedures/plant-taro-takii.md) |
+| Japanese soil care | [Takii earthing-up and mulch removal](../procedures/earth-up-taro-takii.md), with separate local fertility inputs |
 | Nutrients | [Soil-specific recommendations](../procedures/plant-care-upland-taro-hawaii.md#nutrition) |
 | Harvest | [Upland main-corm maturity and lifting](../procedures/harvest-upland-taro.md); [Takii whole-clump lifting](../procedures/harvest-taro-takii.md) after local readiness is established |
 | Food boundary | [Cook before eating](#cook); [boil culinary corm pieces](../procedures/boil-taro-corm-pieces.md). Leaf preparation and preservation remain open |

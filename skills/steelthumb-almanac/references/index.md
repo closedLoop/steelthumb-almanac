@@ -953,6 +953,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Dry upland rice paddy and prepare for milling](procedures/dry-upland-rice-paddy.md): Nigerian paddy-drying reference with explicit moisture and mill-input gaps.
 - [Dual Harvest of Perishable Cashew Apples and Dry Inshell Nuts, plus Pest Diagnostics](procedures/harvest-cashew.md): Split harvest and orchard diagnostic procedure for Anacardium occidentale: daily on-tree cashew apple picking and immediate 0-5 C cold storage (~90% waste prevention), weekly dry-ground nut pickup, water-float maturity testing, drying inshell nuts to <=8-9% moisture, and Helopeltis/Plocaederus pest triage.
 - [Earth up established kolokasi in the Cyprus field branch](procedures/earth-up-kolokasi-cyprus.md): A documented hoe-based operation with local soil and irrigation prerequisites.
+- [Earth up garden taro using Takii guidance](procedures/earth-up-taro-takii.md): Three source-scoped soil-movement stages and mulch-removal cue after establishment.
 - [Establish a climbing black-pepper vine in a pot](procedures/grow-black-pepper-vine-in-a-pot.md): Singapore-informed container route with unresolved mature geometry and feeding.
 - [Establish a lotus rhizome in a submerged pot](procedures/establish-lotus-rhizome-pot.md): Supplier-scoped rhizome placement and water adjustment, ending at establishment.
 - [Establish a wine cap bed](procedures/establish-wine-cap-bed.md): Separate supplier methods for a hardwood-chip bed and a fall-planted straw bed.
