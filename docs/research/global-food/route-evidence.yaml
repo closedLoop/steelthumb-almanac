@@ -377,3 +377,202 @@ records:
     sha256: e4ccbd889adef1f2b2b5ab3c6714deabbac4c62a481156ff94b6981fd649504d
   - path: skills/steelthumb-almanac/references/sources/fonio-research.md
     sha256: ff6e9e9e04a7350f553aa6ad2cef76b34ada5c3972e35590f1000435d63b31a7
+- id: anise-upper-austria-establishment
+  target_ids:
+  - anise
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - central-europe
+  scope: 'Seven Upper Austrian field-establishment claims: soil-temperature trigger, seed placement and
+    count, established stand and false-seedbed sequence. Practitioner guidance, not an independently inspected
+    field trial.'
+  limits: Actual stock, row/equipment layout, water/feed and regional harvest/drying remain unresolved.
+    Central Europe locates Upper Austria; it does not validate Poland or a climate class. Supplier care
+    and harvest are separate dependencies.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/anise-austria-review.md
+    sha256: d3fdd5d2215eec7d0a03fec9cac5ebb5dd195a7023e7609d1474d534d5bb2f02
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/anise-upper-austria-establishment.md
+    sha256: c47cd79afe65b1a898a65ab551015f6d0a7e2f1cc6e4b8011df277dd097510b8
+  - path: skills/steelthumb-almanac/references/sources/anise-austria-research.md
+    sha256: bc5ca3f07b8dcdedf8ab7354a30b9ccb3c4a9c1e2b6385298314b2abbb658e8b
+  - path: skills/steelthumb-almanac/references/guides/anise-egypt-field-irrigation.md
+    sha256: 258473481707ed66bf0a0ea82cfc6f79a9b426a568793130922e970bf8c0ebbc
+  - path: skills/steelthumb-almanac/references/crops/anise.md
+    sha256: 938a1a7e6888b5f641834e104911d55ad2b58c4d7ca724ed74e36f69c19c1714
+  - path: skills/steelthumb-almanac/references/procedures/sow-anise.md
+    sha256: 13d8297243c10e3592b9080711fcd55a676939ba4a150771094e432d3326c669
+  - path: skills/steelthumb-almanac/references/procedures/tend-anise.md
+    sha256: a79511f3a5db334ae326950f081a568357fc381fcb5130ab3813410071c8f5fa
+  - path: skills/steelthumb-almanac/references/procedures/harvest-anise.md
+    sha256: 4afc9bcc6d595972c4c7c49021356129b0dde24ed69b3ec974ae2d13da39a8ef
+- id: anise-egypt-field-methods
+  target_ids:
+  - anise
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - northeast-africa
+  scope: Nine descriptive claims compare two Egyptian field experiments, retaining sites, stock origins,
+    hill layout, emitter rating and interval, and distinct irrigation runtimes. The studies did not compare
+    irrigation duration as an isolated treatment.
+  limits: No optimum, per-plant dose, water-saving result or salinity threshold. Cultivars, seed depth,
+    thinning stage, hydraulic design, referenced culture methods and food endpoints remain open. Northeast
+    Africa locates Egypt, not Sudan-wide validation; field drip is not hydroponics.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/anise-egypt-review.md
+    sha256: 2b3f995a96efc6f4648afbcc070b2868b53937e54f3fd3667d3f9b977e508c15
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/anise-egypt-field-irrigation.md
+    sha256: 258473481707ed66bf0a0ea82cfc6f79a9b426a568793130922e970bf8c0ebbc
+  - path: skills/steelthumb-almanac/references/sources/anise-egypt-research.md
+    sha256: 8ba3332ac9cbea2ffda6ada4aaef3fed9f3cd83770557064da758c2e102b1a95
+  - path: skills/steelthumb-almanac/references/guides/anise-upper-austria-establishment.md
+    sha256: c47cd79afe65b1a898a65ab551015f6d0a7e2f1cc6e4b8011df277dd097510b8
+  - path: skills/steelthumb-almanac/references/crops/anise.md
+    sha256: 938a1a7e6888b5f641834e104911d55ad2b58c4d7ca724ed74e36f69c19c1714
+  - path: skills/steelthumb-almanac/references/procedures/sow-anise.md
+    sha256: 13d8297243c10e3592b9080711fcd55a676939ba4a150771094e432d3326c669
+  - path: skills/steelthumb-almanac/references/procedures/tend-anise.md
+    sha256: a79511f3a5db334ae326950f081a568357fc381fcb5130ab3813410071c8f5fa
+  - path: skills/steelthumb-almanac/references/procedures/harvest-anise.md
+    sha256: 4afc9bcc6d595972c4c7c49021356129b0dde24ed69b3ec974ae2d13da39a8ef
+- id: nameko-fukushima-long-log-harvest
+  target_ids:
+  - nameko
+  systems:
+  - mushroom-outdoor-log
+  climates: []
+  regions:
+  - japan
+  scope: 'Three Fukushima long-log harvest claims: qualitative cap-opening stage, gentle hand removal
+    from the stem base and bark protection. Kinokkusu closed-cap harvesting remains a distinct source
+    route.'
+  limits: Already authenticated, fruiting cultivated logs are prerequisites. No complete establishment,
+    stage calibration, supplier-specific demonstration, food-storage lifespan or regional performance.
+    Japan locates Fukushima guidance, not Osaka validation. The culinary handoff is separately sourced.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/nameko-fukushima-harvest-review.md
+    sha256: 2a629d61b1fab03535edadd0c4bb2dc85b7df32e2964523b3af1b147db7ef32d
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/harvest-nameko-fukushima.md
+    sha256: b2d421a5f5d1ef86ac6dc9dc5b9845369db64f84ef7590c487eed66be6c71d43
+  - path: skills/steelthumb-almanac/references/sources/nameko-fukushima-research.md
+    sha256: 667a23d7258be053c3c8b076ea9f64217a3d94b8e2dff5f4abcbf151795d266f
+  - path: skills/steelthumb-almanac/references/crops/nameko.md
+    sha256: 3cbebe6d8d5c07e1a4c7e2f001b9d8d8abf220fd693ffa75df410e2ac0b9b638
+  - path: skills/steelthumb-almanac/references/guides/nameko-japanese-log-management.md
+    sha256: 17bd2be62e13c93041f09a382d4e6bb35969e9686fa41ee5197abb7012d04aa7
+  - path: skills/steelthumb-almanac/references/procedures/prepare-nameko-daikon.md
+    sha256: fe1791c46b6c23362c90fbe69616b4027d1ba96fdd64fa2e3939b755bee0f045
+- id: wine-cap-jiangsu-fruiting-controls
+  target_ids:
+  - wine-cap
+  systems: []
+  climates: []
+  regions:
+  - china-taiwan
+  scope: 'Six Jiangsu seasonal-bed control claims: fruiting ambient temperature, air humidity, conditional
+    shed ventilation, CO2 boundary, illuminance and overwintering frost response. Established-bed phase
+    only.'
+  limits: Mixed protected/outdoor context does not identify a complete system configuration; systems and
+    climates remain unassigned. Stock, establishment, sensor/equipment commissioning, watering, frost
+    implementation and food endpoints remain open. China-Taiwan locates Jiangsu, not Taiwan coverage;
+    container and North American methods stay separate.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/wine-cap-jiangsu-review.md
+    sha256: 7056e666fcf0433525e23f854615746bbded1349b457baab40e822d5694ede11
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/wine-cap.md
+    sha256: a41f7bc92c03eac281ac258871cc5fb7cb94c3577671f6529c9cac4be6877582
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md
+    sha256: 91d9d01390962b179a6d44f2d6207dab204011907012b18846ed18ebc811da80
+  - path: skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md
+    sha256: dd9f0bf4d6cfdbf24e52ea57822f42a249b333ca43e76916619a5e9fba6242c5
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md
+    sha256: 99d8353eb988f8af7823d63be377d0745f4f89c94ea6efe21e394622a3ec7c9e
+  - path: skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md
+    sha256: 0be2a8ee2366733c35d11fea5692c1c509c01bafbb6a5dc0fdbc6b139385f248
+  - path: skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md
+    sha256: 777725c23d69e6e2a575ab088e81202aa7cfebd8f2db7a879c31a297f0a0545f
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-container-planning.md
+    sha256: 89b469e3ce3a89b74d0c64e8161aefc405e287fd857a426bc4d54aba5a8e1b8d
+  - path: skills/steelthumb-almanac/references/procedures/care-for-wine-cap-bed.md
+    sha256: d2ffca6b362504cb00312734ccba4d7f3a6bdb0afd5e5a894dfbbb51b10e074b
+- id: wine-cap-jiangsu-harvest-reset
+  target_ids:
+  - wine-cap
+  systems: []
+  climates: []
+  regions:
+  - china-taiwan
+  scope: 'Five Jiangsu harvest and between-flush claims: pre-veil-rupture maturity, supported gentle removal,
+    selection and cooling, surface restoration and timed watering rest. Harvest and reset remain separate
+    tasks.'
+  limits: Mixed seasonal-bed context leaves system configuration and climate unassigned. Identity, cooking,
+    storage lifespan, original casing, rest ventilation and spray implementation remain dependencies.
+    No safe shelf life, annual renewal dose or guaranteed repeat crop. Jiangsu location does not establish
+    Taiwan performance.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/wine-cap-jiangsu-harvest-review.md
+    sha256: 039ddde84e8999ac81074feb01319cf8a68ef26a6a54753cce4469e58a66f8b3
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/wine-cap.md
+    sha256: a41f7bc92c03eac281ac258871cc5fb7cb94c3577671f6529c9cac4be6877582
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md
+    sha256: 91d9d01390962b179a6d44f2d6207dab204011907012b18846ed18ebc811da80
+  - path: skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md
+    sha256: dd9f0bf4d6cfdbf24e52ea57822f42a249b333ca43e76916619a5e9fba6242c5
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md
+    sha256: 99d8353eb988f8af7823d63be377d0745f4f89c94ea6efe21e394622a3ec7c9e
+  - path: skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md
+    sha256: 0be2a8ee2366733c35d11fea5692c1c509c01bafbb6a5dc0fdbc6b139385f248
+  - path: skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md
+    sha256: 777725c23d69e6e2a575ab088e81202aa7cfebd8f2db7a879c31a297f0a0545f
+  - path: skills/steelthumb-almanac/references/procedures/harvest-wine-cap.md
+    sha256: 7af33a809d9253718e9a73013839d09649e09345635c86c06db90ab991ac6df9
+  - path: skills/steelthumb-almanac/references/procedures/care-for-wine-cap-bed.md
+    sha256: d2ffca6b362504cb00312734ccba4d7f3a6bdb0afd5e5a894dfbbb51b10e074b
+- id: wine-cap-jiangsu-materials-casing
+  target_ids:
+  - wine-cap
+  systems:
+  - mushroom-outdoor-bed
+  climates: []
+  regions:
+  - china-taiwan
+  scope: 'Seven material/casing claims: three raw-input handling requirements and four Jiangsu casing
+    specifications or timing conditions. The outdoor-bed tag locates the explicitly open-field casing
+    branch only; protected-bed timing is also compared without a greenhouse configuration tag.'
+  limits: Protected sawdust layering versus later casing remains unresolved. No full substrate recipe,
+    casing treatment, moisture test, sterilization process or standards-compliance certification. Raw-material
+    dryness is not a live-culture target; initial depth is not a recurring top-up. No climate inferred
+    or Taiwan suitability claimed.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/wine-cap-jiangsu-materials-review.md
+    sha256: 7b61af70f9c55e3c0b014e024b6912aaea79880b14686925912a3587035fc7ea
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/wine-cap.md
+    sha256: a41f7bc92c03eac281ac258871cc5fb7cb94c3577671f6529c9cac4be6877582
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md
+    sha256: 91d9d01390962b179a6d44f2d6207dab204011907012b18846ed18ebc811da80
+  - path: skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md
+    sha256: dd9f0bf4d6cfdbf24e52ea57822f42a249b333ca43e76916619a5e9fba6242c5
+  - path: skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md
+    sha256: 99d8353eb988f8af7823d63be377d0745f4f89c94ea6efe21e394622a3ec7c9e
+  - path: skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md
+    sha256: 0be2a8ee2366733c35d11fea5692c1c509c01bafbb6a5dc0fdbc6b139385f248
+  - path: skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md
+    sha256: 777725c23d69e6e2a575ab088e81202aa7cfebd8f2db7a879c31a297f0a0545f
+  - path: skills/steelthumb-almanac/references/sources/mushroom-substrate-china-research.md
+    sha256: 2953bab751e8c595cc36345c4515d4b86bc5b1b7de6318fc550bd53aee6eb473

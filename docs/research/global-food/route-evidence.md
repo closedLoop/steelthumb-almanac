@@ -42,3 +42,5 @@ Next backfill one reviewed route at a time, preserving named material, season/sy
 ## Recorded backfill reviews
 
 - [Staples, Japanese goumi and watercress](route-backfill-staples-goumi-watercress.md): five manually scoped additions, including a postharvest task with unassigned cultivation axes.
+
+- [Regional anise and mushrooms](route-backfill-anise-mushrooms.md): six manually scoped additions, preserving partial tasks and mixed-system limitations.

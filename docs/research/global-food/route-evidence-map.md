@@ -4,9 +4,49 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-13 map records refer to 10 of 557 candidate names/purposes; 547 have no map record yet. These are mapping counts, not research-quality counts.
+19 map records refer to 13 of 557 candidate names/purposes; 544 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
+
+### anise-egypt-field-methods
+
+Targets: anise. Mapped: 2027-01-01.
+
+Nine descriptive claims compare two Egyptian field experiments, retaining sites, stock origins, hill layout, emitter rating and interval, and distinct irrigation runtimes. The studies did not compare irrigation duration as an isolated treatment.
+
+**Not established:** No optimum, per-plant dose, water-saving result or salinity threshold. Cultivars, seed depth, thinning stage, hydraulic design, referenced culture methods and food endpoints remain open. Northeast Africa locates Egypt, not Sudan-wide validation; field drip is not hydroponics.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: northeast-africa.
+
+[Scoped review](../../../docs/research/global-food/anise-egypt-review.md). Snapshotted concept files:
+
+- [anise-egypt-field-irrigation](../../../skills/steelthumb-almanac/references/guides/anise-egypt-field-irrigation.md)
+- [anise-egypt-research](../../../skills/steelthumb-almanac/references/sources/anise-egypt-research.md)
+- [anise-upper-austria-establishment](../../../skills/steelthumb-almanac/references/guides/anise-upper-austria-establishment.md)
+- [anise](../../../skills/steelthumb-almanac/references/crops/anise.md)
+- [sow-anise](../../../skills/steelthumb-almanac/references/procedures/sow-anise.md)
+- [tend-anise](../../../skills/steelthumb-almanac/references/procedures/tend-anise.md)
+- [harvest-anise](../../../skills/steelthumb-almanac/references/procedures/harvest-anise.md)
+
+### anise-upper-austria-establishment
+
+Targets: anise. Mapped: 2027-01-01.
+
+Seven Upper Austrian field-establishment claims: soil-temperature trigger, seed placement and count, established stand and false-seedbed sequence. Practitioner guidance, not an independently inspected field trial.
+
+**Not established:** Actual stock, row/equipment layout, water/feed and regional harvest/drying remain unresolved. Central Europe locates Upper Austria; it does not validate Poland or a climate class. Supplier care and harvest are separate dependencies.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: central-europe.
+
+[Scoped review](../../../docs/research/global-food/anise-austria-review.md). Snapshotted concept files:
+
+- [anise-upper-austria-establishment](../../../skills/steelthumb-almanac/references/guides/anise-upper-austria-establishment.md)
+- [anise-austria-research](../../../skills/steelthumb-almanac/references/sources/anise-austria-research.md)
+- [anise-egypt-field-irrigation](../../../skills/steelthumb-almanac/references/guides/anise-egypt-field-irrigation.md)
+- [anise](../../../skills/steelthumb-almanac/references/crops/anise.md)
+- [sow-anise](../../../skills/steelthumb-almanac/references/procedures/sow-anise.md)
+- [tend-anise](../../../skills/steelthumb-almanac/references/procedures/tend-anise.md)
+- [harvest-anise](../../../skills/steelthumb-almanac/references/procedures/harvest-anise.md)
 
 ### bambara-cameroon-historical-patterns
 
@@ -170,6 +210,24 @@ Contexts: systems: hydroponic-deep-water; climates: not assigned; regions: not a
 - [home-hydroponic-lettuce-research](../../../skills/steelthumb-almanac/references/sources/home-hydroponic-lettuce-research.md)
 - [leaf-lettuce](../../../skills/steelthumb-almanac/references/crops/leaf-lettuce.md)
 
+### nameko-fukushima-long-log-harvest
+
+Targets: nameko. Mapped: 2027-01-01.
+
+Three Fukushima long-log harvest claims: qualitative cap-opening stage, gentle hand removal from the stem base and bark protection. Kinokkusu closed-cap harvesting remains a distinct source route.
+
+**Not established:** Already authenticated, fruiting cultivated logs are prerequisites. No complete establishment, stage calibration, supplier-specific demonstration, food-storage lifespan or regional performance. Japan locates Fukushima guidance, not Osaka validation. The culinary handoff is separately sourced.
+
+Contexts: systems: mushroom-outdoor-log; climates: not assigned; regions: japan.
+
+[Scoped review](../../../docs/research/global-food/nameko-fukushima-harvest-review.md). Snapshotted concept files:
+
+- [harvest-nameko-fukushima](../../../skills/steelthumb-almanac/references/procedures/harvest-nameko-fukushima.md)
+- [nameko-fukushima-research](../../../skills/steelthumb-almanac/references/sources/nameko-fukushima-research.md)
+- [nameko](../../../skills/steelthumb-almanac/references/crops/nameko.md)
+- [nameko-japanese-log-management](../../../skills/steelthumb-almanac/references/guides/nameko-japanese-log-management.md)
+- [prepare-nameko-daikon](../../../skills/steelthumb-almanac/references/procedures/prepare-nameko-daikon.md)
+
 ### pea-indoor-environment
 
 Targets: pea-shoots. Mapped: 2027-01-01.
@@ -247,6 +305,68 @@ Contexts: systems: hydroponic-noncirculating; climates: not assigned; regions: n
 - [watercress](../../../skills/steelthumb-almanac/references/crops/watercress.md)
 - [watercress-research](../../../skills/steelthumb-almanac/references/sources/watercress-research.md)
 
+### wine-cap-jiangsu-fruiting-controls
+
+Targets: wine-cap. Mapped: 2027-01-01.
+
+Six Jiangsu seasonal-bed control claims: fruiting ambient temperature, air humidity, conditional shed ventilation, CO2 boundary, illuminance and overwintering frost response. Established-bed phase only.
+
+**Not established:** Mixed protected/outdoor context does not identify a complete system configuration; systems and climates remain unassigned. Stock, establishment, sensor/equipment commissioning, watering, frost implementation and food endpoints remain open. China-Taiwan locates Jiangsu, not Taiwan coverage; container and North American methods stay separate.
+
+Contexts: systems: not assigned; climates: not assigned; regions: china-taiwan.
+
+[Scoped review](../../../docs/research/global-food/wine-cap-jiangsu-review.md). Snapshotted concept files:
+
+- [wine-cap](../../../skills/steelthumb-almanac/references/crops/wine-cap.md)
+- [wine-cap-jiangsu-fruiting](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md)
+- [wine-cap-jiangsu-research](../../../skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md)
+- [wine-cap-jiangsu-materials](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md)
+- [harvest-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md)
+- [reset-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md)
+- [wine-cap-container-planning](../../../skills/steelthumb-almanac/references/guides/wine-cap-container-planning.md)
+- [care-for-wine-cap-bed](../../../skills/steelthumb-almanac/references/procedures/care-for-wine-cap-bed.md)
+
+### wine-cap-jiangsu-harvest-reset
+
+Targets: wine-cap. Mapped: 2027-01-01.
+
+Five Jiangsu harvest and between-flush claims: pre-veil-rupture maturity, supported gentle removal, selection and cooling, surface restoration and timed watering rest. Harvest and reset remain separate tasks.
+
+**Not established:** Mixed seasonal-bed context leaves system configuration and climate unassigned. Identity, cooking, storage lifespan, original casing, rest ventilation and spray implementation remain dependencies. No safe shelf life, annual renewal dose or guaranteed repeat crop. Jiangsu location does not establish Taiwan performance.
+
+Contexts: systems: not assigned; climates: not assigned; regions: china-taiwan.
+
+[Scoped review](../../../docs/research/global-food/wine-cap-jiangsu-harvest-review.md). Snapshotted concept files:
+
+- [wine-cap](../../../skills/steelthumb-almanac/references/crops/wine-cap.md)
+- [wine-cap-jiangsu-fruiting](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md)
+- [wine-cap-jiangsu-research](../../../skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md)
+- [wine-cap-jiangsu-materials](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md)
+- [harvest-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md)
+- [reset-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md)
+- [harvest-wine-cap](../../../skills/steelthumb-almanac/references/procedures/harvest-wine-cap.md)
+- [care-for-wine-cap-bed](../../../skills/steelthumb-almanac/references/procedures/care-for-wine-cap-bed.md)
+
+### wine-cap-jiangsu-materials-casing
+
+Targets: wine-cap. Mapped: 2027-01-01.
+
+Seven material/casing claims: three raw-input handling requirements and four Jiangsu casing specifications or timing conditions. The outdoor-bed tag locates the explicitly open-field casing branch only; protected-bed timing is also compared without a greenhouse configuration tag.
+
+**Not established:** Protected sawdust layering versus later casing remains unresolved. No full substrate recipe, casing treatment, moisture test, sterilization process or standards-compliance certification. Raw-material dryness is not a live-culture target; initial depth is not a recurring top-up. No climate inferred or Taiwan suitability claimed.
+
+Contexts: systems: mushroom-outdoor-bed; climates: not assigned; regions: china-taiwan.
+
+[Scoped review](../../../docs/research/global-food/wine-cap-jiangsu-materials-review.md). Snapshotted concept files:
+
+- [wine-cap](../../../skills/steelthumb-almanac/references/crops/wine-cap.md)
+- [wine-cap-jiangsu-fruiting](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-fruiting.md)
+- [wine-cap-jiangsu-research](../../../skills/steelthumb-almanac/references/sources/wine-cap-jiangsu-research.md)
+- [wine-cap-jiangsu-materials](../../../skills/steelthumb-almanac/references/guides/wine-cap-jiangsu-materials.md)
+- [harvest-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/harvest-wine-cap-jiangsu.md)
+- [reset-wine-cap-jiangsu](../../../skills/steelthumb-almanac/references/procedures/reset-wine-cap-jiangsu.md)
+- [mushroom-substrate-china-research](../../../skills/steelthumb-almanac/references/sources/mushroom-substrate-china-research.md)
+
 ## Mapping gaps by axis
 
 Counts show records tagged with each context. Zero means no map record, not no evidence or unsuitable cultivation. Multiple tags do not prove every combination.
@@ -255,7 +375,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 7 |
+| outdoor-ground-bed | 9 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -273,8 +393,8 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | microgreen-substrate-tray | 1 |
 | microgreen-mat | 0 |
 | mushroom-indoor-substrate | 0 |
-| mushroom-outdoor-log | 0 |
-| mushroom-outdoor-bed | 0 |
+| mushroom-outdoor-log | 1 |
+| mushroom-outdoor-bed | 1 |
 | perennial-orchard-agroforestry | 0 |
 | aquatic-food-culture | 0 |
 
@@ -305,12 +425,12 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | Context | Map records |
 | --- | ---: |
 | california-pacific | 0 |
-| japan | 1 |
+| japan | 2 |
 | east-africa | 1 |
 | canada | 0 |
 | nordic | 1 |
-| northeast-africa | 0 |
-| central-europe | 0 |
+| northeast-africa | 1 |
+| central-europe | 1 |
 | east-mediterranean | 3 |
 | north-africa-maghreb | 0 |
 | west-africa-sahel | 0 |
@@ -323,7 +443,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | west-asia-arabia-iran | 0 |
 | central-asia | 0 |
 | south-asia-himalaya | 0 |
-| china-taiwan | 0 |
+| china-taiwan | 3 |
 | korea | 0 |
 | southeast-asia-mainland | 0 |
 | southeast-asia-maritime | 0 |
