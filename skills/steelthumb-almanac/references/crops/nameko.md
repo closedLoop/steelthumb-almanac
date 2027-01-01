@@ -39,6 +39,7 @@ Use labeled cultivated spawn and retain its strain/batch identity. This profile 
 | Site | [Shaded ground contact after inoculation](../procedures/grow-nameko-on-logs.md#incubate) |
 | Moisture | [Rainfall/sprinkler guidance](../procedures/grow-nameko-on-logs.md#water); no substrate-moisture percentage established |
 | Fruiting | [Fall monitoring](../procedures/grow-nameko-on-logs.md#season); no guaranteed calendar or yield |
+| Food | [Cooked nameko with grated daikon](../procedures/prepare-nameko-daikon.md); culinary sequence and separate general cold handling, with finished-dish shelf life unresolved. |
 | Harvest | [Lift logs and twist off young clusters](../procedures/grow-nameko-on-logs.md#harvest) after identity confirmation |
 
 [Grow on logs](../procedures/grow-nameko-on-logs.md) · [Japanese seasonal log management](../guides/nameko-japanese-log-management.md) · [Inspected source details](../sources/nameko-research.md).
@@ -49,7 +50,7 @@ Use labeled cultivated spawn and retain its strain/batch identity. This profile 
 
 ## Open coverage
 
-Japanese regional production and culinary evidence, exact species synonymy, climate suitability outside the supplier context, block preparation and readiness, full fruiting-room control, food preparation/storage and contamination diagnosis remain open. Hydroponic, aquaponic and aeroponic plant recipes are not fungal-substrate recipes. No market yield, household outcome or global suitability is claimed.
+Further Japanese regional production and food-preservation evidence, exact species synonymy, climate suitability outside the supplier context, block preparation and readiness, full fruiting-room control, food preparation/storage and contamination diagnosis remain open. Hydroponic, aquaponic and aeroponic plant recipes are not fungal-substrate recipes. No market yield, household outcome or global suitability is claimed.
 
 
 [^ff-pholiota]: [Field & Forest Products — Edible Pholiota Mushrooms: Chestnut and Nameko, 5 September 2025](https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/).

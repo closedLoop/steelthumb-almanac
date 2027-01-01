@@ -1891,6 +1891,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
+- [Prepare nameko with grated daikon, Yamagata style](procedures/prepare-nameko-daikon.md): A regional cooked dish with separate general cold-handling guidance and explicit storage limits.
 - [Prepare oyster paddy-straw bags using North Goa guidance](procedures/prepare-oyster-paddy-straw-goa.md): Regional thermal preparation, wet-mass spawning inputs and incubation conditions; unresolved operational details retained.
 - [Prepare refrigerated horseradish sauce](procedures/prepare-refrigerated-horseradish-sauce.md): NCHFP small-batch formulation with sterile jars, specified vinegar and refrigeration.
 - [Prepare semi-hardwood muntries cuttings](procedures/prepare-muntries-cuttings.md): Material selection and leaf removal for a separately planned propagation route.
@@ -2868,6 +2869,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mâche research sources](sources/mache-research.md): Inspected supplier routes, differences and system coverage limits.
 - [Nagano peach bag-removal research](sources/peach-colour-research.md): Inspected colour-management manual with diagram, timing and transfer limits.
 - [Nameko block cultivation: inspected Kinokkusu evidence](sources/nameko-block-research.md): Fruiting sequence and explicit boundaries around substrate production and yield.
+- [Nameko food preparation and storage evidence](sources/nameko-food-research.md): Yamagata recipe and visually inspected quality-storage leaflet, with general FDA handling kept separate.
 - [Nameko research sources](sources/nameko-research.md): Supplier identity and original outdoor-log instruction inspection with contradictions retained.
 - [Napa cabbage research sources](sources/napa-research.md): Regional route distinctions, harvest purpose and unresolved operational inputs.
 - [Naranjilla: Bayreuth greenhouse evidence](sources/naranjilla-pollination-research.md): Original pollination, photoperiod and seasonal fruit-quality manuscripts with explicit method and applicability limits.
