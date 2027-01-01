@@ -30,6 +30,10 @@ TNAU identifies ragi or finger millet as Eleusine coracana.[^tnau-finger]
 
 Scope: mature cultivated grain. This is not the same crop as [pearl millet](pearl-millet.md), and its field instructions do not establish microgreen, forage or malting methods. Retain named seed stock and the actual local season. The collection begins with Uganda, while keeping Indian method additions explicit.
 
+## Named material
+
+[Zuva](../cultivars/finger-millet-zuva.md) is a Zimbabwe supplier-listed option with separate flowering and maturity estimates. Its local planting directions and performance remain unresolved.
+
 ## Quick reference
 
 | Decision | Owner / boundary |
@@ -47,7 +51,7 @@ Scope: mature cultivated grain. This is not the same crop as [pearl millet](pear
 
 [Plant](../procedures/plant-finger-millet.md) → [care](../procedures/care-for-finger-millet.md) → [harvest](../procedures/harvest-finger-millet.md) · [Sources](../sources/finger-millet-research.md).
 
-Cultivar duration and performance, numeric germination conditions, irrigation amounts, containers, protected production and recirculating systems remain research tasks. Neither a successful field recommendation nor the label “drought tolerant” supplies a controlled-system recipe. No yield guarantee, nutrient-composition profile or child-feeding/health advice is authored here.
+Locally verified cultivar duration and performance, numeric germination conditions, irrigation amounts, containers, protected production and recirculating systems remain research tasks. Neither a successful field recommendation nor the label “drought tolerant” supplies a controlled-system recipe. No yield guarantee, nutrient-composition profile or child-feeding/health advice is authored here.
 
 
 [^tnau-finger]: [TNAU Agritech — Crop Production, Ragi](https://agritech.tnau.ac.in/agriculture/millets_ragi.html).

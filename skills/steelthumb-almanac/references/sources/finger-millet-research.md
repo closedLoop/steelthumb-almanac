@@ -57,3 +57,10 @@ Read AGRITEX's original finger-millet planting prose on printed page 41 and its 
 
 [^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf).
 [^agritex-2008]: [AGRITEX — Farm Management Handbook, Section C Crop Production (April 2008)](https://news.pindula.co.zw/wp-content/uploads/2023/02/Zimbabwe-Farm-Management-Handbook-Agritex.pdf), compiled by S. Chikobvu, edited by F. Gamu and S. Mangena.
+
+<a id="zuva-review"></a>
+## Zuva supplier inspection — 2026-12-31
+
+Opened K2 Zimbabwe's original product page and inspected its title and description. Three claims in the [Zuva entry](../cultivars/finger-millet-zuva.md) retain supplier attribution and distinguish flowering from maturity. No trial environment or timing origin is supplied; no current stock, planting-depth resolution or measured performance is asserted. Numerical yield, panicle mass and seed-weight claims were not adopted. Original factual summaries only, with no product image reproduced.
+
+Also opened ICAR-IIMR's [Finger Millet Extension Folder 6](https://millets.res.in/technologies/brochures/Finger_Millet_Brochure.pdf), compiled by Ganapathy KN, Sangappa, Swarna Ronanki and Vilas A. Tonapi. Its Indian production context does not resolve the Zimbabwe seed-lot depth conflict. No new claim derives from it in this update, and no cultivar-table visual audit was performed. Search snippets from other manuals remain discovery leads, not inspected evidence.

@@ -646,6 +646,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Yacon — Quinault](cultivars/yacon-quinault.md): Breeder-origin yacon selection with scoped traits and explicit comparison limits.
 - [Yardlong bean Red Noodle](cultivars/yardlong-bean-red-noodle.md): A red-podded selection that requires cultivar-specific harvest interpretation.
 - [Yukon Gold potato](cultivars/yukon-gold-potato.md): Named Yukon Gold cultivar; “Yukon potatoes” is interpreted as Yukon Gold pending an actual planting label.
+- [Zuva finger millet](cultivars/finger-millet-zuva.md): Zimbabwe supplier-listed finger millet with distinct flowering and maturity estimates.
 - [Łutówka sour cherry](cultivars/lutowka-sour-cherry.md): Polish processing-oriented cultivar with a distinct unresolved pruning input.
 
 ## Procedures
