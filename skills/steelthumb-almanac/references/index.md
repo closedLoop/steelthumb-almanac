@@ -1827,6 +1827,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant tepary beans in a Southwest garden](procedures/plant-tepary-bean.md): Summer-rain establishment with a retained source-depth conflict.
 - [Plant tomatillo transplants](procedures/plant-tomatillo.md): Separate bed layout and container options for hardened own-root plants.
 - [Plant turmeric rhizomes](procedures/plant-turmeric.md): Florida container and separate Tamil Nadu field establishment branches.
+- [Plant unsprouted taro using Takii guidance](procedures/plant-taro-takii.md): A prepared-ground Japanese planting option with explicit spacing, cover and mulch branch.
 - [Plant urdbean: separate Indian field routes](procedures/plant-urdbean.md): Season-specific line sowing with TNAU alternatives kept distinct.
 - [Plant vegetable-purpose guar](procedures/plant-guar.md): Keep Florida direct seeding and Tamil Nadu ridge guidance separately scoped.
 - [Plant white lupin: Lower Saxony field settings](procedures/plant-white-lupin.md): White-lupin establishment with viable-seed density and regional timing kept explicit.
@@ -2980,6 +2981,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet-sorghum research sources](sources/sweet-sorghum-research.md): Inspected Kentucky originals and named supplier guidance, with processing gaps retained.
 - [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
 - [Takayama mana research notes](sources/takayama-mana-research.md): Original-source inspection, local harvest scope and unresolved establishment and preservation decisions.
+- [Takii taro planting: inspected source](sources/takii-taro-research.md): Original planting diagrams, distinct dimensions and a bounded unsprouted-corm branch.
 - [Tamarillo Research Notes and Source Registry](sources/tamarillo-research.md)
 - [Tamarind Research Sources](sources/tamarind-research.md): Verified HTTP 200 USDA GRIN taxonomy, Fairchild and UF/IFAS extension profiles, ICAR-NBPGR cultivar monograph, sodic soil field evaluation, SciELO seed-coat scarification research, FAO AGRIS bruchid pest records, and ASPCApro/Merck Veterinary tartaric acid canine toxicology references.
 - [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.

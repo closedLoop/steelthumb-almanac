@@ -15,3 +15,19 @@ Deductions: retail-stock equivalence, local season, complete nursery, depth and 
 Skill reflection: the existing visual-inspection and measurement-basis rules prevented ambiguous diagrams and inaccessible originals from becoming numeric advice. No skill amendment needed.
 
 Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,018 concepts), canonical and standalone copied-bundle checks (3,019 documents, 9,730 claims, 18,631 local references each), four claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual passage, image-label and navigation review completed. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Separate Takii ground-planting route — 2026-12-31
+
+Codex author review after `d702b37`. Added [planting task](../../../skills/steelthumb-almanac/references/procedures/plant-taro-takii.md), [source ledger](../../../skills/steelthumb-almanac/references/sources/takii-taro-research.md), three claims and incoming navigation. Original Takii article and author attribution read; actual fertilizer-furrow and planting/mulch images downloaded and visually inspected. Alternative text mislabels trench width as plant spacing: adopted the prose's plant distance and actual diagram's furrow interval instead. Soil cover retained separately from lower placement/excavation dimensions; no averaging or inferred datum. No fertilizer rate from unspecified spoon/handful quantities adopted.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Planting task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| New source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and cultivar navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Reader walk starts with identified unsprouted stock and prepared ground, resolves local timing/film installation, preserves the layout and covering basis, and exposes emerging shoots through film. Failed positions prompt inspection of stock condition, moisture, depth and trapped shoots. Deductions: local soil/care inputs, stock equivalence and no measured performance. This task does not complete presprouting or overwrite the ambiguous Shimizu diagram. No blocker within the bounded planting task; no new field or global coverage claim.
+
+Skill reflection: visual verification was essential because image alternative text mislabeled a measurement. Existing skill instructions already require original graphic inspection; no amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,020 concepts), canonical and standalone copied-bundle checks (3,021 documents, 9,733 claims, 18,640 local references each), three claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Manual prose/diagram and navigation checks completed. Full OKF/PROV conformance, independent review, field efficacy and global completeness remain untested.

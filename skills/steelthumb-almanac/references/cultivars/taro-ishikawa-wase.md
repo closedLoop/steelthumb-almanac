@@ -73,6 +73,8 @@ Its presprouting illustration shows a 5–6 cm shoot with leaves not yet open at
 <a id="furrows"></a>
 Its planting diagram labels 90–100 cm between furrows.[^shimizu-taro]
 
+A [separate Takii ground-planting option](../procedures/plant-taro-takii.md) supplies a different source-owned layout. It does not resolve the Shimizu diagram or prove clone-specific performance.
+
 ## Use the establishment evidence
 
 The illustrations supply reference points, not a complete planting task. Obtain local timing, a full presprouting setup, temperature/moisture management, within-row spacing and an explicit soil-cover datum. Do not use shoot length as burial depth or furrow interval as plant spacing. The inspected planting diagram does not resolve the depth datum clearly enough for adoption here.
