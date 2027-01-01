@@ -839,6 +839,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care, environmental control, strain monitoring, and cadmium risk management for almond mushroom](procedures/care-for-almond-mushroom.md)
 - [Care, misty humidity control, ventilation, and mold prevention for wood ear mushrooms](procedures/care-for-wood-ear.md)
 - [Care, water management, disease diagnostics, and sanitation for Agaricus bisporus](procedures/care-for-button-cremini-portobello.md)
+- [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
@@ -2177,6 +2178,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
 - [Jute-mallow food-use boundaries by growth stage](guides/jute-mallow-food-stage-boundaries.md): Distinguish established leaf harvest from seedlings, seeds and pods using Japanese public guidance.
+- [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
@@ -2567,6 +2569,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
+- [Kenyan amaranth field and food-context sources](sources/kenyan-amaranth-field-context.md): Juja/Thika harvest leaflet and Busia/Tharaka-Nithi project report with explicit evidence boundaries.
 - [Kenyan amaranth variety-list evidence](sources/kenyan-amaranth-variety-list.md): Inspected register identities with maturity, yield and applicability limits.
 - [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.

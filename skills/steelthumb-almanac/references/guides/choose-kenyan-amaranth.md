@@ -46,3 +46,7 @@ No new species or global climate suitability is inferred from these four names. 
 
 
 [^kephis-amaranth2025]: [KEPHIS — National Crop Variety List, version 5-2-2025, section 48, pp. 221–222](https://www.kephis.go.ke/sites/default/files/2025-02/NATIONAL%20CROP%20VARIETY%20LIST-%202025%20EDITION.pdf).
+
+## Local preferences as research context
+
+The [Busia project-visit account](kenyan-amaranth-cowpea-food-context.md) raises bird damage, lodging and food-use questions. It is not a comparative trial or a verified mapping between every project name and register code.

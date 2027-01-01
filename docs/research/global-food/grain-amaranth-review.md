@@ -42,3 +42,7 @@ Follow-up validation passed: repository and standalone-copy checks **659 documen
 ## Kenyan named-material follow-up
 
 The [2025 register identity review](kenyan-amaranth-varieties-review.md) adds cultivar navigation and a selection workflow. It does not revalidate this earlier growing route or establish that its trial material was one of those selections.
+
+## Kenyan harvest and food-context follow-up
+
+The [Juja/Thika cutting and Busia food-context review](kenyan-amaranth-harvest-context-review.md) adds a bounded harvest task and attributed local accounts. Named-material establishment and complete postharvest processing remain unresolved.

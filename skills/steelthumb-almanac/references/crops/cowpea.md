@@ -122,3 +122,7 @@ Choose a harvest purpose before following a layout. The leaf and grain branches 
 For long immature pods, see the separate [yardlong-bean collection](yardlong-bean.md), which retains its own cultivar and regional settings.
 
 Related crop: [Bambara groundnut](bambara-groundnut.md) forms underground pods and has separate establishment and harvest guidance.
+
+## Kenyan field and food context
+
+[Local selection and food-use accounts](../guides/kenyan-amaranth-cowpea-food-context.md) preserve named source and community-group credit without supplying a recipe or a universal performance ranking. [Source limitations](../sources/kenyan-amaranth-field-context.md).

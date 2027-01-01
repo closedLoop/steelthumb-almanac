@@ -62,3 +62,7 @@ For mature seed, see the separate [grain-amaranth collection](grain-amaranth.md)
 ## Kenyan named planting material
 
 See [the selection guide](../guides/choose-kenyan-amaranth.md) and [register evidence](../sources/kenyan-amaranth-variety-list.md). [KK Livokoyi](../cultivars/amaranth-kk-livokoyi.md) · [KK Mrambi](../cultivars/amaranth-kk-mrambi.md) · [KAT Gold](../cultivars/amaranth-kat-gold.md) · [Terere Smart](../cultivars/amaranth-terere-smart.md). These identity records do not supply cultivar-specific sowing settings or make the existing procedures tested routes for those selections.
+
+## Kenyan field and food context
+
+[Local selection and food-use accounts](../guides/kenyan-amaranth-cowpea-food-context.md) preserve named source and community-group credit without supplying a recipe or a universal performance ranking. [Source limitations](../sources/kenyan-amaranth-field-context.md).
