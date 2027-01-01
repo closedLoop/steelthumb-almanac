@@ -79,12 +79,12 @@ steelthumb:
 | Support | [Low trellis task](../procedures/train-muntries-trellis.md); established plants only. |
 | Pollination | [Study limitations and stock questions](../guides/muntries-pollination.md); plant count alone does not resolve donor identity. |
 | Fruit readiness | <a id="ripeness"></a>Fielke reports a pink tinge developing on green fruit, retaining crunch.[^fielke-muntries] Confirm the appearance of the supplied stock. |
-| Harvest / food | Physical picking, handling and storage endpoints still need inspected guidance; do not infer a jam-preservation recipe. |
+| Harvest / food | [Hand-harvest task](../procedures/harvest-muntries.md) supplies picking/collection guidance with local readiness inputs; storage and preservation endpoints remain unresolved. |
 | Pots / grow bags | Supplier lists pots, but dimensions, root volume, mix, drainage and long-term inputs are unresolved.[^tucker-muntries] |
 | Greenhouse / water-based systems | A research greenhouse is not a home production protocol. Hydroponics, aquaponics and aeroponics unassessed. |
 | Failure | [Poor fruit set](../guides/muntries-pollination.md#investigate); [crowded support](../procedures/train-muntries-trellis.md#follow-up). |
 
-[Sources and open decisions](../sources/muntries-research.md) retain regional, cultivar and attribution limits. This is a partial draft; the ground-planting sequence requires local inputs, and complete establishment, harvest and food handling are not yet supported end to end.
+[Sources and open decisions](../sources/muntries-research.md) retain regional, cultivar and attribution limits. This is a partial draft; the ground-planting sequence requires local inputs, and complete establishment and harvest-to-food handling are not yet supported end to end.
 
 [^kew-muntries]: [Kew — Kunzea pomifera F.Muell., Plants of the World Online](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:597216-1).
 [^tucker-muntries]: [Tucker Bush — Muntries, Kunzea pomifera, undated supplier page](https://tuckerbush.com.au/muntries-kunzea-pomifera/).

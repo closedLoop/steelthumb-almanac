@@ -1278,6 +1278,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hand harvest hulless oats](procedures/hand-harvest-hulless-oats.md): Small-scale cutting, curing, hand threshing and winnowing from a documented grower method.
 - [Hand harvest lemon aspen](procedures/harvest-lemon-aspen.md): Physical fruit collection and quality sorting for authenticated Acronychia acidula.
 - [Hand harvest riberry fruit](procedures/harvest-riberry.md): Ripeness assessment and physical collection from accessible cultivated plants.
+- [Hand-harvest cultivated muntries](procedures/harvest-muntries.md): Physical picking and collection-container guidance with unresolved stage and storage inputs.
 - [Hand-harvest sesame seed](procedures/harvest-sesame.md): TNAU capsule-readiness, plant recovery and drying method with storage limits.
 - [Hand-pick ripe hazelnut clusters in the Turkish system](procedures/pick-hazelnut-clusters-turkey.md): Collect accessible mature clusters without stripping bearing shoots.
 - [Hand-pollinate a vanilla flower](procedures/hand-pollinate-vanilla.md): Morning pollen transfer and recorded fruit-set checks.

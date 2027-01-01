@@ -22,6 +22,11 @@ sources:
 - id: bunnings-muntries
   title: Bunnings Australia — How to grow muntries; author and revision date unspecified
   resource: https://www.bunnings.com.au/diy-advice/garden/planting-and-growing/how-to-grow-muntries
+- id: pirsa-muntries2006
+  title: Anthony Hele; updated by Carolyn Schultz with Yvonne Latham, Maarten Ryder
+    and Marie O’Hanlon — Muntries production, PIRSA Fact Sheet 13/03, updated March
+    2006
+  resource: https://ausbushfoods.com/bushfoodsonline/reports/Fact%20Sheets/pirsamuntries_prod.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -44,7 +49,7 @@ The report's abstract/methods use differing genotype counts and its aggregate fr
 
 Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. The ground-planting follow-up below supplies root-ball-relative hole dimensions. Resolve stock-specific root handling, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply those inputs.
 
-Physical fruit picking, washing, storage, freezing and preservation require separate evidence. Container volume and mix are unresolved. No complete greenhouse, hydroponic, aquaponic or aeroponic route is established. Consult named local cultural sources before incorporating community knowledge; a vendor history paragraph does not stand for all Traditional Owners.
+The harvest follow-up below supplies physical collection guidance. Washing, storage, freezing and preservation still require separate evidence. Container volume and mix are unresolved. No complete greenhouse, hydroponic, aquaponic or aeroponic route is established. Consult named local cultural sources before incorporating community knowledge; a vendor history paragraph does not stand for all Traditional Owners.
 
 ## Reuse and limitations
 
@@ -62,3 +67,11 @@ On 2027-01-01, read Bunnings' identity/appearance, growing/care, watering/feedin
 The retailer's pH label does not consistently describe its numerical range; no pH recommendation was imported. Promotional nutrition, generalized disease assurances, harvest waiting language after fertilizer, propagation settings and on-plant storage durations were not adopted. The inspection establishes those exclusions, not their correctness. Retailer image credit to Tucker Bush is not proof that their guidance is independent research. Original source images and passages were not copied.
 
 [^bunnings-muntries]: [Bunnings Australia — How to grow muntries; author and revision date unspecified](https://www.bunnings.com.au/diy-advice/garden/planting-and-growing/how-to-grow-muntries).
+
+## Harvest follow-up
+
+On 2027-01-01, read the original six-page PIRSA fact sheet, particularly p. 4 Flowering and fruiting and Harvesting and handling, and p. 6 attribution/update fields.[^pirsa-muntries2006] This is a mirror of the institutional publication, not a new independent study. The original publication was November 2001; the inspected copy says last updated March 2006. Anthony Hele's authorship and Carolyn Schultz's update, with assistance from Yvonne Latham, Maarten Ryder and Marie O’Hanlon, are credited. The document also acknowledges staff of the former Australian Native Produce Industries.
+
+The [hand-harvest task](../procedures/harvest-muntries.md) owns four new claims. No source images, historical prices, variety-rights status, yield figure, chemical instruction or water-stress recommendation was adopted. Readiness uncertainty is retained. Collection guidance is not a washing, freezing or preservation protocol; the source's qualitative cool-chain language lacks measured endpoints. Existing nursery, trellis and pollination claims were not re-audited in this pass.
+
+[^pirsa-muntries2006]: [Anthony Hele; updated by Carolyn Schultz with Yvonne Latham, Maarten Ryder and Marie O’Hanlon — Muntries production, PIRSA Fact Sheet 13/03, updated March 2006](https://ausbushfoods.com/bushfoodsonline/reports/Fact%20Sheets/pirsamuntries_prod.pdf).
