@@ -326,6 +326,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mango](crops/mango.md): Anacardiaceae tropical evergreen fruit tree (Mangifera indica L.) spanning monoembryonic Indian and polyembryonic Indochinese cultivars, managed with dry pre-bloom rest, wet-bloom anthracnose protection, open-canopy nodal pruning, and urushiol-class sap precautions.
 - [Mangosteen (Garcinia mangostana): Botanical Profile, Juvenile Shade, Diagnostics, and Postharvest](crops/mangosteen.md)
 - [Manna wattle — Acacia microbotrya](crops/manna-wattle.md): Food-seed research candidate with taxonomic and nursery experiment boundaries.
+- [Marama bean](crops/marama-bean.md): Tylosema esculentum seed/tuber food candidate with unresolved propagation and production routes.
 - [Marula (Sclerocarya birrea)](crops/marula.md): Crop profile for Sclerocarya birrea (Anacardiaceae), a dioecious African savanna fruit and oil-kernel tree propagated by operculum-scarified or hydro-primed seed and clonal vegetative stock.
 - [Mashua](crops/mashua.md): Andean tuber crop with distinct Peruvian and maritime field guidance.
 - [Medlar](crops/medlar.md): Common medlar with UK ground establishment and harvest-to-bletting guidance.
@@ -2403,6 +2404,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Malabar spinach: Japanese planter planning](guides/malabar-spinach-japan-planters.md): Sakata container layout, medium and watering evidence with a retained dimension disagreement.
 - [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
 - [Manna wattle identity and propagation evidence](guides/manna-wattle-growing.md): Taxonomic scope, sowing experiment and limitations of seed imaging.
+- [Marama seed and water decisions](guides/marama-seed-and-water-decisions.md): Preserve contrasting seed-water treatments and distinguish vegetative experiments from food production.
 - [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
 - [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
 - [Microgreen seedling failure: observations before diagnosis](guides/microgreen-seedling-failure.md): Distinguish failed emergence, damaged stems and uncertain surface growth before choosing a response.
@@ -2926,6 +2928,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mango source research and evidence synthesis](sources/mango-research.md): Source dossier for Mangifera indica covering botanical classification, embryony and rootstocks, pre-bloom water stress and canopy physiology, wet-vs-dry bloom diseases, sapburn/urushiol chemistry, and postharvest temperature thresholds.
 - [Mangosteen (Garcinia mangostana): Verified Research Sources](sources/mangosteen-research.md)
 - [Manna wattle sources and open questions](sources/manna-wattle-research.md): Inspected evidence and unresolved food-production decisions.
+- [Marama research boundaries](sources/marama-research.md): Inspected identity, propagation and experiment sources, access failures and incomplete food routes.
 - [Marula Research Synthesis (Sclerocarya birrea)](sources/marula-research.md): Source inventory, botanical nomenclature reconciliation, cultivation data synthesis, and evidence gaps for marula (Sclerocarya birrea).
 - [Mashua research](sources/mashua-research.md): Inspected regional sources, conflicts and outstanding system coverage.
 - [Mature soybean: inspected regional sources](sources/soybean-grain-research.md): Tamil Nadu, Japanese home-garden and Minnesota evidence with distinct applicability.

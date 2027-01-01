@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-554 candidate names/purposes; 226 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+555 candidate names/purposes; 227 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -223,6 +223,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Tepary bean | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/tepary-bean.md) | Resolve supplier depth, regional cultivar and water/nutrient inputs; complete food/storage and container/protected-system evidence |
 | Rice bean | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/rice-bean.md) | Resolve grain sowing depth and local inputs; visually verify Assam table and inspect current edition; validate household drying/preparation and regional systems |
 | Guar | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/guar.md) | Resolve vegetable cultivar support and local inputs, complete pod preparation, and assess grain/gum and other regions/systems |
+| Marama bean (Tylosema esculentum) | researching; southern-african-seed-tuber-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/marama-bean.md) | Resolve soaking/scarification by seed lot; obtain original DAFF planting and water guidance; complete establishment, pollination, root/seed harvest and food handling, with community-attributed regional and controlled-system evidence. |
 
 ## grain-and-oil
 
