@@ -20,3 +20,23 @@ Reader walk: identify packet and local season; resolve prepared nursery and fiel
 Skill reflection: existing rules suffice for mixed common-name groups, drill versus cover depth and source-version metadata. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,053 concepts); canonical and standalone copied-bundle checks (3,054 documents, 9,816 claims, 18,856 local references each); seven claim/body/anchor joins, source footnotes, review links, manual quantity/scope/passage review and `git diff --check`. Full specification conformance, independent review, local field performance and global completeness remain untested.
+
+## Field transition and dose-basis review — 2027-01-01
+
+Codex working-tree review after `d602071`. Added [transplant task](../../../skills/steelthumb-almanac/references/procedures/transplant-kale-kenya.md), five handling/layout claims and one source-ledger conflict claim. Read original Greenlife HTML by direct retrieval after browser failure, including nursery ending, Transplanting, Procedure and Tips; publication metadata 2026-11-01, visible title year dynamic. Read original SHEP PDF pp. 394, 396 and 398. All six new assertions checked against passages; numeric settings are bullets/prose.
+
+Greenlife’s source is commercial and contains product promotions and headed-crop spacing. Neither was adopted. Its depth/handling statements apply to the kale page; the SHEP layout is separately attributed. The stated leaf count is not silently changed to true leaves. This is an editorial source combination, not a validated package. A GIZ 2023 manual was found through Scribd/search but its original was not inspected; no claim adopted from those excerpts.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Transplant task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source addition | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop/nursery navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+SHEP’s first top-dress lists 40 kg CAN/acre and 20 g/plant. Its 11,111–16,666 plants/acre multiplied by 20 g gives 222.22–333.32 kg/acre; this is not consistent with 40 kg. No corrected dose inferred. Local soil test, product analysis and corrected recommendation remain necessary. This arithmetic check does not recertify the population as an exact geometric conversion or validate any fertilizer rate.
+
+Reader resolves hardening and prepared-bed inputs, chooses cultivar-dependent layout, moistens, places at nursery depth and inspects establishment. Deductions: combined sources, ambiguous leaf terminology, missing universal water dose and unresolved local fertility. Wilting prompts seating/moisture checks before causal diagnosis. Scoped handling task passes; complete Kenyan aftercare, containers and global coverage remain incomplete. Earlier nursery/harvest claims not recertified.
+
+Skill reflection: existing unit-basis and source-combination rules handled this discrepancy. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,054 concepts); canonical and standalone copied-bundle checks (3,055 documents, 9,822 claims, 18,866 local references each); six new claim/body/anchor joins, arithmetic, source footnotes, review links, manual passage/scope review and `git diff --check`. Full specification conformance, independent review, local field outcomes and global completeness remain untested.

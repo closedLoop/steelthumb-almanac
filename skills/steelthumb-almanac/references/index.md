@@ -2097,6 +2097,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Transplant endive soil blocks](procedures/transplant-endive-blocks.md): Supplier-specific planting depth, spacing and establishment care for Italian endive transplants.
 - [Transplant finger millet using the TNAU field method](procedures/transplant-finger-millet-tnau.md): A Tamil Nadu irrigated-field transplanting task, with nursery and water-management prerequisites.
 - [Transplant gboma: GBioS Benin branch](procedures/transplant-gboma-gbios.md): Regional transplant stage, layout and watering with explicit local handling inputs.
+- [Transplant kale using Kenyan field guidance](procedures/transplant-kale-kenya.md): Local handling and nursery-depth placement combined with a separately sourced field layout.
 - [Transplant mâche soil blocks](procedures/transplant-mache-blocks.md): Supplier-specific outdoor establishment of purchased corn-salad soil blocks.
 - [Transplant rocoto into field soil](procedures/transplant-rocoto.md): Physical transplanting from established stock in the INIA field context.
 - [Transplant tea in a Myanmar field](procedures/transplant-tea-myanmar.md): Regional nursery-stock readiness, contour layout and post-planting checks.

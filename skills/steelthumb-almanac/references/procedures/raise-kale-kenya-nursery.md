@@ -81,7 +81,7 @@ Use the packet or local nursery guidance to resolve seed quantity per row and co
 
 Check moisture and drainage before adding more water. If seedlings collapse, compare wet patches and irrigation history and seek local diagnosis; do not assume every collapse has one cause or apply an unverified treatment. During hardening, observe plant condition and adjust the local plan if seedlings deteriorate. The source does not supply a measured hardening water reduction or endpoint here.
 
-Resolve transplant readiness, placement depth, cultivar-dependent field spacing and a soil-test-based nutrient program before moving plants. These are not supplied by the [UK compact-kale establishment route](plant-kale.md). Continue only with a complete local transplant plan; subsequent [SHEP leaf harvest](harvest-kale-kenya.md) does not fill that gap. Containers and hydroponics are unassessed.
+The [Kenyan transplant task](transplant-kale-kenya.md) now supplies handling, placement depth and a variety-dependent spacing range; confirm its readiness and local-input prerequisites before moving plants. These are not supplied by the [UK compact-kale establishment route](plant-kale.md). Continue only with local fertility and aftercare resolved; subsequent [SHEP leaf harvest](harvest-kale-kenya.md) does not fill that gap. Containers and hydroponics are unassessed.
 
 [Source scope and discrepancies](../sources/kale-kenya-research.md).
 

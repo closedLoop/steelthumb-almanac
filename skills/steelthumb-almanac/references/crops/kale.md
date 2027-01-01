@@ -53,7 +53,7 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 ## Kenyan regional branch
 
-[SHEP nursery guidance](../procedures/raise-kale-kenya-nursery.md) and [leaf picking](../procedures/harvest-kale-kenya.md) add separately scoped outdoor tasks. Confirm actual planting material and a local transplant/aftercare plan. The source’s broad crop category does not merge collards or Ethiopian kale into this identity. [Source review](../sources/kale-kenya-research.md).
+[SHEP nursery guidance](../procedures/raise-kale-kenya-nursery.md), [field transplanting](../procedures/transplant-kale-kenya.md) and [leaf picking](../procedures/harvest-kale-kenya.md) add separately scoped outdoor tasks. Confirm actual planting material and a local transplant/aftercare plan. The source’s broad crop category does not merge collards or Ethiopian kale into this identity. [Source review](../sources/kale-kenya-research.md).
 
 ## Decisions needing more evidence
 
