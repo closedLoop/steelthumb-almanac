@@ -114,3 +114,9 @@ Prince Sokpo's undated school report describes popcorn in Pro-Mix BX in a greenh
 Sugar extraction/HPLC and pigment assays are distinct from tasting. The conclusion acknowledges one measurement per treatment, preventing a replicated performance claim. No numerical assay outcome, UV prescription, yield forecast or storage endpoint is adopted. This report is documentary experimental evidence, not an Almanac field report or verification of the assembled home procedure.[^sokpo-light-report]
 
 [^sokpo-light-report]: [Prince Sokpo — Biochemistry of Microgreens](https://www.mhskids.org/wp-content/uploads/Milton-Hershey-School-Prince-Sokpo-Research-Paper.pdf), methods pp.2–3 and conclusion p.5; undated.
+
+## Supplier refresh, 2026-12-31
+
+Reopened Johnny’s product CULTURE/HARVEST, LSU Planting/Water, Flavour Fields Storage and Usage Tips, and Deliseeds’ current Growing table/instructions. The selected soak, cover-removal and size examples, no-added-feed/moisture controls, and refrigeration range still have those passages. These inspections do not renew every claim in the collection.[^johnnys-popcorn-shoot-product][^lsu-home-microgreens][^flavourfields-corn]
+
+Deliseeds returned different older and fresh page versions during inspection. Its fresh page retains the growing-temperature range but replaces the earlier soil-cover instruction with a weighted tray cover and replaces the numerical freshness window with a few days. Historical claims are dated in the guide; neither replacement is silently substituted into the selected Johnny’s route. Exact revision date and archived publisher copy of the September version remain unavailable.[^deliseeds-corn]

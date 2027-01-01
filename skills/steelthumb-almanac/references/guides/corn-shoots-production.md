@@ -285,7 +285,7 @@ steelthumb:
     evidence:
     - source_id: deliseeds-corn
       relation: supports
-      locator: Cultivation Data, Watering, pH & Temp
+      locator: Cultivation Data, Watering, pH & Temp (September inspection); Growing, Temperature (December refresh)
     quantity:
       property: supplier_growing_temperature
       unit: degC
@@ -309,33 +309,33 @@ steelthumb:
       basis: Base medium, excluding seed-cover layer.
   - id: deliseeds-cover
     kind: descriptive
-    statement: Deliseeds adds about 1 cm of medium over seeds and uses a tray or board as weight.
+    statement: The Deliseeds version inspected in September 2026 added about 1 cm of medium over seeds and used a tray or board as weight.
     applicability:
-      conditions: Separate supplier cover method; weight mass unspecified.
+      conditions: Historical September 2026 inspection; superseded on the live page by December 2026. Weight mass unspecified.
     evidence:
     - source_id: deliseeds-corn
       relation: supports
-      locator: Growing Instructions, step 3
+      locator: Growing Instructions, step 3 as inspected 2026-09-28; live instructions differ on 2026-12-31
     quantity:
       property: seed_cover_depth
       unit: cm
       value: 1
-      basis: Approximate medium layer above seeds.
+      basis: Historical approximate medium layer above seeds; not the current live-page instruction.
   - id: deliseeds-freshness
     kind: descriptive
-    statement: Deliseeds suggests using harvested shoots within 3–5 days for sweetness.
+    statement: The Deliseeds version inspected in September 2026 suggested using harvested shoots within 3–5 days for sweetness.
     applicability:
-      conditions: Supplier refrigerated product-quality advice; not a microbiological safe-use limit.
+      conditions: Historical September 2026 inspection; superseded on the live page by December 2026. Not a microbiological safe-use limit.
     evidence:
     - source_id: deliseeds-corn
       relation: supports
-      locator: Growing Instructions, steps 6–7
+      locator: Growing Instructions, steps 6–7 as inspected 2026-09-28; live instructions differ on 2026-12-31
     quantity:
       property: supplier_quality_use_window
       unit: day
       min: 3
       max: 5
-      basis: After harvest; preceding step refrigerates in a sealed container away from light.
+      basis: Historical post-harvest quality window; preceding step refrigerated in a sealed container away from light.
   - id: flavourfields-cold
     kind: descriptive
     statement: Flavour Fields recommends refrigerating its popcorn shoots at 36–40 °F.
@@ -484,10 +484,10 @@ Deliseeds lists 18–22 °C for its dark-grown corn-shoot method.[^deliseeds-cor
 Deliseeds uses 3–4 cm of moist soil or coir beneath the seeds.[^deliseeds-corn]
 
 <a id="deliseeds-cover"></a>
-Deliseeds adds about 1 cm of medium over seeds and uses a tray or board as weight.[^deliseeds-corn]
+The Deliseeds version inspected in September 2026 added about 1 cm of medium over seeds and used a tray or board as weight.[^deliseeds-corn]
 
 <a id="deliseeds-freshness"></a>
-Deliseeds suggests using harvested shoots within 3–5 days for sweetness.[^deliseeds-corn]
+The Deliseeds version inspected in September 2026 suggested using harvested shoots within 3–5 days for sweetness.[^deliseeds-corn]
 
 <a id="flavourfields-cold"></a>
 Flavour Fields recommends refrigerating its popcorn shoots at 36–40 °F.[^flavourfields-corn]
@@ -495,7 +495,9 @@ Flavour Fields recommends refrigerating its popcorn shoots at 36–40 °F.[^flav
 <a id="cropking-dry-cut"></a>
 CropKing cuts shoots when dry to the touch, just above the medium.[^cropking-corn]
 
-The temperature and storage entries are usable supplier guidance, not independent trials. The draft procedure explicitly borrows these settings. Keep the Deliseeds cover/medium branch separate from the inverted-cover method already selected. No universal shelf life follows from a flavor recommendation.
+On 2026-12-31 the live Deliseeds page instead describes a weighted cover tray, removes the weight when shoots lift the cover, and retains that cover in darkness. Its kitchen section says to use refrigerated shoots within a few days. The two older claims above are retained as historical source-version records, not current instructions. The temperature remains 18–22 °C; no weight mass or validated shelf life is supplied.[^deliseeds-corn]
+
+The temperature and storage entries are supplier guidance, not independent trials. The draft procedure explicitly borrows these settings. Keep the Deliseeds cover/medium branch separate from the inverted-cover method already selected. No universal shelf life follows from a flavor recommendation.
 
 [^deliseeds-corn]: [Deliseeds — Mais (Corn) microgreens seeds (undated)](https://deliseeds.com/products/corn-mais-microgreens-seeds).
 

@@ -20,8 +20,8 @@ This crop-purpose hub covers the [Zea mays shoot-seed product](../guides/corn-sh
 | Tray | [Draining substrate-tray arrangement](../systems/indoor-microgreen-trays.md) |
 | Medium and spacing | [1–1½ inches of medium, about ¼ inch around each seed](../guides/corn-shoots-production.md#tray-medium); disclosed PDF transfer |
 | Blanching | [Dark-grown branch](../guides/corn-shoots-production.md#corn-blanching) |
-| Cover | [Removal cue](../guides/corn-shoots-production.md#cover-removal) |
-| Harvest | [Product size example](../guides/corn-shoots-production.md#product-size), [cut above substrate](../guides/corn-shoots-production.md#cut) |
+| Cover | [2–3 days or when emerging seeds lift the cover about an inch](../guides/corn-shoots-production.md#cover-removal) |
+| Harvest | [3–4-inch product size example](../guides/corn-shoots-production.md#product-size), [cut above substrate](../guides/corn-shoots-production.md#cut) |
 | Temperature | [18–22 °C supplier range](../guides/corn-shoots-production.md#deliseeds-temperature); explicit transfer, measurement location unspecified by source |
 | Feeding | [No-added-fertilizer branch](../guides/corn-shoots-production.md#lsu-nutrition) for young shoots in soilless medium |
 | Suspect growth | [Discard/restart guidance](../guides/microgreen-water-and-handling.md#mold-disposition) |
