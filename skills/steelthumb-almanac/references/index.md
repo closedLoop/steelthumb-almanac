@@ -2346,6 +2346,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
 - [Microgreen seedling failure: observations before diagnosis](guides/microgreen-seedling-failure.md): Distinguish failed emergence, damaged stems and uncertain surface growth before choosing a response.
 - [Microgreen water and handling decisions](guides/microgreen-water-and-handling.md): Production water checks and the distinction between packaging and immediate-use washing.
+- [Mie tamogitake trials: interpreting temperature and timing](guides/tamogitake-mie-trials.md): Separate experimental designs and the warm-treatment contamination tradeoff, without a universal growing recipe.
 - [Moringa leaf beds in Senegal](guides/moringa-senegal-leaf-beds.md): Published grower experience with explicit input, season and transfer limits.
 - [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
 - [Mountain pepper site and heat-stress checks](guides/mountain-pepper-care.md): Tasmanian home-growing guidance and a supplier-scoped symptom check.
@@ -2840,6 +2841,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mexican tarragon: inspected sources](sources/mexican-tarragon-research.md): Tagetes lucida identity, direct-sown route and remaining care/harvest limits.
 - [Mibuna research sources](sources/mibuna-research.md): Inspection scope and boundaries for a shared UK leaf-harvest route.
 - [Microgreen handling: source inspection](sources/microgreen-handling-research.md): Source passages for production water and consumer preparation, kept distinct.
+- [Mie tamogitake trials: source scope](sources/tamogitake-mie-research.md): Original report, table and photograph inspection with experimental-design limits.
 - [Mizuna microgreens research dossier: taxonomy, harvest timing, compost nitrates, and yield trials](sources/mizuna-microgreens-research.md)
 - [Mizuna research sources](sources/mizuna-research.md): Inspected UK and Japanese guidance with crop-stage and container boundaries.
 - [Monk Fruit Research Notes and Source Appraisal](sources/monk-fruit-research.md): Verified botanical, germination, pollination, soil acidity, mogroside biochemistry, and dehydration evidence for Siraitia grosvenorii.

@@ -38,7 +38,7 @@ Named strain, block/filter dimensions, compaction, complete clean-work process, 
 
 ## Keep independent routes separate
 
-The [Kinokkusu short-log route](../procedures/inoculate-golden-oyster-logs-japan.md) uses different starting material and seasonal operations. The [North Spore block route](../procedures/establish-golden-oyster.md) has its own document-version disagreement. Mie's research tests remain an independent future methods review. Regional outdoor suitability must be resolved through the [regional planning guide](../guides/golden-oyster-regional-planning.md); no Japanese site instruction is generalized to every country.
+The [Kinokkusu short-log route](../procedures/inoculate-golden-oyster-logs-japan.md) uses different starting material and seasonal operations. The [North Spore block route](../procedures/establish-golden-oyster.md) has its own document-version disagreement. [Mie's separately reviewed trials](../guides/tamogitake-mie-trials.md) retain their experimental designs and do not supply missing Gunma settings. Regional outdoor suitability must be resolved through the [regional planning guide](../guides/golden-oyster-regional-planning.md); no Japanese site instruction is generalized to every country.
 
 [^gunma-satoyama-part2]: [Gunma manual part 2](https://www.pref.gunma.jp/uploaded/attachment/45828.pdf), printed pp. 2–4.
 [^gunma-satoyama-index]: [Gunma publication page](https://www.pref.gunma.jp/site/rinshikankou/20545.html).
