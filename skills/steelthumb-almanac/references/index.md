@@ -492,6 +492,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet Woodruff: Crop Profile](crops/sweet-woodruff.md): Galium odoratum (Rubiaceae) shade woodland groundcover, spread containment and Oregon invasiveness, melilotoside-to-coumarin release during wilting/drying, moldy dicoumarol risk, EFSA dosing limits, and anticoagulant precautions.
 - [Swiss chard](crops/swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
 - [Sword bean](crops/sword-bean.md): Canavalia gladiata, distinguishing a general climbing form from TNAU’s SBS 1 selection.
+- [Tahitian chestnut](crops/tahitian-chestnut.md): Pacific food-tree identity and a seed-sowing route with field and culinary limits.
 - [Takayama mana](crops/takayama-mana.md): Toyono leafy brassica with distinct leaf and flower-stem uses; local harvest and basic preparation tasks.
 - [Tamarillo](crops/tamarillo.md)
 - [Tamarind](crops/tamarind.md): Long-lived wind-hardy tropical and warm-subtropical leguminous tree (Tamarindus indica) adapted to dry-season fruiting and neutral-to-sodic soils (pH 6.0-8.5, up to 49% ESP); split into clonally grafted sweet cultivars ('Makham Waan', 'Manila Sweet') vs sour selection lines ('PKM 1', 'Urigam', 'Pratishthan'), harvested across immature green, half-ripe ('malasebo'), and dry brittle cinnamon-brown rattling pod stages (~245 days from fruit set), with critical canine tartaric acid renal toxicity and Caryedon serratus storage beetle controls.
@@ -2070,6 +2071,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow sesame](procedures/sow-sesame.md): Choose a regional method and retain its seed-depth and layout settings.
 - [Sow sweet corn outdoors](procedures/sow-sweet-corn.md): Choose material and pollen context before establishing a soil-grown block.
 - [Sow Tabasco pepper seed](procedures/sow-tabasco-pepper.md): Supplier sowing settings with a separately attributed RHS seedling handoff.
+- [Sow Tahitian chestnut for nursery establishment](procedures/sow-tahitian-chestnut.md): Whole-fruit sowing and initial nursery care from a Pacific agroforestry profile.
 - [Sow Takinogawa Long burdock and maintain the young crop](procedures/sow-care-takinogawa-burdock.md): One supplier sowing branch with disclosed supplemental care.
 - [Sow tatsoi for baby leaves](procedures/sow-tatsoi.md): Prepare a soil bed and choose a harvest-purpose-specific seed layout.
 - [Sow turnips for roots](procedures/sow-turnip.md): A UK direct-sown ground route with harvest-purpose spacing.
@@ -3156,6 +3158,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet-potato leaf research sources](sources/sweet-potato-leaves-research.md): Singapore guidance and an archived Ethiopia-project presentation, with explicit lineage and scope.
 - [Sweet-sorghum research sources](sources/sweet-sorghum-research.md): Inspected Kentucky originals and named supplier guidance, with processing gaps retained.
 - [Swiss chard WRC and supplier evidence](sources/swiss-chard-wrc-research.md): Original publications, secondary lineage and an unresolved density discrepancy.
+- [Tahitian chestnut research boundaries](sources/tahitian-chestnut-research.md): Original Pacific nursery evidence and identity/food-purpose sources with incomplete field and culinary routes.
 - [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
 - [Takayama mana research notes](sources/takayama-mana-research.md): Original-source inspection, local harvest scope and unresolved establishment and preservation decisions.
 - [Takii cabbage bag evidence](sources/cabbage-bag-research.md): Inspection record and missing inputs for distinct Japanese bag workflows.

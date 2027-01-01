@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-548 candidate names/purposes; 220 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+549 candidate names/purposes; 221 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -531,6 +531,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Midyim berry (midgen) | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/midyim-berry.md) | Complete named-stock nursery establishment and maintenance, plant-health diagnostics and food storage; historical site and Melbourne collection guidance are partial. Container/protected/water-based routes remain open. |
 | Illawarra plum (plum pine) | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/illawarra-plum.md) | Supplier sowing and tube-transfer guidance added; resolve calendar difference, container/environment inputs, handling and hardening. Complete sex-confirmed stock plan, field care, physical harvest/storage and controlled-system routes. |
 | Bunya pine | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/bunya-pine.md) | Original food-study mass bases and preparation limits inspected; complete state-specific composition, applicable food preparation/storage and managed harvest. Nursery environment, field care, reproduction and controlled systems remain open. |
+| Tahitian chestnut (Inocarpus fagifer) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tahitian-chestnut.md) | Resolve nursery depth reference, containers and transfer criteria; inspect complete field establishment, management and harvest. Obtain applicable cooking/storage and attributed cultural evidence; controlled-system routes remain open. |
 
 ## cultivated-fungi
 

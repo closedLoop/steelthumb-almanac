@@ -1,0 +1,40 @@
+---
+type: Source
+title: Tahitian chestnut research boundaries
+description: Original Pacific nursery evidence and identity/food-purpose sources with
+  incomplete field and culinary routes.
+status: draft
+sources:
+- id: pauku-inocarpus2006
+  title: Richard L. Pauku — Inocarpus fagifer (Tahitian chestnut), version 2.1, April
+    2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry,
+    Permanent Agriculture Resources
+  resource: https://raskisimani.com/wp-content/uploads/2013/01/inocarpus-tahitian-chestnut.pdf
+- id: kew-inocarpus
+  title: Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online
+  resource: https://powo.science.kew.org/taxon/500944-1
+- id: prosea-inocarpus
+  title: 'PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants;
+    web revision unspecified'
+  resource: https://prosea.prota4u.org/view.aspx?id=3119
+steelthumb:
+  ontology_version: '0.2'
+  license: MIT
+---
+
+# Tahitian chestnut research boundaries
+
+Inspected 2027-01-01: Kew's accepted-name and distribution fields,[^kew-inocarpus] and PROSEA record 3119's identity, Uses and Observations text.[^prosea-inocarpus] PROSEA's page does not establish a clear revision date. Its historical food descriptions are not complete processing methods.
+
+For Pauku's original version 2.1, April 2006, read the title page, introduction, printed page 7's seed-propagation section, and final author/citation/rights panel on page 18.[^pauku-inocarpus2006] This is the original publication hosted by a mirror, not a separately authored study. The author acknowledges farmers on Kolombangara Island; their contribution is retained here without inventing individual names or attributing all guidance to one farm. The rest of the profile has not received a full claim audit in this pass.
+
+The [sowing task](../procedures/sow-tahitian-chestnut.md) owns five nursery claims. Its depth reference point and container geometry remain unresolved. The source's storage, heat-treatment, viability-test and early-germination statements were not promoted to operational instructions. Neither apparent numerical precision nor a complete-looking page establishes local applicability.
+
+Next inspect complete outplanting, field-management and harvest sections with their regional context. Resolve nursery measurement conventions and lot-specific readiness before extending the task. Obtain directly applicable cooking and storage methods; cultural descriptions require traceable community-specific accounts. The [crop hub](../crops/tahitian-chestnut.md) retains these limits and does not infer global system suitability.
+
+The source PDF limits reproduction to credited noncommercial educational use. This bundle does not copy its images or passages; the writing here is original, source-linked synthesis. No FieldReport, observed outcome or independent replication is asserted. A bibliographic reference to another work does not establish that it was read.
+
+
+[^pauku-inocarpus2006]: [Richard L. Pauku — Inocarpus fagifer (Tahitian chestnut), version 2.1, April 2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry, Permanent Agriculture Resources](https://raskisimani.com/wp-content/uploads/2013/01/inocarpus-tahitian-chestnut.pdf).
+[^kew-inocarpus]: [Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online](https://powo.science.kew.org/taxon/500944-1).
+[^prosea-inocarpus]: [PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).
