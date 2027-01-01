@@ -46,3 +46,7 @@ Resolve cultivar/region frost response with actual stock and local production gu
 [^usu-cress]: [Bonnie Allan and Dan Drost — Garden Cress in the Garden, USU, April 2020](https://extension.usu.edu/yardandgarden/research/garden-cress-in-the-garden).
 [^johnny-cress]: [Johnny’s Selected Seeds — Cress Key Growing Information](https://www.johnnyseeds.com/growers-library/vegetables/greens/cress-key-growing-information.html).
 [^rhs-flea]: [RHS Advice Team — Flea beetles on brassicas and allied plants](https://www.rhs.org.uk/biodiversity/flea-beetles-on-brassicas-and-allied-plants).
+
+## Rajasthan seed-crop follow-up
+
+The [field-paper comparison](garden-cress-rajasthan-research.md) adds a separately scoped seed-production branch. It retains potential report overlap and reporting conflicts; it does not settle this leaf collection’s frost/spacing questions or provide a complete seed-food procedure.

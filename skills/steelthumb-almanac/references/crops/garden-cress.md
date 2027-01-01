@@ -58,7 +58,7 @@ Use labeled culinary L. sativum seed. The starting route uses Uprising’s Wrink
 
 [Sow](../procedures/sow-garden-cress.md) · [Care](../procedures/care-for-garden-cress.md) · [Pick leaves](../procedures/harvest-garden-cress-leaves.md) · [Sources](../sources/garden-cress-research.md).
 
-Frost tolerance and timing differ between inspected sources; do not assume the named selection’s early-sowing direction applies to every seed lot. Ethiopian use is documented context, not a recipe or a claim of medicinal efficacy. Current regional seed-spice production, food processing, microgreens, sprouting hygiene and hydro/aqua/aeroponic cultivation require further evidence.
+Frost tolerance and timing differ between inspected sources; do not assume the named selection’s early-sowing direction applies to every seed lot. Ethiopian use is documented context, not a recipe or a claim of medicinal efficacy. A [Rajasthan seed-crop planning reference](../guides/garden-cress-rajasthan-seed-planning.md) now preserves field-method details and unresolved inputs. A complete regional seed-spice route, food processing, microgreens, sprouting hygiene and hydro/aqua/aeroponic cultivation still require further evidence.
 
 
 [^prota-cress]: [P.C.M. Jansen — Lepidium sativum, PROTA (2004), Pl@ntUse revision 334955](https://plantuse.plantnet.org/en/index.php?title=Lepidium_sativum_(PROTA)&oldid=334955).

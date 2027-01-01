@@ -2359,6 +2359,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fig container care and fruiting checks](guides/fig-container-care.md): Feeding, seasonal shelter and investigation of dropped or unripe fruit.
 - [French direct-sown cardoon branch](guides/cardoon-french-direct-sowing.md): Seed-station establishment and dry-season care with unresolved density and harvest details.
 - [Fuji cabbage solution-culture research](guides/cabbage-hara-solution-culture.md): Historical greenhouse methods and dry-head measurement basis, with replication gaps.
+- [Garden cress: Rajasthan seed-crop planning](guides/garden-cress-rajasthan-seed-planning.md): Field-method details and unresolved decisions for a seed purpose, keeping potentially overlapping reports and their endpoints distinct.
 - [Gboma establishment decisions](guides/gboma-establishment.md): Keep leaf and fruit layouts distinct and identify missing nursery inputs.
 - [Geneva cardoon blanching branches](guides/cardoon-geneva-blanching.md): Field and protected light-exclusion methods with source-specific quality criteria.
 - [Ginger regional production routes](guides/ginger-regional-routes.md): Keep Florida containers, Delaware baby ginger and Tamil Nadu soil guidance distinct.
@@ -2830,6 +2831,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Gai lan: inspected sources](sources/gai-lan-research.md): Regional scope, harvest differences and unresolved systems for Chinese broccoli.
 - [Garden Angelica Research Summary](sources/angelica-research.md): Synthesized botanical, extension, toxicology, and commercial agronomic literature supporting Angelica archangelica cultivation, furocoumarin handling, and Apiaceae lookalike safety.
 - [Garden cress: inspected evidence and conflicts](sources/garden-cress-research.md): Keep crop identities, leaf and seed purposes, and regional source differences distinct.
+- [Garden cress: Rajasthan field-paper comparison](sources/garden-cress-rajasthan-research.md): Inspection scope, potential shared trial lineage and reporting discrepancies in two Chandrasur field papers.
 - [Garden crop source catalog](sources/garden-crop-research.md): Inspected extension and RHS sources for the expanded crop and grow-bag collection.
 - [Garden orach research sources](sources/orach-research.md): Inspected culinary supplier and RHS guidance with explicit coverage limits.
 - [Garlic chives: inspected Japanese guidance](sources/garlic-chives-research.md): Named and general leaf routes, establishment-year distinctions and retained gaps.
