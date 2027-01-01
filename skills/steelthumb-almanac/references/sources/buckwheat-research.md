@@ -35,6 +35,16 @@ sources:
   title: Matsumoto Agricultural and Rural Support Center — 夏まき そば栽培のポイント (Summer-sown buckwheat cultivation
     points), 19 July 2024
   resource: https://www.pref.nagano.lg.jp/matuchi/nosei-aec/kannai/documents/r6soba.pdf
+- id: sankyo-shinano
+  title: Shinshu Sankyo Seed — 信濃一号そば (Shinano No. 1 buckwheat), product 711; undated supplier page
+  resource: https://shop.sankyoseed.co.jp/products/detail/96
+- id: nikkoku-shinano
+  title: Nikkoku Seifun — 信濃一号, buckwheat glossary; undated
+  resource: https://www.nikkoku.co.jp/entertainment/glossary/post-76.php
+- id: nagano-kikyo2008
+  title: Nagano Chushin Agricultural Experiment Station — 耐倒伏性に優れるそば新品種候補系統そば「桔梗3号」; research period 1992–2008,
+    NARO-hosted result
+  resource: https://www.naro.go.jp/org/carc/seika/kanto20/09/20_09_09.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -88,3 +98,17 @@ Read both pages of the original Japanese bulletin 夏まき そば栽培のポ�
 The [local sowing task](../procedures/sow-buckwheat-matsumoto.md) translates the operational passages and labels hand-scale conversion/adaptation. Its row interval occurs in a conditional weed-management discussion; it is not a comparative spacing optimum. The bulletin’s nutrient and herbicide passages are not adopted as prescriptions. Current named cultivars, local nutrient/water inputs, higher-elevation calendars, hand-harvest timing and protected/soilless production remain unresolved. Seven claims are added across sowing and harvest; no trial yield, field outcome or national suitability is inferred.
 
 [^matsumoto-buck2024]: [Matsumoto Agricultural and Rural Support Center — 夏まき そば栽培のポイント (Summer-sown buckwheat cultivation points), 19 July 2024](https://www.pref.nagano.lg.jp/matuchi/nosei-aec/kannai/documents/r6soba.pdf).
+
+## Shinano No. 1 material extension, inspected 2027-01-01
+
+Read the original supplier page’s identity, characteristics, cultivation and lot-description sections. The [cultivar entry](../cultivars/buckwheat-shinano-no1.md) retains season, sowing-to-harvest planning interval, broadcast cover and the attributed lodging description. Missing glyphs in some area units prevent adopting a seed rate. Broad no-care statements, prices and availability are not recommendations. Read Nikkoku’s original glossary entry for the attributed breeding origin; its underlying breeding record remains uninspected.[^sankyo-shinano][^nikkoku-shinano]
+
+Read the original NARO-hosted Nagano result’s summary, background, characteristics, cautions and research credit. Its qualitative lodging rationale conflicts with the supplier description and is preserved. The linked table and photograph were not inspected; no numerical comparative result or present registration status is imported. The page records a 1992–2008 research period; that is not a newly verified publication date.[^nagano-kikyo2008]
+
+This material evidence does not identify the cultivar used in the earlier Matsumoto bulletin or validate a combined growing route. Independent local performance, complete lot-specific planting inputs and seed-identity maintenance remain open. No firsthand Almanac outcome is asserted.
+
+[^sankyo-shinano]: [Shinshu Sankyo Seed — 信濃一号そば (Shinano No. 1 buckwheat), product 711; undated supplier page](https://shop.sankyoseed.co.jp/products/detail/96).
+
+[^nikkoku-shinano]: [Nikkoku Seifun — 信濃一号, buckwheat glossary; undated](https://www.nikkoku.co.jp/entertainment/glossary/post-76.php).
+
+[^nagano-kikyo2008]: [Nagano Chushin Agricultural Experiment Station — 耐倒伏性に優れるそば新品種候補系統そば「桔梗3号」; research period 1992–2008, NARO-hosted result](https://www.naro.go.jp/org/carc/seika/kanto20/09/20_09_09.html).

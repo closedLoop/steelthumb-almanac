@@ -689,6 +689,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sawney large cardamom](cultivars/sawney-large-cardamom.md): Regional cultivar selection without inferred yield superiority.
 - [Scorzonera Hoffmanns Schwarze Pfahl](cultivars/scorzonera-hoffmanns-schwarze-pfahl.md): Swedish supplier-described root form and a separately maintained sowing layout.
 - [Sessantina cima di rapa — Franchi](cultivars/raab-sessantina-franchi.md): Named supplier selection with a separately scoped sowing calendar.
+- [Shinano No. 1 buckwheat](cultivars/buckwheat-shinano-no1.md): Named Japanese common-buckwheat option with supplier sowing guidance and unresolved lodging evidence.
 - [Shiro Japanese plum](cultivars/shiro-japanese-plum.md): Named fruit and pollination context without an inferred universal donor.
 - [Shu-Lin water chestnut](cultivars/water-chestnut-shu-lin.md): Taiwanese cultivar identified in historical Australian research, with scoped comparative findings.
 - [Siam Queen Thai basil](cultivars/siam-queen-thai-basil.md): Named leaf-basil selection with supplier-specific establishment.

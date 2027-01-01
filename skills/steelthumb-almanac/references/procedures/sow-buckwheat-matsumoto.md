@@ -102,7 +102,7 @@ steelthumb:
 
 # Sow summer buckwheat in the Matsumoto context
 
-Use this branch for identified common buckwheat grown for grain. Confirm local cultivar, seed-lot germination, elevation, field history, soil-test nutrition and a water/drainage plan before sowing. The source does not name a cultivar or establish permission to obtain restricted seed. Arrange harvesting and measured drying before allocating the plot.
+Use this branch for identified common buckwheat grown for grain. Confirm local cultivar, seed-lot germination, elevation, field history, soil-test nutrition and a water/drainage plan before sowing. The source does not name a cultivar or establish permission to obtain restricted seed. The [Shinano No. 1 profile](../cultivars/buckwheat-shinano-no1.md) offers separate material evidence, not proof it was used in this bulletin. Arrange harvesting and measured drying before allocating the plot.
 
 ## Check locality and prepare the field
 
