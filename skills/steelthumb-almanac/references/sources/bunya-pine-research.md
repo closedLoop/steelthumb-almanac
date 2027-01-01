@@ -35,3 +35,5 @@ No real growing attempt was supplied, and no FieldReport was created. Original w
 
 [^qld-bunya]: [Queensland Government, Business Queensland — Bunya pine; revision date not established](https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/bunya-pine).
 [^act-bunya]: [ACT Government — Araucaria bidwillii, Plant Species for Urban Landscape Projects in Canberra; undated one-page fact sheet](https://www.cityservices.act.gov.au/__data/assets/pdf_file/0008/1502981/Araucaria-bidwillii.pdf).
+
+A subsequent [germination review](bunya-germination-research.md) adds developmental-stage interpretation and an attributed sowing account. It does not complete nursery or field establishment.

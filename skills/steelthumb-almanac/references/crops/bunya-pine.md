@@ -65,12 +65,12 @@ steelthumb:
 | --- | --- |
 | Stock | Request botanical identity, nursery origin and regional establishment instructions. |
 | Space / access | Complete the site assessment above before planning food production. |
-| Season / sowing / planting depth / spacing | Unresolved; obtain a complete local propagation and planting protocol. |
+| Season / sowing / planting depth / spacing | [Germination stages and attributed seed placement](../guides/bunya-germination-stages.md); complete nursery environment and field establishment remain unresolved. |
 | Water / nutrition / maintenance | No quantitative production inputs or routine care task adopted. |
 | Reproductive maturity / harvest | Obtain local bearing, readiness and managed collection evidence; edible seed identity alone supplies none of these. |
 | Preparation / storage | Obtain directly inspected food-processing and storage methods before culinary use. No preparation endpoint supplied. |
 | Containers / indoor / greenhouse / water systems | Food-production suitability unassessed; a display specimen does not establish a harvest route. |
-| Failure | If site or access suitability cannot be established, stop at planning and seek local arboricultural assessment; no symptom diagnosis is yet supported. |
+| Failure | If site or access suitability cannot be established, stop at planning and seek local arboricultural assessment; use the [missing-shoot investigation](../guides/bunya-germination-stages.md#investigate-a-missing-shoot) for nursery questions. |
 
 The [source record](../sources/bunya-pine-research.md) separates regional landscape evidence from the missing food-crop route. Cultural histories require attributed community-specific research. This is an initial identity and feasibility screen, not a complete cultivation recommendation.
 
