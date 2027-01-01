@@ -329,6 +329,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Marama bean](crops/marama-bean.md): Tylosema esculentum seed/tuber food candidate with unresolved propagation and production routes.
 - [Marula (Sclerocarya birrea)](crops/marula.md): Crop profile for Sclerocarya birrea (Anacardiaceae), a dioecious African savanna fruit and oil-kernel tree propagated by operculum-scarified or hydro-primed seed and clonal vegetative stock.
 - [Mashua](crops/mashua.md): Andean tuber crop with distinct Peruvian and maritime field guidance.
+- [Mauka](crops/mauka.md): Mirabilis expansa root-food crop with attributed Andean context and a grower-scoped caudex task.
 - [Medlar](crops/medlar.md): Common medlar with UK ground establishment and harvest-to-bletting guidance.
 - [Melon: cantaloupe-style and honeydew fruit](crops/melon.md): Cucumis melo with a UK container route and type-specific harvest decisions.
 - [Mexican tarragon](crops/mexican-tarragon.md): Tagetes lucida culinary leaf crop with a direct-sown outdoor route.
@@ -1866,6 +1867,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant Lepaan Valkea using Finnish supplier instructions](procedures/plant-whitecurrant-finnish-supplier.md): Scoped ground planting and optional initial cut, kept separate from UK root-flare guidance.
 - [Plant lima beans in a temperate garden](procedures/plant-lima-bean.md): Direct-sowing layout with local frost, cultivar and fertility inputs.
 - [Plant Malabar spinach cuttings: Taiwan field method](procedures/plant-malabar-spinach-cuttings-taiwan.md): Overnight-soaked stem cuttings planted and watered in under scoped AVRDC guidance.
+- [Plant mauka caudices](procedures/plant-mauka-caudices.md): Grower-scoped bed layout, bud placement and establishment follow-up for identified caudex material.
 - [Plant myoga rhizomes in a bed](procedures/plant-myoga-bed.md): Saga planting-stock and bed dimensions with explicitly combined Oita site and moisture guidance.
 - [Plant nagaimo above prepared pipe receivers](procedures/plant-nagaimo-pipe-bed.md): Place identified nagaimo planting stock in a mapped buried-pipe bed and arrange emergence support.
 - [Plant naranjilla in ground and check establishment](procedures/plant-naranjilla-in-ground.md): A field-transplanting task with explicit material, climate, nutrient and drainage prerequisites.
@@ -2408,6 +2410,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Marama seed and water decisions](guides/marama-seed-and-water-decisions.md): Preserve contrasting seed-water treatments and distinguish vegetative experiments from food production.
 - [Marama: attributed Namibian context](guides/marama-namibia-context.md): Names, participating-grower credit and product-development scope from an inspected Namibian chapter.
 - [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
+- [Mauka regional food and harvest decisions](guides/mauka-regional-decisions.md): Attributed names and food context, careful root handling and a preserved unsuccessful transfer report.
 - [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
 - [Microgreen seedling failure: observations before diagnosis](guides/microgreen-seedling-failure.md): Distinguish failed emergence, damaged stems and uncertain surface growth before choosing a response.
 - [Microgreen water and handling decisions](guides/microgreen-water-and-handling.md): Production water checks and the distinction between packaging and immediate-use washing.
@@ -2935,6 +2938,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Marula Research Synthesis (Sclerocarya birrea)](sources/marula-research.md): Source inventory, botanical nomenclature reconciliation, cultivation data synthesis, and evidence gaps for marula (Sclerocarya birrea).
 - [Mashua research](sources/mashua-research.md): Inspected regional sources, conflicts and outstanding system coverage.
 - [Mature soybean: inspected regional sources](sources/soybean-grain-research.md): Tamil Nadu, Japanese home-garden and Minnesota evidence with distinct applicability.
+- [Mauka research sources](sources/mauka-research.md): Inspected taxonomy, grower instructions and a Cajamarca-authored chapter, with unresolved food and system inputs.
 - [Medlar nursery planting-depth sources](sources/medlar-nursery-research.md): Current supplier instructions distinguished by stock identity and intended scion rooting.
 - [Medlar research sources](sources/medlar-research.md): UK growing and bletting guidance, botanical naming and a retained harvest-timing conflict.
 - [Melon research sources](sources/melon-research.md): Regional container guidance and cultivar-dependent harvest limits.
