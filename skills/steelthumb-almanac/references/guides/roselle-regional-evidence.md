@@ -161,3 +161,5 @@ Cold-climate calyx feasibility needs flowering and maturity observations before 
 [^sare-roselle]: [ONE11-151 final report: Impact of Production System and Cultivar on Yields of Roselle Leaves and Calyces — Richard VanVranken, Rutgers Cooperative Extension](https://projects.sare.org/project-reports/one11-151/).
 
 [^damazin-roselle-2025]: [Adlan et al., original full paper](https://nvuj.nilevalley.edu.sd/index.php/Agr/article/download/242/454/), printed p. 79.
+
+For historical Sudanese seed names and food purposes, see [material context](roselle-sudan-material-and-food-context.md). These labels are not automatically the genetic lines used in the trials above.

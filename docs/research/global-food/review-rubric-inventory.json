@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "872247640e0f8a9e70d6514a3369d2d7c6c3f47ae0b4a9caf38e431797422f5e",
+  "registry_sha256": "ad67080c8220371e475be60244cb64716b821626986babcdc3c261d381c451a4",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 557,
   "unlinked_target_ids": [],
@@ -14252,81 +14252,26 @@
       ]
     },
     {
-      "path": "docs/research/global-food/roselle-review.md",
-      "sha256": "47f38a5129cace263787896754e65d9ba58065ec25b91ecf0791336554a77068",
+      "path": "docs/research/global-food/roselle-sudan-context-review.md",
+      "sha256": "195a44746a3b802825c5330b2ffa495c399f62b2e9cf0ad9430b24e29fdaac61",
       "target_ids": [
         "hibiscus-sabdariffa-calyces",
         "roselle-leaves-and-calyces"
       ],
       "records": [
         {
-          "line": 41,
-          "notation": "3/4/4/4/3/3/3/4/4/4",
+          "line": 25,
+          "notation": "4/3/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         },
         {
-          "line": 42,
-          "notation": "3/4/4/3/3/3/3/4/4/4",
+          "line": 26,
+          "notation": "4/3/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         },
         {
-          "line": 43,
-          "notation": "3/4/4/4/3/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 44,
-          "notation": "3/4/4/4/3/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 45,
-          "notation": "4/4/4/4/3/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 46,
-          "notation": "3/4/4/4/4/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 47,
-          "notation": "4/4/4/4/4/4/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 73,
-          "notation": "3/3/4/4/3/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 74,
-          "notation": "3/3/4/4/3/2/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 75,
-          "notation": "3/3/4/4/4/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 91,
-          "notation": "3/3/4/4/3/2/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 92,
-          "notation": "3/3/4/4/3/2/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 93,
-          "notation": "3/3/4/4/3/3/3/4/4/4",
-          "kind": "raw-range"
-        },
-        {
-          "line": 94,
-          "notation": "3/3/4/4/4/3/3/4/4/4",
+          "line": 27,
+          "notation": "4/3/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         }
       ],

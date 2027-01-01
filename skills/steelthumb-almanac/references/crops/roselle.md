@@ -104,3 +104,5 @@ The [regional guide](../guides/roselle-regional-evidence.md) separates Florida, 
 [^rutgers-roselle]: [FS1298: Roselle Production and Marketing in New Jersey — Ayeni, Sanders, Rysanek and Melendez, October 2018](https://njaes.rutgers.edu/fs1298/).
 [^fao-roselle-2004]: [Hibiscus: Post-Production Management for Improved Market Access — Anne Plotto, FAO, reviewed 22 April 2004](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_Hibiscus.pdf).
 [^uf-roselle]: [Roselle — UF/IFAS Gardening Solutions](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/roselle/).
+
+[Sudanese material names and food context](../guides/roselle-sudan-material-and-food-context.md) and [local peeling-tool evidence](../guides/roselle-sudan-peeling-evidence.md) add historical context; current local production and complete food-preparation methods remain unresolved.

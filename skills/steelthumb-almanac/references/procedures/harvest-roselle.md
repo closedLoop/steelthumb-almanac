@@ -176,3 +176,5 @@ Seed saving is a later endpoint than tender calyx harvest. This procedure does n
 [^fao-roselle-2004]: [Hibiscus: Post-Production Management for Improved Market Access — Anne Plotto, FAO, reviewed 22 April 2004](https://www.fao.org/fileadmin/user_upload/inpho/docs/Post_Harvest_Compendium_-_Hibiscus.pdf).
 
 [^reap-roselle-27]: [Roselle — REAP Teaching Leaflet 27](https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf).
+
+For Sudanese calyx-separation tools, see [historical evidence and unresolved operating inputs](../guides/roselle-sudan-peeling-evidence.md). That review does not replace the harvest-stage instructions or supply a commissioned tool protocol.

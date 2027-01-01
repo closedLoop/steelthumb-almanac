@@ -2535,7 +2535,9 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Rice bean: interpret the Tehri establishment experiment](guides/rice-bean-tehri-establishment.md): Measured seed placement and layout from a grain trial, separated from an optimized home sowing recommendation.
 - [Rocoto field care and wilt investigation](guides/rocoto-field-care.md): Separate commercial support and local watering from research-plot practices.
 - [Root parsley storage evidence](guides/root-parsley-storage-evidence.md): Polish cold-storage conditions and limits of transfer to home equipment.
+- [Roselle in Sudan: material names and food purposes](guides/roselle-sudan-material-and-food-context.md): Historical local names and culinary context for choosing material, with unresolved cultivation and recipe inputs.
 - [Roselle: select purpose, material and regional season](guides/roselle-regional-evidence.md): Compare regional evidence before transferring a flowering calendar, irrigation interval or production system.
+- [Roselle: Sudanese peeling-tool evidence](guides/roselle-sudan-peeling-evidence.md): Credit local innovators and interpret historical test scope before choosing a calyx-separation tool.
 - [Russian tarragon: Swedish seed options](guides/russian-tarragon-sweden-seed.md): Separate Swedish supplier sowing branches and the decisions needed before nursery or outdoor use.
 - [Rutabaga in Ontario field production](guides/rutabaga-ontario.md): Regional establishment and harvest controls, with a retained storage-source conflict.
 - [Sea kale blanching and forcing](guides/sea-kale-blanching.md): Light-excluded vegetative shoots, kept separate from the flower-shoot harvest.
@@ -3196,6 +3198,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Root parsley: inspected sources](sources/root-parsley-research.md): Supplier, RHS and Polish field-production evidence with scope boundaries.
 - [Rose Petals and Hips Research](sources/rose-petals-and-hips-research.md): Primary extension, botanical, and food-safety evidence summary for culinary Rosa petals and rose hips, including unresolved cultivar and yield gaps.
 - [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Inspected regional cultivation sources, crop-purpose decisions and unresolved reporting conflicts.
+- [Roselle: Sudanese material and peeling sources](sources/roselle-sudan-context-research.md): Authorship, historical scope, translation and inspection boundaries for local material and tool evidence.
 - [Rosemary research sources](sources/rosemary-research.md): Original RHS identity and UK cultivation guidance with remaining regional gaps.
 - [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
 - [Russian tarragon: seed-source comparison](sources/russian-tarragon-seed-research.md): Inspection scope and unresolved seed treatment, timing and product metadata differences.

@@ -104,3 +104,5 @@ The [planting branches](../procedures/plant-roselle.md#african-leaf-layout) reta
 
 [^prota-roselle-2011]: [PROTA4U](https://prota.prota4u.org/protav8.asp?g=pe&p=Hibiscus+sabdariffa).
 [^reap-roselle-27]: [REAP Teaching Leaflet 27](https://reap-eastafrica.org/wp-content/uploads/2015/12/Roselle.pdf).
+
+Follow-up: [Sudanese material and peeling sources](roselle-sudan-context-research.md) adds local-name/food context and historical tool evidence; it does not renew the older agronomic claims above.
