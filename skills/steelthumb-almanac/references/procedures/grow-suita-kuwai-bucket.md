@@ -107,7 +107,7 @@ The city's account identifies aphids on dark-looking stems, with hand removal or
 
 The city account describes fully dead foliage in December and tipping out the bucket to retrieve tubers.[^suita-growth] Use this physical action only on a container that can be handled securely; obtain help if it cannot. Keep the crop's identity with the recovered material. If foliage remains green, seek local harvest guidance rather than treating the date alone as readiness.
 
-Record the recovered crop and any failed or damaged plants. Food preparation, keeping duration and seed-tuber storage conditions remain research tasks; a successful lift does not establish those processes. Other systems and climates remain unassessed.
+Record the recovered crop and any failed or damaged plants. Continue to [basic tuber preparation](prepare-suita-kuwai.md) for cooking. Keeping duration and seed-tuber storage conditions remain research tasks; a successful lift does not establish those processes. Other systems and climates remain unassessed.
 
 [^suita-city]: [Suita City — 市の名産・吹田くわい](https://www.city.suita.osaka.jp/shisei/1018880/1034220/index.html).
 

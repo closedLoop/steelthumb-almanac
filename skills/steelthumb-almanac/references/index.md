@@ -1754,6 +1754,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pre-root arracacha in a Brazilian nursery bed](procedures/preroot-arracacha-nursery-brazil.md): Soil-nursery management and transplant selection from prepared offsets, with remaining setup inputs.
 - [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
 - [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
+- [Prepare and boil Suita kuwai](procedures/prepare-suita-kuwai.md): Basic peeled-tuber preparation with a texture endpoint for immediate meal preparation.
 - [Prepare Christ-thorn jujube seed using Ethiopian guidance](procedures/prepare-christ-thorn-seed.md): Mechanical opening and overnight soaking with an explicit nursery handoff.
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.

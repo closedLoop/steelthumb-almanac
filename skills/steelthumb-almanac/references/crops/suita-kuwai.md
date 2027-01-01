@@ -39,12 +39,12 @@ Makino Botanical Garden identifies this local crop as *Sagittaria trifolia* L. f
 | Water and feeding | [Method choice](../procedures/grow-suita-kuwai-bucket.md#water); do not merge the two watering schedules. |
 | Harvest | [Physical lifting and seasonal cue](../procedures/grow-suita-kuwai-bucket.md#lift). No universal days-to-harvest value. |
 | Common failure check | [Inspect dark stem patches](../procedures/grow-suita-kuwai-bucket.md#aphids). |
-| Cooking and storage | Obtain a local recipe and keeping instructions; this collection supplies neither a raw-food recommendation nor a preservation process. |
+| Cooking and storage | [Peel, rinse and boil](../procedures/prepare-suita-kuwai.md); keeping and preservation remain unresolved. |
 
 ## Coverage still needed
 
 The bucket route is partial because establishment inputs remain unresolved. Ground beds, greenhouse production, grow bags, hydroponics, aquaponics and aeroponics require separate evidence. Water held above soil does not establish a nutrient-solution protocol. No other climate calendar, yield, nutrition assay or microgreen use is established here.
 
-[Research notes](../sources/suita-kuwai-research.md) retain source scope and disagreements. Next priorities are authenticated planting stock, a complete fertilizer specification matched to the selected container setup, and cooking guidance before expanding this pilot to another region.
+[Research notes](../sources/suita-kuwai-research.md) retain source scope and disagreements. Next priorities are authenticated planting stock, a complete fertilizer specification matched to the selected container setup, and keeping guidance before expanding this pilot to another region.
 
 [^makino-suita]: [Makino Botanical Garden — スイタグワイ（オモダカ科）](https://makinomigoro.jp/flower/flower-4032/).

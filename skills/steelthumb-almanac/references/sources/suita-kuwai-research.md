@@ -26,6 +26,15 @@ sources:
 - id: suita-material
   title: Suita City — 吹田市地産地消推進事業
   resource: https://www.city.suita.osaka.jp/sangyo/1018060/1011364.html
+- id: osaka-suita-food-2008
+  title: Osaka Prefecture — 吹田慈姑ア・ラ・カルト (December 2008)
+  resource: https://www.pref.osaka.lg.jp/documents/7696/kuwai_ala.pdf
+- id: kinran-ozoni
+  title: Senri Kinran University nutrition account — 関西風お雑煮 吹田くわい入り
+  resource: https://cookpad.com/jp/recipes/21642621
+- id: suita-event-feed-2024
+  title: Suita City — 下水道部が吹田くわいバケツ栽培里親募集に参加しました。
+  resource: https://www.city.suita.osaka.jp/kurashi/1018541/1018542/1034572.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -49,7 +58,7 @@ The [procedure](../procedures/grow-suita-kuwai-bucket.md) retains the watering a
 
 The overview and botanical garden differ in the date they associate with naming (1935 versus 1918). Neither historical date is adopted as a crop claim. Inspect the original botanical publication and a current nomenclatural treatment before resolving rank, synonymy or publication history. The named-crop scope remains useful without claiming that dispute is settled.
 
-Complete the selected local kit specification, especially fertilizer identity and dose. The booklet follow-up below resolves some dimensional questions; obtain a complete cooking method and keeping guidance next. Seed-tuber storage needs temperature, moisture, duration and rejection criteria; the mere mention of refrigeration is insufficient. Trial-based yield and food-composition claims need separate evidence.
+Complete the selected local kit specification, especially fertilizer identity and dose. The booklet follow-up below resolves some dimensional questions; use the basic preparation task below and research keeping guidance next. Seed-tuber storage needs temperature, moisture, duration and rejection criteria; the mere mention of refrigeration is insufficient. Trial-based yield and food-composition claims need separate evidence.
 
 The [crop hub](../crops/suita-kuwai.md) keeps these gaps visible. No bucket evidence establishes ground, bag, greenhouse or nutrient-solution performance, and no Osaka source establishes a global planting calendar.
 
@@ -66,7 +75,7 @@ The [crop hub](../crops/suita-kuwai.md) keeps these gaps visible. No bucket evid
 
 Visually inspected PDF pages 1, 4 and 5: cover, cultivation/storage/food spread, and publisher credit. Page numbering here is PDF order; the spread has no visible printed page number. The booklet credits Suita City as publisher and the Suita Kuwai Preservation Society for editing/cooperation. No publication date was established from those pages. The current hosting page does not date the booklet. Its images and full recipes are not reproduced.[^suita-booklet]
 
-The [container-choice guide](../guides/suita-kuwai-container-choice.md) owns the dimensional claims and keeps the booklet and event contexts separate. The booklet supplies a food-method lead, but no complete cooking process is authored from that lead here. Its storage text lacks a numerical temperature and keeping duration, so it does not establish a storage protocol. Research those decisions with current local food guidance.
+The [container-choice guide](../guides/suita-kuwai-container-choice.md) owns the dimensional claims and keeps the booklet and event contexts separate. The booklet supplies a food-method lead, while the later food follow-up below supplies a basic cooking task from a separate prefectural publication. Its storage text lacks a numerical temperature and keeping duration, so it does not establish a storage protocol. Research those decisions with current local food guidance.
 
 Also read the 2026 event page (updated 2026-04-24), including its supplied-material scope and closed application status,[^suita-event-2026] and the agricultural page (updated 2023-04-13), specifically the planting-material enquiry route.[^suita-material] Neither establishes present stock availability. Multiple city publications do not constitute independent trials.
 
@@ -75,3 +84,20 @@ Also read the 2026 event page (updated 2026-04-24), including its supplied-mater
 [^suita-event-2026]: [Suita City — 吹田くわいバケツ栽培里親募集（令和8年度）](https://www.city.suita.osaka.jp/shisei/1018880/1034220/1038741.html).
 
 [^suita-material]: [Suita City — 吹田市地産地消推進事業](https://www.city.suita.osaka.jp/sangyo/1018060/1011364.html).
+
+<a id="food-follow-up"></a>
+## Food and feeding follow-up, 2026-12-31
+
+Osaka Prefecture's December 2008 food booklet was read in its original PDF, with visual checks of PDF pages 2, 4 and 5. Its afterword credits municipal booklets, the preservation society and cooking instruction by Chigusa Nojiri; it is not independent corroboration of the city tradition.[^osaka-suita-food-2008] The [basic preparation task](../procedures/prepare-suita-kuwai.md) owns the two retained cooking claims. No nutrition values are adopted: the generic composition-table excerpt does not establish a cultivar-specific assay. No source photographs or complete recipes are reproduced.
+
+The university nutrition account's ozoni recipe was read, but it assumes already pretreated kuwai in its ingredient list.[^kinran-ozoni] It therefore does not independently resolve the pretreatment question. The post is attributed to its displayed account; this review has not independently authenticated account ownership. It is a recipe lead, not a food-safety trial.
+
+The city's 2024 event report describes composted sewage-derived material used as basal fertilizer, but gives no product specification or application dose.[^suita-event-feed-2024] This report cannot complete a feeding recipe or establish that any sewage-derived material is interchangeable. No such amendment is recommended here. Obtain a specified product, dose and matching setup before resolving the existing feeding gap; soil and edible-tuber suitability require evidence applicable to the actual material.
+
+Seed-tuber keeping and food storage remain distinct unresolved tasks. Further research should retain temperature, moisture, duration and rejection criteria rather than turning a mention of cool storage into a complete protocol.
+
+[^osaka-suita-food-2008]: [Osaka Prefecture — 吹田慈姑ア・ラ・カルト (December 2008)](https://www.pref.osaka.lg.jp/documents/7696/kuwai_ala.pdf).
+
+[^kinran-ozoni]: [Senri Kinran University nutrition account — 関西風お雑煮 吹田くわい入り](https://cookpad.com/jp/recipes/21642621).
+
+[^suita-event-feed-2024]: [Suita City — 下水道部が吹田くわいバケツ栽培里親募集に参加しました。](https://www.city.suita.osaka.jp/kurashi/1018541/1018542/1034572.html).
