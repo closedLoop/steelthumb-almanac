@@ -57,7 +57,7 @@ This profile concerns cultivated mauka for root food, from correctly identified 
 
 | Decision | Supported guidance or next step |
 | --- | --- |
-| Material | [Caudex planting](../procedures/plant-mauka-caudices.md); seed and stem-cutting nursery tasks still need development. |
+| Material | [Caudex planting](../procedures/plant-mauka-caudices.md); [seed nursery](../procedures/start-mauka-seed.md) now covers surface sowing and the size handoff; stem-cutting guidance remains open. |
 | Placement | [Bud at the soil surface](../procedures/plant-mauka-caudices.md#bud), with the caudex vertical. |
 | Layout | Grower's [3-foot plant interval](../procedures/plant-mauka-caudices.md#plants) and [5-foot rows](../procedures/plant-mauka-caudices.md#rows); not a universal optimum. |
 | Season / light | [Spring and sunlight](../procedures/plant-mauka-caudices.md); local frost/winter plan required. |

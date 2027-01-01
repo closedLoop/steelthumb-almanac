@@ -2104,6 +2104,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start Hot Paper Lantern seedlings](procedures/start-hot-paper-lantern.md): Named supplier seedling route with separate germination and post-emergence conditions.
 - [Start Imperial Star artichoke](procedures/start-imperial-star-artichoke.md): Named supplier sowing, cold exposure and transplant settings with required local nursery inputs.
 - [Start lemon balm from seed](procedures/start-lemon-balm-seed.md): UK indoor spring sowing followed by acclimation and container establishment.
+- [Start mauka from seed](procedures/start-mauka-seed.md): Grower-scoped surface sowing and nursery follow-up, with a seedling-size handoff.
 - [Start Pinetree W558 jicama indoors](procedures/start-jicama-pinetree.md): Product-scoped seed starting and transplant timing, with later root-production limits.
 - [Start Porto Spineless cardoon](procedures/start-porto-spineless-cardoon.md): Named sowing and transplant settings with an explicit field-care handoff.
 - [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
