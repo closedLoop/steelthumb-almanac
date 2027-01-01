@@ -87,7 +87,7 @@ steelthumb:
 
 ## Prerequisites
 
-Start with positively identified, established [ostrich fern](../crops/fiddlehead-ostrich-fern.md) and permission to harvest the planting. Have a clean container and, if used, a clean knife. This task does not authorize wild collection from uncertain plants.
+Start with positively identified, established [ostrich fern](../crops/fiddlehead-ostrich-fern.md) and permission to harvest the planting. For a planted patch, first check the [Maine establishment waiting period](establish-ostrich-fern-crowns.md#wait) and the planting record; the vigor test below does not waive it. Have a clean container and, if used, a clean knife. This task does not authorize wild collection from uncertain plants.
 
 <a id="crown"></a>
 Harvest only healthy crowns with at least four emerged fiddleheads.[^maine-ostrich2540]

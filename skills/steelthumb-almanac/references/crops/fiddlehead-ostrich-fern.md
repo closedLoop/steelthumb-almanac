@@ -49,14 +49,15 @@ Use correctly identified culinary nursery stock, with a retained scientific labe
 
 | Decision | Guidance |
 | --- | --- |
-| Establish | [Shade, soil and division orientation](../guides/ostrich-fern-cultivation.md); planting depth and layout remain incomplete |
+| Establish | [Maine crown planting and early care](../procedures/establish-ostrich-fern-crowns.md); stock-specific season/division remain unresolved |
+| Establishment wait | [Three years without picking after planting](../procedures/establish-ostrich-fern-crowns.md#wait); then check vigor |
 | Harvest readiness | [Healthy crown, tightly curled growth](../procedures/harvest-ostrich-fern-fiddleheads.md#crown) |
 | Removal / repeat | [Half of emerged fiddleheads at most, no later same-season picking](../procedures/harvest-ostrich-fern-fiddleheads.md#limit) |
 | Physical harvest | [Snap or cut without damaging retained growth](../procedures/harvest-ostrich-fern-fiddleheads.md#cut) |
 | Food preparation | [Clean and fully boil before other cooking](../procedures/cook-ostrich-fern-fiddleheads.md) |
 | Containers / greenhouse / soilless | Complete production routes remain unresearched |
 
-[Source scope](../sources/ostrich-fern-research.md). The growing branch is partial; the harvest and cooking tasks are explicitly scoped to established identified ostrich fern. Wider cultural use, named stock, crop establishment age, fertility, irrigation and cold-region container performance remain open. No fresh raw salad route is supported.
+[Source scope](../sources/ostrich-fern-research.md). The growing branch is partial; the harvest and cooking tasks are explicitly scoped to established identified ostrich fern. Wider cultural use, named stock, stock-specific establishment, long-term fertility, irrigation adjustments and cold-region container performance remain open. No fresh raw salad route is supported.
 
 
 [^maine-fiddle4198]: [UMaine Cooperative Extension — Facts on Fiddleheads, Bulletin 4198](https://extension.umaine.edu/publications/4198e/).

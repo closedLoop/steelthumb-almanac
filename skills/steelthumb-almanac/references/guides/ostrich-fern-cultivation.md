@@ -56,7 +56,7 @@ Divide mature rhizome clumps, replant the divisions and water during dry spells 
 <a id="care"></a>
 Inspect plantings for pests, disease and mortality, repeating weeding and necessary competition management.[^holden-ostrich]
 
-Use identified [ostrich fern](../crops/fiddlehead-ostrich-fern.md) nursery material or authorized divisions. This is orientation, not a complete division/planting task: planting depth, division size, seasonal timing, spacing and moisture/fertility decisions need stock-specific instructions. Do not infer a harvest age from successful bud emergence.
+Use identified [ostrich fern](../crops/fiddlehead-ostrich-fern.md) nursery material or authorized divisions. This is orientation, not a complete division/planting task: division size and seasonal timing need stock-specific instructions. The separate [Maine crown-planting branch](../procedures/establish-ostrich-fern-crowns.md) supplies placement, spacing, early water/mulch and an establishment waiting period; it is not a complete division protocol. Do not infer a harvest age from successful bud emergence.
 
 Editorial monitoring: distinguish new-division wilt, missing emergence and decline in an established crown. Check soil moisture, drainage, disturbance and competition; refer persistent or disease-like damage for local diagnosis. Record survival and crown vigor before considering harvest. The [harvest task](../procedures/harvest-ostrich-fern-fiddleheads.md) supplies a crown-vigor gate but does not prove a newly divided plant is ready.
 
