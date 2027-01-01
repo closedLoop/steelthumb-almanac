@@ -218,3 +218,7 @@ The [finger-lime review](finger-lime-review.md) adds four draft concepts and twe
 ## Muntries research increment, 2026-12-31
 
 The [muntries review](muntries-review.md) adds four scoped concepts and ten claims covering identity, supplier care/trellis guidance and controlled-pollination evidence. The registry now links **505 profiles across 528 candidates**. Nursery clone/donor selection, complete establishment, physical harvest and storage remain unresolved. The recovered RIRDC report supplies the next propagation-research lead; global and regional coverage remain unassessed.
+
+## Muntries propagation follow-up, 2026-12-31
+
+The [propagation review](muntries-propagation-review.md) adds three concepts and seven claims for semi-hardwood material preparation and interpretation of cutting/seed trials. The registry remains **528 candidates and 505 linked profiles**. Complete rooting, hardening, planting and food handling remain open. The research skill now explicitly checks propagation endpoints, denominators and solvent controls.

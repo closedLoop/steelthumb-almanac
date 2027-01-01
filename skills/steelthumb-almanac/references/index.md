@@ -1809,6 +1809,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Prepare oyster paddy-straw bags using North Goa guidance](procedures/prepare-oyster-paddy-straw-goa.md): Regional thermal preparation, wet-mass spawning inputs and incubation conditions; unresolved operational details retained.
 - [Prepare refrigerated horseradish sauce](procedures/prepare-refrigerated-horseradish-sauce.md): NCHFP small-batch formulation with sterile jars, specified vinegar and refrigeration.
+- [Prepare semi-hardwood muntries cuttings](procedures/prepare-muntries-cuttings.md): Material selection and leaf removal for a separately planned propagation route.
 - [Prepare sterile empty jars for a recipe](procedures/prepare-sterile-empty-jars.md): Washing, boiling-water preparation and altitude adjustment, distinct from processing filled jars.
 - [Process a small black-walnut harvest](procedures/process-black-walnuts-home-scale.md): Source-based home hulling, washing, air drying, cracking and freezer storage.
 - [Propagate and Establish Pandan](procedures/establish-pandan.md): Vegetative division of basal offsets and nodal stem cuttings, semi-shade moist-loam siting, container depth rules, and root-bound pest recovery for Pandanus amaryllifolius.
@@ -2178,6 +2179,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
+- [Interpret muntries cutting and seed propagation evidence](guides/muntries-propagation-evidence.md): Separate trial branches, rooting endpoints and seed denominators before choosing a nursery protocol.
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.
 - [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
@@ -2659,6 +2661,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moth bean: inspected dryland sources](sources/moth-bean-research.md): Historical CAZRI cultivation, later Rajasthan demonstrations and a national synthesis.
 - [Mulberry Research Sources](sources/mulberry-research.md)
 - [Mungbean: inspected sources](sources/mungbean-research.md): Regional evidence, historical limits and next research for grain mungbean.
+- [Muntries propagation research inspection](sources/muntries-propagation-research.md): Original cutting-trial methods and independent nursery seed evidence, with endpoint and denominator limitations.
 - [Muntries research sources and gaps](sources/muntries-research.md): Identity, supplier trellis instructions and controlled-pollination evidence with retained uncertainties.
 - [Mushroom plant (Rungia klossii) — Source Research](sources/mushroom-plant-rungia-research.md): Primary ethnobotanical, agronomic, botanical, and nursery literature dossier for Rungia klossii, contrasting PNG highland cropping with temperate/subtropical garden practice.
 - [Mustard greens research sources](sources/mustard-greens-research.md): Leaf-purpose identity, regional timing and retained harvest branches.

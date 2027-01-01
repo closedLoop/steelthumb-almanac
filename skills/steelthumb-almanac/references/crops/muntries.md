@@ -72,7 +72,7 @@ steelthumb:
 
 | Decision | Supported guidance or next check |
 | --- | --- |
-| Starting material | Identified nursery stock; resolve clone identity and a supported propagation method. |
+| Starting material | Identified nursery stock; [cutting preparation](../procedures/prepare-muntries-cuttings.md) is now supported, but resolve clone identity and the [complete rooting route](../guides/muntries-propagation-evidence.md). |
 | Planting season / depth / spacing | Obtain regional nursery instructions; a spreading habit or trellis height is not a planting interval. |
 | Site | <a id="site"></a>Supplier guidance allows sun/dappled shade and sandy soil.[^tucker-muntries] This is not a comparative fruit-yield trial under shade. |
 | Water / nutrition | <a id="moisture"></a>Maintain moisture at flowering/fruiting and minimise root disturbance.[^tucker-muntries] Water volume, drying threshold and fertiliser inputs remain unresolved. |

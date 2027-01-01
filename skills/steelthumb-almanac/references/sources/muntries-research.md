@@ -39,7 +39,7 @@ The report's abstract/methods use differing genotype counts and its aggregate fr
 
 ## Next evidence
 
-Resolve nursery clone identity, flowering overlap and a compatible donor plan. Inspect the report's propagation work before offering a cutting recipe; the current inspection does not cover those methods. Obtain actual planting depth, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply any of those values.
+Resolve nursery clone identity, flowering overlap and a compatible donor plan. The [propagation follow-up](muntries-propagation-research.md) now covers section 2 and an independent nursery seed report; complete rooting and transfer instructions remain unresolved. Obtain actual planting depth, spacing, seasonal window, fertility and irrigation endpoints. A trellis layout cannot supply any of those values.
 
 Physical fruit picking, washing, storage, freezing and preservation require separate evidence. Container volume and mix are unresolved. No complete greenhouse, hydroponic, aquaponic or aeroponic route is established. Consult named local cultural sources before incorporating community knowledge; a vendor history paragraph does not stand for all Traditional Owners.
 

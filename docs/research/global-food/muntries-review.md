@@ -32,3 +32,7 @@ Next: inspect the recovered report's propagation methods; obtain regional planti
 ## Checks
 
 Passed: inventory generation (528 candidates, 505 linked profiles, 22 system queues); index regeneration (2,902 concepts); canonical and standalone copied-bundle checks (2,903 documents, 9,503 claims, 18,067 local references each); ten claim anchors/source footnotes, four quantity records and five review-relative links; `git diff --check`. Manually compared each claim and card value with its source and owning task. Both directional cross percentages were checked against original table counts and rounding. These checks do not establish independent replication, food safety or full specification conformance.
+
+## Propagation continuation
+
+The [propagation follow-up](muntries-propagation-review.md) now inspects section 2 of the recovered RIRDC report and an independent nursery seed report. It adds supported cutting preparation while preserving unresolved rooting, hardening and seed-sowing inputs.
