@@ -390,6 +390,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry](crops/raspberry.md): Cultivated raspberry hub with an initial red/yellow compact-container route.
 - [Redcurrant](crops/redcurrant.md): Fruit-bush identity, Ontario ground route and separately scoped RHS bush/container guidance.
 - [Rhubarb](crops/rhubarb.md): Perennial culinary stalk crop with an initial UK crown route and Minnesota care context.
+- [Riberry](crops/riberry.md): Species-specific fruit identity and navigation to regional care and hand harvesting.
 - [Rice bean](crops/rice-bean.md): Grain-purpose rice bean with an initial Nepal research branch.
 - [Ridge gourd / angled loofah](crops/ridge-gourd.md): Young-fruit Luffa acutangula with explicit cultivar and harvest-stage boundaries.
 - [Rocoto / Capsicum pubescens peppers](crops/capsicum-pubescens-peppers.md): Rocoto fruit production with an initial Arequipa field route.
@@ -1204,6 +1205,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow watercress with a floating cover](procedures/grow-watercress-floating-cover.md): Partial single-crop hydroponic route with explicit commissioning and food-safety prerequisites.
 - [Grow yardlong beans: Singapore soil and container branch](procedures/grow-yardlong-bean-singapore.md): Direct-sowing layout and tropical care, with packet depth and product dose required.
 - [Hand harvest hulless oats](procedures/hand-harvest-hulless-oats.md): Small-scale cutting, curing, hand threshing and winnowing from a documented grower method.
+- [Hand harvest riberry fruit](procedures/harvest-riberry.md): Ripeness assessment and physical collection from accessible cultivated plants.
 - [Hand-harvest sesame seed](procedures/harvest-sesame.md): TNAU capsule-readiness, plant recovery and drying method with storage limits.
 - [Hand-pick ripe hazelnut clusters in the Turkish system](procedures/pick-hazelnut-clusters-turkey.md): Collect accessible mature clusters without stripping bearing shoots.
 - [Hand-pollinate a vanilla flower](procedures/hand-pollinate-vanilla.md): Morning pollen transfer and recorded fruit-set checks.
@@ -2269,6 +2271,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry ground water and nutrient decisions](guides/raspberry-ground-water-and-nutrients.md): Use local measurements to choose irrigation and feeding for soil-grown rows.
 - [Raspberry Shortcake container care decisions](guides/raspberry-shortcake-container-care.md): Supplier-specific pot, cane and winter decisions with remaining operating inputs.
 - [Raspberry tunnel seasonal management](guides/raspberry-tunnel-seasonal-management.md): Bearing strategy and winter cover decisions for a cold-region soil-grown tunnel.
+- [Riberry regional care and fruit-damage checks](guides/riberry-care.md): South Australian establishment context, fruiting-wood management and a sunburn investigation.
 - [Rocoto field care and wilt investigation](guides/rocoto-field-care.md): Separate commercial support and local watering from research-plot practices.
 - [Root parsley storage evidence](guides/root-parsley-storage-evidence.md): Polish cold-storage conditions and limits of transfer to home equipment.
 - [Roselle: select purpose, material and regional season](guides/roselle-regional-evidence.md): Compare regional evidence before transferring a flowering calendar, irrigation interval or production system.
@@ -2796,6 +2799,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Research Synthesis: Linden Flower (Tilia cordata & Tilia platyphyllos)](sources/linden-flower-research.md): Evidence audit uniting EMA pharmacopoeial identity/adulterant controls, Oregon/UMass/Portland neonicotinoid and honeydew arboriculture warnings, modern LC-MS chemistry, and remaining food-grade pesticide residue gaps for linden flower harvest.
 - [Research Synthesis: Scented Geranium (Pelargonium spp.)](sources/scented-geranium-research.md): Evidence synthesis across RHS botanical collections, US university extension bulletins, USDA GRIN taxonomy, and RHS pathology guides covering tender Pelargonium overwintering routes, physiological oedema management, and clean culinary harvesting.
 - [Rhubarb research sources](sources/rhubarb-research.md): Inspected UK and Minnesota guidance, retained differences and further research decisions.
+- [Riberry research sources and gaps](sources/riberry-research.md): Inspected botanical and regional horticultural evidence with retained production limitations.
 - [Rice bean: inspected Nepal source](sources/rice-bean-research.md): Original source scope and unresolved establishment evidence.
 - [Ridge-gourd research sources](sources/ridge-gourd-research.md): Species, photoperiod and food-stage evidence with regional limits.
 - [Rocoto research sources](sources/rocoto-research.md): Peruvian field guidance, context boundaries and retained research gaps.

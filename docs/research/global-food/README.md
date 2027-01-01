@@ -230,3 +230,7 @@ The [mountain-pepper review](mountain-pepper-review.md) adds four draft concepts
 ## Anise myrtle research increment, 2026-12-31
 
 The [anise-myrtle review](anise-myrtle-review.md) adds four draft concepts and nine claims covering authority-specific botanical names, regional care and physical leaf picking. The registry now links **507 profiles across 528 candidates**. Nursery selection, propagation/establishment, sustainable harvest and preservation remain incomplete; no global queue closes. The research skill now preserves alternative taxonomic treatments and concept dates when reconciling crop names.
+
+## Riberry research increment, 2026-12-31
+
+The [riberry review](riberry-review.md) adds four draft concepts and nine claims for species identity, regional care, fruit-damage checks and physical hand harvesting. The registry now links **508 profiles across 528 candidates**. Nursery selection, propagation/establishment and food handling remain incomplete; container and protected/water-based routes are unassessed. No global coverage queue closes, and no additional skill rule was needed.
