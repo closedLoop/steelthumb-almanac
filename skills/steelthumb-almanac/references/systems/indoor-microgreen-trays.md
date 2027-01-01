@@ -43,7 +43,7 @@ steelthumb:
 
 # Indoor microgreen substrate trays
 
-This arrangement uses a draining tray, catch tray, substrate, water and light. It is a substrate-tray route, not a nutrient-film, deep-water, aquaponic or aeroponic protocol.
+This arrangement uses a draining tray, catch tray, substrate and water, with light exposure or darkness selected by the crop route. It is a substrate-tray route, not a nutrient-film, deep-water, aquaponic or aeroponic protocol.
 
 <a id="tray"></a>
 Use a shallow food-grade tray with drainage, nested over a catch tray.[^umd-microgreens]
