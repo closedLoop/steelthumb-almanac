@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-539 candidate names/purposes; 7 queued, 202 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+539 candidate names/purposes; 6 queued, 203 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -376,7 +376,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Acacia retinodes wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/hills-wirilda.md) | Resolve food and cultivation material under current narrow taxon; complete all growing routes. Keep provincialis and uncifolia separate. See retinodes-review.md. |
 | Acacia rivalis wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/creek-wattle.md) | Complete lot-specific nursery, local establishment and care; resolve historical food material and current preparation/storage. Propagation seed collection is scoped; global systems open. See creek-wattle-review.md. |
 | Acacia saligna wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
-| Acacia microbotrya wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia microbotrya wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/manna-wattle.md) | Resolve lot identity and full nursery method; complete local care, harvest and current food preparation/storage. Depth-label conflict retained; global systems open. See manna-wattle-review.md. |
 | Acacia jennerae wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia coriacea wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia colei wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/coles-wattle.md) | Complete nursery, local establishment and care; resolve production timing and food processing. Variety-specific collection is partial; all global system adaptations remain open. See coles-wattle-review.md. |
