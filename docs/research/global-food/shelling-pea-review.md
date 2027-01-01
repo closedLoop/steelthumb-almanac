@@ -47,3 +47,19 @@ Inspected original Osaka Museum, Wakayama Prefecture and Nichinou HTML. Compared
 Deductions: actual lot lineage, seasonal transfer and whole-route soil/support/winter inputs remain unresolved. The sowing task starts with prepared ground and ends at thinning; it does not claim a complete production route. Reader walk distinguishes stations from plants, follows conditional watering, records emergence and investigates missing versus decayed seed before resowing. Continuing through existing care is an explicit regional transfer. No actual outcomes, certified lineage or global coverage asserted. No blocker within the scoped draft task. Earlier claims were not recertified.
 
 Existing skill rules handle distinct source scopes, prerequisites and original-passage inspection; no amendment needed. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues); index generation (3,011 concepts); canonical and standalone copied-bundle checks (3,012 documents, 9,713 claims, 18,589 local references each); six claim/body/anchor/footnote joins; contributor review links; and `git diff --check`. Manual source-scope and navigation review completed for the additions. Full OKF/PROV conformance, independent review, field efficacy and global completeness remain untested.
+
+## Usui winter/support follow-up — 2026-12-31
+
+Codex author review of working tree after `927630e`. Added [decision guide](../../../skills/steelthumb-almanac/references/guides/usui-pea-winter-support.md), five claims, source inspection and incoming navigation. Reopened Nichinou original seasonal/winter/support prose and inspected Tsurushin product characteristics and cultivation prose. Numerical settings adopted from prose only; no table geometry, rate or population adopted. Publication dates remain unknown.
+
+All five claims checked against original passages. True-leaf count, seedling height, support height and separately scoped plant height retain distinct meanings. English translation preserves cold-region qualification. No protective-cover performance, survival temperature, installation depth or calendar inferred. Differing supplier measurements do not establish a contradiction or equivalence of their stock.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Decision guide | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source ledger additions | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Cultivar and sowing navigation only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Reader walk: select local sowing season and actual seed lot, observe plant stage before winter, resolve protection material/installation and support stability, then record damage and subsequent growth. Protection advice remains partial: obtain grade, anchoring, ventilation/removal and mulch depth before treating it as a procedure. Inspect moisture/exposure as well as cold timing before interpreting loss. Guide scope has no known blocker; deductions reflect operational gaps and untested regional transfer. Prior routes not recertified; no field validation or global completion claimed.
+
+Skill reflection: existing distinction between measurements, complete tasks and incomplete references handled this case; no amendment needed. Validation PASS after removing a Guide-incompatible applies_to relation: inventory (540 candidates, 528 linked profiles, 22 system queues), index (3,012 concepts), canonical and standalone copied-bundle checks (3,013 documents, 9,718 claims, 18,597 local references each), five claim/body/anchor/footnote joins, contributor review links and `git diff --check`. Source passages and navigation reviewed manually. Full OKF/PROV conformance, independent review, field performance and global completeness remain untested.

@@ -49,7 +49,7 @@ Wakayama describes Usui peas as eaten for immature seeds, traditionally in pea r
 
 Usui (うすいえんどう / 碓井豌豆) is treated here as a named selection group, not proof that all commercial lots are identical. Obtain the actual cultivar/lot and supplier instructions; heritage recognition does not certify an arbitrary retail packet.
 
-[Nichinou sowing and thinning](../procedures/sow-usui-peas.md) supplies one ground-establishment option. Resolve local sowing season, prepared soil and support before starting. [General shelling-pea care](../procedures/care-for-shelling-peas.md) and [harvest](../procedures/harvest-shelling-peas.md) retain their original geographic scope; combining them with this supplier route is an editorial transfer, not an Osaka trial.
+[Nichinou sowing and thinning](../procedures/sow-usui-peas.md) supplies one ground-establishment option. Use the [winter and support decision guide](../guides/usui-pea-winter-support.md) to resolve local season and support; prepared-soil inputs still need local guidance. [General shelling-pea care](../procedures/care-for-shelling-peas.md) and [harvest](../procedures/harvest-shelling-peas.md) retain their original geographic scope; combining them with this supplier route is an editorial transfer, not an Osaka trial.
 
 No universal maturity, yield, frost limit or container geometry is established. Wakayama's named regional selections require separate lot-specific research. Cooking amounts, heating and storage remain open; food-use names are not complete recipes. [Crop hub](../crops/shelling-pea.md) · [Evidence limits](../sources/usui-pea-research.md).
 

@@ -80,7 +80,7 @@ At about two true leaves, thin to two well-growing plants per station.[^nichinou
 
 Record seed lot, sowing date, actual station spacing, emergence and thinning date. After the initial watering decision, assess soil moisture rather than treating it as a permanent instruction to withhold water. For poor emergence, inspect failed stations for missing versus decayed seed and record moisture conditions; this proposed diagnostic observation does not identify a pathogen. Resolve repeated loss with local advice before resowing.
 
-The task ends after thinning. Continue with [shelling-pea care](care-for-shelling-peas.md), checking its regional applicability before transfer. Do not import Utah planting distances into this station layout or treat this as a container population. Local care and overwintering remain unresolved for this lot.
+The task ends after thinning. Continue with [shelling-pea care](care-for-shelling-peas.md), checking its regional applicability before transfer. Do not import Utah planting distances into this station layout or treat this as a container population. The [winter/support reference](../guides/usui-pea-winter-support.md) adds supplier evidence; local protection setup and performance remain unresolved for this lot.
 
 [Usui selection](../cultivars/pea-usui.md) · [Source scope](../sources/usui-pea-research.md) · [Crop hub](../crops/shelling-pea.md).
 

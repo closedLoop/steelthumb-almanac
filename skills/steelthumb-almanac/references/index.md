@@ -2379,6 +2379,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Understand grain-maize drying decisions](guides/grain-maize-drying.md): Separate grain moisture, regional bin drying and home-scale drying gaps.
 - [Understanding Cypriot carob names and landraces](guides/carob-cyprus-landrace-identity.md): Understanding Cypriot carob names and landraces; source scope and plant-selection implications.
 - [Use the Spanish almond rootstock trial in planting decisions](guides/almond-rootstock-trial-spain.md): Interpret cultivar-specific size and management evidence without exporting a universal stock ranking.
+- [Usui pea winter and support decisions](guides/usui-pea-winter-support.md): Supplier evidence for seasonal choice, winter stage and support, with local protection limits.
 - [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
 - [Walnut pollen and rootstock choices in Oregon](guides/walnut-pollination-and-rootstocks-oregon.md): Separate flowering overlap from graft-rootstock suitability.
 - [Water chestnut: choose nursery season and day length](guides/water-chestnut-season-and-daylength.md): Stage-specific interpretation of historical Australian temperature and light guidance.
