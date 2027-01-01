@@ -1,9 +1,7 @@
 ---
 type: Crop
 title: Leaf amaranth
-description: South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material,
-  not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained
-  from the supplier label.
+description: Leaf-purpose amaranth with separately scoped South African and Kenyan ground tasks.
 status: draft
 sources:
 - id: wrc-alv-2012
@@ -32,6 +30,8 @@ steelthumb:
 
 <a id="identity"></a>
 The manual treats leaf amaranth as Amaranthus spp., a leafy-vegetable crop group rather than a single species.[^wrc-alv-2012]
+
+[Kenyan direct sowing](../procedures/sow-leaf-amaranth-kenya.md) and [shoot harvesting](../procedures/harvest-leaf-amaranth-kenya.md) are separately scoped alternatives to the South African route below. [Kenyan source notes](../sources/leaf-amaranth-kenyan-research.md).
 
 ## Quick reference
 

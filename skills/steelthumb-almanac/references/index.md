@@ -273,7 +273,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Land cress / upland cress](crops/land-cress.md): Barbarea verna for repeated leaves or whole rosettes, with separate Florida and supplier sowing routes.
 - [Land seaweed Salsola](crops/land-seaweed-salsola.md): Source-linked knowledge hub for East Asian coastal halophyte cultivation of Salsola komarovii (okahijiki), separated from Mediterranean agretti and split by microgreen versus pre-lignification mature shoot harvest.
 - [Large / black cardamom](crops/large-cardamom.md): Himalayan capsule spice with a Sikkim field route and separate curing requirements.
-- [Leaf amaranth](crops/leaf-amaranth.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Leaf-purpose Amaranthus selection; species and mature size must be retained from the supplier label.
+- [Leaf amaranth](crops/leaf-amaranth.md): Leaf-purpose amaranth with separately scoped South African and Kenyan ground tasks.
 - [Leaf lettuce](crops/leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Leek](crops/leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
 - [Lemon balm](crops/lemon-balm.md): Culinary lemon balm with a UK container route and seed-spread management.
@@ -885,6 +885,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Direct-sow Burgundy sprouting broccoli](procedures/sow-burgundy-broccoli.md): Named field sowing and thinning route with local season and nutrient inputs.
 - [Direct-sow collards](procedures/sow-collards.md): Establish a fall collard soil-bed crop while preserving distinct regional depth recommendations.
 - [Direct-sow head lettuce in Minnesota beds](procedures/sow-head-lettuce-minnesota.md): Regional soil-bed establishment and care; exact cultivar and local nutrient plan remain required inputs.
+- [Direct-sow leaf amaranth in a Kenyan soil bed](procedures/sow-leaf-amaranth-kenya.md): Direct-seeded furrows, row layout and thinning with explicit water and seed-rate limits.
 - [Direct-sow McGregor’s water spinach](procedures/sow-water-spinach-mcgregor.md): Named product depth, sowing interval and thinning for a warm, moist soil bed.
 - [Direct-sow moringa for leaves](procedures/direct-sow-moringa-leaves.md): Taiwan leaf-row establishment with unresolved local care inputs.
 - [Direct-sow napa cabbage in UK beds](procedures/sow-napa-cabbage-uk.md): Heading-crop sowing, thinning and care with local seed and nutrient inputs.
@@ -1377,6 +1378,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest komatsuna leafy plants](procedures/harvest-komatsuna.md): Whole-plant harvesting with distinct named-cultivar and regional size cues.
 - [Harvest large-cardamom spikes](procedures/harvest-large-cardamom-spikes.md): Sikkim maturity preparation and capsule collection, before validated drying.
 - [Harvest leaf lettuce](procedures/harvest-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
+- [Harvest leaf-amaranth shoots: Kenyan branch](procedures/harvest-leaf-amaranth-kenya.md): Direct-sown harvest window and shoot-tip measurement, distinct from basal cutback.
 - [Harvest leek](procedures/harvest-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
 - [Harvest lemon balm shoots](procedures/harvest-lemon-balm.md): Fresh stem picking with recovery checks.
 - [Harvest lima beans for shelling or dry seed](procedures/harvest-lima-beans.md): Two seed-harvest stages with physical handling and explicit food-processing gaps.
@@ -2533,6 +2535,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
+- [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
