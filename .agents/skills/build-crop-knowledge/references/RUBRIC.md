@@ -95,3 +95,7 @@ Result: strong draft / usable scoped draft / needs repair / incomplete evaluatio
 ```
 
 Follow the [card and task-review guidance](authoring.md#seed-packet-quick-reference), [research strategy](research.md), and repository [evidence contract](../../../../docs/evidence.md) when gathering or recording the evidence. A rubric review is not permission to invent verification metadata or garden outcomes.
+
+## Checking older review notation
+
+When auditing existing batches, the [review notation inventory](../../../../docs/research/global-food/review-rubric-inventory.md) can locate alternative scales and score representations in registry-linked reviews. Run `python scripts/review_rubric_inventory.py --write` and inspect the changed queue. Its success means the report is current, not that a review passes. Weighted points may exceed four; check the declared dimension meanings and original evidence before converting or replacing scores. NR and unparsed narrative/table assessments remain distinct from failed reviews. Do not automatically rescale a legacy rubric into this one.

@@ -28,6 +28,10 @@ Start with Oakland, Osaka, Nairobi, Ontario, Sweden, Sudan, Poland and Cyprus as
 
 The [route evidence map](route-evidence-map.md) is a partial, snapshot-checked index into scoped reviews, using the existing target and context IDs. Its [contract](route-evidence.md) distinguishes mapping gaps from research gaps. It does not infer climate from country, create a suitability matrix, or change crop-level/global status. The initial two mappings are a pilot; older reviews still need manual scope inspection before backfilling. Run `python scripts/route_evidence_map.py` to detect stale references/output and `--write` to regenerate the navigation after reviewing inputs.
 
+## Review notation and legacy assessments
+
+The [review notation queue](review-rubric-queue.md) identifies current registry-linked assessments needing scale, representation or parsing inspection. Its [contract](review-rubric-inventory.md) distinguishes raw ratings, possible weighted points and deliberate NR assessments. Regenerate it with `python scripts/review_rubric_inventory.py --write` after changing registry review links or scanned reviews. A current report does not establish evidence quality or global completion.
+
 ## Work sequence and quality gates
 
 1. Resolve duplicate identities and edible purpose. Examples needing immediate checks: ube versus the Dioscorea alata row; lulo versus naranjilla; Chinese versus garlic chives; roselle leaf/calyx versus hibiscus calyx. Keep cultivar and harvest-stage distinctions when they change the task.
