@@ -31,6 +31,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Amla](crops/amla.md)
 - [Anise (Pimpinella anisum)](crops/anise.md): Direct-sown seed-spice anise with scoped UK and US guidance.
 - [Anise Hyssop: Crop Profile](crops/anise-hyssop.md): Botanical identity, clump-perennial site and drainage needs, self-seeding vs deadheading tradeoffs, harvest before lignification, and alkenylbenzene safety for Agastache foeniculum.
+- [Anise myrtle](crops/anise-myrtle.md): Culinary leaf identity, botanical-name crosswalk and navigation to scoped care and picking guidance.
 - [Annatto (achiote; urucum)](crops/annatto.md): Tropical seed-colorant crop with a Brazilian field and capsule-harvest route.
 - [Annual sunflowers](crops/sunflower.md): Annual Helianthus annuus for seed or flowers; ground culture and compact selections in outdoor bags.
 - [Apple](crops/apple.md): Cultivated apple: initial nursery-material decisions and hand harvest, with regional production gaps.
@@ -1631,6 +1632,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Open Japanese plum anthers at room temperature](procedures/open-japanese-plum-anthers-room-temperature.md): Release pollen from previously separated anthers using the Yamanashi room-temperature branch.
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
+- [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
@@ -2073,6 +2075,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [African leaf-mustard production branches](guides/mustard-african-leaf-production.md): PROTA transplant and repeated-leaf-harvest guidance with unresolved local inputs.
 - [African moringa leaf care: regional decisions](guides/moringa-african-leaf-care.md): Establishment, branching, seasonal irrigation and fresh-leaf handling with unresolved input rates.
 - [African Rose: interpreting pollination evidence](guides/african-rose-pollination-evidence.md): Separate compatibility, pollen transfer and regional fruit-set observations.
+- [Anise myrtle care and branch-speck checks](guides/anise-myrtle-care.md): Melbourne site guidance, stage-specific water needs and a supplier pest-check route.
 - [Apricot care and fruit-set investigation](guides/apricot-care-and-fruit-set.md): Separate root-zone care, flowering failure and regional pruning risk.
 - [Apricot container care in the UK route](guides/apricot-container-care-uk.md): Pot, moisture, feed and seasonal shelter decisions with remaining setup inputs.
 - [Apricot site and nursery decisions in Turkish guidance](guides/apricot-turkey-site-and-stock.md): Regional material, frost-site and measured-input decisions for orchard establishment.
@@ -2344,6 +2347,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [American Persimmon (Diospyros virginiana) Research Register](sources/persimmon-american-research.md)
 - [Amla Research Notes and Source Registry](sources/amla-research.md)
 - [Anise Hyssop Source Notes and Evidence Summary](sources/anise-hyssop-research.md): Verified primary taxonomic, extension horticulture, herb postharvest, and phytochemical safety sources consulted for Agastache foeniculum.
+- [Anise myrtle research sources and gaps](sources/anise-myrtle-research.md): Original passage inspection, authority-specific names and unresolved propagation and preservation inputs.
 - [Anise research sources](sources/anise-research.md): Source-specific settings, harvest differences and unresolved system coverage.
 - [Annatto research: regional field and harvest guidance](sources/annatto-research.md): Inspected identity, Pará selection and Brazilian production passages.
 - [Apple: container-care evidence](sources/apple-container-research.md): Apple-specific and general RHS container guidance, with retained differences and missing setup inputs.

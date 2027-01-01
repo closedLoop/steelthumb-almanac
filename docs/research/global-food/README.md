@@ -226,3 +226,7 @@ The [propagation review](muntries-propagation-review.md) adds three concepts and
 ## Mountain pepper research increment, 2026-12-31
 
 The [mountain-pepper review](mountain-pepper-review.md) adds four draft concepts and seven claims covering identity, leaf/berry purpose selection, sexed nursery stock and regional care checks. The registry now links **506 profiles across 528 candidates**. Establishment, separate harvesting and storage, and protected/water-based routes remain incomplete; no global coverage queue closes. Existing research skill rules handled these boundaries without further changes.
+
+## Anise myrtle research increment, 2026-12-31
+
+The [anise-myrtle review](anise-myrtle-review.md) adds four draft concepts and nine claims covering authority-specific botanical names, regional care and physical leaf picking. The registry now links **507 profiles across 528 candidates**. Nursery selection, propagation/establishment, sustainable harvest and preservation remain incomplete; no global queue closes. The research skill now preserves alternative taxonomic treatments and concept dates when reconciling crop names.
