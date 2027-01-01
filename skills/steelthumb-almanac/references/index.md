@@ -2371,6 +2371,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
 - [Interpret the Adet teff grain trial](guides/teff-adet-results.md): Quncho yield units, treatment comparisons and measurement limits for local planning.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
+- [Interpret the He-2 lion’s mane substrate study](guides/lions-mane-he2-substrates.md): Separate culture stages and a documented supplement comparison from unresolved block-production inputs.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpret Tibish stock names and flowers](guides/tibish-stock-and-flowers.md): Named accession provenance and a flower-observation distinction, without a fruit-set or growing recipe.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
@@ -2819,6 +2820,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hardy Kiwi (Actinidia arguta) Research Register](sources/hardy-kiwi-research.md)
 - [Hawaii coffee research](sources/hawaii-coffee-research.md): Production-manual and moisture-measurement inspection with retained processing limits.
 - [Hazelnut EFB: 2026 evidence update](sources/hazelnut-efb-2026-research.md): Current institutional findings that qualify historical cultivar-resistance descriptions.
+- [He-2 lion’s mane cultivation-study evidence](sources/lions-mane-he2-research.md): Original Vietnamese study inspection, source discrepancies and missing replication inputs.
 - [Head lettuce research sources](sources/head-lettuce-research.md): Inspected regional extension guidance, distinct harvest purposes and remaining system gaps.
 - [Heading cabbage soilless research evidence](sources/cabbage-soilless-research.md): Historical solution culture and Sri Lankan protected-media sources kept distinct.
 - [Herb fennel research sources](sources/herb-fennel-research.md): Leaf/seed purpose boundaries, UK pot route and regional evidence gaps.

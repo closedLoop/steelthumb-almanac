@@ -51,7 +51,7 @@ This collection concerns cultivated edible fruiting bodies. The initial product 
 
 ## Remaining research
 
-Substrate production, sterilization, spawn work, complete outdoor log/totem cropping, regional wood choices, greenhouse climate control, validated storage duration, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
+The [He-2 substrate-study guide](../guides/lions-mane-he2-substrates.md) now distinguishes a documented supplement comparison from missing production inputs. Substrate production, sterilization, spawn work, complete outdoor log/totem cropping, regional wood choices, greenhouse climate control, validated storage duration, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
 
 
 [^cornell-hericium]: [Lion's Mane: A new candidate for profitable forest mushroom cultivation — Ken Mudge, Cornell, 2015-04-06](https://smallfarms.cornell.edu/2015/04/lions-mane/).
