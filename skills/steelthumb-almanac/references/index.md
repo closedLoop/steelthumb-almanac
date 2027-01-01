@@ -913,6 +913,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cook finger-millet flour porridge](procedures/cook-finger-millet-porridge.md): A measured Kenyan cookbook route from food-grade flour to hot porridge.
 - [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
 - [Cook salsify purée with horseradish](procedures/cook-salsify-puree.md): An attributed white-salsify preparation with a tenderness endpoint, separate from storage guidance.
+- [Cook scorzonera with browned butter, egg and parsley](procedures/cook-scorzonera-browned-butter.md): An attributed Swedish recipe using root tenderness and sensory butter-browning cues.
 - [Cook Usui pea rice](procedures/cook-usui-pea-rice.md): JA Kishu rice-cooker method with explicit Japanese measures and appliance prerequisites.
 - [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
@@ -2936,6 +2937,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Saskatoon research: sucker renewal pruning, leaf/rust/blight diagnostics, and regional canning rules](sources/saskatoon-research.md): Inspected North American university extension manuals, USDA NRCS and ARS records, CAES pathology bulletins, and peer-reviewed postharvest storage reviews covering Amelanchier alnifolia.
 - [Savory: inspected sources](sources/savory-research.md): Annual/perennial scope, establishment routes and harvest/pruning differences.
 - [Savoy cabbage research sources](sources/savoy-research.md): Source scope, reused task ownership and unresolved fertilizer/calendar decisions.
+- [Scorzonera cooking evidence: Bárány recipe](sources/scorzonera-cooking-research.md): Original Swedish recipe, ingredient identity and retained sensory endpoints.
 - [Scorzonera research sources](sources/scorzonera-research.md): Name mapping, a regional ground branch and retained source contradictions.
 - [Sea buckthorn research: dioecious wind pollination, Frankia symbiosis, dieback, and thorny harvest](sources/sea-buckthorn-research.md): Inspected extension, federal forestry, clonal propagation, rhizosphere microbiome, and vascular dieback publications for Hippophae rhamnoides L.
 - [Sea kale research sources](sources/sea-kale-research.md): Vermont field methods, UK identity guidance and conflicting planting/forcing branches.

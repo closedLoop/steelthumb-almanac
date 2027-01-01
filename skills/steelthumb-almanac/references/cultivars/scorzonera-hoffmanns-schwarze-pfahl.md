@@ -33,6 +33,6 @@ A named cultivated [scorzonera](../crops/scorzonera.md) selection, listed by Lin
 <a id="roots"></a>
 Lindbloms describes Hoffmanns Schwarze Pfahl as producing long, straight, thick, black-brown roots.[^lindbloms-hoffmanns]
 
-Use the [Swedish sowing branch](../procedures/sow-scorzonera-sweden.md) for this supplier's layout. Root description is not a yield, defect-resistance or container-depth guarantee. Local care, maturity, winter holding and culinary handling still require evidence. [Source review](../sources/scorzonera-sweden-research.md).
+Use the [Swedish sowing branch](../procedures/sow-scorzonera-sweden.md) for this supplier's layout. Root description is not a yield, defect-resistance or container-depth guarantee. Local care, maturity and winter holding still require evidence. The crop links a [separately sourced cooking task](../procedures/cook-scorzonera-browned-butter.md); it is not a cultivar-specific trial. [Source review](../sources/scorzonera-sweden-research.md).
 
 [^lindbloms-hoffmanns]: [Lindbloms Frö — Hoffmanns Schwarze Pfahl](https://www.lindbloms.se/gronsaker/svartrot/hoffmanns-schwarze-pfahl-ekologiskt-fro/), publication date unspecified.

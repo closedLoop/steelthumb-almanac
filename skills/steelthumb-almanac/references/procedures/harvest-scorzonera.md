@@ -62,7 +62,7 @@ Frozen roots are brittle and need careful handling.[^usu-black-salsify]
 
 Editorial action: work beside and beneath a sample root, release surrounding soil, and lift without forcing or snapping the root. Inspect usable size and condition, then choose further roots accordingly. Record branching, splitting and handling damage separately for the [next planting's investigation](sow-care-scorzonera-utah.md#investigate).
 
-In-ground winter holding is a separate site decision; neither a frost-tolerance statement nor mulch alone establishes suitability in every winter. Storage-life and food-preparation instructions remain separate research tasks. [Evidence and limits](../sources/scorzonera-research.md).
+In-ground winter holding is a separate site decision; neither a frost-tolerance statement nor mulch alone establishes suitability in every winter. Storage-life instructions remain a separate research task. For kitchen use, see the [browned-butter, egg and parsley procedure](cook-scorzonera-browned-butter.md). [Evidence and limits](../sources/scorzonera-research.md).
 
 
 [^johnny-scorzonera]: [Johnny’s Selected Seeds — Scorzonera Production, #8995, revision May 20, 2015](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw30fea096/assets/information/scorzonera-production.pdf).

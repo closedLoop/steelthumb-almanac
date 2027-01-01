@@ -43,3 +43,19 @@ Reader chooses identified stock, confirms soil/water prerequisites, measures see
 Skill reflection: existing regional-alternative and source-inspection rules suffice. Failure to retrieve the PDF does not justify inferring its contents or treating another supplier's layout as a correction. No amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,038 concepts); canonical and standalone copied-bundle checks (3,039 documents, 9,778 claims, 18,759 local references each); four claim/body/anchor joins; manual source, translation, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, field outcomes and global completeness remain untested.
+
+## Swedish cooking task — 2027-01-01
+
+Codex author review of working-tree additions after `e043e29`: [recipe task](../../../skills/steelthumb-almanac/references/procedures/cook-scorzonera-browned-butter.md), source ledger, incoming navigation and target update. Five claims checked against original Köket recipe ingredients/method and Sigrid Bárány/Nyhetsmorgon attribution. ICA's separate recipe was inspected but contributes no setting. No video or image inference, fabricated tasting result or claim of historical tradition.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cooking task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader supplies identified cleaned roots and an established egg-cooking method, measures ingredients, checks tenderness and butter cues, and assembles for serving. Deductions: undated recipe, subjective endpoints, source measure retained without calibration and no household test or leftover-handling evidence. The root-boiling time is not a butter-browning timer. This passes as a scoped culinary task; preservation, cultivar performance and global cultural coverage remain open. Earlier claims not recertified.
+
+Skill reflection: existing culinary identity, prerequisite, attribution and endpoint rules suffice. Program attribution is not historical provenance; temperature/time settings are not invented for sensory steps. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,040 concepts); canonical and standalone copied-bundle checks (3,041 documents, 9,783 claims, 18,769 local references each); five claim/body/anchor joins; manual ingredient, translation, endpoint and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, household outcomes and global completeness remain untested.

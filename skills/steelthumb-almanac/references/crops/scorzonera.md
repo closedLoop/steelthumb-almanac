@@ -58,10 +58,11 @@ Choose labeled culinary seed and retain the lot. [Salsify](salsify.md) is a sepa
 | Soil, nutrients and water | [Preparation and care](../procedures/sow-care-scorzonera-utah.md#soil) |
 | Seedlings / root splitting | [Investigation](../procedures/sow-care-scorzonera-utah.md#investigate) |
 | Harvest | [Loosen and lift](../procedures/harvest-scorzonera.md) |
+| Cooking | [Bárány’s browned-butter, egg and parsley dish](../procedures/cook-scorzonera-browned-butter.md); named contemporary Swedish recipe. |
 | Containers / bags | Volume, depth, count, medium and feeding unresolved; inspect named stock and container trials |
 | Protected / hydro / aqua / aeroponic | Root support, nutrition and environmental protocols absent |
 
-[Source conflicts and next work](../sources/scorzonera-research.md). European regional practice, named cultivars, leaf/flower harvest, food preparation and storage need further evidence. Source taxonomy is attributed rather than claimed as a complete botanical revision.
+[Source conflicts and next work](../sources/scorzonera-research.md). Wider European regional practice, additional named cultivars, leaf/flower harvest, other culinary traditions and storage need further evidence. Source taxonomy is attributed rather than claimed as a complete botanical revision.
 
 
 [^rhs-scorzonera]: [RHS — Pseudopodospermum hispanicum](https://www.rhs.org.uk/plants/525236/pseudopodospermum-hispanicum/details).
