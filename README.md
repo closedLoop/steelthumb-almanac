@@ -60,7 +60,7 @@ A **crop** is a practical category of plants or cultivated fungi grown for a pur
 
 ### Browse the crop collections
 
-The [global food research registry](docs/research/global-food/README.md) tracks the expansion across crops, cultures, climates and growing systems. Its expanded registry now links **485 draft crop profiles** (**496 of 497** candidate food, beverage, brewing, herbal infusion, spice, sweetener, aquatic/halophyte, cultivated-fungi, and microgreen entries—`99.8%`, leaving only the generic `currant` umbrella row queued); this reflects broad initial draft coverage (`status: draft`, `global_coverage: unassessed`), not completed global regional/system validation.
+The [global food research registry](docs/research/global-food/README.md) tracks the expansion across crops, cultures, climates and growing systems. The current [generated inventory](docs/research/global-food/targets.md) reports linked profiles and remaining targets. These counts describe draft navigation coverage, not completed cultivation research, distinct species, or global regional/system validation. Newly separated western golden-currant and clove-currant targets remain explicitly partial.
 
 The [next-crop research results](docs/research/next-crops.md) add draft collections for radish, carrot, beet, leaf lettuce, spinach, kale, bush bean, cucumber, zucchini, and strawberry. Each has source-linked growing tasks and explicit remaining research decisions. The [second batch](docs/research/next-crops2.md) adds bulb onion, garlic, leek, heading broccoli, cauliflower, heading cabbage, Swiss chard, salad rocket, eggplant, and cilantro, with separate ground/container scopes and an [author review](docs/research/next-crops2-review.md).
 

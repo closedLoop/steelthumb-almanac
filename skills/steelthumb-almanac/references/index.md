@@ -119,6 +119,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Citron](crops/citron.md): Ancient frost-tender ancestral Citrus medica prized for thick fragrant rind and non-bitter albedo (Diamante, Corsican, Etrog, Buddha’s Hand), distinct from cold-hardy ichandarin yuzu and sudachi.
 - [Claytonia / miner’s lettuce](crops/claytonia.md): Cultivated Claytonia perfoliata for salad leaves and rosettes, with winter-production limits.
 - [Clove](crops/clove.md): Syzygium aromaticum nursery, young-tree care and unopened-bud harvest.
+- [Clove currant](crops/clove-currant.md): Variety-specific identity and an autumn seedbed route; fruit-production tasks remain incomplete.
 - [Coconut](crops/coconut.md): Long-lived coastal tropical palm (Cocos nucifera) comprising cross-pollinated Tall ecotypes, self-pollinated Dwarf selections, and Dwarf x Tall hybrids; tolerant of maritime salt spray on well-drained sandy or atoll soils, harvested at 6-7 months for tender water (requiring intact husk and calyx for storage) or 11-12 months for copra, and constrained by Lethal Yellowing phytoplasma, boron deficiency, rhinoceros beetle, and falling-nut crush hazards.
 - [Cocoyam: culinary Xanthosoma (tannia)](crops/cocoyam.md): Initial Kerala cormel route, distinguished from Colocasia taro.
 - [Coffee](crops/coffee.md): Species-aware coffee navigation with Florida landscape and UK protected arabica care.
@@ -1833,6 +1834,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow basil in growing medium](procedures/sow-basil.md): Separate Minnesota outdoor sowing from the RHS indoor starting method.
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
 - [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
+- [Sow clove currant in an autumn seedbed](procedures/sow-clove-currant.md): A source-scoped seed placement task with winter suitability and later nursery management left explicit.
 - [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
 - [Sow gai lan for leaves or flowering shoots](procedures/sow-gai-lan.md): Choose a harvest purpose before selecting the ground or baby-leaf container route.
 - [Sow garden cress for leaf picking](procedures/sow-garden-cress.md): Named seed depth and spacing, with local season and nutrient decisions explicit.
@@ -2305,6 +2307,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choy sum: inspected sources](sources/choy-sum-research.md): Identity, regional route differences and unadopted timing and nutrient claims.
 - [Citron Research Summary](sources/citron-research.md): Synthesized botanical, UCR cultivar, frost-tender horticultural, pest/mite, candying, and phytochemical evidence supporting Citrus medica documents.
 - [Claytonia: inspected sources and gaps](sources/claytonia-research.md): Supplier routes, UK botanical/pest guidance and winter-production boundaries.
+- [Clove currant: research sources](sources/clove-currant-research.md): Identity and seedbed evidence, with unresolved fruit-management and source-lineage questions.
 - [Clove: seed, bud and regional route distinctions](sources/clove-research.md): Inspected tropical cultivation sources and unfinished processing scope.
 - [Coconut Research Sources](sources/coconut-research.md): Verified HTTP 200 taxonomy, Pacific agroforestry, ICAR-CPCRI and Coconut Development Board Indian production guides, UF/IFAS palm diagnostics, CAHFSA quarantine manuals, and peer-reviewed Lethal Yellowing and tender coconut postharvest papers.
 - [Cocoyam / tannia research](sources/cocoyam-research.md): KAU regional guidance with PROSEA identity context and genebank qualifications.

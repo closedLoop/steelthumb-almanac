@@ -74,7 +74,7 @@ steelthumb:
 This hub concerns labeled nursery plants documented as Ribes aureum var. aureum in the inspected western landscape source. It is not a wild-foraging identification key, and food scope is the fruit, not leaves or seedlings.
 
 <a id="identity"></a>
-Oregon State distinguishes western Ribes aureum from plants called Ribes odoratum and warns of nursery-name confusion.[^osu-golden] Retain the supplier's botanical name, provenance and cultivar documentation. Do not silently substitute clove-currant selections or [blackcurrant](blackcurrant.md), [redcurrant](redcurrant.md) and [whitecurrant](whitecurrant.md) instructions.
+Oregon State distinguishes western Ribes aureum from plants called Ribes odoratum and warns of nursery-name confusion.[^osu-golden] Retain the supplier's botanical name, provenance and cultivar documentation. Do not silently substitute [clove-currant selections](clove-currant.md) or [blackcurrant](blackcurrant.md), [redcurrant](redcurrant.md) and [whitecurrant](whitecurrant.md) instructions.
 
 <a id="kew-taxonomy"></a>
 POWO accepts Ribes aureum var. aureum and treats Ribes odoratum as a synonym of Ribes aureum var. villosum.[^kew-aureum-var][^kew-odoratum] The western scope remains deliberate; this name mapping does not make nursery selections or regional protocols interchangeable.

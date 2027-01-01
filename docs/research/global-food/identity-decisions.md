@@ -67,3 +67,7 @@ Added [western golden currant](../../../skills/steelthumb-almanac/references/cro
 ### Golden currant Kew mapping follow-up, 2026-12-31
 
 Original POWO records now inspected: var. aureum is accepted; Ribes odoratum is a synonym of accepted var. villosum in Kew/WCVP 2026. The [dated claim](../../../skills/steelthumb-almanac/references/crops/golden-currant.md#kew-taxonomy) owns this mapping. This resolves the named-authority lookup from the prior entry, not nursery-stock identity or interchangeability of growing methods. No additional species is counted and the currant umbrella remains open.
+
+## Clove-currant target, 2026-12-31
+
+Added `clove-currant` for the documented var. villosum food purpose, separate from the western `golden-currant` hub. The original Kew accepted-name/synonym record and NRCS heading support this scoped distinction; actual stock identity still requires confirmation. See the [review](clove-currant-review.md) and [crop](../../../skills/steelthumb-almanac/references/crops/clove-currant.md). This is a variety/purpose split, not an additional species assertion. The generic currant umbrella remains queued, and global coverage remains unassessed.
