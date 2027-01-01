@@ -1,132 +1,90 @@
 ---
 type: Source
-title: Chestnut Mushroom (Cultivated Pholiota adiposa) Research Dossier
+title: 'Cultivated chestnut mushroom: source inspection'
 status: draft
 sources:
-  - id: lou_2025_pmc
-    title: 'Lou et al. (2025) — Pholiota adiposa mycelial physiology and high-temperature stress'
-    resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/
-  - id: field_forest_pholiota
-    title: 'Field & Forest Products — Edible Pholiota Mushrooms: Chestnut and Nameko'
-    resource: https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/
-  - id: field_forest_orange_lookalikes
-    title: 'Field & Forest Products — Orange-Capped Fall Fruiting Mushrooms'
-    resource: https://fieldforest.net/blog/orangecapped-fall-fruiting-mushrooms/
-  - id: north_spore_chestnut
-    title: 'North Spore — Species Spotlight: Chestnut Mushroom'
-    resource: https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut
-  - id: spore_genetics_chestnut
-    title: 'Spore Genetics — How to Cultivate Chestnut Mushrooms at Home'
-    resource: https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/
-  - id: outgrow_chestnut
-    title: 'Out-Grow — How to Grow Chestnut Mushrooms (Pholiota adiposa)'
-    resource: https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa
-  - id: hoplite_chestnut
-    title: 'Hoplite Farm — Chestnut Fruiting & Cold Shock Notes'
-    resource: https://hoplitefarm.com/library/chestnut
-  - id: sporebuddies_cracking
-    title: 'SporeBuddies — Mushroom Cap Cracking & Humidity Management'
-    resource: https://sporebuddies.com/why-mushrooms-crack-caps-causes-and-how-to-fix-it/
-  - id: mushroom_mountain_pholiota
-    title: 'Mushroom Mountain — Chestnut Fungus (Pholiota adiposa)'
-    resource: http://mushroommountain.com/chestnut-fungus-pholiota-adiposa/
+- id: ff-block
+  title: Field & Forest Products — How to Grow Chestnut Mushrooms from Ready-to-fruit Blocks; undated
+  resource: https://fieldforest.net/how-to-grow-chestnut-mushrooms-from-ready-to-fruit-blocks/
+- id: ff-identity
+  title: 'Field & Forest Products — Edible Pholiota Mushrooms: Chestnut and Nameko, 5 September 2025'
+  resource: https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/
+- id: ff-logs
+  title: Field & Forest Products — How to Grow Chestnut Mushrooms on Logs; undated
+  resource: https://fieldforest.net/how-to-grow-chestnut-mushrooms-on-logs/
+- id: ns-spotlight
+  title: 'North Spore — Chestnut Mushrooms: How to Identify, Grow & Cook Them; updated 13 October 2026'
+  resource: https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut
+- id: ns-block
+  title: North Spore — Organic Chestnut Fruiting Block, product instructions; undated
+  resource: https://northspore.com/collections/chestnut/products/grow-your-own-chestnut-mushrooms
+- id: ns-booklet
+  title: North Spore — Fruiting block instruction booklet, printed p.12; undated
+  resource: https://cdn.shopify.com/s/files/1/2418/8179/files/FruitingBlockBookletUpdated.pdf?v=1675891153
+- id: hoplite
+  title: Hoplite Farm — Chestnut, REF. HF-007; undated
+  resource: https://hoplitefarm.com/library/chestnut
+- id: sg-chestnut
+  title: Spore Genetics — How to Cultivate Chestnut Mushrooms at Home; undated
+  resource: https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/
+- id: outgrow
+  title: Out-Grow — How to Grow Chestnut Mushrooms (Pholiota adiposa); undated
+  resource: https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa
+- id: lou-2025
+  title: 'Lou et al. — The Domestication and Cultivation of Pholiota adiposa and Its High-Temperature
+    Adaptability: Enhancing the Utilization of Agricultural Residues and Grain Nutrition in Northeast
+    China; Foods 14(10):1779, 16 May 2025'
+  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/
+- id: sporebuddies
+  title: 'SporeBuddies, admin — Why mushrooms crack caps: causes and how to fix it, 5 July 2026'
+  resource: https://sporebuddies.com/why-mushrooms-crack-caps-causes-and-how-to-fix-it/
+- id: mountain
+  title: Mushroom Mountain — Chestnut – (Pholiota adiposa); undated
+  resource: https://mushroommountain.com/chestnut-fungus-pholiota-adiposa/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
-  claims:
-    - id: research-pholiota-nomenclature
-      kind: descriptive
-      statement: >-
-        Molecular barcoding indicates North American cultivated "chestnut"
-        strains marketed as Pholiota adiposa frequently cluster within the
-        closely allied Pholiota aurivella complex, while British recipes using
-        "chestnut mushroom" refer to brown-capped compost Agaricus bisporus
-        (cremini) rather than wood-decay Pholiota; Nameko (Pholiota microspora)
-        is a heavier-slime sister crop.
-      evidence:
-        - source_id: field_forest_pholiota
-          relation: supports
-          locator: P. adiposa vs P. aurivella & cremini nomenclature analysis
-        - source_id: north_spore_chestnut
-          relation: supports
-          locator: UK cremini terminology contrast
-        - source_id: field_forest_orange_lookalikes
-          relation: supports
-          locator: P. microspora vs P. adiposa/aurivella morphology
-    - id: research-pholiota-thermal-humidity
-      kind: descriptive
-      statement: >-
-        Cultivation parameters show consistent mycelial optimization (~25 C, pH
-        6, lethal/stress injury by 35 C) and strong pinning dependence on chill
-        induction (0-5 C for 2-5 days) paired with high fruiting RH (85-95%) to
-        avoid radial cap cracking below 80% RH, though recommended fruiting-room
-        temperatures vary from 55-65 F (Hoplite) to 64-66 F (Spore Genetics /
-        Out-Grow) to 60-70 F ambient (North Spore).
-      evidence:
-        - source_id: lou_2025_pmc
-          relation: supports
-          locator: '25 C optimum vs 35 C stress, pH 6'
-        - source_id: hoplite_chestnut
-          relation: supports
-          locator: '55-65 F fruiting, 90-95% RH, 48 h @ 40 F'
-        - source_id: spore_genetics_chestnut
-          relation: qualifies
-          locator: '61-68 F (best 64-65 F), 85-90% RH, 3-5 d cold shock'
-        - source_id: outgrow_chestnut
-          relation: qualifies
-          locator: '59-64 F pinning @ 95% RH -> 63-70 F fruiting @ 85-90% RH'
-        - source_id: north_spore_chestnut
-          relation: qualifies
-          locator: '60-70 F ambient block guidance'
-        - source_id: sporebuddies_cracking
-          relation: supports
-          locator: '<80% RH cap splitting threshold'
-    - id: research-pholiota-safety-gaps
-      kind: descriptive
-      statement: >-
-        Divergent gastric-tolerance reports across European and North American
-        Pholiota adiposa / P. aurivella populations motivate thorough cooking and
-        initial ~2 tablespoon portion testing, while quantitative outdoor
-        hardwood/pine log yield and crate cold-chain shelf-life studies remain
-        sparse.
-      evidence:
-        - source_id: field_forest_pholiota
-          relation: supports
-          locator: Geographic edibility differences & 2-tablespoon cooked test
-        - source_id: mushroom_mountain_pholiota
-          relation: supports
-          locator: Harvest age vs stem toughness
+description: Original-source audit with explicit supplier conflicts and uncompleted production routes.
 ---
 
-# Chestnut Mushroom (Cultivated *Pholiota adiposa*) Research Dossier
+# Cultivated chestnut mushroom: source inspection
 
-This source synthesis underpins [cultivated chestnut mushroom (*Pholiota adiposa*)](../crops/chestnut-mushroom-cultivated-pholiota.md), [establish-chestnut-mushroom-cultivated-pholiota](../procedures/establish-chestnut-mushroom-cultivated-pholiota.md), and [harvest-chestnut-mushroom-cultivated-pholiota](../procedures/harvest-chestnut-mushroom-cultivated-pholiota.md).
+Inspected 2027-01-01. Original summaries are MIT; external material retains its rights and is not redistributed. [Crop](../crops/chestnut-mushroom-cultivated-pholiota.md) · [Setup](../procedures/establish-chestnut-mushroom-cultivated-pholiota.md) · [Harvest](../procedures/harvest-chestnut-mushroom-cultivated-pholiota.md) · [Route comparison](../guides/chestnut-mushroom-route-comparison.md).
 
-## Four-way disambiguation: *Pholiota* vs *Agaricus* cremini vs *Castanea* vs Nameko
+## Direct sources
 
-<a id="research-pholiota-nomenclature"></a>Commercial and culinary writing frequently conflates unrelated taxa under "chestnut":
+Field & Forest block instructions: read all five steps; inspected Figures 1–5. Product-specific guidance, not an independent trial.[^ff-block]
 
-1. **Cultivated wood-decay chestnut mushroom (*Pholiota adiposa* / *P. aurivella* complex):** Clustered golden-amber fruiting bodies with erect dry scales over a slightly moist/glossy cuticle, cultivated on sterilized hardwood sawdust or inoculated logs [^field_forest_pholiota] [^field_forest_orange_lookalikes].
-2. **British/Commonwealth "chestnut mushroom" (*Agaricus bisporus* cremini):** Dark-brown button strains grown on composted manure/straw beds, biologically unrelated to *Pholiota* [^north_spore_chestnut] [^field_forest_pholiota].
-3. **Nameko (*Pholiota microspora*):** Sister wood decomposer bearing a conspicuously thick mucilaginous slime coating and minimal cap tufting [^field_forest_orange_lookalikes].
-4. **Tree chestnuts (*Castanea* spp.):** Angiosperm nut crops documented separately in [chestnut](../crops/chestnut.md).
+Field & Forest’s dated naming essay discusses commercial identification uncertainty; it does not resolve species synonymy. Its small cooked-portion suggestion is not used as a safety test. The dedicated log instructions were read, but their diamond-pattern diagram was not inspected, so they remain planning evidence rather than an executable log task.[^ff-identity][^ff-logs]
 
-## Physiological envelope, cracking threshold, and temperature spread
+North Spore: read the original species article, prepared-block product instructions and actual chestnut booklet spread (printed p.12, PDF page 7). Visually checked the spread so neighboring king-trumpet instructions were not transferred. Product-page and booklet cold-step differences remain explicit. Generic FAQ reset directions, yields and storage periods were not adopted. Product reviews are not Almanac field reports.[^ns-spotlight][^ns-block][^ns-booklet]
 
-<a id="research-pholiota-thermal-humidity"></a>Across Lou et al. (2025) and commercial manuals, colonization peaks at **23–25 °C** and **pH ~6**, suffers oxidative stress near **35 °C**, and pins dependably only after a cool shift or **0–5 °C (32–41 °F)** refrigeration shock for **2–5 days** [^lou_2025_pmc] [^hoplite_chestnut] [^spore_genetics_chestnut]. Active fruiting windows differ moderately by strain and setup: **55–65 °F @ 90–95% RH** (Hoplite tight cluster spec) [^hoplite_chestnut], **61–68 °F @ 85–90% RH** (Spore Genetics / Out-Grow) [^spore_genetics_chestnut] [^outgrow_chestnut], and **60–70 °F** ambient home kits [^north_spore_chestnut]. Below **80% RH** or under direct dry fans, caps crack radially [^sporebuddies_cracking].
+Spore Genetics: read grain, substrate, transfer, block maturation, induction, harvest, additional-flush and problem sections. Its home method differs from its research summary; that summary’s original experiment remains untraced. Hoplite HF-007 supplies a different cold treatment, with limited procedural detail.[^sg-chestnut][^hoplite]
 
-## Tolerance caveats and open research gaps
+Out-Grow: read substrate and transfer, colonization, induction, development, harvest and second-flush sections. Its veil and reset cues differ from the other suppliers; they are not silently pooled. Its internal dunking limits also vary in wording. No universal culture schedule is derived.[^outgrow]
 
-<a id="research-pholiota-safety-gaps"></a>European vs American mycological sources disagree on *P. adiposa* / *P. aurivella* gastric tolerability, prompting Field & Forest's **~2 tablespoon cooked test portion** rule even for known commercial spawn [^field_forest_pholiota]. Open quantitative gaps include controlled outdoor bolt/trench yield comparisons (hardwood vs two-needle pine) and standardized refrigerated crate shelf-life trials at varying veil stages [^mushroom_mountain_pholiota].
+Lou et al.: read original Methods 2.3–2.5 and HTML Table 1. Plate assays and cultivation formulations are separate experiments. No cultivation recipe, yield ranking, food composition, laboratory grain-fermentation process or heat-stress limit is transferred into the prepared-block task.[^lou-2025]
 
-## Sources
+SporeBuddies: inspected the opening explanation and humidity table. No Pholiota-specific experiment establishes the general threshold asserted there. Mushroom Mountain’s short profile was read for context; it does not supply the missing comparative log-yield or cold-chain study.[^sporebuddies][^mountain]
 
-[^lou_2025_pmc]: Lou et al. (2025), *PMC12111476* — [https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/)
-[^field_forest_pholiota]: Field & Forest Products, *Edible Pholiota Mushrooms: Chestnut and Nameko* — [https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/](https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/)
-[^field_forest_orange_lookalikes]: Field & Forest Products, *Orange-Capped Fall Fruiting Mushrooms* — [https://fieldforest.net/blog/orangecapped-fall-fruiting-mushrooms/](https://fieldforest.net/blog/orangecapped-fall-fruiting-mushrooms/)
-[^north_spore_chestnut]: North Spore, *Species Spotlight: Chestnut Mushroom* — [https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut](https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut)
-[^spore_genetics_chestnut]: Spore Genetics, *How to Cultivate Chestnut Mushrooms at Home* — [https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/](https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/)
-[^outgrow_chestnut]: Out-Grow, *How to Grow Chestnut Mushrooms (Pholiota adiposa)* — [https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa](https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa)
-[^hoplite_chestnut]: Hoplite Farm, *Chestnut Mushroom Notes* — [https://hoplitefarm.com/library/chestnut](https://hoplitefarm.com/library/chestnut)
-[^sporebuddies_cracking]: SporeBuddies, *Why Mushrooms Crack Caps* — [https://sporebuddies.com/why-mushrooms-crack-caps-causes-and-how-to-fix-it/](https://sporebuddies.com/why-mushrooms-crack-caps-causes-and-how-to-fix-it/)
-[^mushroom_mountain_pholiota]: Mushroom Mountain, *Chestnut Fungus (Pholiota adiposa)* — [http://mushroommountain.com/chestnut-fungus-pholiota-adiposa/](http://mushroommountain.com/chestnut-fungus-pholiota-adiposa/)
+<a id="research-pholiota-nomenclature"></a>
+<a id="research-pholiota-thermal-humidity"></a>
+<a id="research-pholiota-safety-gaps"></a>
+
+## Next evidence
+
+Authenticate the actual supplier strain and lot; clarify unexplained cross-product differences; commission ventilation, measurement and mist controls; inspect complete raw-substrate and log methods with their mass bases, load geometry and local conditions; research food holding and end-of-cycle handling separately. The available pages do not establish comprehensive regional suitability, therapeutic effects, guaranteed harvests or observed outcomes. Publication dates are retained only when stated, not inferred from asset URLs or footer years.
+
+
+[^ff-block]: [Field & Forest Products — How to Grow Chestnut Mushrooms from Ready-to-fruit Blocks; undated](https://fieldforest.net/how-to-grow-chestnut-mushrooms-from-ready-to-fruit-blocks/).
+[^ff-identity]: [Field & Forest Products — Edible Pholiota Mushrooms: Chestnut and Nameko, 5 September 2025](https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/).
+[^ff-logs]: [Field & Forest Products — How to Grow Chestnut Mushrooms on Logs; undated](https://fieldforest.net/how-to-grow-chestnut-mushrooms-on-logs/).
+[^ns-spotlight]: [North Spore — Chestnut Mushrooms: How to Identify, Grow & Cook Them; updated 13 October 2026](https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut).
+[^ns-block]: [North Spore — Organic Chestnut Fruiting Block, product instructions; undated](https://northspore.com/collections/chestnut/products/grow-your-own-chestnut-mushrooms).
+[^ns-booklet]: [North Spore — Fruiting block instruction booklet, printed p.12; undated](https://cdn.shopify.com/s/files/1/2418/8179/files/FruitingBlockBookletUpdated.pdf?v=1675891153).
+[^hoplite]: [Hoplite Farm — Chestnut, REF. HF-007; undated](https://hoplitefarm.com/library/chestnut).
+[^sg-chestnut]: [Spore Genetics — How to Cultivate Chestnut Mushrooms at Home; undated](https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/).
+[^outgrow]: [Out-Grow — How to Grow Chestnut Mushrooms (Pholiota adiposa); undated](https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa).
+[^lou-2025]: [Lou et al. — The Domestication and Cultivation of Pholiota adiposa and Its High-Temperature Adaptability: Enhancing the Utilization of Agricultural Residues and Grain Nutrition in Northeast China; Foods 14(10):1779, 16 May 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/).
+[^sporebuddies]: [SporeBuddies, admin — Why mushrooms crack caps: causes and how to fix it, 5 July 2026](https://sporebuddies.com/why-mushrooms-crack-caps-causes-and-how-to-fix-it/).
+[^mountain]: [Mushroom Mountain — Chestnut – (Pholiota adiposa); undated](https://mushroommountain.com/chestnut-fungus-pholiota-adiposa/).

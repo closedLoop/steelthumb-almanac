@@ -1,122 +1,149 @@
 ---
 type: Procedure
-title: Establish and Colonize Chestnut Mushroom (Pholiota adiposa)
+title: Set up a prepared chestnut mushroom block
 status: draft
 sources:
-  - id: lou_2025_pmc
-    title: 'Lou et al. (2025) — Pholiota adiposa mycelial growth temperature, pH, and substrate sterilization'
-    resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/
-  - id: spore_genetics_chestnut
-    title: 'Spore Genetics — Chestnut Mushroom Grain, Sawdust Block, and Cold-Shock Protocol'
-    resource: https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/
-  - id: outgrow_chestnut
-    title: 'Out-Grow — Supplemented Hardwood Sawdust Block Protocol for Pholiota adiposa'
-    resource: https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa
-  - id: field_forest_pholiota
-    title: 'Field & Forest Products — Outdoor Log & Sterilized Block Overview for Chestnut Mushrooms'
-    resource: https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/
-  - id: north_spore_chestnut
-    title: 'North Spore — Chestnut Mushroom Outdoor Log Trenching & Block Establishment'
-    resource: https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut
+- id: ff-block
+  title: Field & Forest Products — How to Grow Chestnut Mushrooms from Ready-to-fruit Blocks; undated
+  resource: https://fieldforest.net/how-to-grow-chestnut-mushrooms-from-ready-to-fruit-blocks/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
   relations:
-    - predicate: applies_to
-      target: /crops/chestnut-mushroom-cultivated-pholiota.md
+  - predicate: applies_to
+    target: /crops/chestnut-mushroom-cultivated-pholiota.md
   claims:
-    - id: establish-pholiota-substrate
-      kind: recommendation
-      statement: >-
-        Prepare indoor hardwood blocks with ~70% hardwood sawdust/pellets, 20%
-        wheat bran, and 10% soy/cottonseed hulls plus gypsum hydrated to 60-65%
-        moisture (pH ~6.0), pack in 0.2-micron filter-patch bags, and pressure-sterilize
-        at 15 PSI (121 C) for 120-150 minutes before cooling completely overnight.
-      quantity:
-        property: substrate_sterilization_time
-        min: 120
-        max: 150
-        unit: min
-      evidence:
-        - source_id: lou_2025_pmc
-          relation: supports
-          locator: '121 C for 2 h, pH 6.0 cottonseed/sawdust/bran mixture'
-        - source_id: spore_genetics_chestnut
-          relation: supports
-          locator: '70/20/10 hardwood mix, 15 PSI for 2-2.5 h'
-        - source_id: outgrow_chestnut
-          relation: supports
-          locator: '60-65% moisture squeeze test and full cooling'
-    - id: establish-pholiota-colonization-maturation
-      kind: recommendation
-      statement: >-
-        Inoculate cooled blocks with 10-15% grain spawn outdoors/home (or 2% in
-        clean research labs), incubate sealed in dark/dim air at 23-25 C (73-77 F)
-        for 4-6 weeks without breaking and shaking bulk blocks, and hold an
-        additional 7-14 day maturation rest after external white-to-cream
-        coverage.
-      quantity:
-        property: block_maturation_days
-        min: 7
-        max: 14
-        unit: d
-      evidence:
-        - source_id: spore_genetics_chestnut
-          relation: supports
-          locator: '10-15% spawn rate, 73-77 F 4-6 wk + 7-14 d maturation, no bulk break-and-shake'
-        - source_id: lou_2025_pmc
-          relation: supports
-          locator: '25 C mycelial optimum vs 35 C heat injury'
-    - id: establish-pholiota-logs
-      kind: recommendation
-      statement: >-
-        For outdoor wood production, inoculate freshly cut hardwood or two-needle
-        pine bolts with plug or sawdust spawn via drill-and-fill or totem
-        stacking, allow 6-12 months of shaded spawn run, and trench or bed bolts
-        to roughly half their diameter in moist ground for fall fruiting.
-      quantity:
-        property: log_incubation_months
-        min: 6
-        max: 12
-        unit: month
-      evidence:
-        - source_id: north_spore_chestnut
-          relation: supports
-          locator: '6-12 mo colonization then trenching half-diameter deep'
-        - source_id: field_forest_pholiota
-          relation: supports
-          locator: 'Wide hardwood/2-needled pine host range, drill/fill or totem'
+  - id: ff-air
+    kind: recommendation
+    statement: Use 55–65°F air.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: At a glance; introductory growing-room paragraph
+    quantity:
+      property: fruiting_air_temperature
+      unit: degF
+      basis: Room air.
+      min: 55
+      max: 65
+  - id: ff-rh
+    kind: recommendation
+    statement: Maintain 70–85% RH.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: Step 1
+    quantity:
+      property: fruiting_relative_humidity
+      unit: '%'
+      basis: Growing space.
+      min: 70
+      max: 85
+  - id: ff-light
+    kind: recommendation
+    statement: Provide indirect light for at least 8–12 hours daily.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: Step 1
+    quantity:
+      property: daily_light_duration
+      unit: h/day
+      basis: Source minimum band, not a tested optimum.
+      min: 8
+      max: 12
+  - id: ff-open
+    kind: recommendation
+    statement: Slit the front diagonally; fold excess plastic, expel trapped air and orient the cut upward.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: Step 2; Figure 1
+  - id: ff-mist
+    kind: recommendation
+    statement: Mist blocks when humidity is below the recommended range.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: Step 3
+  - id: ff-trapped
+    kind: recommendation
+    statement: Free trapped pins by opening the plastic above them.
+    applicability:
+      conditions: Field & Forest ready-to-fruit cultivated chestnut blocks in a controlled growing space;
+        retain supplier species/strain and lot. Not raw-substrate manufacture, another supplier’s block
+        or a wild collection.
+    evidence:
+    - source_id: ff-block
+      relation: supports
+      locator: Step 3; Figures 3–4
+description: Field & Forest ready-to-fruit setup with source-specific controls and observed follow-up.
 ---
 
-# Establish and Colonize Chestnut Mushroom (*Pholiota adiposa*)
+# Set up a prepared chestnut mushroom block
 
-This procedure covers substrate formulation, sterile inoculation, block maturation, and outdoor log setup for [cultivated chestnut mushroom (*Pholiota adiposa*)](../crops/chestnut-mushroom-cultivated-pholiota.md) (fungi fruiting bodies rather than true plants, unrelated to brown *Agaricus* cremini).
+Use a Field & Forest ready-to-fruit [cultivated chestnut](../crops/chestnut-mushroom-cultivated-pholiota.md) block and its matching instructions. Have a clean shelf, sharp knife, thermometer, hygrometer, misting equipment, controllable lighting and ventilation. Confirm that the actual room can maintain the required conditions before opening the bag. A culture syringe, grain spawn or uncolonized substrate cannot enter at this step.
 
-## 1. Formulate and pressure-sterilize indoor sawdust blocks
+## Prepare the growing space
 
-<a id="establish-pholiota-substrate"></a>Because *Pholiota adiposa* is slower than oyster mycelium, unsterilized supplemented wood quickly molds [^spore_genetics_chestnut]. Always pressure-sterilize indoor mixes:
+<a id="ff-air"></a>
+Use 55–65°F air.[^ff-block]
 
-- **Home & craft blend:** 70% non-aromatic hardwood sawdust or fuel pellets (oak, maple, mixed broadleaf; skip cedar/aromatic resinous chips indoors), 20% wheat bran, 10% soybean or cottonseed hulls, and ~1% gypsum hydrated to **60–65% moisture** (~pH 6.0; a firm handful holds shape with only 1–2 drops dripping) [^lou_2025_pmc] [^spore_genetics_chestnut] [^outgrow_chestnut].
-- **Research cottonseed blend:** 60% cottonseed hulls, 18% hardwood sawdust, 15% wheat bran, 5% corn flour, 1% gypsum, and 1% lime at ~65% moisture [^spore_genetics_chestnut].
-- **Sterilization:** Load 2–2.3 kg (~5 lb) per 0.2-micron filter-patch bag, seal above headspace, pressure-sterilize at **15 PSI (121 °C) for 120–150 minutes** (2–2.5 hours so dense centers reach sterility), let pressure vent naturally, and cool completely overnight [^lou_2025_pmc] [^spore_genetics_chestnut].
+<a id="ff-rh"></a>
+Maintain 70–85% RH.[^ff-block]
 
-## 2. Spawn, colonize, and mature the block
+<a id="ff-light"></a>
+Provide indirect light for at least 8–12 hours daily.[^ff-block]
 
-<a id="establish-pholiota-colonization-maturation"></a>Inside a clean flow hood or still-air box:
+Record conditions near the block rather than relying only on a distant room thermostat. Keep equipment and surfaces clean, allow room-air renewal, and keep water away from electrical connections. These are implementation checks; no measured air-exchange rate, CO₂ target, lamp intensity or mist volume is supplied for this route. Obtain equipment-specific ventilation instructions if the space cannot be commissioned with those limits.
 
-1. Use 10–15% fully colonized rye/millet/wheat grain spawn by wet block weight in home runs (2% suits ultra-clean lab autoclaves) [^spore_genetics_chestnut]; do not over-wet grain jars/bags when initially injecting liquid culture (1–2 cc/qt jar or 2–4 cc/2 lb grain bag) [^spore_genetics_chestnut].
-2. Mix kernels evenly throughout the cooled block, shape into an upright cylinder, re-seal cleanly, and incubate in dark/dim air at **23–25 °C (73–77 °F)** [^lou_2025_pmc] [^spore_genetics_chestnut]. Never allow incubation rooms to climb near 35 °C, which damages hyphal membranes and stalls primordia [^lou_2025_pmc].
-3. **Do not break and shake fruiting blocks** once inoculated—disturbing bound blocks causes air voids, side-pinning, and delays [^spore_genetics_chestnut]. Expect slightly fine-to-cottony white-cream mycelium turning faintly yellow/amber in mature sections over **4–6 weeks** [^spore_genetics_chestnut].
-4. Hold fully coated blocks sealed for an extra **7–14 days of maturation** so the center finishes digesting substrate before cold shock [^spore_genetics_chestnut].
+## Open and observe
 
-## 3. Outdoor log drill-and-fill or totem option
+<a id="ff-open"></a>
+Slit the front diagonally; fold excess plastic, expel trapped air and orient the cut upward.[^ff-block]
 
-<a id="establish-pholiota-logs"></a>Outdoors, *Pholiota* accepts both hardwoods and two-needle pines using plug or sawdust spawn via drill-and-fill bolts or stacked totem logs [^field_forest_pholiota]. Keep inoculated logs shaded and evenly moist for **6–12 months**, then trench bolts horizontally into soil to half their diameter before cool fall weather to boost hydration and fruiting [^north_spore_chestnut].
+Support the block securely and keep your hand out of the blade path. Retain the label in your records if the opening crosses it.
 
-## Sources
+<a id="ff-mist"></a>
+Mist blocks when humidity is below the recommended range.[^ff-block]
 
-[^lou_2025_pmc]: Lou et al. (2025), *PMC12111476* — [https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12111476/)
-[^spore_genetics_chestnut]: Spore Genetics, *How to Cultivate Chestnut Mushrooms at Home* — [https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/](https://sporegenetics.com/how-to-cultivate-chestnut-mushrooms-at-home/)
-[^outgrow_chestnut]: Out-Grow, *How to Grow Chestnut Mushrooms (Pholiota adiposa)* — [https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa](https://www.out-grow.com/pages/how-to-grow-chestnut-mushrooms-pholiota-adiposa)
-[^field_forest_pholiota]: Field & Forest Products, *Edible Pholiota Mushrooms: Chestnut and Nameko* — [https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/](https://fieldforest.net/blog/edible-pholiota-mushrooms-chestnut-and-nameko/)
-[^north_spore_chestnut]: North Spore, *Species Spotlight: Chestnut Mushroom* — [https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut](https://northspore.com/blogs/the-black-trumpet/species-spotlight-chestnut)
+<a id="ff-trapped"></a>
+Free trapped pins by opening the plastic above them.[^ff-block]
+
+Inspect developing clusters without repeatedly handling them. Record opening date, actual conditions and growth. There is no additional refrigerator-induction step in this selected block procedure; omission from these instructions is not proof that cooling can never help another strain.
+
+## Investigate before changing the recipe
+
+<a id="checks"></a>
+If pins fail to develop, first check that the block was actually supplied ready to fruit, that the bag opening is accessible and that measured room conditions match the instructions. For dry-looking growth, compare humidity and airflow records; for persistent wetness or suspected mold, separate the suspect block and ask the supplier for diagnosis and handling instructions before continuing. Do not use color alone to certify a block or harvest as sound.
+
+Record the distinguishing observation and any change, then compare subsequent growth. Avoid opening a suspected contaminated bag merely to smell it. A numerical humidity reading is not a diagnosis or a food-safety test. Proceed to [harvest and continuation](harvest-chestnut-mushroom-cultivated-pholiota.md) when the physical cue is reached.
+
+<a id="establish-pholiota-substrate"></a>
+<a id="establish-pholiota-colonization-maturation"></a>
+<a id="establish-pholiota-logs"></a>
+
+For raw substrate and outdoor logs, use the [production planning comparison](../guides/chestnut-mushroom-route-comparison.md#production) to identify the missing inputs. This prepared-block task does not manufacture or colonize substrate.
+
+
+[^ff-block]: [Field & Forest Products — How to Grow Chestnut Mushrooms from Ready-to-fruit Blocks; undated](https://fieldforest.net/how-to-grow-chestnut-mushrooms-from-ready-to-fruit-blocks/).

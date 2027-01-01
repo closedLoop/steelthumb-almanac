@@ -113,7 +113,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cherimoya (Annona cherimola Mill.): Cool Subtropical Growing Profile](crops/cherimoya.md): Highland Andean and coastal cool-subtropical fruit crop requiring protogynous dichogamy management, well-drained soil, hand pollination where nitidulid or staphylinid beetles are scarce, chilling-safe storage, and strict exclusion of toxic black seeds.
 - [Cherry tomatoes](crops/cherry-tomato.md): Cherry-fruited Solanum lycopersicum for fresh fruit; ground and outdoor bag growing, cultivar unspecified.
 - [Chestnut (Castanea spp.)](crops/chestnut.md)
-- [Chestnut Mushroom — Cultivated Pholiota (Pholiota adiposa)](crops/chestnut-mushroom-cultivated-pholiota.md)
+- [Chestnut mushroom — cultivated Pholiota](crops/chestnut-mushroom-cultivated-pholiota.md): Cultivated mushroom identity and navigation to separately scoped growing routes.
 - [Chia (Salvia hispanica)](crops/chia.md): Food-seed chia with a named supplier establishment branch and explicit flowering-season limits.
 - [Chickpea](crops/chickpea.md): Cultivated chickpea with separate green-pod and dry-seed harvest endpoints.
 - [Chinese water chestnut](crops/chinese-water-chestnut.md): Eleocharis dulcis: regional growing tasks, named stocks, container evidence and food-handling limits.
@@ -1026,7 +1026,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish and Care for Sapodilla (Manilkara zapota)](procedures/establish-sapodilla.md): Propagule selection, invasiveness compliance, sandy/rockland/mound planting, August nitrogen cutoff, iron chlorosis correction, and wind-hardy canopy training for Manilkara zapota.
 - [Establish and care for skirret crowns](procedures/establish-care-skirret-crowns.md): Partial UK ground route requiring planting-stock depth and timing instructions.
 - [Establish and Care for White Sapote (Casimiroa edulis)](procedures/establish-white-sapote.md): Propagule selection (<3-week seed viability, 'Pike' rootstock grafting, cross-pollination), 25 ft wide-root spacing, citrus-style fertility without excessive turf N, and California/Florida canopy pruning for Casimiroa edulis.
-- [Establish and Colonize Chestnut Mushroom (Pholiota adiposa)](procedures/establish-chestnut-mushroom-cultivated-pholiota.md)
 - [Establish and Colonize Pioppino (Cyclocybe aegerita)](procedures/establish-pioppino.md)
 - [Establish and Contain Sweet Woodruff in Woodland Shade](procedures/establish-sweet-woodruff.md): Siting Galium odoratum under deciduous and black-walnut shade, humus soil prep, spring division vs fresh seed propagation, summer moisture care, and active rhizome containment.
 - [Establish and Containerize Kumquat (Citrus japonica)](procedures/establish-kumquat.md)
@@ -1237,7 +1236,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit Field & Forest pink oyster blocks](procedures/establish-pink-oyster.md): Supplier-specific ready-to-fruit setup and monitoring; spawn production and substrate recipes remain separate research tasks.
 - [Fruit tamogitake blocks on Gunma-style shelves](procedures/fruit-tamogitake-blocks-gunma.md): Top-face bag opening and distinct woodland/simple-structure shelf branches with watering-flow gaps retained.
-- [Fruit, Harvest, and Pack Chestnut Mushroom (Pholiota adiposa)](procedures/harvest-chestnut-mushroom-cultivated-pholiota.md)
 - [Fruit, Harvest, and Store Pioppino (Cyclocybe aegerita)](procedures/harvest-pioppino.md)
 - [Germinate naranjilla seed in protected containers](procedures/germinate-naranjilla-seed.md): Supplier-specific sowing with explicit conflicts and an early-seedling endpoint.
 - [Ground-Drop Harvest, 24-Hour Dehusking, Step-Down Drying, and Nutrient Diagnostics in Macadamia](procedures/harvest-macadamia.md): Harvest and postharvest handling procedure for macadamia: clean-floor drop pickup intervals, <=24-hour dehusking, two-stage drying to ~1.5% kernel moisture, P-induced iron chlorosis vs magnesium deficiency diagnostics, and dog toxicity containment.
@@ -1453,6 +1451,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest culinary nigella seeds](procedures/harvest-culinary-nigella.md): Collect dry heads and separate seed from capsule debris.
 - [Harvest culinary sorrel leaves](procedures/harvest-sorrel.md): Pick early side leaves and preserve the crown when cutting established plants.
 - [Harvest culinary tarragon leaves](procedures/harvest-culinary-tarragon.md): Shared fresh shoot-tip collection for established French or Russian tarragon.
+- [Harvest cultivated chestnut mushrooms and continue the block](procedures/harvest-chestnut-mushroom-cultivated-pholiota.md): A source-specific picking and block-continuation task, with food-handling limits.
 - [Harvest cultivated golden oysters](procedures/harvest-golden-oyster.md): Supplier harvest mechanics and culinary cue, with food-storage and preservation gaps explicit.
 - [Harvest cultivated goumi fruit](procedures/harvest-goumi.md): Assess fruit maturity and collect gently, keeping regional timing and food-processing gaps explicit.
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
@@ -2040,6 +2039,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Select mountain pepper stock for leaves or berries](procedures/select-mountain-pepper-stock.md): A nursery selection task that separates crop purpose from reproductive requirements.
 - [Select, Measure, Sanitize, and Tap Sugar Maple Trees Safely](procedures/establish-sugar-maple.md): Stand selection and DBH gauging (>=10-12 in), lead-free food-grade spile sanitation (1:20 bleach rinse), clean 5/16 x 1.5 in drilling, and gentle bark-safe spile seating.
 - [Separate and clean dried cumin seed](procedures/clean-and-dry-cumin-seed.md): Manual seed separation and batch handling; drying endpoint and storage validation remain unresolved.
+- [Set up a prepared chestnut mushroom block](procedures/establish-chestnut-mushroom-cultivated-pholiota.md): Field & Forest ready-to-fruit setup with source-specific controls and observed follow-up.
 - [Shell and winnow dried flour corn](procedures/shell-and-winnow-grain-maize.md): Small-batch removal of kernels and cob debris, with drying and food acceptance kept separate.
 - [Simmer culinary oca tubers](procedures/simmer-culinary-oca.md): A New Zealand cooking route for identified food-market oca.
 - [Site, Establish, and Manage Pesticide-Free Linden Trees (Tilia spp.)](procedures/establish-linden-flower.md): Species verification (T. cordata, T. platyphyllos, T. × vulgaris vs. adulterants), shade-tree spatial clearance, roadside/systemic-pesticide buffer siting, and epicormic basal sucker management for edible linden blossom orchards.
@@ -2294,6 +2294,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Check Sakai Takanotsume stock and harvest scope](guides/sakai-takanotsume-stock.md): Maintainer provenance, a contrasting supplier description and the limits of reported picking guidance.
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
+- [Choose a chestnut mushroom growing route](guides/chestnut-mushroom-route-comparison.md): Product, stage and experimental boundaries for cultivated Pholiota methods.
 - [Choose a cowpea leaf-harvest strategy](guides/cowpea-leaf-harvest-strategy.md): Separate leaf and grain goals, harvest operations and evidence limits.
 - [Choose a currant research route](guides/currant-route-map.md): Navigation among existing currant identities, regional branches and unfinished growing systems.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
@@ -2717,7 +2718,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Chayote research sources](sources/chayote-research.md): Inspected regional and grower guidance with orientation, timing and source-quality boundaries.
 - [Cherimoya (Annona cherimola Mill.): Primary Source Verification and Research Notes](sources/cherimoya-research.md): Verified botanical, extension, postharvest, and toxicology references informing the Cherimoya OKF collection, highlighting regional disagreements and evidence gaps.
 - [Chervil: inspected sources](sources/chervil-research.md): Sowing-cover conflict, lifespan terminology and remaining production questions.
-- [Chestnut Mushroom (Cultivated Pholiota adiposa) Research Dossier](sources/chestnut-mushroom-cultivated-pholiota-research.md)
 - [Chestnut Research Sources](sources/chestnut-research.md)
 - [Chia: inspected seed-production sources](sources/chia-research.md): Regional frost/flowering limits, supplier material and small-scale harvest evidence.
 - [Chickpea: inspected sources](sources/chickpea-research.md): Garden establishment, harvest purposes and unresolved soil and regional differences.
@@ -2764,6 +2764,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Culinary sage research sources](sources/sage-research.md): Inspection scope and limits for the initial culinary sage collection.
 - [Culinary seaweeds controlled culture — Source Research](sources/culinary-seaweeds-controlled-culture-research.md): Institutional mariculture handbooks, land-tank/raceway photobiology trials, and European/North American food-safety risk assessments covering Ulva, Palmaria, Porphyra/Pyropia, and Saccharina latissima.
 - [Culinary sumac research](sources/sumac-research.md): Lebanese identity and propagation sources, with unresolved nursery efficacy and production gaps.
+- [Cultivated chestnut mushroom: source inspection](sources/chestnut-mushroom-cultivated-pholiota-research.md): Original-source audit with explicit supplier conflicts and uncompleted production routes.
 - [Cultivated enoki research](sources/enoki-research.md): Mori kit evidence, instruction-version differences and FDA cooking context.
 - [Cumin: inspected sources](sources/cumin-research.md): Source locators, regional limits and unresolved production inputs for cumin.
 - [Currant nursery-stock holding research](sources/currant-holding-research.md): Original Ontario passage inspection and limits of the shared holding task.

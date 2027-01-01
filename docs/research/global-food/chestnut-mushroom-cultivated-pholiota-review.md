@@ -1,3 +1,5 @@
+> Historical review; its dimension definitions and scores do not conform to the current 0–4 rubric. The [2027-01-01 source repair](chestnut-source-repair-review.md) supersedes its cultivation synthesis and quality assessment.
+
 # Chestnut Mushroom — Cultivated Pholiota (*Pholiota adiposa*) — Knowledge Review
 
 - **Crop slug:** `chestnut-mushroom-cultivated-pholiota` (Wave 4 Cluster `w4-c9-specialty-exotic-fungi`)
