@@ -12,6 +12,16 @@ sources:
   title: Masinde, Omami and Rop — Effect of Harvesting Frequency on Cowpea Growth
     and Leaf Yield in Trans Nzoia County, Kenya (2025)
   resource: https://ajfand.net/Volume25/No9/Masinde25470.pdf
+- id: kudum-cowpea-article-2022
+  title: Kudum, Chemining’wa, Kinama and Mac — Effect of intensity and frequency of
+    leaf harvesting on growth, nodulation, and yield of selected cowpea varieties
+    (2022)
+  resource: https://eajsti.org/index.php/EAJSTI/article/download/366/124
+- id: kudum-cowpea-thesis-2022
+  title: Ayor Elizabeth Kudum — Effects of Leaf Harvesting Intensity and Frequency
+    on Growth, Nodulation and Yield of Three Cowpea Varieties in Bor and Awerial County,
+    South Sudan (MSc thesis, University of Nairobi, 2022)
+  resource: https://erepository.uonbi.ac.ke/server/api/core/bitstreams/f8a15066-eed6-42d8-a53d-6d54920f93d7/content
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -48,6 +58,35 @@ steelthumb:
     - source_id: masinde-cowpea-2025
       relation: supports
       locator: Results p.27715; Figure 6 and caption p.27716
+  - id: south-sudan-material
+    kind: descriptive
+    statement: The Bor/Awerial study tested Kunde M66, Lubia and Areng, beginning
+      leaf harvest four weeks after sowing.
+    applicability:
+      conditions: South Sudan field experiment; experimental starting event, not universal
+        harvest readiness.
+    evidence:
+    - source_id: kudum-cowpea-article-2022
+      relation: supports
+      locator: PDF pp.2–3, Experimental procedure and Data collection
+    quantity:
+      property: experimental_first_leaf_harvest
+      unit: week
+      value: 4
+      basis: After sowing in this experiment; not after emergence or a prescribed
+        start for another cultivar/site.
+  - id: south-sudan-site-response
+    kind: descriptive
+    statement: In thesis Table 4.10, the 20% and 40% treatments exceeded the unpicked
+      control in grain yield at Awerial; the control ranked highest at Bor.
+    applicability:
+      conditions: Reported treatment means for the studied material; percentage denominator
+        unresolved, not a removal prescription.
+    evidence:
+    - source_id: kudum-cowpea-thesis-2022
+      relation: supports
+      locator: Printed p.29 / PDF p.38, Table 4.10 grain-yield columns and accompanying
+        text
 ---
 
 # Choose a cowpea leaf-harvest strategy
@@ -71,6 +110,18 @@ Kitale weekly and fortnightly cumulative leaf yields were not significantly diff
 
 This does not prove the intervals equivalent. More importantly for applying the result, plucking individual leaves, removing shoot tips and uprooting plants are different tasks. Do not substitute one for another under the same calendar. This guide adopts no new cutting height, foliage percentage, yield forecast or claim of universal optimum.
 
+## South Sudan: material and site matter
+
+<a id="south-sudan-material"></a>
+The Bor/Awerial study tested Kunde M66, Lubia and Areng, beginning leaf harvest four weeks after sowing.[^kudum-cowpea-article-2022]
+
+<a id="south-sudan-site-response"></a>
+In thesis Table 4.10, the 20% and 40% treatments exceeded the unpicked control in grain yield at Awerial; the control ranked highest at Bor.[^kudum-cowpea-thesis-2022]
+
+Those percentages name experimental treatments; they are not instructions to remove that fraction of a garden plant. The inspected methods do not establish whether to measure leaf count, area or another basis, nor a reproducible leaf-selection rule. Consequently, the result cannot resolve the missing picking dose in the existing Procedure.
+
+The opposite site responses also prevent a universal assertion that leaf picking either preserves or necessarily reduces grain yield. Keep source-specific results attached to the material, operation and environment. [South Sudan source inspection](../sources/cowpea-south-sudan-research.md) records the remaining method and cross-publication differences.
+
 ## Make the next decision
 
 Use the supported [harvest route](../procedures/harvest-cowpea.md#leaf-action) for physical picking and initial handling. Before repeat picking, inspect the remaining canopy and new growth. If recovery is weak, defer the next removal and use [cowpea care checks](../procedures/care-for-cowpea.md) to examine water stress, damage and crop condition; record what changes afterward. This is editorial linkage, not an outcome of the cited experiments.
@@ -81,3 +132,6 @@ For a locally calibrated schedule, obtain cultivar-specific guidance specifying 
 
 [^saidi-cowpea-2010]: [Saidi et al., 2010](https://acsess.onlinelibrary.wiley.com/doi/abs/10.2134/agronj2009.0421).
 [^masinde-cowpea-2025]: [Masinde et al., 2025](https://ajfand.net/Volume25/No9/Masinde25470.pdf).
+
+[^kudum-cowpea-article-2022]: [Kudum et al., 2022 article](https://eajsti.org/index.php/EAJSTI/article/download/366/124).
+[^kudum-cowpea-thesis-2022]: [Kudum, 2022 thesis](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/f8a15066-eed6-42d8-a53d-6d54920f93d7/content).

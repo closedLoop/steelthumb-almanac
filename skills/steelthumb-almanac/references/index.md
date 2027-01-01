@@ -2764,6 +2764,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sour-cherry initial research](sources/sour-cherry-research.md): Minnesota and Iowa prose supporting an initial tree-form growing route.
 - [Soursop Research & Source Verification Ledger](sources/soursop-research.md): Verified HTTP 200 primary botanical, university extension, risk-assessment, and peer-reviewed clinical literature backing the Annona muricata OKF collection.
 - [South African nectarine material research](sources/nectarine-south-africa-research.md): Original ARC-NE-2 descriptors and uninspected regional production leads.
+- [South Sudan cowpea harvest research](sources/cowpea-south-sudan-research.md): Recovered original methods, site-specific results and unresolved removal basis.
 - [Spanish almond rootstock trial research](sources/almond-rootstock-research.md): Original experimental methods and cultivar-specific results.
 - [Spelt: inspected sources](sources/spelt-research.md): Identity, food purpose and scoped NSW production evidence.
 - [Sprouting broccoli research sources](sources/sprouting-broccoli-research.md): UK branch distinctions and retained sowing/layout differences.

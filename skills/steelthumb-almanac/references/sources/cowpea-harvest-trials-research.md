@@ -23,6 +23,8 @@ steelthumb:
 
 Inspected 2026-12-31 for the [strategy guide](../guides/cowpea-leaf-harvest-strategy.md). Three descriptive claims were checked against their cited passages; no new harvest prescription is established.
 
+The later [South Sudan inspection](cowpea-south-sudan-research.md) adds recovered original methods and a site-specific comparison; it is separate from the Kenyan claims below.
+
 ## Saidi and colleagues
 
 Read the original publisher abstract and bibliographic header; publication date 1 May 2010.[^saidi-cowpea-2010] The full-text link returned the abstract page. No full methods, tables or quantitative effect sizes are claimed inspected. The abstract supports a scoped tradeoff, not a transferable removal intensity. Obtain accessible full methods before authoring a new trial-derived procedure.
