@@ -172,3 +172,7 @@ After adding or renaming concepts, regenerate the index and run the bundle check
 [Regional inventory review](east-sudan-discovery-review.md) and [source-to-target crosswalk](east-sudan-discovery.csv) add seven previously unlisted candidates and flag three food-purpose gaps in existing targets. The registry now contains **506 candidates and 487 linked profiles**; new candidates remain queued and all global coverage remains unassessed. This is discovery progress, not a crop-route or regional completion claim.
 
 Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/research/global-food/east-sudan-discovery.csv`, then regenerate the target view with `python scripts/global_food_inventory.py`. Source inspection and identity/purpose decisions remain manual. Begin the new research queue with `grewia-tenax` as described in the review; preserve the remaining regional and system queues.
+
+## Grewia tenax research increment, 2026-12-31
+
+[Grewia tenax review](grewia-tenax-review.md) adds four draft concepts and six inspected claims: identified-stock identity, seed cleaning, browsing protection, nursery context and fruit-use/readiness boundaries. The registry now links **488 profiles across 506 candidates**. Complete establishment and fruit processing remain unresolved; no global coverage axis closes. Continue with the nursery and production evidence gaps in the review and the remaining East Sudan candidates.
