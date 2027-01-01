@@ -33,6 +33,8 @@ Choose a labeled cultivar suited to the available season and growing structure. 
 
 For Sudanese salad and seed-food types, see the [Tibish, Seinat and snake-melon purpose guide](../guides/sudan-melon-food-purposes.md). It preserves separate harvest stages and incomplete growing inputs.
 
+The [Khartoum Galia bed branch](../guides/khartoum-galia-bed-branch.md) adds historical Sudanese sweet-melon layout and harvest evidence with explicit missing inputs.
+
 ## Quick reference
 
 | Decision | Owner |

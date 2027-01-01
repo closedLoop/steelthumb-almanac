@@ -136,6 +136,8 @@ PROTA describes harvesting tender, immature, pale-green snake-melon fruits; frui
 
 Use the provider's type-specific maturity cues and physical picking method. Do not wait for sweet-melon aroma or slip to define a salad harvest. Tibish picking size/recovery and Seinat ripe-fruit selection, extraction, drying and roasting all still require matched operational sources. Food use in a historical report does not supply hygienic handling or shelf life.
 
+The [Seinat seed-study record](../sources/seinat-seed-study-research.md) documents Wad Medani sample provenance, but does not supply a household roasting or drying method.
+
 ## Seed maintenance and follow-up
 
 <a id="crossing"></a>

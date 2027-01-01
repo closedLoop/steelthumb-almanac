@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-545 candidate names/purposes; 3 queued, 214 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+545 candidate names/purposes; 2 queued, 215 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -116,7 +116,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Chayote | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/chayote.md) | Resolve DeBay passive-hydro EC units, measured volumes and refill datum; continue regional stock/orientation, tropical, container and other controlled-system routes. |
 | Cucamelon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/cucamelon.md) | Complete seed count/hardening and container dimensions/feed; regional trials, greenhouse pollination and soilless routes. Keep generic cucumber panel and retailer hardiness conflict excluded. |
 | Okra | reviewed-route; worldveg-genebank | [Page](../../../skills/steelthumb-almanac/references/crops/okra.md) | Complete leaf-purpose picking and preparation evidence; inspect full defoliation methods before transferring schedules. Extend regional and controlled-system routes. |
-| Melon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/melon.md) | Complete named cultivar/training, ground regional routes and cultural/type breadth; greenhouse pollination, soilless/dryland, food and storage. Keep slip cues type-specific. |
+| Melon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/melon.md) | Khartoum Galia historical bed layout and harvest added. Resolve named stock, seed depth/final stand, water delivery/current local inputs; complete other regional, protected/soilless and food-storage routes. |
 | Watermelon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/watermelon.md) | Complete named cultivar and seedless pollenizer/germination routes; containers, protected/soilless and African/Asian systems; food and storage. |
 | Horned melon | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/horned-melon.md) | Resolve packet sowing/thinning and named harvest cues; African regional/food evidence, containers and protected/soilless routes. |
 | Gboma eggplant (Solanum macrocarpon) | researching; Infonet Biovision African Eggplant (New), species identity | [Page](../../../skills/steelthumb-almanac/references/crops/gboma-eggplant.md) | Nursery/field maintenance and fertility comparison added; resolve hardening/depth, local soil-product plan, post-cut water response, fruit harvest/preparation and protected systems. |
@@ -266,7 +266,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Black fonio (Digitaria iburua) | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/black-fonio.md) | Obtain authenticated lot depth/seedbed and local inputs; operational maturity cue; measured grain processing/storage; Atakora and protected-system evidence |
 | Egusi-itoo (Melothria sphaerocarpa; synonym Cucumeropsis mannii) | researching; Achigan-Dako et al. 2008 Benin egusi study | [Page](../../../skills/steelthumb-almanac/references/crops/egusi-itoo.md) | Resolve verified seed lot, thinning/support geometry and local inputs; complete seed-food processing; assess wider regions and systems |
 | Aklamkpa seed-purpose bottle gourd | researching; Achigan-Dako et al. 2008 Benin egusi study | [Page](../../../skills/steelthumb-almanac/references/crops/seed-bottle-gourd.md) | Resolve named seed lot, depth/retained count and local inputs; verify selection-specific maturity and complete food processing; assess other systems |
-| Seinat edible-seed melon (Cucumis melo) | queued; sudan-cbd-2014-melons | — | Resolve maintained stock and seed-food route: mature fruit, extraction, drying, roasting and storage; preserve possible Tibish subtype relationship. |
+| Seinat edible-seed melon (Cucumis melo) | researching; sudan-cbd-2014-melons | — | 2015 seed-ingredient sample provenance inspected; no cultivation or household drying/roasting protocol. Obtain maintained stock and complete seed-food route; recover 2014 predecessor papers. Galia guidance is separate. |
 
 ## herb-spice-flower
 

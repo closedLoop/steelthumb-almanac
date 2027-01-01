@@ -2338,6 +2338,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kale hydroponics in Kenyan arid and semi-arid contexts](guides/kale-asal-hydroponics.md): Reported regional experience and explicit requirements for an operational crop route.
 - [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
 - [Kenyan cabbage establishment inputs](guides/cabbage-kenya-establishment.md): Nursery geometry, transplant age basis and field layout with missing operational details.
+- [Khartoum Galia melon bed branch](guides/khartoum-galia-bed-branch.md): Historical Arabic regional layout, vine direction and harvest cues, with missing establishment and irrigation inputs.
 - [King oyster Fengyuan No.2: research-method boundaries](guides/king-oyster-fengyuan-research.md): Named Chinese strain and experimental environment kept separate from prepared-block supplier instructions.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
@@ -2802,6 +2803,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [Kenyan SHEP cabbage evidence](sources/cabbage-kenya-research.md): Inspected 2019 nursery, establishment and harvest guidance with a fertilizer-basis conflict.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
+- [Khartoum Galia research source](sources/khartoum-galia-research.md): Arabic source attribution, historical scope and explicit translation of layout and maturity cues.
 - [King oyster: inspected sources, differences and research gaps](sources/king-oyster-research.md): Source-specific instructions and study boundaries, with unresolved claims and research leads distinguished.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
 - [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
@@ -3048,6 +3050,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Second crop batch: inspected sources](sources/next-crops2-research.md): Source contexts and inspected passages for the second ten-crop batch.
 - [Seed perilla: Korean route and regional distinctions](sources/perilla-seed-research.md): Original source inspections, thinning conflict and incomplete food handling.
 - [Seed-purpose bottle gourd: Aklamkpa evidence](sources/seed-bottle-gourd-research.md): Named material, Benin trial methods and limits on generic harvest transfer.
+- [Seinat seed ingredient research](sources/seinat-seed-study-research.md): Wad Medani sample provenance and the limits of a protein-hydrolysate study for household seed food.
 - [Sesame: inspected sources](sources/sesame-research.md): Regional source passages, harvest-type boundaries and incomplete routes.
 - [Shallot research sources](sources/shallot-research.md): UK set route, Utah comparison and excluded uncertain material.
 - [Shelling pea research sources](sources/shelling-pea-research.md): Original regional sources and limits of the initial fresh-seed collection.
