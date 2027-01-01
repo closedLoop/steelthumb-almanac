@@ -400,6 +400,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Safflower for seed oil](crops/safflower.md): Regional safflower establishment and hand seed harvest, with food-processing gaps.
 - [Saffron](crops/saffron.md): Crocus sativus grown for dried stigmas, with regional soil routes and post-harvest handling.
 - [Safou (Dacryodes edulis)](crops/safou.md): Crop profile for Dacryodes edulis (Burseraceae), a humid West and Central African agroforestry tree prized for its oily dark-violet fruit mesocarp cooked boiled or roasted, separated strictly from Vitex doniana (black plum).
+- [Sakai Takanotsume pepper](crops/sakai-takanotsume.md): Regional hot-pepper stock, distinct from clustered commercial products sharing the name.
 - [Salicornia food crop](crops/salicornia-food-crop.md): Cultivated annual halophytic marsh samphires (Salicornia europaea agg. and Salicornia bigelovii) grown for crisp pre-woody green shoots in drained brackish or salt-amended beds.
 - [Salsify](crops/salsify.md): Pale-rooted Tragopogon porrifolius, with a UK ground and container route.
 - [Sand ginger — kencur and cekur](crops/sand-ginger.md): Tropical culinary leaves and rhizomes with separate Singapore pot and Kerala bed routes.
@@ -2051,6 +2052,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Celtuce production evidence and transfer limits](guides/celtuce-production-evidence.md): Hydroponic treatment evidence and seasonal cultivar selection without an invented recipe.
 - [Chaya establishment and harvest evidence](guides/chaya-establishment-and-harvest.md): Source-specific starting and collection guidance, with incomplete rooting and food-preparation decisions.
 - [Check Osaka shirona for striped flea beetle damage](guides/osaka-shirona-flea-beetle.md): A symptom-and-insect comparison, bed-history check and limits of exclusion covers.
+- [Check Sakai Takanotsume stock and harvest scope](guides/sakai-takanotsume-stock.md): Maintainer provenance, a contrasting supplier description and the limits of reported picking guidance.
 - [Chickpea in California field production](guides/chickpea-california.md): Regional season, seed-class and establishment decisions with explicit home-garden transfer limits.
 - [Choose a basil selection](guides/basil-varieties.md): Distinguish botanical identity, habit and disease-specific resistance.
 - [Choose a lotus rhizome production route](guides/lotus-rhizome-production-choices.md): Cultivar purpose, small-container limits and fertilizer-history checks for edible lotus.
@@ -2713,6 +2715,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Safflower: inspected sources](sources/safflower-research.md): Regional field guidance, scope distinctions and unresolved food processing.
 - [Saffron research sources](sources/saffron-research.md): Inspected regional cultivation and post-harvest evidence, with retained differences.
 - [Safou Research Synthesis (Dacryodes edulis)](sources/safou-research.md): Source evaluation, taxonomic disambiguation from Vitex doniana and Prunus africana, recalcitrant seed physics, floral sex morphs, disease mapping, and research gaps for Dacryodes edulis.
+- [Sakai Takanotsume research notes](sources/sakai-takanotsume-research.md): Original-source scope, common-name ambiguity and unresolved growing and drying routes.
 - [Salicornia food crop research: temperate European, UAE/Egypt biosaline, and safety evidence](sources/salicornia-food-crop-research.md): Inspected primary literature and taxonomic records covering annual Salicornia vs Sarcocornia and Crithmum, germination salinity, leaching drainage, photoperiod control, Fe-EDDHA diagnostics, and shoot sodium/metal safety.
 - [Salsify research sources](sources/salsify-research.md): UK ground/container guidance, supplier comparison and scope limits.
 - [Sand ginger: regional evidence and unresolved differences](sources/sand-ginger-research.md): Inspected Singapore and Kerala instructions without cross-species inheritance.

@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-512 candidate names/purposes; 2 queued, 182 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+512 candidate names/purposes; 1 queued, 183 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -122,7 +122,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Cucumis prophetarum | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/cucumis-prophetarum.md) | Recover a legible original Kenyan screening table and specimen context, then independent food-preparation and cultivation evidence. |
 | Capsicum frutescens peppers | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/capsicum-frutescens-peppers.md) | Verify regional bird-pepper stock and Sudanese/tropical calendars; complete nursery lot decisions, bed row spacing, mature Tabasco container capacity and greenhouse controls. Retain feeding-stage difference; assess soilless protocols and food preservation separately. |
 | Shiro-uri pickling melons | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/shiro-uri.md) | Obtain separate maintained-stock sowing and care instructions for Tamatsukuri Kuromon and Hattori; resolve harvest cues and picking action before any complete route. |
-| Sakai Takanotsume pepper | queued; osaka-prefecture-2026 | — | Verify botanical species and local stock; avoid mapping this regional selection to jalapeno or frutescens by common name. Research growing and drying routes. |
+| Sakai Takanotsume pepper | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/sakai-takanotsume.md) | Obtain authenticated Sakai seed lineage/species and establishment/care instructions; resolve harvest readiness and drying endpoint. Do not inherit clustered supplier-product directions. |
 
 ## root-and-allium
 
