@@ -93,7 +93,7 @@ The supplier also reports uncertainty about its strain and discusses escape from
 
 ## Choose a supported next action
 
-For a new North American garden project, follow the prevention advice above and ask a local spawn provider/extension service which identified culture is appropriate for the location. A North American species label is not automatically a native alternative elsewhere. In Japan or another part of the described native range, obtain local strain, cultivation and waste guidance; native-range description alone does not supply it.
+For a new North American garden project, follow the prevention advice above and ask a local spawn provider/extension service which identified culture is appropriate for the location. A North American species label is not automatically a native alternative elsewhere. In Japan or another part of the described native range, obtain local strain, cultivation and waste guidance; native-range description alone does not supply it. The [Kinokkusu Japanese short-log route](../procedures/inoculate-golden-oyster-logs-japan.md) now supplies scoped preparation and care, with operational gaps retained.
 
 For an existing kit, resolve [supplier opening differences](../procedures/establish-golden-oyster.md) and a [local disposal route](../procedures/dispose-golden-oyster-blocks.md) before proceeding. Any actual legal restriction must be checked against the relevant jurisdiction's current authoritative rules; this guide does not infer one from a risk assessment or vendor withdrawal.
 

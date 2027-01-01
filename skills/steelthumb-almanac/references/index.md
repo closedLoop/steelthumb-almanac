@@ -1653,8 +1653,10 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Head Soldam long fruiting shoots: Yamanashi branch](procedures/head-soldam-fruiting-shoots-yamanashi.md): A scoped cut-selection task with cultivar and vigor prerequisites.
 - [Heat-treat straw for cultivated oyster mushrooms](procedures/heat-treat-oyster-straw.md): Separate Cornell and NAMA hot-water preparation methods, with inoculation prerequisites still required.
 - [Incubate and fruit inoculated oyster straw bags](procedures/incubate-oyster-straw-bags.md): UF/IFAS environmental stages for prepared bags, with strain and inoculation prerequisites.
+- [Incubate and fruit Japanese tamogitake short logs](procedures/care-for-golden-oyster-logs-japan.md): Covered incubation, shaded burial and rain protection in Kinokkusu’s Japanese log route.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
 - [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
+- [Inoculate Japanese tamogitake short logs](procedures/inoculate-golden-oyster-logs-japan.md): Kinokkusu wood, short-log geometry and plug pattern, with missing drilling and wood-conditioning inputs retained.
 - [Inoculate lion’s mane log totems](procedures/inoculate-lions-mane-totems.md): A Fedco assembly branch with explicit wood-source adaptation and colonization limits.
 - [Inoculate prepared oyster straw bags](procedures/inoculate-oyster-straw-bags.md): Field & Forest wet-mass spawn dosing and bag packing, conditional on compatible preparation and care.
 - [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
@@ -2759,6 +2761,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum research: Yilan red-fleshed plum](sources/japanese-plum-yilan-research.md): Ministry-hosted regional thinning guidance with explicit material and harvest-purpose scope.
 - [Japanese Quince (Chaenomeles spp.) Research Register](sources/japanese-quince-research.md)
 - [Japanese spinach harvest and container evidence](sources/spinach-japan-harvest-research.md): Separate harvest cues, a supported whole-plant cut and unresolved product-specific container inputs.
+- [Japanese tamogitake log sources](sources/golden-oyster-japan-research.md): Kinokkusu short-log instructions, product wording and translation boundaries; regional block-study leads remain separate.
 - [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md): Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.
 - [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.

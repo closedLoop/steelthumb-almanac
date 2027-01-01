@@ -129,3 +129,7 @@ Previously cataloged Cornell, GB assessment, Pennsylvania, Minnesota, USFS citat
 [^osha-resp]: [Respiratory Protection Fit Testing and Particulate Filtration (N95/N100/P100) — OSHA](https://www.osha.gov/laws-regs/standardinterpretations/2020-04-03).
 [^usda-fs-69886]: [Veerabahu et al. 2025 Citation Record (Current Biology, USFS Treesearch #69886) — USDA Forest Service](https://research.fs.usda.gov/treesearch/69886).
 [^ns-fruiting-booklet]: [North Spore Fruiting Block Instruction Booklet — Golden Oyster and general care sections](https://cdn.shopify.com/s/files/1/2418/8179/files/FruitingBlockBookletUpdated.pdf?v=1675891153).
+
+## Japanese log extension — 2027-01-01
+
+The [Japanese source record](golden-oyster-japan-research.md) adds Kinokkusu original-language short-log instructions and preserves the named product, regional calendar and unresolved drill/moisture specifications. The prepared-block document conflict above remains separate.
