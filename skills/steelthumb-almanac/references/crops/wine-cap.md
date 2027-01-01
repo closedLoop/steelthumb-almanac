@@ -58,4 +58,4 @@ This is a North American supplier route, not evidence for every regional climate
 
 ## Jiangsu seasonal beds
 
-[Regional fruiting controls](../guides/wine-cap-jiangsu-fruiting.md) separate ambient conditions, shed ventilation and overwintering frost response. Matching establishment, equipment and harvest/reset tasks remain incomplete; these settings do not fill the container route’s gaps.
+[Regional fruiting controls](../guides/wine-cap-jiangsu-fruiting.md) separate ambient conditions, shed ventilation and overwintering frost response. [Harvest and fresh handling](../procedures/harvest-wine-cap-jiangsu.md) and [between-flush care](../procedures/reset-wine-cap-jiangsu.md) extend this branch. Establishment, casing, equipment details and food-storage endpoints remain incomplete; these settings do not fill the container route’s gaps.

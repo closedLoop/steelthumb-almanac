@@ -1605,6 +1605,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest white-lupin grain for assessment](procedures/harvest-white-lupin.md): Harvest-stage recognition, labeled collection and postharvest limits.
 - [Harvest whitecurrants](procedures/harvest-whitecurrant.md): Cultivar-dependent whole-truss or individual-fruit picking.
 - [Harvest whole spinach plants using Japanese garden guidance](procedures/harvest-spinach-japan-whole.md): Stage-based whole-plant cutting, with a separate branch for low-growing autumn plants.
+- [Harvest wine caps from Jiangsu seasonal beds](procedures/harvest-wine-cap-jiangsu.md): Veil-stage harvest, supported hand detachment and fresh-product refrigeration without an invented shelf life.
 - [Harvest yacon storage roots in the Peruvian field route](procedures/harvest-yacon-andes.md): INIA field readiness and manual separation of edible roots from propagation crowns.
 - [Harvest yardlong-bean pods](procedures/harvest-yardlong-bean-pods.md): Immature-stage selection and careful physical picking across explicitly separate source contexts.
 - [Harvest young aibika tips](procedures/harvest-aibika-tips.md): Repeated shoot-tip harvest from an established identified edible-leaf plant.
@@ -2014,6 +2015,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Remove peach bags and manage leaf cover in Nagano](procedures/unbag-kawanakajima-hakuto-peaches.md): Fruit-stage decisions and staged bag removal from the Nagano cultivar manual.
 - [Renew a young Masui Dauphine fig framework](procedures/renew-young-masui-dauphine-fig-framework.md): Separate annual fruiting-branch renewal from continuing permanent-arm extension.
 - [Renew USask dwarf sour-cherry shrubs by pruning](procedures/prune-usask-dwarf-sour-cherry-shrubs.md): Selectively replace old branches while retaining shrub structure.
+- [Reset a Jiangsu wine-cap bed between flushes](procedures/reset-wine-cap-jiangsu.md): A post-flush sequence with prerequisite casing and operating inputs kept explicit.
 - [Review garden observations](procedures/review-garden-observations.md): Separate observations from explanations, choose a next check, and record the outcome.
 - [Root aibika cuttings in potting mix](procedures/root-aibika-cuttings.md): Supplier-specific nursery propagation with final-site and rooting-readiness gaps.
 - [Root French tarragon stem cuttings](procedures/root-french-tarragon-cuttings.md): A source-supported cutting sequence with unresolved rooting-environment and product inputs.

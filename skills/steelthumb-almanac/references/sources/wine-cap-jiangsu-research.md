@@ -20,8 +20,14 @@ The document was issued 2024-12-27, effective 2025-01-27. Publisher: China Stand
 
 The guide preserves phase, measurement compartment and the conditional ventilation scope. No fan sizing, sensor plan, photoperiod, irrigation dose or frost-survival guarantee is derived. Supporting normative references were not independently inspected; their mention does not establish that a proposed home setup satisfies them. No pesticide or sanitation recipe, substrate formulation, spawn-production method, yield expectation or storage life is adopted. Tables and pest-control appendices were not reviewed for practical recommendations.
 
-Next obtain the actual stock and equipment plan, inspect referenced material/casing requirements and resolve establishment through harvest/reset before authoring an executable regional production procedure. The [container source record](wine-cap-container-research.md) remains a separate supplier branch. No existing North American claim was re-audited in this addition. Discovery pages summarizing other Chinese standards are leads, not corroborating original inspections.
+Next obtain the actual stock and equipment plan, inspect referenced material/casing requirements and resolve establishment and the remaining operating/food inputs before authoring a complete regional production procedure. The [container source record](wine-cap-container-research.md) remains a separate supplier branch. No existing North American claim was re-audited in this addition. Discovery pages summarizing other Chinese standards are leads, not corroborating original inspections.
 
 Original factual summaries are MIT; source text, layout and assets retain their rights and are not redistributed. No personal grow record, field report or verification event was invented.
 
 [^jiangsu-winecap-2024]: [Jiangsu Administration for Market Regulation — DB32/T 4950–2024, 大球盖菇栽培技术规程](https://dbba.sacinfo.org.cn/portal/download/618d77e4b8b118c73e5d814c1e28d401b291bd00deb00afaec14313a4387aaf1).
+
+## Harvest and between-flush follow-up
+
+Re-inspected 2027-01-01: printed p. 4, sections 6.1–6.3, in the previously downloaded official PDF and its rendered page. A fresh web-open attempt failed; the saved original remained available. Compared all five new claims in [harvest](../procedures/harvest-wine-cap-jiangsu.md) and [reset](../procedures/reset-wine-cap-jiangsu.md) with those clauses. No new independent source or experiment is implied.
+
+The tasks retain phase and starting-event boundaries. No maturity countdown, guaranteed flush count, storage lifespan or calibrated cooking endpoint is adopted. Refrigeration is not a spoilage test; a rest interval does not specify water dose or equipment. Existing environmental-control claims were not re-scored, and normative material/casing references remain uninspected. Obtain matching casing, control and food-handling details before extending the practical scope.
