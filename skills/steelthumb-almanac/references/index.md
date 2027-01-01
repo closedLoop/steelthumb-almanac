@@ -2482,6 +2482,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swiss chard circulation evidence from Tottori](guides/swiss-chard-tottori-flow.md): A scoped greenhouse methods reference with unresolved recipe and operational details.
 - [Swiss chard repeat-harvest research at Roodeplaat](guides/swiss-chard-roodeplaat-harvest.md): Named-material gravel-film methods with explicit reporting and transfer limits.
 - [Tahitian chestnut field planning and yield limits](guides/tahitian-chestnut-field-planning.md): Scoped management considerations and a yield arithmetic conflict in the Pacific profile.
+- [Tahitian chestnut harvest readiness and purpose](guides/tahitian-chestnut-harvest-readiness.md): Distinguishing maturity, ripeness and seed collection from a complete food-harvest method.
 - [Tahitian chestnut: plan the nursery-to-field transition](guides/tahitian-chestnut-outplanting.md): Readiness, gradual light exposure and context-specific layout alternatives with physical planting gaps retained.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.

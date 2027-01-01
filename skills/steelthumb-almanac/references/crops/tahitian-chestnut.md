@@ -9,7 +9,7 @@ sources:
   title: Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online
   resource: https://powo.science.kew.org/taxon/500944-1
 - id: prosea-inocarpus
-  title: 'PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants;
+  title: 'M. S. M. Sosef and L. J. G. van der Maesen (1997) — PROSEA Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants;
     web revision unspecified'
   resource: https://prosea.prota4u.org/view.aspx?id=3119
 steelthumb:
@@ -55,7 +55,7 @@ steelthumb:
 | Field site / planting depth / spacing | [Readiness, hardening and contextual layouts](../guides/tahitian-chestnut-outplanting.md) are supported; site suitability and root-ball-matched physical planting remain open. |
 | Water / ongoing care | Nursery water guidance is in the sowing task; [Field management considerations](../guides/tahitian-chestnut-field-planning.md) are available; irrigation and a complete maintenance method remain open. |
 | Yield | [Arithmetic conflict](../guides/tahitian-chestnut-field-planning.md#yield-evidence-boundary) prevents adopting the historical young-tree production forecast. |
-| Harvest / food | Physical harvest, preparation endpoints and storage remain open; a [named Team Fiji recipe](../guides/aibika-fiji-culinary-uses.md) provides attributed culinary context. |
+| Harvest / food | [Readiness and collection-purpose limits](../guides/tahitian-chestnut-harvest-readiness.md) are documented; physical harvest, preparation endpoints and storage remain open; a [named Team Fiji recipe](../guides/aibika-fiji-culinary-uses.md) provides attributed culinary context. |
 | Failure | Use the [nursery follow-up](../procedures/sow-tahitian-chestnut.md#follow-up); no fixed germination-failure deadline. |
 | Containers / greenhouse / water systems | Nursery containers are not a validated mature food-production system; all complete controlled-system routes remain unassessed. |
 
@@ -63,4 +63,4 @@ steelthumb:
 
 
 [^kew-inocarpus]: [Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online](https://powo.science.kew.org/taxon/500944-1).
-[^prosea-inocarpus]: [PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).
+[^prosea-inocarpus]: [M. S. M. Sosef and L. J. G. van der Maesen (1997) — PROSEA Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).

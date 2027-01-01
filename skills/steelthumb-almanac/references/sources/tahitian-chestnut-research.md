@@ -14,7 +14,7 @@ sources:
   title: Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online
   resource: https://powo.science.kew.org/taxon/500944-1
 - id: prosea-inocarpus
-  title: 'PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants;
+  title: 'M. S. M. Sosef and L. J. G. van der Maesen (1997) — PROSEA Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants;
     web revision unspecified'
   resource: https://prosea.prota4u.org/view.aspx?id=3119
 steelthumb:
@@ -37,7 +37,7 @@ The source PDF limits reproduction to credited noncommercial educational use. Th
 
 [^pauku-inocarpus2006]: [Richard L. Pauku — Inocarpus fagifer (Tahitian chestnut), version 2.1, April 2006; in C. R. Elevitch (ed.), Species Profiles for Pacific Island Agroforestry, Permanent Agriculture Resources](https://raskisimani.com/wp-content/uploads/2013/01/inocarpus-tahitian-chestnut.pdf).
 [^kew-inocarpus]: [Kew — Inocarpus fagifer (Parkinson) Fosberg, Plants of the World Online](https://powo.science.kew.org/taxon/500944-1).
-[^prosea-inocarpus]: [PROSEA — Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).
+[^prosea-inocarpus]: [M. S. M. Sosef and L. J. G. van der Maesen (1997) — PROSEA Inocarpus fagifer, record 3119, Handbook 11: Auxiliary plants; web revision unspecified](https://prosea.prota4u.org/view.aspx?id=3119).
 
 ## Subsequent nursery-to-field inspection
 
@@ -46,3 +46,9 @@ On 2027-01-01, inspected printed pages 7–8 from Time to outplanting through Gu
 ## Field-management and yield inspection
 
 On 2027-01-01, read printed pages 15–16 from Commercial products through Interplanting/farm applications, visually checking both pages and the continued Yields paragraph. The [field-planning guide](../guides/tahitian-chestnut-field-planning.md) owns four new claims. Its numerical example is an arithmetic audit, not a corrected harvest estimate. Historical economics, pest-treatment text, processing/storage descriptions and uninspected bibliography studies were not adopted as operating instructions. No complete harvest, nutrient or preservation method is established.
+
+## Harvest-readiness inspection
+
+On 2027-01-01, read Pauku printed p. 3 Fruit, p. 7 Seed collection and Germination, and pp. 12–13 Uses and products through Nut/seed. The [harvest-readiness guide](../guides/tahitian-chestnut-harvest-readiness.md) owns three descriptive claims, keeping readiness exceptions and collection purposes explicit. No food-acceptance test, picking technique, nutrient composition, preparation endpoint or storage duration was inferred.
+
+Reopened the complete PROSEA record and checked its Author(s) and Correct Citation fields: M. S. M. Sosef and L. J. G. van der Maesen, 1997. Updated attribution in this catalog and the crop; the web revision date remains unspecified. Its cited bibliography was not independently inspected. PROSEA displays CC BY-NC-SA 3.0 Netherlands for text, excluding illustrations; the bundle uses original synthesis and does not reproduce its text or images.
