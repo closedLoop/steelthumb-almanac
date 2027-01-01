@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-19 map records refer to 13 of 557 candidate names/purposes; 544 have no map record yet. These are mapping counts, not research-quality counts.
+27 map records refer to 18 of 557 candidate names/purposes; 539 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 
@@ -85,6 +85,48 @@ Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: nordic.
 - [dill](../../../skills/steelthumb-almanac/references/crops/dill.md)
 - [dill-research](../../../skills/steelthumb-almanac/references/sources/dill-research.md)
 
+### couve-rio-branco-shoot-nursery
+
+Targets: collard. Mapped: 2027-01-01.
+
+Seven descriptive claims about the Rio Branco 2016 couve manteiga shoot nursery and transition to outdoor substrate slabs. Nursery phase only; seed-grown and Sao Paulo field methods are separate dependencies.
+
+**Not established:** Heating/cooling and complete system configuration are unspecified, so no greenhouse or hydroponic queue is assigned. Clone identity, leaf-stage terminology, shoot removal/insertion, nursery water/feed and readiness demonstration remain open. The regional queue locates Acre, not a climate or region-wide suitability claim.
+
+Contexts: systems: not assigned; climates: not assigned; regions: amazon-tropical-south-america.
+
+[Scoped review](../../../docs/research/global-food/couve-acre-nursery-review.md). Snapshotted concept files:
+
+- [couve-acre-shoot-nursery](../../../skills/steelthumb-almanac/references/guides/couve-acre-shoot-nursery.md)
+- [couve-acre-harvest-measures](../../../skills/steelthumb-almanac/references/guides/couve-acre-harvest-measures.md)
+- [couve-acre-research](../../../skills/steelthumb-almanac/references/sources/couve-acre-research.md)
+- [collard](../../../skills/steelthumb-almanac/references/crops/collard.md)
+- [couve-brazil](../../../skills/steelthumb-almanac/references/guides/couve-brazil.md)
+- [raise-couve-seedlings](../../../skills/steelthumb-almanac/references/procedures/raise-couve-seedlings.md)
+- [grow-couve-sao-paulo](../../../skills/steelthumb-almanac/references/procedures/grow-couve-sao-paulo.md)
+- [collard-research](../../../skills/steelthumb-almanac/references/sources/collard-research.md)
+
+### couve-rio-branco-support-measures
+
+Targets: collard. Mapped: 2027-01-01.
+
+The five Rio Branco study-method claims within the seven-claim review: support timing, evaluation schedule, leaf-count definitions and cumulative fresh mass. The two IAC repeat-picking claims are separately scoped dependencies, not Acre methods.
+
+**Not established:** Outdoor substrate slabs are not automatically ground beds or a fully specified substrate-drip system; system and climate queues remain unassigned. Cord fabrication, commercial-size measurement axis and full operating methods remain unresolved. Evaluation dates are not recommended harvest intervals or yield forecasts.
+
+Contexts: systems: not assigned; climates: not assigned; regions: amazon-tropical-south-america.
+
+[Scoped review](../../../docs/research/global-food/couve-repeat-harvest-review.md). Snapshotted concept files:
+
+- [couve-acre-shoot-nursery](../../../skills/steelthumb-almanac/references/guides/couve-acre-shoot-nursery.md)
+- [couve-acre-harvest-measures](../../../skills/steelthumb-almanac/references/guides/couve-acre-harvest-measures.md)
+- [couve-acre-research](../../../skills/steelthumb-almanac/references/sources/couve-acre-research.md)
+- [collard](../../../skills/steelthumb-almanac/references/crops/collard.md)
+- [couve-brazil](../../../skills/steelthumb-almanac/references/guides/couve-brazil.md)
+- [raise-couve-seedlings](../../../skills/steelthumb-almanac/references/procedures/raise-couve-seedlings.md)
+- [grow-couve-sao-paulo](../../../skills/steelthumb-almanac/references/procedures/grow-couve-sao-paulo.md)
+- [collard-research](../../../skills/steelthumb-almanac/references/sources/collard-research.md)
+
 ### cyprus-caper-field-decisions
 
 Targets: capers. Mapped: 2027-01-01.
@@ -136,6 +178,24 @@ Contexts: systems: not assigned; climates: not assigned; regions: not assigned.
 - [steam-fonio](../../../skills/steelthumb-almanac/references/procedures/steam-fonio.md)
 - [fonio](../../../skills/steelthumb-almanac/references/crops/fonio.md)
 - [fonio-research](../../../skills/steelthumb-almanac/references/sources/fonio-research.md)
+
+### garden-cress-rajasthan-seed-methods
+
+Targets: garden-cress. Mapped: 2027-01-01.
+
+Five field-seed method claims from potentially overlapping Sawai Madhopur reports: shared trial context, row and maintained plant separation, irrigation application depth and unspecified manual harvest.
+
+**Not established:** No independently replicated optimum, combined-treatment ranking or complete seed-growing recipe. Stock, establishment, nutrient accounting, physical harvest and food endpoints remain open. The regional queue locates Rajasthan, not Himalayan or all-South-Asian performance; no climate class is inferred.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: south-asia-himalaya.
+
+[Scoped review](../../../docs/research/global-food/garden-cress-rajasthan-review.md). Snapshotted concept files:
+
+- [garden-cress-rajasthan-seed-planning](../../../skills/steelthumb-almanac/references/guides/garden-cress-rajasthan-seed-planning.md)
+- [garden-cress-rajasthan-research](../../../skills/steelthumb-almanac/references/sources/garden-cress-rajasthan-research.md)
+- [garden-cress](../../../skills/steelthumb-almanac/references/crops/garden-cress.md)
+- [garden-cress-research](../../../skills/steelthumb-almanac/references/sources/garden-cress-research.md)
+- [harvest-garden-cress-leaves](../../../skills/steelthumb-almanac/references/procedures/harvest-garden-cress-leaves.md)
 
 ### goumi-japanese-cultivar-pruning
 
@@ -247,6 +307,106 @@ Contexts: systems: indoor-controlled-light, microgreen-substrate-tray; climates:
 - [pea-shoots](../../../skills/steelthumb-almanac/references/crops/pea-shoots.md)
 - [indoor-microgreen-trays](../../../skills/steelthumb-almanac/references/systems/indoor-microgreen-trays.md)
 - [microgreen-water-and-handling](../../../skills/steelthumb-almanac/references/guides/microgreen-water-and-handling.md)
+
+### pigeon-pea-tobago-garden-planning
+
+Targets: pigeon-pea. Mapped: 2027-01-01.
+
+Ten claims from Trinidad and Tobago National Seed Drive 2020 documents: named selection and historical origin/flowering context, garden-site planning, conflicting sowing depths, thinning, weeding, water and pod detachment.
+
+**Not established:** Planning reference only: conflicting depth and row/mound instructions block a complete sowing procedure. Actual stock, local inputs, green-versus-dry readiness and food processing remain open. Caribbean locates ministry guidance, not every island or climate; Kenya and BSR 1 branches remain separate.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: caribbean.
+
+[Scoped review](../../../docs/research/global-food/pigeon-pea-tobago-review.md). Snapshotted concept files:
+
+- [pigeon-pea-tobago](../../../skills/steelthumb-almanac/references/cultivars/pigeon-pea-tobago.md)
+- [pigeon-pea-tobago-planning](../../../skills/steelthumb-almanac/references/guides/pigeon-pea-tobago-planning.md)
+- [pigeon-pea-tobago-research](../../../skills/steelthumb-almanac/references/sources/pigeon-pea-tobago-research.md)
+- [pigeon-pea](../../../skills/steelthumb-almanac/references/crops/pigeon-pea.md)
+- [pigeon-pea-research](../../../skills/steelthumb-almanac/references/sources/pigeon-pea-research.md)
+
+### russian-tarragon-swedish-seed-options
+
+Targets: tarragon. Mapped: 2027-01-01.
+
+Six Swedish supplier claims within the seed review, retaining Runabergs K240 and Impecta 3035 as distinct nursery/direct-sowing branches. Outdoor-ground tagging locates the explicit direct-sown and planting-out components only.
+
+**Not established:** No indoor window, lamp or greenhouse configuration is inferred. Lot treatment, divergent germination expectations, final operations and winter performance remain open. Nordic locates Swedish supplier directions, not every Nordic culture or climate; later UK harvest is a separate reference.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: nordic.
+
+[Scoped review](../../../docs/research/global-food/russian-tarragon-seed-review.md). Snapshotted concept files:
+
+- [start-russian-tarragon-seed](../../../skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md)
+- [russian-tarragon-sweden-seed](../../../skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md)
+- [russian-tarragon-seed-research](../../../skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md)
+- [grow-russian-tarragon-ground](../../../skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md)
+- [harvest-culinary-tarragon](../../../skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md)
+- [grow-french-tarragon](../../../skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md)
+- [tarragon](../../../skills/steelthumb-almanac/references/crops/tarragon.md)
+- [tarragon-research](../../../skills/steelthumb-almanac/references/sources/tarragon-research.md)
+
+### russian-tarragon-uk-indoor-nursery
+
+Targets: tarragon. Mapped: 2027-01-01.
+
+Four RHS indoor Russian-tarragon nursery claims within the ten-claim seed review: sowing/cover, qualitative environment, individual pot stage and outdoor readiness. Later ground/harvest tasks are dependencies reviewed separately.
+
+**Not established:** The indoor setting is not specified as a window or controlled-light installation, so system and climate queues are unassigned. Seed-lot cold treatment, quantitative nursery controls, medium/feed and handling detail remain unresolved. UK guidance does not establish all Atlantic-European suitability.
+
+Contexts: systems: not assigned; climates: not assigned; regions: western-europe-atlantic.
+
+[Scoped review](../../../docs/research/global-food/russian-tarragon-seed-review.md). Snapshotted concept files:
+
+- [start-russian-tarragon-seed](../../../skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md)
+- [russian-tarragon-sweden-seed](../../../skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md)
+- [russian-tarragon-seed-research](../../../skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md)
+- [grow-russian-tarragon-ground](../../../skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md)
+- [harvest-culinary-tarragon](../../../skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md)
+- [grow-french-tarragon](../../../skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md)
+- [tarragon](../../../skills/steelthumb-almanac/references/crops/tarragon.md)
+- [tarragon-research](../../../skills/steelthumb-almanac/references/sources/tarragon-research.md)
+
+### shiso-osaka-mejiso-tray-harvest
+
+Targets: shiso. Mapped: 2027-01-01.
+
+Nine claims combining attributed Osaka mejiso context with a separately sourced JA Sakai tray illustration and green/red harvest-stage distinctions. The collection task starts with already established food shoots.
+
+**Not established:** Tray geometry, medium preparation, water/feed and environmental controls remain unresolved. Cultural listing does not authenticate seed stock or validate year-round production. No indoor-light, hydroponic, food-safety or shelf-life method is inferred. General microgreen handling is a dependency, not newly re-audited shiso evidence.
+
+Contexts: systems: microgreen-substrate-tray; climates: not assigned; regions: japan.
+
+[Scoped review](../../../docs/research/global-food/mejiso-osaka-review.md). Snapshotted concept files:
+
+- [mejiso-osaka-planning](../../../skills/steelthumb-almanac/references/guides/mejiso-osaka-planning.md)
+- [harvest-mejiso](../../../skills/steelthumb-almanac/references/procedures/harvest-mejiso.md)
+- [mejiso-osaka-research](../../../skills/steelthumb-almanac/references/sources/mejiso-osaka-research.md)
+- [shiso](../../../skills/steelthumb-almanac/references/crops/shiso.md)
+- [shiso-research](../../../skills/steelthumb-almanac/references/sources/shiso-research.md)
+- [microgreen-water-and-handling](../../../skills/steelthumb-almanac/references/guides/microgreen-water-and-handling.md)
+
+### tarragon-uk-ground-and-fresh-harvest
+
+Targets: tarragon. Mapped: 2027-01-01.
+
+Six Russian-tarragon UK ground-continuation claims and one shared French/Russian fresh-tip harvest claim. The latter moved from the French task with its old readable anchor retained.
+
+**Not established:** Ground tagging applies to the Russian care task; shared picking does not establish a complete French ground or container route. Local nutrients, stock-specific hardening, winter performance, food handling/preservation and other systems remain open. Generic acclimatisation and editorial planting mechanics are distinguished from crop trials.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: western-europe-atlantic.
+
+[Scoped review](../../../docs/research/global-food/tarragon-ground-harvest-review.md). Snapshotted concept files:
+
+- [start-russian-tarragon-seed](../../../skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md)
+- [russian-tarragon-sweden-seed](../../../skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md)
+- [russian-tarragon-seed-research](../../../skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md)
+- [grow-russian-tarragon-ground](../../../skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md)
+- [harvest-culinary-tarragon](../../../skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md)
+- [grow-french-tarragon](../../../skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md)
+- [tarragon](../../../skills/steelthumb-almanac/references/crops/tarragon.md)
+- [tarragon-research](../../../skills/steelthumb-almanac/references/sources/tarragon-research.md)
 
 ### teff-dessie-turkiye-trial
 
@@ -375,7 +535,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 9 |
+| outdoor-ground-bed | 13 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -390,7 +550,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | aquaponic-raft | 0 |
 | aquaponic-nutrient-film | 0 |
 | aeroponic-root-chamber | 1 |
-| microgreen-substrate-tray | 1 |
+| microgreen-substrate-tray | 2 |
 | microgreen-mat | 0 |
 | mushroom-indoor-substrate | 0 |
 | mushroom-outdoor-log | 1 |
@@ -425,10 +585,10 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | Context | Map records |
 | --- | ---: |
 | california-pacific | 0 |
-| japan | 2 |
+| japan | 3 |
 | east-africa | 1 |
 | canada | 0 |
-| nordic | 1 |
+| nordic | 2 |
 | northeast-africa | 1 |
 | central-europe | 1 |
 | east-mediterranean | 3 |
@@ -437,12 +597,12 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | west-africa-humid | 0 |
 | central-africa | 1 |
 | southern-africa | 0 |
-| western-europe-atlantic | 0 |
+| western-europe-atlantic | 2 |
 | southern-europe | 0 |
 | eastern-europe-caucasus | 0 |
 | west-asia-arabia-iran | 0 |
 | central-asia | 0 |
-| south-asia-himalaya | 0 |
+| south-asia-himalaya | 1 |
 | china-taiwan | 3 |
 | korea | 0 |
 | southeast-asia-mainland | 0 |
@@ -451,8 +611,8 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | pacific-islands | 0 |
 | north-america-interior-east | 0 |
 | mexico-mesoamerica | 0 |
-| caribbean | 0 |
+| caribbean | 1 |
 | andes | 0 |
-| amazon-tropical-south-america | 0 |
+| amazon-tropical-south-america | 2 |
 | southern-cone | 0 |
 | arctic-indigenous-food-contexts | 0 |

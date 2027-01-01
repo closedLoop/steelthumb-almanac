@@ -576,3 +576,268 @@ records:
     sha256: 777725c23d69e6e2a575ab088e81202aa7cfebd8f2db7a879c31a297f0a0545f
   - path: skills/steelthumb-almanac/references/sources/mushroom-substrate-china-research.md
     sha256: 2953bab751e8c595cc36345c4515d4b86bc5b1b7de6318fc550bd53aee6eb473
+- id: couve-rio-branco-shoot-nursery
+  target_ids:
+  - collard
+  systems: []
+  climates: []
+  regions:
+  - amazon-tropical-south-america
+  scope: Seven descriptive claims about the Rio Branco 2016 couve manteiga shoot nursery and transition
+    to outdoor substrate slabs. Nursery phase only; seed-grown and Sao Paulo field methods are separate
+    dependencies.
+  limits: Heating/cooling and complete system configuration are unspecified, so no greenhouse or hydroponic
+    queue is assigned. Clone identity, leaf-stage terminology, shoot removal/insertion, nursery water/feed
+    and readiness demonstration remain open. The regional queue locates Acre, not a climate or region-wide
+    suitability claim.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/couve-acre-nursery-review.md
+    sha256: 2ce8aceb2e4af42587cae25f28cf710a2563813a006ef0a47d0caf50bb4f57e9
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/couve-acre-shoot-nursery.md
+    sha256: 74d5a0e48b5ca408936055d98d9bf5c911d983d30fd314432f58be8ed818b010
+  - path: skills/steelthumb-almanac/references/guides/couve-acre-harvest-measures.md
+    sha256: e65c5901c6a8b293edac59cc2617a4992d3a7e3e64abdb4bc73275164b664e76
+  - path: skills/steelthumb-almanac/references/sources/couve-acre-research.md
+    sha256: aa63dae4d3197dab781c40bf8593de9daab4063ed76e7f209565e1aaab3819a7
+  - path: skills/steelthumb-almanac/references/crops/collard.md
+    sha256: 549cf302802447a747972b6ed34efcaf2a4f258f757cf5322e48b3272f3dd8aa
+  - path: skills/steelthumb-almanac/references/guides/couve-brazil.md
+    sha256: bbe2fec50a7957dc39fd505f5048b1eba54fa437f55fe9966db8b0c554ab9a2c
+  - path: skills/steelthumb-almanac/references/procedures/raise-couve-seedlings.md
+    sha256: 402ce542eb68d06e28aa5d7e0b6400b7077911cd66b38865466071be48601043
+  - path: skills/steelthumb-almanac/references/procedures/grow-couve-sao-paulo.md
+    sha256: 85bb523f46df3d1a840415115ee0599506e7f2a80695a6ce261384213991d510
+  - path: skills/steelthumb-almanac/references/sources/collard-research.md
+    sha256: 0e146209b143bd2bed8b362745d62db2900f4c042089c507c5a299b61d21c02d
+- id: couve-rio-branco-support-measures
+  target_ids:
+  - collard
+  systems: []
+  climates: []
+  regions:
+  - amazon-tropical-south-america
+  scope: 'The five Rio Branco study-method claims within the seven-claim review: support timing, evaluation
+    schedule, leaf-count definitions and cumulative fresh mass. The two IAC repeat-picking claims are
+    separately scoped dependencies, not Acre methods.'
+  limits: Outdoor substrate slabs are not automatically ground beds or a fully specified substrate-drip
+    system; system and climate queues remain unassigned. Cord fabrication, commercial-size measurement
+    axis and full operating methods remain unresolved. Evaluation dates are not recommended harvest intervals
+    or yield forecasts.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/couve-repeat-harvest-review.md
+    sha256: 111fc767b5cfc100b666513224b4dea447ee5fd1868d7273a680b37759e06500
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/couve-acre-shoot-nursery.md
+    sha256: 74d5a0e48b5ca408936055d98d9bf5c911d983d30fd314432f58be8ed818b010
+  - path: skills/steelthumb-almanac/references/guides/couve-acre-harvest-measures.md
+    sha256: e65c5901c6a8b293edac59cc2617a4992d3a7e3e64abdb4bc73275164b664e76
+  - path: skills/steelthumb-almanac/references/sources/couve-acre-research.md
+    sha256: aa63dae4d3197dab781c40bf8593de9daab4063ed76e7f209565e1aaab3819a7
+  - path: skills/steelthumb-almanac/references/crops/collard.md
+    sha256: 549cf302802447a747972b6ed34efcaf2a4f258f757cf5322e48b3272f3dd8aa
+  - path: skills/steelthumb-almanac/references/guides/couve-brazil.md
+    sha256: bbe2fec50a7957dc39fd505f5048b1eba54fa437f55fe9966db8b0c554ab9a2c
+  - path: skills/steelthumb-almanac/references/procedures/raise-couve-seedlings.md
+    sha256: 402ce542eb68d06e28aa5d7e0b6400b7077911cd66b38865466071be48601043
+  - path: skills/steelthumb-almanac/references/procedures/grow-couve-sao-paulo.md
+    sha256: 85bb523f46df3d1a840415115ee0599506e7f2a80695a6ce261384213991d510
+  - path: skills/steelthumb-almanac/references/sources/collard-research.md
+    sha256: 0e146209b143bd2bed8b362745d62db2900f4c042089c507c5a299b61d21c02d
+- id: pigeon-pea-tobago-garden-planning
+  target_ids:
+  - pigeon-pea
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - caribbean
+  scope: 'Ten claims from Trinidad and Tobago National Seed Drive 2020 documents: named selection and
+    historical origin/flowering context, garden-site planning, conflicting sowing depths, thinning, weeding,
+    water and pod detachment.'
+  limits: 'Planning reference only: conflicting depth and row/mound instructions block a complete sowing
+    procedure. Actual stock, local inputs, green-versus-dry readiness and food processing remain open.
+    Caribbean locates ministry guidance, not every island or climate; Kenya and BSR 1 branches remain
+    separate.'
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/pigeon-pea-tobago-review.md
+    sha256: 026292049723eb709f094ba54e2ab3ddaa6666b00fcb219aabaa27454cd05708
+  concepts:
+  - path: skills/steelthumb-almanac/references/cultivars/pigeon-pea-tobago.md
+    sha256: bad7ec06c0d6b9515f126279a162fe169d932c6cf9661d00675762cb174ed5d6
+  - path: skills/steelthumb-almanac/references/guides/pigeon-pea-tobago-planning.md
+    sha256: 31db0967a05301d8d52fc2913c112cc9ff507aa7443139f0d06b1247739faa99
+  - path: skills/steelthumb-almanac/references/sources/pigeon-pea-tobago-research.md
+    sha256: 9cf13e6891dfcdac5bcf04d7908af9a88d4df38a470efb1720ec3bd1e43f3856
+  - path: skills/steelthumb-almanac/references/crops/pigeon-pea.md
+    sha256: 37fa115c6068a7cda26e7dd126be742959ea0dbe3ad19a14129e4bb64339540d
+  - path: skills/steelthumb-almanac/references/sources/pigeon-pea-research.md
+    sha256: e8a2d18e5805f406ad4ab27bb4715103cc01ff222a87836bc9c436bcbcf8cb94
+- id: shiso-osaka-mejiso-tray-harvest
+  target_ids:
+  - shiso
+  systems:
+  - microgreen-substrate-tray
+  climates: []
+  regions:
+  - japan
+  scope: Nine claims combining attributed Osaka mejiso context with a separately sourced JA Sakai tray
+    illustration and green/red harvest-stage distinctions. The collection task starts with already established
+    food shoots.
+  limits: Tray geometry, medium preparation, water/feed and environmental controls remain unresolved.
+    Cultural listing does not authenticate seed stock or validate year-round production. No indoor-light,
+    hydroponic, food-safety or shelf-life method is inferred. General microgreen handling is a dependency,
+    not newly re-audited shiso evidence.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/mejiso-osaka-review.md
+    sha256: 9b1aba67a1899ca3ebe5ff4ad216bb6cf86a3057e364f752569bc6240aba32e9
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/mejiso-osaka-planning.md
+    sha256: f33b171ffd1d5e7252104b2326d38659fed3eab0ca66680149f2a390d217fb4d
+  - path: skills/steelthumb-almanac/references/procedures/harvest-mejiso.md
+    sha256: 9e650c81c817f7dbb769ca239bf849608b75c45603d28093df82c7cc30f9b38d
+  - path: skills/steelthumb-almanac/references/sources/mejiso-osaka-research.md
+    sha256: f99fb2eb7dbfb21c25af55dc5f30a51ef4b7828571063b36151a5de5d690cb58
+  - path: skills/steelthumb-almanac/references/crops/shiso.md
+    sha256: e9984df7db68e28d5bfad581ac230f37426289d97eeebf10aa759a4862762991
+  - path: skills/steelthumb-almanac/references/sources/shiso-research.md
+    sha256: e59995b2cd01f2f14ec0c89b6a5a00d7c6e937a758babb9c3d00a86c801cec42
+  - path: skills/steelthumb-almanac/references/guides/microgreen-water-and-handling.md
+    sha256: 8cc52115da744b7a89a74d2576de96b11d4e0e2f94107f581396774741d6d5c4
+- id: garden-cress-rajasthan-seed-methods
+  target_ids:
+  - garden-cress
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - south-asia-himalaya
+  scope: 'Five field-seed method claims from potentially overlapping Sawai Madhopur reports: shared trial
+    context, row and maintained plant separation, irrigation application depth and unspecified manual
+    harvest.'
+  limits: No independently replicated optimum, combined-treatment ranking or complete seed-growing recipe.
+    Stock, establishment, nutrient accounting, physical harvest and food endpoints remain open. The regional
+    queue locates Rajasthan, not Himalayan or all-South-Asian performance; no climate class is inferred.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/garden-cress-rajasthan-review.md
+    sha256: e33d5246c42630fe307833e43b0bb1371ec00411e6ba7238c21e5babdedb87c0
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/garden-cress-rajasthan-seed-planning.md
+    sha256: d9d53fb5252e18e4b2b46032f6f3d10fb42db308bec358af11ce8e1420aa7c06
+  - path: skills/steelthumb-almanac/references/sources/garden-cress-rajasthan-research.md
+    sha256: a0d7f434e75d965539cbfab11f007e240cfe21972ec7749884d84220c506a6aa
+  - path: skills/steelthumb-almanac/references/crops/garden-cress.md
+    sha256: 83e5fd027a99170c30820eb3ecac59e72cc97d4d48d10fceebc89891fa3f73a3
+  - path: skills/steelthumb-almanac/references/sources/garden-cress-research.md
+    sha256: 52466a00c16d02a6e3d10538e01f50ed0fbec30279e3fae96f199cba3e706020
+  - path: skills/steelthumb-almanac/references/procedures/harvest-garden-cress-leaves.md
+    sha256: 4acba3364a43479fa0033d9a72d5cc33ab1b05b217649953bbe2f8b328515de4
+- id: russian-tarragon-uk-indoor-nursery
+  target_ids:
+  - tarragon
+  systems: []
+  climates: []
+  regions:
+  - western-europe-atlantic
+  scope: 'Four RHS indoor Russian-tarragon nursery claims within the ten-claim seed review: sowing/cover,
+    qualitative environment, individual pot stage and outdoor readiness. Later ground/harvest tasks are
+    dependencies reviewed separately.'
+  limits: The indoor setting is not specified as a window or controlled-light installation, so system
+    and climate queues are unassigned. Seed-lot cold treatment, quantitative nursery controls, medium/feed
+    and handling detail remain unresolved. UK guidance does not establish all Atlantic-European suitability.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/russian-tarragon-seed-review.md
+    sha256: 9b6d7c795444ca8bcbbc111a5efd1ad14bf0657cf925f6d2d669954d9f5b1060
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md
+    sha256: 0bad94924eb70093bcd6d39c42bf40d5d2e442f53c612342fb5fdeed057b97b5
+  - path: skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md
+    sha256: dc7b12871d819b813b8b22b1b7aa09932fb53937564f8bfcbbb370b98d6181a4
+  - path: skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md
+    sha256: 05ab4f9582d334e09413592d73b878993d874cc46367c8e8f833ae318f2595f5
+  - path: skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md
+    sha256: a48994d5522275c5aee00e4b29da8df9dd313131219a18cda6884a71eb3d72b0
+  - path: skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md
+    sha256: 33a214f4c9f33315de7816e00b09f1faa85db3fc6bc5fe998435ec846d3af6f6
+  - path: skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md
+    sha256: 3152b0b058dc4647fec41a87526bac0d35134636cc1630965c1ab04b7c3257bd
+  - path: skills/steelthumb-almanac/references/crops/tarragon.md
+    sha256: befd4bb717fc2616c8846f126d8a68ffbc438fc6e676b2ff2b50c06ecf12af29
+  - path: skills/steelthumb-almanac/references/sources/tarragon-research.md
+    sha256: 12a3d4f7cbe8c29210ec4a1163cdba3fdece8e7ac3c2764f98cf774845a8d089
+- id: russian-tarragon-swedish-seed-options
+  target_ids:
+  - tarragon
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - nordic
+  scope: Six Swedish supplier claims within the seed review, retaining Runabergs K240 and Impecta 3035
+    as distinct nursery/direct-sowing branches. Outdoor-ground tagging locates the explicit direct-sown
+    and planting-out components only.
+  limits: No indoor window, lamp or greenhouse configuration is inferred. Lot treatment, divergent germination
+    expectations, final operations and winter performance remain open. Nordic locates Swedish supplier
+    directions, not every Nordic culture or climate; later UK harvest is a separate reference.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/russian-tarragon-seed-review.md
+    sha256: 9b6d7c795444ca8bcbbc111a5efd1ad14bf0657cf925f6d2d669954d9f5b1060
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md
+    sha256: 0bad94924eb70093bcd6d39c42bf40d5d2e442f53c612342fb5fdeed057b97b5
+  - path: skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md
+    sha256: dc7b12871d819b813b8b22b1b7aa09932fb53937564f8bfcbbb370b98d6181a4
+  - path: skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md
+    sha256: 05ab4f9582d334e09413592d73b878993d874cc46367c8e8f833ae318f2595f5
+  - path: skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md
+    sha256: a48994d5522275c5aee00e4b29da8df9dd313131219a18cda6884a71eb3d72b0
+  - path: skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md
+    sha256: 33a214f4c9f33315de7816e00b09f1faa85db3fc6bc5fe998435ec846d3af6f6
+  - path: skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md
+    sha256: 3152b0b058dc4647fec41a87526bac0d35134636cc1630965c1ab04b7c3257bd
+  - path: skills/steelthumb-almanac/references/crops/tarragon.md
+    sha256: befd4bb717fc2616c8846f126d8a68ffbc438fc6e676b2ff2b50c06ecf12af29
+  - path: skills/steelthumb-almanac/references/sources/tarragon-research.md
+    sha256: 12a3d4f7cbe8c29210ec4a1163cdba3fdece8e7ac3c2764f98cf774845a8d089
+- id: tarragon-uk-ground-and-fresh-harvest
+  target_ids:
+  - tarragon
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - western-europe-atlantic
+  scope: Six Russian-tarragon UK ground-continuation claims and one shared French/Russian fresh-tip harvest
+    claim. The latter moved from the French task with its old readable anchor retained.
+  limits: Ground tagging applies to the Russian care task; shared picking does not establish a complete
+    French ground or container route. Local nutrients, stock-specific hardening, winter performance, food
+    handling/preservation and other systems remain open. Generic acclimatisation and editorial planting
+    mechanics are distinguished from crop trials.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/tarragon-ground-harvest-review.md
+    sha256: 171298aa193ccf9f538a39d7869d31ae730019b004e029e150e2b939bdb4be53
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/start-russian-tarragon-seed.md
+    sha256: 0bad94924eb70093bcd6d39c42bf40d5d2e442f53c612342fb5fdeed057b97b5
+  - path: skills/steelthumb-almanac/references/guides/russian-tarragon-sweden-seed.md
+    sha256: dc7b12871d819b813b8b22b1b7aa09932fb53937564f8bfcbbb370b98d6181a4
+  - path: skills/steelthumb-almanac/references/sources/russian-tarragon-seed-research.md
+    sha256: 05ab4f9582d334e09413592d73b878993d874cc46367c8e8f833ae318f2595f5
+  - path: skills/steelthumb-almanac/references/procedures/grow-russian-tarragon-ground.md
+    sha256: a48994d5522275c5aee00e4b29da8df9dd313131219a18cda6884a71eb3d72b0
+  - path: skills/steelthumb-almanac/references/procedures/harvest-culinary-tarragon.md
+    sha256: 33a214f4c9f33315de7816e00b09f1faa85db3fc6bc5fe998435ec846d3af6f6
+  - path: skills/steelthumb-almanac/references/procedures/grow-french-tarragon.md
+    sha256: 3152b0b058dc4647fec41a87526bac0d35134636cc1630965c1ab04b7c3257bd
+  - path: skills/steelthumb-almanac/references/crops/tarragon.md
+    sha256: befd4bb717fc2616c8846f126d8a68ffbc438fc6e676b2ff2b50c06ecf12af29
+  - path: skills/steelthumb-almanac/references/sources/tarragon-research.md
+    sha256: 12a3d4f7cbe8c29210ec4a1163cdba3fdece8e7ac3c2764f98cf774845a8d089

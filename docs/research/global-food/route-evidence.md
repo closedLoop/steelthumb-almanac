@@ -44,3 +44,5 @@ Next backfill one reviewed route at a time, preserving named material, season/sy
 - [Staples, Japanese goumi and watercress](route-backfill-staples-goumi-watercress.md): five manually scoped additions, including a postharvest task with unassigned cultivation axes.
 
 - [Regional anise and mushrooms](route-backfill-anise-mushrooms.md): six manually scoped additions, preserving partial tasks and mixed-system limitations.
+
+- [Couve, pigeon pea, mejiso, cress and tarragon](route-backfill-couve-mejiso-tarragon.md): eight scoped additions, including unassigned nursery configurations and distinct regional seed/harvest purposes.
