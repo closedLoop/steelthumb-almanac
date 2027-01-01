@@ -34,3 +34,5 @@ Inventory passed: 512 candidates, 500 linked profiles, 22 system queues. Index p
 The [Tondabayashi ebiimo review](ebiimo-review.md) covers regional stock/shaping context separately; it does not extend or recertify the Cyprus procedure.
 
 The [Ishikawa Wase review](ishikawa-wase-review.md) adds separately scoped Japanese stock/stage evidence; planting-depth transfer remains unresolved.
+
+The [controlled-system methods review](taro-controlled-review.md) distinguishes reservoir and greenhouse-pot experiments without extending the Cyprus soil route.

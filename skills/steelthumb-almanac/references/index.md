@@ -2372,6 +2372,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swedish rutabaga establishment and harvest context](guides/rutabaga-sweden.md): Swedish garden and archived field guidance, with source-specific layouts and remaining local inputs.
 - [Sweet cherry selection and care](guides/sweet-cherry-care-and-selection.md): Distinguish pollination failure, later loss and splitting before acting.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
+- [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
 - [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
 - [Tiger nut: interpreting the New Jersey hoop-house trial](guides/tiger-nut-hoop-house-evidence.md): Protected pot evidence with unresolved nursery feeding and environmental transfer.
@@ -2986,6 +2987,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Takii taro planting: inspected source](sources/takii-taro-research.md): Original planting diagrams, distinct dimensions and a bounded unsprouted-corm branch.
 - [Tamarillo Research Notes and Source Registry](sources/tamarillo-research.md)
 - [Tamarind Research Sources](sources/tamarind-research.md): Verified HTTP 200 USDA GRIN taxonomy, Fairchild and UF/IFAS extension profiles, ICAR-NBPGR cultivar monograph, sodic soil field evaluation, SciELO seed-coat scarification research, FAO AGRIS bruchid pest records, and ASPCApro/Merck Veterinary tartaric acid canine toxicology references.
+- [Taro controlled-system research: inspected methods](sources/taro-controlled-research.md): Two original method inspections, distinct system types and no imported yield ranking.
 - [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.
 - [Tarragon: inspected sources](sources/tarragon-research.md): French/Russian scope and regional planting, watering and winter boundaries.
 - [Tatsoi: inspected sources and route limits](sources/tatsoi-research.md): Supplier baby-leaf directions, northeastern US and Ontario guidance, and UK identification/pest context.
