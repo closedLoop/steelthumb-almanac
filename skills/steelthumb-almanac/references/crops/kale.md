@@ -57,6 +57,8 @@ Values below summarize the linked owning claims; calendar dates retain their sou
 
 [ASAL hydroponic evidence](../guides/kale-asal-hydroponics.md) records regional experience and missing operational inputs; it does not certify a hydroponic route.
 
+[Xianyu hydroponic depth study](../guides/kale-xianyu-hydroponic-depth.md) supplies original experimental methods with explicit reproduction gaps.
+
 ## Decisions needing more evidence
 
 Exact container feeding concentration and interval remain unestablished → consult the edible-crop fertilizer label and medium nutrient charge before dosing.

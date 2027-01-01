@@ -75,6 +75,6 @@ Do not read the stem-rot observation as a controlled comparison of resistance. F
 
 These are editorial research requirements, not new horticultural settings. The existing [Kenyan field nursery](../procedures/raise-kale-kenya-nursery.md), [soil transplanting](../procedures/transplant-kale-kenya.md) and [leaf harvest](../procedures/harvest-kale-kenya.md) retain outdoor-soil scope. Linking them does not validate a hydroponic combination.
 
-No aquaponic fish compatibility, aeroponic delivery settings, climate-wide yield, perpetual harvest or guaranteed bolting prevention is established here. Obtain an inspectable system-specific operating record or trial before closing those routes. [Source inspection](../sources/kale-asal-hydroponic-research.md).
+No aquaponic fish compatibility, aeroponic delivery settings, climate-wide yield, perpetual harvest or guaranteed bolting prevention is established here. Obtain an inspectable system-specific operating record or trial before closing those routes. [Source inspection](../sources/kale-asal-hydroponic-research.md). A separate [Xianyu plant-factory experiment](kale-xianyu-hydroponic-depth.md) supplies methods evidence, not validation of these Kenyan arrangements.
 
 [^giz-asal-hydro-2024]: [Kilian Blumenthal and Acacia Leakey — Hydroponics in the Arid and Semi-Arid Lands (ASALs), GIZ/WE4F, Bonn 2024](https://www.giz.de/en/downloads/giz2024-en-hydroponic-report-final.pdf).

@@ -2420,6 +2420,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Wild rocket soilless evidence: Foggia trial](guides/wild-rocket-soilless-evidence.md): Experimental system and salinity context, scoped yield comparisons and unresolved nutrient-formula mapping.
 - [Winged bean in Japan: Okinawa and Nara routes](guides/winged-bean-japan.md): Regional season and training guidance without conflating cultivar or climate.
 - [Wirewood taxonomy and propagation boundaries](guides/wirewood-evidence.md): Current names and the limits of older treatment and performance reports.
+- [Xianyu kale hydroponic depth experiment](guides/kale-xianyu-hydroponic-depth.md): Original plant-factory methods with liquid-depth, circulation and transfer boundaries.
 - [Yardlong bean in Sri Lanka: regional production decisions](guides/yardlong-bean-sri-lanka.md): Local seasons and growth habits with unresolved multilingual irrigation and fertilizer timing.
 - [Young Japanese pear trees: framework and establishment care](guides/japanese-pear-young-tree-management.md): Saga trellis-orchard guidance for shoot selection, early crop restriction and separate young-tree water care.
 
@@ -3077,6 +3078,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Winter-squash research sources](sources/winter-squash-research.md): Regional establishment and postharvest evidence with explicit type exceptions.
 - [Wirewood sources and research gaps](sources/wirewood-research.md): Original botanical and revegetation evidence with historical taxon limits.
 - [Wormwood Research Synthesis: Horticulture, Allelopathy, and Thujone Regulation](sources/wormwood-research.md): Comparative review of USDA, Cornell, RHS, and NC State cultivation profiles alongside EMA HMPC monographs, FDA 21 CFR 172.510, and phytochemical chemotype studies for Artemisia absinthium.
+- [Xianyu kale solution-depth study inspection](sources/kale-xianyu-depth-research.md): Inspected original methods and schematic, without claiming a complete production protocol.
 - [Yacon: initial source review](sources/yacon-research.md): Inspected Peruvian manual and maritime grower guidance with unadopted claims and unresolved units.
 - [Yardlong bean: inspected sources and conflicts](sources/yardlong-bean-research.md): Regional alternatives, cultivar color and multilingual discrepancies remain visible.
 - [Yaupon holly research: USDA, US extension, and tea metabolomics](sources/yaupon-holly-research.md): Inspected botanical, horticultural, toxicity, IPM, and leaf-roasting sources for Ilex vomitoria.

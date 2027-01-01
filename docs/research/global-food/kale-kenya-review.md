@@ -58,3 +58,21 @@ All four new statements checked against original passages. Deductions: mixed cro
 Skill reflection: institutional authorship does not remove the need to inspect table labels, crop identity and operational completeness. Existing rules covered this; no skill amendment needed.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,056 concepts); canonical and standalone copied-bundle checks (3,057 documents, 9,826 claims, 18,876 local references each); four new claim/body/anchor joins, source footnotes, review links, manual passage and visual table-label inspection, and `git diff --check`. Full specification conformance, independent review, operational hydroponic validation and global completeness remain untested.
+
+## Original Xianyu hydroponic methods — 2027-01-01
+
+Codex working-tree review after `997541f`. Added [methods guide](../../../skills/steelthumb-almanac/references/guides/kale-xianyu-hydroponic-depth.md), [source inspection](../../../skills/steelthumb-almanac/references/sources/kale-xianyu-depth-research.md), six claims and navigation. Read original Tan et al. publisher HTML, sections 2.1–2.3 and 2.7, and visually inspected Figure 2. This supports methods attribution, not an outcome or replication-quality certification.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Methods guide | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop / ASAL navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+All six statements checked against original prose; solution depth distinguished from air gap by the schematic. Timing retained without inventing an off-period. Half-strength Hoagland’s and EC do not supply an exact formulation. Shared solution, four planting replicates and three analytical replicates are not silently equated with independent hydraulic units. No numeric result, treatment optimum, health claim or harvest yield adopted. Supplementary data not inspected.
+
+Deductions: controlled single-selection scope, incomplete reproduction details and unassessed outcome design. Reader can compare system/material requirements and identify missing flow, reservoir, nutrient, light/environment, replacement and reset controls; cannot yet execute a complete validated hydroponic route. Investigate measured conditions and roots before diagnosing poor performance. Plant-factory location is not outdoor-climate evidence. Kenyan and UK contexts remain distinct. Earlier field/ASAL claims not recertified.
+
+Skill reflection: original papers still need operational and experimental-unit review. Existing rules handled depth/air-gap distinctions and ambiguous pump intervals. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,058 concepts); canonical and standalone copied-bundle checks (3,059 documents, 9,832 claims, 18,884 local references each); six claim/body/anchor joins, source footnotes, review links, manual method/quantity/schematic inspection and `git diff --check`. Full specification conformance, independent review, experimental reproduction, production validation and global completeness remain untested.
