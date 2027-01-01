@@ -242,3 +242,7 @@ The [Davidson-plum review](davidson-plum-review.md) adds four concepts and eight
 ## Davidsonia jerseyana reproductive follow-up, 2026-12-31
 
 The [reproductive-evidence review](davidson-reproductive-review.md) adds one Guide and three claims from the original 2004 recovery plan, qualifying season, germination and pollination assumptions. Counts remain **528 candidates and 509 linked profiles**. Original trial methods, complete nursery inputs and the other species' routes remain open; no global coverage queue closes.
+
+## Lemon aspen research increment, 2026-12-31
+
+The [lemon-aspen review](lemon-aspen-review.md) adds four concepts and eight claims for A. acidula identity, scoped cultivation, hand collection and comparison of historical cold-handling instructions. The registry now links **510 profiles across 528 candidates**. Propagation/establishment, white-aspen cultivation and complete food handling remain open; no global queue closes. The original quality sheet was visually checked, including its actual title and distinct freezing instruction.

@@ -280,6 +280,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Leaf amaranth](crops/leaf-amaranth.md): Leaf-purpose amaranth with separately scoped South African and Kenyan ground tasks.
 - [Leaf lettuce](crops/leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Leek](crops/leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
+- [Lemon aspen](crops/lemon-aspen.md): Acronychia acidula fruit growing, with white-aspen identity and postharvest distinctions.
 - [Lemon balm](crops/lemon-balm.md): Culinary lemon balm with a UK container route and seed-spread management.
 - [Lemon myrtle](crops/lemon-myrtle.md): Culinary-leaf identity and Australian nursery-stock guidance, with propagation and preservation gaps.
 - [Lemon verbena](crops/lemon-verbena.md): Culinary foliage with an Illinois movable-container care route and explicit winter limits.
@@ -1206,6 +1207,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow watercress with a floating cover](procedures/grow-watercress-floating-cover.md): Partial single-crop hydroponic route with explicit commissioning and food-safety prerequisites.
 - [Grow yardlong beans: Singapore soil and container branch](procedures/grow-yardlong-bean-singapore.md): Direct-sowing layout and tropical care, with packet depth and product dose required.
 - [Hand harvest hulless oats](procedures/hand-harvest-hulless-oats.md): Small-scale cutting, curing, hand threshing and winnowing from a documented grower method.
+- [Hand harvest lemon aspen](procedures/harvest-lemon-aspen.md): Physical fruit collection and quality sorting for authenticated Acronychia acidula.
 - [Hand harvest riberry fruit](procedures/harvest-riberry.md): Ripeness assessment and physical collection from accessible cultivated plants.
 - [Hand-harvest sesame seed](procedures/harvest-sesame.md): TNAU capsule-readiness, plant recovery and drying method with storage limits.
 - [Hand-pick ripe hazelnut clusters in the Turkish system](procedures/pick-hazelnut-clusters-turkey.md): Collect accessible mature clusters without stripping bearing shoots.
@@ -2216,6 +2218,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
+- [Lemon aspen postharvest evidence](guides/lemon-aspen-postharvest-evidence.md): Two historical sources assign a similar interval to different cold-handling operations.
 - [Lemon verbena propagation evidence from Chile](guides/lemon-verbena-chile.md): A Chilean project summary, its rooting limits and seasonal context.
 - [Lentil in Indian rice-fallow systems](guides/lentil-india-rice-fallow.md): Choose between relay and sequential establishment while retaining unresolved local inputs.
 - [Lifted-crown rhubarb forcing: evidence and gaps](guides/rhubarb-lifted-crown-forcing.md): Protected forcing branch with unresolved chilling and physical setup inputs.
@@ -2627,6 +2630,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Land seaweed Salsola research sources](sources/land-seaweed-salsola-research.md): Verified botanical, horticultural, hydroponic, aquaponic, and food-safety sources inspected for Salsola komarovii (okahijiki) with provenance notes and evidence gaps.
 - [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
 - [Leaf-amaranth cooking research](sources/leaf-amaranth-cooking-research.md): Pacific preparation evidence and limits of Kenyan and Tanzanian recipe leads.
+- [Lemon aspen research sources and gaps](sources/lemon-aspen-research.md): Original horticultural and produce-quality evidence with species and cold-chain distinctions.
 - [Lemon balm research sources](sources/lemon-balm-research.md): Inspection scope and limits for the initial container collection.
 - [Lemon myrtle research sources and unresolved decisions](sources/lemon-myrtle-research.md): Inspection scope, propagation disagreement and limits of Australian nursery-stock and leaf-picking guidance.
 - [Lemon Research Bibliography and Source Gaps](sources/lemon-research.md)
