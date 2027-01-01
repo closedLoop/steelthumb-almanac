@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-537 candidate names/purposes; 10 queued, 197 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
+537 candidate names/purposes; 9 queued, 198 researching, 16 reviewed-route, 314 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -379,7 +379,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Acacia microbotrya wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia jennerae wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
 | Acacia coriacea wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
-| Acacia colei wattleseed | queued; wattleseed-species-discovery | — | Resolve current taxon and provenance, species-specific food seed and preparation, cultivated home feasibility and complete growing route. See wattleseed-discovery.csv and wattleseed-review.md. |
+| Acacia colei wattleseed | researching; wattleseed-species-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/coles-wattle.md) | Complete nursery, local establishment and care; resolve production timing and food processing. Variety-specific collection is partial; all global system adaptations remain open. See coles-wattle-review.md. |
 
 ## fruit-and-nut
 

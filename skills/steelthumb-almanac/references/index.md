@@ -129,6 +129,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coconut](crops/coconut.md): Long-lived coastal tropical palm (Cocos nucifera) comprising cross-pollinated Tall ecotypes, self-pollinated Dwarf selections, and Dwarf x Tall hybrids; tolerant of maritime salt spray on well-drained sandy or atoll soils, harvested at 6-7 months for tender water (requiring intact husk and calyx for storage) or 11-12 months for copra, and constrained by Lethal Yellowing phytoplasma, boron deficiency, rhinoceros beetle, and falling-nut crush hazards.
 - [Cocoyam: culinary Xanthosoma (tannia)](crops/cocoyam.md): Initial Kerala cormel route, distinguished from Colocasia taro.
 - [Coffee](crops/coffee.md): Species-aware coffee navigation with Florida landscape and UK protected arabica care.
+- [Cole's wattle for seed](crops/coles-wattle.md): Acacia colei seed-crop navigation with variety-specific harvest and Niger cultivation context.
 - [Collards](crops/collard.md): Leaf brassica with a South Carolina direct-sown ground route and explicit regional alternatives.
 - [Common buckwheat for grain](crops/buckwheat.md): Common buckwheat soil production with harvest, drying and processing boundaries.
 - [Common chives](crops/chives.md): Allium schoenoprasum for repeated leaf harvest from rooted clumps.
@@ -866,6 +867,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Clean Grewia tenax seed before nursery sowing](procedures/clean-grewia-tenax-seed.md): Remove fruit flesh from identified seed; sowing handoff remains local.
 - [Coconut Dual-Stage Harvest, Intact-Husk Tender Storage, Crown Diagnostics, and Overhead Safety](procedures/harvest-coconut.md): Harvest and crown-health procedure for Cocos nucifera: picking 6-7 month tender coconuts vs 11-12 month copra nuts, preserving intact husk and perianth for cold storage, separating Lethal Yellowing phytoplasma from Fusarium/nutrient deficiencies, and preventing falling-nut injuries.
 - [Collect a naranjilla field-soil sample](procedures/sample-naranjilla-soil.md): A source-specific composite sampling task to support laboratory interpretation before nutrient planning.
+- [Collect Acacia colei var. ileocarpa pods](procedures/collect-colei-ileocarpa-pods.md): A variety-specific collection task ending before seed processing and food preparation.
 - [Collect and clean nakati seed](procedures/collect-nakati-seed.md): Mature-fruit seed collection and initial drying, with storage and purity limits.
 - [Collect and dry home-orchard hazelnuts](procedures/collect-and-dry-hazelnuts.md): Oregon home-orchard collection and drying with a kernel-based endpoint.
 - [Collect and thresh mature moth bean](procedures/harvest-moth-bean.md): Supported physical collection with unresolved home drying and storage endpoints.
@@ -2161,6 +2163,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choosing a sumac propagation route](guides/sumac-propagation-evidence.md): Evidence for nursery-stock questions and unresolved Rhus coriaria seed protocols.
 - [Christ-thorn jujube growing and harvest decisions](guides/christ-thorn-growing-decisions.md): Separate nursery experiments, climate limits, spreading growth and edible-fruit scope.
 - [Coffee wet-processing decisions](guides/coffee-wet-processing-decisions.md): Stages, equipment and measurements to resolve before authoring a complete bean-processing procedure.
+- [Cole's wattle growing context](guides/coles-wattle-growing.md): Niger nursery and competition evidence with household and other-climate adaptations unresolved.
 - [Collards in a Washington winter trial](guides/collards-washington-winter.md): Historical field evidence with a uniformity endpoint and unresolved evaluation-date discrepancy.
 - [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
 - [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
@@ -2478,6 +2481,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Coconut Research Sources](sources/coconut-research.md): Verified HTTP 200 taxonomy, Pacific agroforestry, ICAR-CPCRI and Coconut Development Board Indian production guides, UF/IFAS palm diagnostics, CAHFSA quarantine manuals, and peer-reviewed Lethal Yellowing and tender coconut postharvest papers.
 - [Cocoyam / tannia research](sources/cocoyam-research.md): KAU regional guidance with PROSEA identity context and genebank qualifications.
 - [Coffee research](sources/coffee-research.md): Inspected horticultural sources, scope distinctions and excluded numerical claims.
+- [Cole's wattle research sources and gaps](sources/coles-wattle-research.md): Botanical variety boundaries and Niger technote inspection limits.
 - [Collard research sources](sources/collard-research.md): Inspected regional evidence, depth disagreement and missing growing-system coverage.
 - [Common chive research sources](sources/chives-research.md): Rooted-clump establishment, system-specific care and repeated harvest.
 - [Common Juniper Research Synthesis: Botany, Lookalikes, Diagnostics, and Toxicology](sources/juniper-berry-research.md): Evidence audit and open gaps across USDA, RHS, Extension pathology, EMA HMPC monographs, FDA GRAS regulations, and peer-reviewed Cupressaceae literature for Juniperus communis.
