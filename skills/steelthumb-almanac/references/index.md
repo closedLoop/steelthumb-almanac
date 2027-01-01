@@ -589,6 +589,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fenugreek CO 1](cultivars/fenugreek-co1.md): A TNAU dual-purpose fenugreek selection.
 - [Florida Broadleaf mustard — Starke Ayres](cultivars/mustard-florida-broadleaf.md): Named supplier selection with limited direct-sowing evidence from packaging artwork.
 - [Forcing chicory Bingo](cultivars/chicory-bingo.md): Named supplier selection with root maturity separated from chicon harvest.
+- [Fordhook Giant Swiss chard](cultivars/swiss-chard-fordhook-giant.md): Named leaf/stalk selection with separately scoped South African supplier guidance.
 - [Franquette walnut](cultivars/franquette-walnut.md): French English-walnut selection with Oregon flowering and pollination limits.
 - [Garden Aprigold apricot](cultivars/garden-aprigold-apricot.md): Named compact apricot selection with UK container guidance.
 - [Garden orach: Aurora](cultivars/orach-aurora.md): Breeder-attributed multicoloured orach with unresolved regional performance.
@@ -2635,6 +2636,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Food thermometer ice-check evidence](sources/food-thermometer-check-research.md): Original source inspection and limits of a household equipment check.
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
 - [Forcing chicory research sources](sources/chicory-forcing-research.md): Source inspection and distinct home/supplier forcing branches.
+- [Fordhook Giant supplier evidence](sources/swiss-chard-fordhook-research.md): Named-stock sources, maturity bases and an internally inconsistent historical bulletin.
 - [Foxtail millet: inspected sources](sources/foxtail-millet-research.md): Indian production guidance and US identity context with retained regional differences.
 - [Fresh cobnut handling research](sources/fresh-cobnut-handling-research.md): Fresh and dried product boundaries, grower-association guidance and missing endpoints.
 - [Fruit-tree chilling model research](sources/fruit-tree-chilling-model-research.md): Model labels, daily aggregation and explicit limits on numerical implementation.

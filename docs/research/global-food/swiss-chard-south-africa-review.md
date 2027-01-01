@@ -36,3 +36,21 @@ Skill reflection: existing rules adequately distinguish an inspected secondary p
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,063 concepts); canonical and standalone copied-bundle checks (3,064 documents, 9,846 claims, 18,909 local references each); seven claim/body/anchor joins, manually checked passage support, lineage, units and density arithmetic, review links and `git diff --check`. Field performance, full specification conformance, independent review and global completeness remain untested.
 
 Further discovery: FarmBoss links a purported 2011 DAFF spinach/Swiss chard leaflet at [archived Veg_Spinach.pdf](https://web.archive.org/web/20141002180014/http%3A/www.nda.agric.za/docs/Infopaks/Veg_Spinach.pdf). Browser retrieval failed. Inspect that original or a publisher copy before adopting the quoted depth, thinning, leaf-height or alternative calendar values; none was adopted here.
+
+## Fordhook Giant material follow-up — 2027-01-01
+
+Codex working-tree author review after `6d63794`. Added [cultivar](../../../skills/steelthumb-almanac/references/cultivars/swiss-chard-fordhook-giant.md) and [supplier evidence](../../../skills/steelthumb-almanac/references/sources/swiss-chard-fordhook-research.md), six claims, crop navigation and backlog update. Read Starke Ayres product HTML and linked June 2022 fact sheet, Seeds and Plants growing prose, and dealer-hosted Sakata bulletin dated 31 July 2014. Both PDF pages were visually inspected; the bulletin’s inconsistent botanical name and head-harvest language are visibly present. No corrected interpretation or cause was invented.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Cultivar | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader selects labeled chard material, distinguishes sowing-based timing from transplant estimates, and obtains row, depth, thinning and local fertility/water inputs before acting on retailer placement/moisture instructions. Seed interval does not replace the WRC final stand. Deductions: commercial descriptions without comparative trials or physical packet, incomplete regional and operational inputs, unresolved supplier lot/endpoint differences. Scoped cultivar draft passes; complete named-stock lifecycle remains unproved. No availability, broad climate tolerance, fixed emergence, yield or head-harvest promise was added. Existing claims were not recertified.
+
+Additional inspected source: Sakata Wholesale Vegetable Seed’s [Fordhook Giant page](https://sakatavegetables.com/vegetable/fordhook-giant/) distinguishes baby-leaf and direct-seed maturity and calls leaves semi-savoy. No extra values or resistance assertions adopted from that page; supplier-region and lot equivalence remain unresolved. The department leaflet search produced no accessible original during this follow-up; its prior lead remains open.
+
+Skill reflection: existing passage, scope and source-quality rules correctly prevent carrying apparent template contamination into a cultivar’s identity or harvest method. No skill amendment needed. A current corrected bulletin and actual seed-lot instructions are the next evidence targets.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,065 concepts); canonical and standalone copied-bundle checks (3,066 documents, 9,852 claims, 18,920 local references each); six claim/body/anchor joins, manual passage/units/date/harvest-basis checks, review links and `git diff --check`. Independent review, field outcomes, full specification conformance and global completeness remain untested.

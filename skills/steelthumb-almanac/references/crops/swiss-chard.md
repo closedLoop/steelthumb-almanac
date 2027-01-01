@@ -52,6 +52,10 @@ Each value links to its owning claim. Select one regional/material route before 
 
 [Plant](../procedures/plant-swiss-chard.md) · [Care and investigate](../procedures/care-for-swiss-chard.md) · [Harvest](../procedures/harvest-swiss-chard.md) · [Grow-bag setup](../systems/outdoor-grow-bags.md).
 
+## Named material
+
+[Fordhook Giant](../cultivars/swiss-chard-fordhook-giant.md) adds supplier-specific leaf/stalk description, a sowing-based maturity estimate and partial retailer sowing instructions. [Evidence limits](../sources/swiss-chard-fordhook-research.md) preserve an older bulletin’s identity/harvest errors.
+
 ## South African seasonal evidence
 
 [Historical regional sowing windows](../guides/swiss-chard-south-africa-seasons.md) distinguish frost-free, very cold and other South African areas. [WRC direct sowing](../procedures/sow-swiss-chard-south-africa.md) and [outer-leaf harvest](../procedures/harvest-swiss-chard-south-africa.md) add scoped tasks. Local classification, seed-lot details, water and nutrient inputs remain open. [WRC/supplier lineage and spacing discrepancy](../sources/swiss-chard-wrc-research.md). [Source and access limits](../sources/swiss-chard-south-africa-research.md).
@@ -60,7 +64,7 @@ Each value links to its owning claim. Select one regional/material route before 
 
 The [RHS heat-bolting claim](../procedures/care-for-swiss-chard.md#heat-bolting) and [NC State’s contrary statement](../procedures/care-for-swiss-chard.md#heat-disagreement) disagree. That causal disagreement is unresolved: record cultivar, age, overwintering and conditions instead of diagnosing a flower stem from heat alone. The response here is tied to an observed stalk.
 
-The smaller container suggestion in NC State’s group description is not substituted for the RHS route. Mature-plant count is an editorial layout at the retained spacing, not a cultivar yield optimum. A named packet was not inspected; confirm emergence and the cultivar’s leaf/stalk habit. Fabric transfer remains an adaptation.
+The smaller container suggestion in NC State’s group description is not substituted for the RHS route. Mature-plant count is an editorial layout at the retained spacing, not a cultivar yield optimum. A physical seed packet was not inspected; the Fordhook Giant supplier references do not replace lot-specific emergence and thinning instructions. Fabric transfer remains an adaptation.
 
 [Source context and shared evidence limits](../sources/next-crops2-research.md).
 
