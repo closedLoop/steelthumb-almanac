@@ -65,11 +65,12 @@ Retain the seed lot, species and landrace identity. This collection concerns mat
 | Decision | Guidance |
 | --- | --- |
 | Material, season and site | [Plan planting](../procedures/plan-rice-bean-planting.md) |
+| Experimental depth / layout | [Tehri PRR-1/PRR-2 trial](../guides/rice-bean-tehri-establishment.md); local adoption unresolved |
 | Support and drainage | [Care](../procedures/care-for-rice-bean.md) |
 | Leaf symptoms | [Rust observation](../procedures/care-for-rice-bean.md#rust) |
-| Physical collection | [Harvest pods](../procedures/harvest-rice-bean.md) |
+| Physical collection | [Approximately 75% brown pods](../procedures/harvest-rice-bean.md#brown-pods) in the Nepal branch, then repeated picking |
 
-This is a partial regional route. Depth, final stand, water amounts, nutrition, local cultivar fit and household drying/storage require additional evidence. Containers, greenhouse, hydroponic, aquaponic and aeroponic routes remain unassessed. [Source inspection](../sources/rice-bean-research.md).
+This is a partial regional route. Locally applicable depth and final stand, water amounts, nutrition, cultivar fit and household drying/storage require additional evidence. Containers, greenhouse, hydroponic, aquaponic and aeroponic routes remain unassessed. [Source inspection](../sources/rice-bean-research.md).
 
 
 [^libird-rice]: [Kamal Khadka and Barun Dev Acharya — Cultivation Practices of Ricebean, LI-BIRD, 2009](https://libird.org/wp-content/uploads/2022/04/Ricebean_Booklet_English.pdf).

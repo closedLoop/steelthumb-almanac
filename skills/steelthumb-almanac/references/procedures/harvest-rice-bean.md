@@ -33,12 +33,31 @@ steelthumb:
     - source_id: prota-rice
       relation: supports
       locator: Handling after harvest
+  - id: brown-pods
+    kind: recommendation
+    statement: LI-BIRD places harvest readiness at approximately 75% brown pods.
+    applicability:
+      conditions: Nepal grain-purpose guidance, 2009; approximate pod-colour cue, not grain moisture or
+        a universal maturity date.
+    evidence:
+    - source_id: libird-rice
+      relation: supports
+      locator: Printed p. 17, Section 7.6 Harvesting, first paragraph; visually checked PDF page 19
+    quantity:
+      property: brown_pod_fraction_at_harvest_readiness
+      value: 75
+      unit: percent
+      basis: Approximate proportion of pods brown; not percentage grain moisture.
   relations:
   - predicate: applies_to
     target: /crops/rice-bean.md
 ---
 
 # Collect mature rice-bean pods
+
+<a id="brown-pods"></a>LI-BIRD places harvest readiness at approximately 75% brown pods.[^libird-rice]
+
+Assess pod colour across the planting before choosing a picking pass. This cue does not make every pod ready at once; retain immature pods for later inspection.
 
 <a id="collect"></a>
 Collect mature brown pods in repeated pickings, preferably morning or late afternoon to limit shattering.[^libird-rice]

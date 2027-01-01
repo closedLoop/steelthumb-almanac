@@ -1,7 +1,8 @@
 ---
 type: Source
-title: 'Rice bean: inspected Nepal source'
-description: Original source scope and unresolved establishment evidence.
+title: Rice bean research sources
+description: Regional manuals, an inspected grain trial and unresolved establishment and food-handling
+  inputs.
 status: draft
 sources:
 - id: libird-rice
@@ -14,18 +15,23 @@ sources:
 - id: prota-rice
   title: R. Rajerison — Vigna umbellata, PROTA, 2006; Pl@ntUse hosted monograph
   resource: https://plantuse.plantnet.org/en/Vigna_umbellata_(PROTA)
+- id: singh-rice2020
+  title: Mandeep Singh, Amol Vasishith, Sumit Chaudhary, Bhim Jyoti and Arvind Bijalwan — Effect of seed
+    priming on growth, seed yield and quality of rice bean in Tehri region of Garhwal Himalaya; Pantnagar
+    Journal of Research 18(2):130–133, 2020
+  resource: https://www.gbpuat.res.in/uploads/archive/18.2.4.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
 ---
 
-# Rice bean: inspected Nepal source
+# Rice bean research sources
 
 Inspected 2026-09-28. Original summaries are MIT; the source retains its rights. No source figures or substantial text are redistributed. This is source inspection, not a field outcome.
 
 LI-BIRD's 2009 booklet[^libird-rice] was read as PDF text: publication details, identity, food contexts, landrace discussion, cultivation, harvesting, storage and crop protection. Adopted passages are identified at claim level. It reports project learning and local practices; underlying cited experiments and farmer datasets were not independently reviewed.
 
-Numerical settings were withheld because PDF screenshot retrieval failed and direct download could not resolve the configured proxy. Text-supported qualitative advice remains explicitly regional. Establishment depth and usable hand-planting layout are unresolved. Cultural descriptions do not supply preparation recipes. Old pest-control prescriptions, inferred yield, medicinal claims and seed-storage additives were not adopted. No claim of pest immunity was adopted from introductory generalizations.
+At initial inspection, numerical settings were withheld because PDF screenshot retrieval failed and direct download could not resolve the configured proxy. The follow-up below recovers the original and visually verifies its harvest cue. Text-supported qualitative advice remains explicitly regional. Locally applicable establishment depth and hand-planting layout remain unresolved; the Tehri follow-up adds experimental settings without treating them as regional recommendations. Cultural descriptions do not supply preparation recipes. Old pest-control prescriptions, inferred yield, medicinal claims and seed-storage additives were not adopted. No claim of pest immunity was adopted from introductory generalizations.
 
 The ECHO resource was inaccessible behind an access block. The 2015 Assam grain-package URL failed retrieval, and newer package search results included fodder sections. A subsequent pass recovered the 2009 original through Vikaspedia; see its scoped inspection below. ECHO and the uninspected newer packages supply no adopted assertion. Do not combine fodder density with grain harvest without inspected grain-specific evidence.
 
@@ -45,3 +51,15 @@ PROTA's broad Indian season and Assam's specific regional season remain distinct
 [^assam-rice-2009]: [Assam Agricultural University and Department of Agriculture, Assam — Package of Practices for Kharif Crops of Assam, 2009](https://static.vikaspedia.in/media/files_en/agriculture/crop-production/kharif-crops-assam.pdf).
 
 [^prota-rice]: [R. Rajerison — Vigna umbellata, PROTA, 2006; Pl@ntUse hosted monograph](https://plantuse.plantnet.org/en/Vigna_umbellata_(PROTA)).
+
+<a id="placement-and-harvest-follow-up"></a>
+
+## Placement and harvest follow-up — 2027-01-01
+
+Downloaded LI-BIRD's original booklet; reread printed pp. 12–17 and visually inspected the rendered harvest page (printed 17/PDF 19). The [harvest owner](../procedures/harvest-rice-bean.md#brown-pods) now retains the approximate brown-pod cue. Elapsed drying days, seed-storage additives and nutrient rates remain unadopted. Photo content supplies no measurement or identification claim.[^libird-rice]
+
+Downloaded Singh and colleagues' original four-page paper; read methods, results and conclusion, and visually inspected printed p. 131 including Table 1. The [Tehri guide](../guides/rice-bean-tehri-establishment.md) retains placement and thinning as reported methods. The paper tests priming in PRR-1 and PRR-2, not alternative sowing depths or spacing. Laboratory germination and field emergence are distinct; the latter's reported non-significance is preserved. No home yield estimate, treatment dose or fertilizer recipe is adopted. The authors request another season of confirmation.[^singh-rice2020]
+
+The original Assam mirror download timed out. A newer AAU KVK search listing opened to a “Coming Soon” page; its search-only settings do not update the historical package. Assam numerical settings still await visual checking. The new trial does not fill that package's missing depth by implication.
+
+[^singh-rice2020]: [Mandeep Singh, Amol Vasishith, Sumit Chaudhary, Bhim Jyoti and Arvind Bijalwan — Effect of seed priming on growth, seed yield and quality of rice bean in Tehri region of Garhwal Himalaya; Pantnagar Journal of Research 18(2):130–133, 2020](https://www.gbpuat.res.in/uploads/archive/18.2.4.pdf).

@@ -2473,6 +2473,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raspberry Shortcake container care decisions](guides/raspberry-shortcake-container-care.md): Supplier-specific pot, cane and winter decisions with remaining operating inputs.
 - [Raspberry tunnel seasonal management](guides/raspberry-tunnel-seasonal-management.md): Bearing strategy and winter cover decisions for a cold-region soil-grown tunnel.
 - [Riberry regional care and fruit-damage checks](guides/riberry-care.md): South Australian establishment context, fruiting-wood management and a sunburn investigation.
+- [Rice bean: interpret the Tehri establishment experiment](guides/rice-bean-tehri-establishment.md): Measured seed placement and layout from a grain trial, separated from an optimized home sowing recommendation.
 - [Rocoto field care and wilt investigation](guides/rocoto-field-care.md): Separate commercial support and local watering from research-plot practices.
 - [Root parsley storage evidence](guides/root-parsley-storage-evidence.md): Polish cold-storage conditions and limits of transfer to home equipment.
 - [Roselle: select purpose, material and regional season](guides/roselle-regional-evidence.md): Compare regional evidence before transferring a flowering calendar, irrigation interval or production system.
@@ -3098,7 +3099,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Retinodes-group research sources and gaps](sources/retinodes-research.md): Name reconciliation and inspection limits for historical food and cultivation accounts.
 - [Rhubarb research sources](sources/rhubarb-research.md): Inspected UK and Minnesota guidance, retained differences and further research decisions.
 - [Riberry research sources and gaps](sources/riberry-research.md): Inspected botanical and regional horticultural evidence with retained production limitations.
-- [Rice bean: inspected Nepal source](sources/rice-bean-research.md): Original source scope and unresolved establishment evidence.
+- [Rice bean research sources](sources/rice-bean-research.md): Regional manuals, an inspected grain trial and unresolved establishment and food-handling inputs.
 - [Ridge-gourd research sources](sources/ridge-gourd-research.md): Species, photoperiod and food-stage evidence with regional limits.
 - [Rocoto research sources](sources/rocoto-research.md): Peruvian field guidance, context boundaries and retained research gaps.
 - [Romanesco research sources](sources/romanesco-research.md): Named route, reused cauliflower tasks and unresolved covering and repeat-head claims.
