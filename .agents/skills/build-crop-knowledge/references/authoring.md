@@ -90,6 +90,10 @@ Display supported values in the card and link each to its owning claim anchor. I
 
 Use the actual starting material for non-seed crops: a tuber crop needs emergence and tuber planting, and a nursery tree needs establishment and fruiting readiness. Mark a missing value as unestablished and say what to consult next. A missing cultivar-specific maturity number does not block harvest when a supported readiness cue exists.
 
+## Body-only reading check
+
+Read the document with YAML frontmatter hidden before declaring a task usable. Put required settings, units, starting events and applicability in the readable body beside their claim anchors; do not refer to “the claim above” when that claim exists only in metadata. Keep these statements synchronized with their structured records in the same owning document. Crop cards summarize supported essentials with links to those owners rather than replacing every value with a generic procedure pointer. Structural validation does not detect an instruction hidden from the reader.
+
 ## Task-completion review
 
 Read the crop as a gardener, following its links. For the pilot and then each remaining crop, record a short result with actual instructions or anchors, not a checklist of headings:

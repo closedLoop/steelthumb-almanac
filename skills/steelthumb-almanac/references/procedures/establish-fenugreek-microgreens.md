@@ -79,18 +79,18 @@ For [fenugreek microgreens](../crops/fenugreek-microgreens.md), use Seedmart's s
 ## Prepare and sow
 
 <a id="est-fenugreek-soak-and-rinse"></a>
-Choose dry sowing or the optional soak described above; drain soaked seed. No experimental universal soak ceiling is established; see the [study limits](../sources/fenugreek-microgreens-research.md#demirci-soak-scope).[^seedmart_fenugreek]
+Sow dry, or soak for 4–6 hours and drain. No experimental universal soak ceiling is established; see the [study limits](../sources/fenugreek-microgreens-research.md#demirci-soak-scope).[^seedmart_fenugreek]
 
 <a id="est-fenugreek-media-and-seeding"></a>
-Use a clean drained tray nested in a solid tray. Moisten the medium, distribute seed evenly, press into contact and mist gently. Use the depth and seed amount in the claim above.[^seedmart_fenugreek]
+Start with about 15 g seed per 10 × 20 inch tray. Add 2–3 cm of coir or potting mix to a clean drained tray nested in a solid tray. Moisten, spread seed evenly, press into contact and mist gently.[^seedmart_fenugreek]
 
 ## Germinate and maintain
 
 <a id="est-fenugreek-blackout-protocol"></a>
-Cover with another tray; inspect moisture daily. Uncover once most seeds germinate and shoots establish, rather than forcing the calendar.[^seedmart_fenugreek]
+Cover with another tray for roughly 2–4 days and inspect daily; heavy weights are unnecessary. Uncover when most seeds germinate and shoots establish.[^seedmart_fenugreek]
 
 <a id="est-fenugreek-light-airflow-watering"></a>
-Provide bright light and airflow. Once rooted, add water through the bottom tray as needed; avoid standing water. For wilting, check medium moisture before watering: wet-medium collapse calls for investigation rather than additional water.[^seedmart_fenugreek]
+Use 18–24°C, bright light and airflow. Once rooted, add water through the bottom tray as needed; avoid standing water. For wilting, check medium moisture before watering: wet-medium collapse calls for investigation rather than additional water.[^seedmart_fenugreek]
 
 ## Follow-up and gaps
 

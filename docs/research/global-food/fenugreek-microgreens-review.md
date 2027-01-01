@@ -59,3 +59,11 @@ Collection rubric remains incomplete (NR); the new source-scope note does not es
 Inspected Muller et al. original publisher HTML methods §§2.1–2.3, Table 2 with its headers/footnotes, Results §3.3 and Discussion. Added a claim and source note separating sensitization, challenge results and diagnosed allergy, with population and ascertainment limits. This replaces reliance on the Takei case report's summary of the cohort. No diagnostic cutoff, home challenge or microgreen serving recommendation was added. The original proteomics reference remains unreviewed; density-table and harvest-stage sensory gaps remain open.
 
 Collection rubric remains incomplete (NR). Cohort follow-up checks passed: bundle and standalone copy (2,724 documents, 8,979 claims, 16,900 local references), inventory and diff whitespace. Manual checks covered the labeled original table and methods; no indexed title/description changed. A direct and browser retrieval of the earlier proteomics article returned a challenge; its contents were not inferred from that response.
+
+## Body-only usability repair, 2026-12-31
+
+Re-inspected Seedmart's original preparation, seeding, covered-emergence and temperature passages. The establishment body had referred to metadata-only claims; restored the existing supported settings in readable steps and concise card values linked to their owners. No new growing setting or experimental optimum was introduced. Added a body-only reading check to the contributor authoring skill to prevent this failure across the global batch. This is a local workflow convention, not an OKF specification requirement.
+
+Rechecked the ICAR density source: it currently serves scheduled maintenance, so the conflicting dimensions and table results remain unresolved. This does not block the supported home route or independent crop audits. Source and collection quality evaluation remains incomplete; structural passes are separate from a full rubric pass.
+
+Usability follow-up checks passed: bundle and standalone copy (2,724 documents, 8,979 claims, 16,900 local references), diff whitespace, manual body/metadata/card agreement and a search confirming no remaining metadata-only “claim above” pointers in fenugreek procedures. Skill guidance adds no local links. Index and inventory fields were unchanged.

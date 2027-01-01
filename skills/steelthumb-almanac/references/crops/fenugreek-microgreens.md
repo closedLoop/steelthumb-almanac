@@ -95,9 +95,9 @@ Seed material specifications belong to particular suppliers and lots. See the [s
 
 | Topic | Operational guidance & critical numbers | Where to act |
 | :--- | :--- | :--- |
-| **Material / Seed prep** | Follow the named home-tray route; experimental settings are not universal limits. | [Establishment](../procedures/establish-fenugreek-microgreens.md) |
-| **Site / Substrate / Temp** | Follow the named home-tray route; experimental settings are not universal limits. | [Establishment](../procedures/establish-fenugreek-microgreens.md) |
-| **Planting & Blackout** | Follow the named home-tray route; experimental settings are not universal limits. | [Establishment](../procedures/establish-fenugreek-microgreens.md) |
+| **Material / Seed prep** | Seedmart route: dry sowing or optional 4–6-hour soak. | [Seed preparation](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-soak-and-rinse) |
+| **Tray / Medium** | About 15 g seed per 10 × 20 inch tray; 2–3 cm coir or potting mix. | [Sowing](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-media-and-seeding) |
+| **Covered emergence** | Roughly 2–4 days; judge establishment before uncovering. | [Germination](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-blackout-protocol) |
 | **Care / Hydration** | Follow the moisture checks in the home-tray route. | [Establishment](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-light-airflow-watering) |
 | **Diagnostics / Symptoms** | For wilt, check wet versus dry medium before adding water. | [Guidance](../procedures/establish-fenugreek-microgreens.md#est-fenugreek-light-airflow-watering) |
 | **Harvest Window** | Follow development cues in the supplier harvest route. | [Guidance](../procedures/harvest-fenugreek-microgreens.md#harv-fenugreek-cotyledon-timing) |
