@@ -57,7 +57,7 @@ The older production references use Pennisetum glaucum for pearl millet.[^icrisa
 | Start and season | [Regional material and sowing decisions](../procedures/plant-pearl-millet.md); obtain local cultivar recommendation |
 | Depth | [ICAR 2.5–3 cm](../procedures/plant-pearl-millet.md#depth); Georgia uses a different depth |
 | Layout | [45 cm rows, 10–15 cm plants for ICAR zones A/B above 450 mm rainfall](../procedures/plant-pearl-millet.md#layout); not arid-zone geometry |
-| Zimbabwe establishment | [Station layout, sowing count and thinning](../procedures/plant-pearl-millet.md#zimbabwe-layout); local seed-covering depth remains unresolved. |
+| Zimbabwe establishment | [Dube station method](../procedures/plant-pearl-millet.md#zimbabwe-layout) lacks covering depth; separate [LFSP conventional-row method](../procedures/plant-pearl-millet.md#lfsp-rows) includes [2–3 cm soil cover](../procedures/plant-pearl-millet.md#lfsp-cover). Keep layouts separate. |
 | Nutrients | [Soil/product plan and ICAR nitrogen timing](../procedures/care-for-pearl-millet.md#nitrogen-timing) |
 | Weeds / dry spells | [Hoeing and stage-specific water decisions](../procedures/care-for-pearl-millet.md) |
 | Harvest | [Maturity, cut heads, dry, thresh and winnow](../procedures/harvest-pearl-millet.md) |

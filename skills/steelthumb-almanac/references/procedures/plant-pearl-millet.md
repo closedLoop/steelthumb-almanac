@@ -13,6 +13,9 @@ sources:
 - id: dube-zimbabwe-2023
   title: Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom — Pearl millet production guide in Zimbabwe (2023)
   resource: https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE
+- id: lfsp-small-grains
+  title: LFSP Zimbabwe — Production Guide for Small Grains; publication date unspecified
+  resource: https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -139,6 +142,52 @@ steelthumb:
       unit: plant
       value: 2
       basis: After thinning; not seeds initially sown.
+  - id: lfsp-rows
+    kind: recommendation
+    statement: Use rows 75 cm apart, initially placing seeds 10–15 cm apart.
+    applicability:
+      conditions: LFSP Zimbabwe conventional-row pearl millet grain branch; separate from basin and Dube
+        planting-station layouts. Local cultivar and input plan remain required.
+    evidence:
+    - source_id: lfsp-small-grains
+      relation: supports
+      locator: Printed pp. 9 and 12, Conventional method columns
+    quantity:
+      property: row_spacing
+      unit: cm
+      value: 75
+      basis: Conventional Zimbabwe row method; initial seed separation is 10–15 cm.
+  - id: lfsp-cover
+    kind: recommendation
+    statement: Cover seeds with 2–3 cm of clod-free soil.
+    applicability:
+      conditions: LFSP Zimbabwe conventional-row pearl millet grain branch; separate from basin and Dube
+        planting-station layouts. Local cultivar and input plan remain required.
+    evidence:
+    - source_id: lfsp-small-grains
+      relation: supports
+      locator: Printed p. 12, Conventional method column
+    quantity:
+      property: seed_cover_thickness
+      unit: cm
+      min: 2
+      max: 3
+      basis: Soil over seed, not basin or tillage depth.
+  - id: lfsp-thin
+    kind: recommendation
+    statement: Thin to 15 cm between plants at 2–3 weeks after germination or the 3–4-leaf stage.
+    applicability:
+      conditions: LFSP Zimbabwe conventional-row pearl millet grain branch; separate from basin and Dube
+        planting-station layouts. Local cultivar and input plan remain required.
+    evidence:
+    - source_id: lfsp-small-grains
+      relation: supports
+      locator: Printed p. 13, Conventional method column
+    quantity:
+      property: final_in_row_spacing
+      unit: cm
+      value: 15
+      basis: Individual retained plants; timing begins at germination, not sowing.
   relations:
   - predicate: applies_to
     target: /crops/pearl-millet.md
@@ -181,6 +230,21 @@ Thin to two plants per station after adequate moisture supply.[^dube-zimbabwe-20
 
 Editorial sequence: mark the rows and stations, confirm the unresolved covering depth, sow, record emergence, then check moisture before thinning. Record retained plants at each station, rather than treating stations as individual plants. If emergence is uneven, compare depth and moisture at failed positions with successful ones before resowing. The source gives wider alternatives for dry, low-fertility conditions; this standard branch does not select among them. Its basin/ripper dimensions are not seed-covering depths. The existing care and harvest pages remain separately attributed regional guidance, not validation of this combined Zimbabwe route.
 
+## Zimbabwe conventional-row alternative
+
+This LFSP branch supplies covering depth as well as a distinct row establishment sequence. Choose it as a whole; do not mix its individual-plant distances with the station counts above. Confirm local grain cultivar, prepared ground and soil/input plan first. LFSP places sowing after effective rains.[^lfsp-small-grains]
+
+<a id="lfsp-rows"></a>
+Use rows 75 cm apart, initially placing seeds 10–15 cm apart.[^lfsp-small-grains]
+
+<a id="lfsp-cover"></a>
+Cover seeds with 2–3 cm of clod-free soil.[^lfsp-small-grains]
+
+<a id="lfsp-thin"></a>
+Thin to 15 cm between plants at 2–3 weeks after germination or the 3–4-leaf stage.[^lfsp-small-grains]
+
+Editorial small-plot sequence: mark the rows, place seed using a distance guide, cover to the stated thickness and record sowing. Monitor emergence and leaf stage, then measure the retained stand after thinning. If seed fails to emerge, inspect covering thickness, clods and moisture at a failed position before choosing a correction. The source does not resolve disagreements between its age and leaf-stage cues; use local crop-stage assessment if they diverge. No precise irrigation volume or cultivar-specific emergence guarantee is established. This completes the documented sowing/covering/thinning sequence, not a complete validated Zimbabwe grain-production or storage protocol.
+
 ## Work sequence and applicability
 
 For the documented Indian branch, first confirm that the site's regional classification and rainfall match the selected layout. Arid-zone spacing is a separate unresolved branch here. Do not infer African season or spacing from an Indian monsoon calendar. Choose one regional depth; the Georgia setting above is a retained difference, not an interchangeable alternative within the Indian recipe.
@@ -196,3 +260,5 @@ Record sowing date, rainfall or watering, emergence distribution and final stand
 [^uga-pearl]: [UGA Extension B1216 — Pearl Millet for Grain, reviewed April 9, 2024](https://fieldreport.caes.uga.edu/publications/B1216/pearl-millet-for-grain/).
 
 [^dube-zimbabwe-2023]: [Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom (2023) — Pearl millet production guide in Zimbabwe](https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE), Lupane State University; DOI 10.13140/RG.2.2.12680.29440. Author-uploaded full text.
+
+[^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf), printed pp. 9, 11–13; conventional-method columns. Date unspecified; upload path is not a publication date.

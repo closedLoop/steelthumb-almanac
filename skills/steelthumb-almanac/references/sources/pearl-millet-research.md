@@ -19,6 +19,9 @@ sources:
 - id: dube-zimbabwe-2023
   title: Dube, Nyoni, Bhebhe, Sibanda, Maphosa and Bombom — Pearl millet production guide in Zimbabwe (2023)
   resource: https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE
+- id: lfsp-small-grains
+  title: LFSP Zimbabwe — Production Guide for Small Grains; publication date unspecified
+  resource: https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -52,3 +55,11 @@ Inspected the author-uploaded original text on ResearchGate: credits, copyright,
 No cultivar-table performance, figure outcome, chemical treatment, fertilizer dose or germination guarantee adopted. Tables were not visually audited. The partial branch retains missing depth and local inputs; planting-station dimensions do not define seed burial. Southern-hemisphere calendar dates are not exported globally. The South African government brochure failed browser retrieval and supplies no claim here. Original summaries only; the manual retains university copyright and no full text or illustration is bundled. No field outcome or independent trial verification is asserted.
 
 [^dube-zimbabwe-2023]: [Dube et al. (2023) — Pearl millet production guide in Zimbabwe](https://www.researchgate.net/publication/370265041_PEARL_MILLET_PRODUCTION_GUIDE_IN_ZIMBABWE).
+
+## LFSP conventional-row establishment — 2026-12-31
+
+Read the original PDF's introduction and planting prose; visually inspected rendered cover and printed pages 9, 12 and 13. The cover identifies LFSP Zimbabwe and displays Zimbabwe Government, FAO and UKaid marks; no individual author or publication date was established. The URL path is not treated as a publication date. Three concise claims extend the [planting owner](../procedures/plant-pearl-millet.md#lfsp-rows).[^lfsp-small-grains]
+
+Table columns were inspected to preserve the conventional method separately from basin and ripper approaches. No cultivar-table outcome, fertilizer rate, chemical instruction or storage claim adopted. This does not fill the Dube station branch by silently combining different layouts. The manuals' underlying evidence and possible shared lineage remain unreviewed, so they are not counted as independent trials. No PDF, screenshot or illustration is bundled; original factual summaries only. Named cultivars, local inputs, cultural processing and other growing systems remain open.
+
+[^lfsp-small-grains]: [LFSP Zimbabwe — Production Guide for Small Grains](https://lfspzwcom.wordpress.com/wp-content/uploads/2017/05/training-manual-small-grains-with-page-numbers.pdf).
