@@ -334,7 +334,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oat for food grain](crops/oat.md): Oat crop navigation with a small-scale hulless harvest method and separate Minnesota field guidance.
 - [Oca (Oxalis tuberosa)](crops/oca.md): Initial temperate-maritime tuber-growing route with photoperiod and frost limits.
 - [Oilseed rape and canola](crops/oilseed-rape.md): Food-oil identity and an initial winter-canola route for the Southern Great Plains.
-- [Okra](crops/okra.md): Immature-pod okra with warm-soil and protected-pot routes and Indian cultivar context.
+- [Okra](crops/okra.md): Pod-growing routes, Indian cultivar context and scoped young-leaf food guidance.
 - [Olive](crops/olive.md)
 - [Orange / Sweet Orange (Citrus x sinensis)](crops/orange.md): Clonal subtropical citrus grown on budded rootstocks; requires HLB and Asian citrus psyllid biosecurity, well-drained aerobic root zones, and Brix-acid taste testing rather than rind color alone.
 - [Oregano — Origanum vulgare](crops/oregano.md): Culinary Origanum vulgare with a UK young-plant growing route.
@@ -2143,6 +2143,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [New Zealand spinach: boiling evidence](guides/new-zealand-spinach-preparation-evidence.md): A primary study distinguishes reduced soluble concentration from complete removal or a validated household recipe.
 - [Nigella: interpreting the Amhara field trials](guides/nigella-amhara-trials.md): Regional trial context for choosing planting evidence without inventing a complete protocol.
 - [Observe climate around protected raspberries](guides/raspberry-protected-climate-observation.md): Sensor placement and interpretation before selecting local operating settings.
+- [Okra leaves: food use and harvest decisions](guides/okra-leaf-decisions.md): Young-leaf use, handling and the unresolved balance between leaf and pod harvests.
 - [Okra: regional and protected-growing evidence](guides/okra-regional-evidence.md): Keep regional thresholds, cultivar claims and protected-culture limits distinct.
 - [Ontario flax: field establishment and harvest cues](guides/flax-ontario.md): Scoped Ontario field settings with distinct swathing and combining endpoints.
 - [Ostrich fern cultivation orientation](guides/ostrich-fern-cultivation.md): Forest-bed conditions and division, with setup details requiring further evidence.

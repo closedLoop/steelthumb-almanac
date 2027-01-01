@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Okra
-description: Immature-pod okra with warm-soil and protected-pot routes and Indian cultivar context.
+description: Pod-growing routes, Indian cultivar context and scoped young-leaf food guidance.
 status: draft
 sources:
 - id: rhs-okra
@@ -27,6 +27,8 @@ steelthumb:
 <a id="identity"></a>
 This okra profile covers Abelmoschus esculentus grown for immature pods.[^rhs-okra]
 
+A separate [leaf-purpose guide](../guides/okra-leaf-decisions.md) covers food-part selection and handling; its picking schedule remains unresolved.
+
 ## Quick reference
 
 | Decision | Guidance |
@@ -39,11 +41,12 @@ This okra profile covers Abelmoschus esculentus grown for immature pods.[^rhs-ok
 | Support | [Canes and ties for protected plants](../procedures/care-for-okra.md#support) |
 | Readiness | [Tender pod size varies by route and cultivar](../procedures/harvest-okra.md); use stage rather than an invented universal day count |
 | Problems | [Mite signs and response](../procedures/care-for-okra.md#mite-check); [tough pods](../procedures/harvest-okra.md#overmature) |
+| Leaf purpose | [Young-leaf food use and pod tradeoff](../guides/okra-leaf-decisions.md); no complete leaf-production route |
 | Regional transfer | [India, US and UK evidence boundaries](../guides/okra-regional-evidence.md) |
 
 [Plant](../procedures/plant-okra.md) · [Care](../procedures/care-for-okra.md) · [Harvest](../procedures/harvest-okra.md) · [Sources](../sources/okra-research.md).
 
-Exact emergence and cultivar maturity intervals remain packet/local inputs. Fabric bags are an adaptation of the specified pot, not an independently tested layout. No hydroponic, aquaponic, aeroponic, microgreen or complete greenhouse climate-control design is supplied. Leaves, mature seed, seed saving, cultural preparation, nutrient composition and preservation require their own evidence.
+Exact emergence and cultivar maturity intervals remain packet/local inputs. Fabric bags are an adaptation of the specified pot, not an independently tested layout. No hydroponic, aquaponic, aeroponic, microgreen or complete greenhouse climate-control design is supplied. Leaf-removal schedules, mature seed, seed saving, cultural preparation, nutrient composition and preservation require further evidence.
 
 
 [^rhs-okra]: [RHS Advice Team — How to grow okra](https://www.rhs.org.uk/vegetables/okra/grow-your-own).
