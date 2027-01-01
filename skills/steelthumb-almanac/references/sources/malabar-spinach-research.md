@@ -64,3 +64,8 @@ World Vegetable Center’s South Asia home-garden manual was found in search, bu
 [^kau-minor]: [Kerala Agricultural University, Centre for E-Learning — Minor Vegetables](https://old.celkau.in/Crops/Vegetables/Minorvegetables/minor_vegetables.aspx).
 
 [^tnau-minor]: [Tamil Nadu Agricultural University — Minor Vegetable Crops (updated 2013-08-26)](https://agritech.tnau.ac.in/horticulture/horti_vegetables_minor%20vegetables.html).
+
+
+## Cutting-method follow-up, 2027-01-01
+
+A different original WorldVeg publication, AVRDC 03-553, has now been downloaded and inspected; see the [Taiwan/Singapore source record](malabar-spinach-cuttings-research.md). This recovery does not establish access to the South Asia home-garden manual or eb0021 noted above. The new record also documents an independent Singapore planter demonstration; neither supplies current Kerala/Tamil Nadu rooting guidance.

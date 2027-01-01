@@ -1109,6 +1109,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish lovage](procedures/establish-lovage.md): Raise seedlings for a ground layout or plant one rooted lovage in a stable pot.
 - [Establish Lychee (Clonal Propagation, Site Preparation, Planting, and Flush Control)](procedures/establish-lychee.md)
 - [Establish maize for food grain](procedures/establish-grain-maize.md): Regional field establishment decisions with cultivar and garden-layout gaps.
+- [Establish Malabar spinach tip cuttings: Singapore planter method](procedures/plant-malabar-spinach-cuttings-singapore.md): Tip preparation, placement, light transition and harvest handoff with unresolved planter sizing.
 - [Establish Marula Orchards and Nursery Stock](procedures/establish-marula.md): Nursery seed pretreatment (operculum removal or 60-hour hydro-priming), sandy cattle-manure nursery media, truncheon planting, and dioecious male-female orchard establishment for marula (Sclerocarya birrea).
 - [Establish melons in UK greenhouse containers](procedures/establish-melon-uk-containers.md): Nursery sowing and a defined final-pot branch for a locally suitable cultivar.
 - [Establish Mitsuba (Cryptotaenia japonica)](procedures/establish-mitsuba.md): Fresh seed germination (direct warm cultivar emergence vs 5°C stratification for wild dormant stocks), shallow sowing, cool dappled-shade siting, and moisture mulching.
@@ -1825,6 +1826,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant leek](procedures/plant-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
 - [Plant Lepaan Valkea using Finnish supplier instructions](procedures/plant-whitecurrant-finnish-supplier.md): Scoped ground planting and optional initial cut, kept separate from UK root-flare guidance.
 - [Plant lima beans in a temperate garden](procedures/plant-lima-bean.md): Direct-sowing layout with local frost, cultivar and fertility inputs.
+- [Plant Malabar spinach cuttings: Taiwan field method](procedures/plant-malabar-spinach-cuttings-taiwan.md): Overnight-soaked stem cuttings planted and watered in under scoped AVRDC guidance.
 - [Plant myoga rhizomes in a bed](procedures/plant-myoga-bed.md): Saga planting-stock and bed dimensions with explicitly combined Oita site and moisture guidance.
 - [Plant nagaimo above prepared pipe receivers](procedures/plant-nagaimo-pipe-bed.md): Place identified nagaimo planting stock in a mapped buried-pipe bed and arrange emergence support.
 - [Plant naranjilla in ground and check establishment](procedures/plant-naranjilla-in-ground.md): A field-transplanting task with explicit material, climate, nutrient and drainage prerequisites.
@@ -2806,6 +2808,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Magenta spreen research sources](sources/magenta-spreen-research.md): Identity, direct sowing and leaf picking with nursery and winter-system gaps.
 - [Makrut lime: leaf production and care boundaries](sources/makrut-lime-research.md): Species guidance, seasonal citrus adaptation and a bounded Indonesian pruning study.
 - [Malabar spinach: inspected sources](sources/malabar-spinach-research.md): Source scopes, nomenclature and regional establishment differences.
+- [Malabar spinach: Taiwan and Singapore cutting evidence](sources/malabar-spinach-cuttings-research.md): Original field and planter methods with distinct scopes and remaining establishment inputs.
 - [Mandarin Research Synthesis](sources/mandarin-research.md): Curated taxonomic, horticultural extension, cold-hardiness, alternate-bearing thinning, and postharvest references for mandarin and satsuma cultivation (Citrus reticulata and hybrids).
 - [Mango source research and evidence synthesis](sources/mango-research.md): Source dossier for Mangifera indica covering botanical classification, embryony and rootstocks, pre-bloom water stress and canopy physiology, wet-vs-dry bloom diseases, sapburn/urushiol chemistry, and postharvest temperature thresholds.
 - [Mangosteen (Garcinia mangostana): Verified Research Sources](sources/mangosteen-research.md)

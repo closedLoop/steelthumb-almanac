@@ -50,16 +50,17 @@ Use labeled cultivated planting material; retain its green/red selection and sup
 | Decision | Guidance owner |
 | --- | --- |
 | Seed / season | [Select a starting route](../procedures/sow-malabar-spinach.md) |
+| Cuttings | [Taiwan field planting](../procedures/plant-malabar-spinach-cuttings-taiwan.md) or [Singapore planter establishment](../procedures/plant-malabar-spinach-cuttings-singapore.md); separate layouts and prerequisites |
 | Direct sow | [Supplier depth, row spacing and thinning](../procedures/sow-malabar-spinach.md#direct) |
 | Indoor start | [Supplier timing from transplant date](../procedures/sow-malabar-spinach.md#indoor); [Wisconsin timing from last frost](../procedures/sow-malabar-spinach.md#wisconsin) |
 | Light / soil / support | [Sun, drainage, moisture and trellis](../procedures/care-for-malabar-spinach.md#site) |
 | Slow growth | [Check night temperatures](../procedures/care-for-malabar-spinach.md#cool-nights) |
-| Harvest | [Pick young leaves and stems](../procedures/harvest-malabar-spinach.md#pick) |
+| Harvest | [Pick young leaves and stems](../procedures/harvest-malabar-spinach.md#pick); separate [Taiwan repeat-picking interval](../procedures/harvest-malabar-spinach.md#taiwan-repeat) |
 | Flowering | [Review dryness and seasonal day length](../procedures/care-for-malabar-spinach.md#flowering) |
 | South Indian planting evidence | [Kerala calendar and Tamil Nadu layout comparison](../guides/malabar-spinach-south-india.md); incomplete regional procedure. |
 | Pot / bag / controlled systems | Final container dimensions, medium, irrigation and nutrient programme remain unresolved; seek crop-specific production instructions before selecting equipment. |
 
-[Inspected sources](../sources/malabar-spinach-research.md). These regional and supplier directions do not establish global performance, year-round production, comparative yield or a complete propagation-from-cuttings route. Cultural food preparation, microgreens, hydroponics, aquaponics and aeroponics remain research targets.
+[Inspected sources](../sources/malabar-spinach-research.md). These regional and supplier directions do not establish global performance, year-round production, comparative yield or universal propagation-from-cuttings success. The linked cutting tasks now supply field planting and a scoped planter method; local establishment performance and full planter sizing/feeding remain unresolved. Cultural food preparation, microgreens, hydroponics, aquaponics and aeroponics remain research targets.
 
 
 [^wisconsin-malabar]: [Susan Mahr — Malabar spinach, Basella alba; Wisconsin Extension](https://hort.extension.wisc.edu/articles/malabar-spinach-basella-alba/).

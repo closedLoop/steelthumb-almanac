@@ -85,7 +85,7 @@ Wisconsin Extension starts seed 6–8 weeks before last frost, delays outdoor pl
 
 Record emergence and surviving plants, then follow [care](care-for-malabar-spinach.md). Check soil warmth and moisture when establishment stalls; investigate seed condition and packet instructions before assuming failure from elapsed days alone. No guaranteed germination interval or indoor temperature/light setting is adopted here. Obtain the actual seed supplier’s propagation conditions if controlled germination is required.
 
-Final pot/bag depth, layout and fertility remain unsupported. A nursery flat is not evidence for a final container. Stem cuttings need a separate complete rooting and establishment procedure. [Crop card](../crops/malabar-spinach.md).
+Final pot/bag depth, layout and fertility remain unsupported. A nursery flat is not evidence for a final container. For stem material, choose the separate [Taiwan field cutting task](plant-malabar-spinach-cuttings-taiwan.md) or [Singapore planter task](plant-malabar-spinach-cuttings-singapore.md), retaining their unresolved local inputs. [Crop card](../crops/malabar-spinach.md).
 
 
 [^johnny-malabar]: [Johnny’s Selected Seeds — Malabar Spinach Key Growing Information](https://www.johnnyseeds.com/growers-library/vegetables/greens/malabar-spinach-key-growing-information.html).
