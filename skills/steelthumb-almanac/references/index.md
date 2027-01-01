@@ -836,6 +836,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care, misty humidity control, ventilation, and mold prevention for wood ear mushrooms](procedures/care-for-wood-ear.md)
 - [Care, water management, disease diagnostics, and sanitation for Agaricus bisporus](procedures/care-for-button-cremini-portobello.md)
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
+- [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
 - [Choose curing and storage for winter squash](procedures/cure-store-winter-squash.md): A type-aware postharvest branch that excludes acorn squash from curing.
 - [Clean and assess harvested durum grain](procedures/clean-and-assess-durum-grain.md): Cleaning tasks and moisture basis before a locally specified storage process.
 - [Clean and boil culinary ulluco](procedures/boil-culinary-ulluco.md): Whole-tuber cooking with an observable texture endpoint.
@@ -2648,6 +2649,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oilseed rape and canola: inspected sources](sources/oilseed-rape-research.md): Food-oil identity and Oklahoma winter field guidance with unresolved household routes.
 - [Okra: inspected sources](sources/okra-research.md): Source passages, regional differences and outstanding production contexts.
 - [Olive Research Notes](sources/olive-research.md)
+- [Ontario dry-bean emergence evidence](sources/dry-bean-emergence-ontario-research.md): Regional extension inspection guidance, seasonal context and limits of garden-scale adaptation.
 - [Ontario stevia research](sources/ontario-stevia-research.md): Historical provincial production profile and its limits for modern local adaptation.
 - [Orange research: Clonal rootstocks, HLB biosecurity, aerobic irrigation, and Brix-acid maturity](sources/orange-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS citrus rootstock/irrigation/Phytophthora/HLB bulletins, UC IPM & CCPP quarantine protocols, UGA B 804, Texas A&M citrus guidance, and Purdue Morton orange monograph.
 - [Oregano research sources](sources/oregano-research.md): Original-source inspection, identity boundaries and unresolved guidance.
