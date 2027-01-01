@@ -62,7 +62,7 @@ Choose the edible purpose, named cultivar, duration class and local season befor
 | --- | --- |
 | Site | [Sun and drained ground; local season and cultivar required](../procedures/plant-pigeon-pea-kenya.md#drainage) |
 | Kenya layout | [Duration-specific sole-crop patterns](../procedures/plant-pigeon-pea-kenya.md#medium); short-duration source discrepancy retained |
-| Sowing depth | Kenyan depth remains a local packet/extension decision; do not adopt the isolated deep-sowing statement without clarification. |
+| Sowing depth | [Inspected training and trial depths](../guides/pigeon-pea-kenyan-sowing-evidence.md); current local seed/soil selection remains required. |
 | Garden selection | [BSR 1](../cultivars/pigeon-pea-bsr-1.md), TNAU perennial kitchen-garden branch; no universal frost survival claim |
 | BSR 1 layout | [Pits 90 cm apart, thin to one plant](../procedures/grow-pigeon-pea-bsr-1.md#pits) |
 | Care | [Moisture, weeds, wilting and damaged-pod checks](../procedures/care-for-pigeon-pea.md) |

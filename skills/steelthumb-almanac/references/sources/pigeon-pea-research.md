@@ -55,3 +55,7 @@ Next research: recover the dedicated Kenya manual, resolve depth/stand and nutri
 [^kalro-2019]: [Rael Karimi, Catherine Muriithi and Daniel Mutisya — Pigeon Pea Technologies, Innovations and Management Practices, April 2019](https://keep.kalro.org/appfiles/media/vc_files/PIGEON-PEAS-1.pdf).
 [^elrp-2023]: [ELRP — Sustainable Agricultural Livelihood Restoration, Rehabilitation and Resilience in Kenya, February 2023](https://kalro.org/elrp/docfiles/ELRP-Training-Manual-Final.pdf).
 [^tnau-redgram]: [Tamil Nadu Agricultural University — Crop Production: Pulses: Redgram, undated](https://agritech.tnau.ac.in/agriculture/CropProduction/Pulses/pulses_redgram.html).
+
+## Kenyan sowing follow-up
+
+[Recovered training and trial sources](pigeon-pea-kenyan-sowing-research.md) add separately scoped depth and stand evidence, inspected 2026-12-31. The dedicated KCEP-CRAL manual remains inaccessible; this follow-up does not claim it was recovered. Current local selection and the nutrition conflict remain open.

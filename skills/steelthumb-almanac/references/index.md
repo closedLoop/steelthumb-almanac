@@ -2077,6 +2077,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose culinary sage for an Iowa garden](guides/sage-iowa-selection.md): Cultivar and container distinctions for cold-season planning.
 - [Choose evidence for nagaimo pipe cultivation](guides/nagaimo-pipe-decisions.md): Distinguish buried pipe methods, yam identity, incompatible fill directions and reported failures.
 - [Choose feijoa material and layout](guides/feijoa-material-and-layout.md): Separate pollination, maturity and planting geometry when planning a fruiting planting.
+- [Choose Kenyan pigeon-pea sowing evidence](guides/pigeon-pea-kenyan-sowing-evidence.md): Farmer-training depth and stand alongside purpose-specific performance-trial settings.
 - [Choose pear material and harvest type](guides/pear-material-and-harvest-type.md): Resolve nursery identity and harvest category before applying pear picking or ripening guidance.
 - [Choose pollen arrangements for IRTA almonds](guides/irta-almond-pollination.md): Resolve named cultivar compatibility before applying general almond advice.
 - [Choose sour-cherry pruning guidance for Poland](guides/sour-cherry-pruning-context-poland.md): Separate tree stage, cultivar and orchard system before selecting cuts.
@@ -2532,6 +2533,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
+- [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
 - [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
