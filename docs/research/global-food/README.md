@@ -188,3 +188,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Christ-thorn jujube increment, 2026-12-31
 
 [Christ-thorn review](christ-thorn-jujube-review.md) adds four draft concepts and eight inspected claims, with separate navigation from ordinary jujube. It preserves current identity, handbook preparation and the distinct branches of a recent propagation study. The contributor research skill now explicitly checks experimental branches before combining settings. The registry links **491 profiles across 506 candidates**; full nursery, mature production and food handling remain incomplete. No global coverage axis closes.
+
+## Capsicum frutescens increment, 2026-12-31
+
+[Capsicum frutescens review](capsicum-frutescens-review.md) adds seven draft concepts and sixteen inspected claims, including a named Tabasco supplier selection, nursery and planting routes, care and physical harvest. General UK guidance remains distinct from supplier-specific instructions; the feeding-stage difference is explicit. The registry now links **492 profiles across 506 candidates**. Regional bird-pepper identity, tropical calendars, mature container performance, full protected/soilless operation and preservation remain open; no global coverage axis closes.

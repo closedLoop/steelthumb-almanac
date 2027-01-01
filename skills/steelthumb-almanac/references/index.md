@@ -92,6 +92,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Capers](crops/capers.md): Common caper buds, with separate California field and UK protected-care branches.
 - [Capsicum baccatum peppers](crops/capsicum-baccatum-peppers.md): Ají-type culinary peppers with an initial Aji Rico ground-transplant route.
 - [Capsicum chinense peppers](crops/capsicum-chinense-peppers.md): Habanero-type culinary peppers with a named seedling route and explicit regional limits.
+- [Capsicum frutescens peppers](crops/capsicum-frutescens-peppers.md): Species-specific hot-pepper hub with a Tabasco supplier route and scoped UK cultivation.
 - [Caraway](crops/caraway.md): Biennial Carum carvi for culinary seed, with temperate outdoor sowing, winter care and harvest guidance.
 - [Cardoon](crops/cardoon.md): Leaf-stalk crop with a named nursery and light-exclusion harvest branch.
 - [Carob](crops/carob.md)
@@ -626,6 +627,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Stella sweet cherry](cultivars/stella-sweet-cherry.md): Self-fertile sweet cherry with a documented wet-weather splitting limitation.
 - [Suvarna turmeric](cultivars/turmeric-suvarna.md): Named Indian turmeric selection with scoped duration and unresolved quality figures.
 - [Sword bean SBS 1](cultivars/sword-bean-sbs-1.md): TNAU’s named bushy sword-bean selection and regional field settings.
+- [Tabasco pepper — Everwilde](cultivars/tabasco-everwilde.md): Named Capsicum frutescens supplier selection without assumed regional equivalence.
 - [Tarraco almond](cultivars/tarraco-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
 - [Tepary bean Serawi](cultivars/tepary-bean-serawi.md): Mayo/Yoreme seed lineage with an explicit distinction between variety and accession.
 - [Tiny Shushu napa cabbage](cultivars/napa-tiny-shushu.md): Named mini napa with system-specific transplant stages and field layout.
@@ -731,6 +733,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care for cacao under glass](procedures/care-for-cacao-under-glass.md): Partial protected maintenance guidance with explicit container and climate inputs.
 - [Care for camelina and investigate patchy decline](procedures/care-for-camelina.md): Establishment and winter observations with a stem-health diagnostic route.
 - [Care for capers under glass](procedures/care-for-capers-under-glass.md): RHS protected-care branch for an established potted common caper.
+- [Care for Capsicum frutescens peppers](procedures/care-for-frutescens-peppers.md): Moisture, fruit-stage feeding and a distinguishing mite check.
 - [Care for chayote and investigate missing fruit](procedures/care-for-chayote.md): Moisture, drainage, local nutrient decisions and flowering-versus-set checks.
 - [Care for chervil](procedures/care-for-chervil.md): Manage moisture and the flowering endpoint of a cultivated leaf crop.
 - [Care for chia and investigate delayed flowering](procedures/care-for-chia.md): Separate seasonal flowering fit from moisture, fertility and establishment problems.
@@ -1284,6 +1287,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest cacao pods](procedures/harvest-cacao-pods.md): Cultivar-aware ripeness and physical removal that preserves flowering tissue.
 - [Harvest calendula petals](procedures/harvest-calendula-petals.md): Select open unfaded flowers and separate petals for immediate culinary use.
 - [Harvest caper buds](procedures/harvest-caper-buds.md): Hand collection of unopened flower buds for a separately specified curing process.
+- [Harvest Capsicum frutescens peppers](procedures/harvest-frutescens-peppers.md): Tabasco picking stages, stem clipping and protective handling.
 - [Harvest carrot](procedures/harvest-carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
 - [Harvest cauliflower](procedures/harvest-cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
 - [Harvest celeriac](procedures/harvest-celeriac.md): Assess swollen-base size and lift plants with winter-soil limits retained.
@@ -1656,6 +1660,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant beet](procedures/plant-beet.md): Table beets for roots and limited leaf picking; UK sowing/plug routes and Utah growth context.
 - [Plant bulb onion](procedures/plant-bulb-onion.md): Bulbs for fresh use; UK spring-set and seed routes, separate Minnesota transplant/day-length context.
 - [Plant bush bean](procedures/plant-bush-bean.md): Common bush snap beans for fresh pods; Mascotte is the named pot example, provisionally transferred to fabric.
+- [Plant Capsicum frutescens peppers in soil or pots](procedures/plant-frutescens-peppers.md): UK RHS planting and container guidance with cultivar capacity limits.
 - [Plant carrot](procedures/plant-carrot.md): Root carrots in outdoor soil; Short Stuff is the named container example, with provisional fabric-bag transfer.
 - [Plant cassava stakes: Nigerian field branch](procedures/plant-cassava-stakes-nigeria.md): Preparation and horizontal establishment in draining loam, with source-age and production-purpose limits.
 - [Plant cauliflower](procedures/plant-cauliflower.md): UK summer/autumn cauliflower for curds; mini varieties have a separate, partly specified pot route.
@@ -1878,6 +1883,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow seed flax](procedures/sow-flax.md): Separate field depth and stand targets from a Pacific Northwest grower layout.
 - [Sow sesame](procedures/sow-sesame.md): Choose a regional method and retain its seed-depth and layout settings.
 - [Sow sweet corn outdoors](procedures/sow-sweet-corn.md): Choose material and pollen context before establishing a soil-grown block.
+- [Sow Tabasco pepper seed](procedures/sow-tabasco-pepper.md): Supplier sowing settings with a separately attributed RHS seedling handoff.
 - [Sow Takinogawa Long burdock and maintain the young crop](procedures/sow-care-takinogawa-burdock.md): One supplier sowing branch with disclosed supplemental care.
 - [Sow tatsoi for baby leaves](procedures/sow-tatsoi.md): Prepare a soil bed and choose a harvest-purpose-specific seed layout.
 - [Sow turnips for roots](procedures/sow-turnip.md): A UK direct-sown ground route with harvest-purpose spacing.
@@ -2310,6 +2316,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Caper research: field and protected branches](sources/capers-research.md): Inspected UC and RHS guidance with nursery, spacing and processing limits.
 - [Capsicum baccatum research sources](sources/capsicum-baccatum-research.md): Aji Rico evidence, support conflict and uncompleted regional routes.
 - [Capsicum chinense research sources](sources/capsicum-chinense-research.md): Named supplier instructions and regional extension boundaries.
+- [Capsicum frutescens research sources](sources/frutescens-research.md): Named supplier, species guidance and explicitly general chilli instructions.
 - [Caraway: inspected sources](sources/caraway-research.md): Evidence scope for biennial caraway and the regional home-garden synthesis.
 - [Cardoon research sources](sources/cardoon-research.md): Named stalk-production evidence and explicit taxonomy, readiness and system gaps.
 - [Carob Research Notes](sources/carob-research.md)
