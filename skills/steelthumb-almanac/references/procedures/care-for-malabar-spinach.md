@@ -10,6 +10,9 @@ sources:
 - id: guam-malabar
   title: Johnny, Tuquero and Acosta — Malabar Spinach, University of Guam FS 14-21 (2021)
   resource: https://www.uog.edu/_resources/files/extension/publications/Malabar_Spinach_30_12_21.pdf
+- id: sakata-malabar923080
+  title: Sakata Seed — ツルムラサキ つるむらさき, product 923080 (undated)
+  resource: https://www.sakataseed.co.jp/product/item/?code=923080
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -67,6 +70,28 @@ steelthumb:
     - source_id: guam-malabar
       relation: supports
       locator: Page 2, Pruning; attributed there to Espiritu 2021
+  - id: sakata-support
+    kind: recommendation
+    statement: Sakata introduces support when plants are about 30 cm tall and guides the vines onto it.
+    applicability:
+      conditions: Sakata product 923080, sold as a purple/green mixture in Japan; identified cultivated
+        Basella, supplier ground route. Confirm actual packet and local season; not a Singapore cutting
+        or global-density recommendation.
+    evidence:
+    - source_id: sakata-malabar923080
+      relation: supports
+      locator: 栽培管理, second sentence
+  - id: sakata-pinch
+    kind: recommendation
+    statement: At 5–6 true leaves, pinch out the vine tip.
+    applicability:
+      conditions: Sakata product 923080, sold as a purple/green mixture in Japan; identified cultivated
+        Basella, supplier ground route. Confirm actual packet and local season; not a Singapore cutting
+        or global-density recommendation.
+    evidence:
+    - source_id: sakata-malabar923080
+      relation: supports
+      locator: 栽培管理, final sentence
   relations:
   - predicate: applies_to
     target: /crops/malabar-spinach.md
@@ -93,6 +118,19 @@ Guam Extension advises reducing or stopping irrigation during heavy rain and avo
 <a id="spread"></a>
 Guam Extension recommends removing fruits from the growing area to limit unwanted seedlings.[^guam-malabar]
 
+## Japanese supplier support and pinching
+
+For the [Sakata ground-sowing branch](sow-malabar-spinach.md#sakata-sow), keep these plant-height and leaf-stage cues separate:
+
+<a id="sakata-support"></a>
+Sakata introduces support when plants are about 30 cm tall and guides the vines onto it.[^sakata-malabar923080]
+
+<a id="sakata-pinch"></a>
+At 5–6 true leaves, pinch out the vine tip.[^sakata-malabar923080]
+
+The source gives both cues but does not establish which occurs first for every lot. Observe the plant rather than imposing a calendar sequence. Record the tip removed and subsequent side growth, then use the [Sakata harvest cue](harvest-malabar-spinach.md#sakata-pick). This is a climbing route, distinct from Singapore's repeatedly cut planter demonstration. Nutrient amounts still require the local soil/product plan.
+
+
 ## Investigate and follow up
 
 For slow extension growth, distinguish plants with healthy leaves during cool nights from plants wilting in wet or dry soil. Record night temperatures and soil condition. If cool nights fit the source description, reassess the planting season rather than adding fertilizer solely to force growth; observe new growth as nights warm. Persistent decline despite suitable warmth and moisture needs local crop diagnosis.
@@ -104,3 +142,6 @@ Use [leaf picking](harvest-malabar-spinach.md) for the supported branching actio
 
 [^wisconsin-malabar]: [Susan Mahr — Malabar spinach, Basella alba; Wisconsin Extension](https://hort.extension.wisc.edu/articles/malabar-spinach-basella-alba/).
 [^guam-malabar]: [Johnny, Tuquero and Acosta — Malabar Spinach, University of Guam FS 14-21 (2021)](https://www.uog.edu/_resources/files/extension/publications/Malabar_Spinach_30_12_21.pdf).
+
+
+[^sakata-malabar923080]: [Sakata Seed — ツルムラサキ つるむらさき, product 923080 (undated)](https://www.sakataseed.co.jp/product/item/?code=923080).

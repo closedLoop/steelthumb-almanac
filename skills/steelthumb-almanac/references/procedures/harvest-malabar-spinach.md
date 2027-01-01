@@ -10,6 +10,9 @@ sources:
 - id: worldveg-basella2003
   title: Palada and Chang — Suggested Cultural Practices for Basella, AVRDC 03-553 (May 2003)
   resource: https://worldveg.tind.io/record/39500/files/e03421.pdf
+- id: sakata-malabar923080
+  title: Sakata Seed — ツルムラサキ つるむらさき, product 923080 (undated)
+  resource: https://www.sakataseed.co.jp/product/item/?code=923080
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -44,6 +47,18 @@ steelthumb:
     - source_id: worldveg-basella2003
       relation: supports
       locator: Page 4, Harvesting, final paragraph
+  - id: sakata-pick
+    kind: recommendation
+    statement: Harvest when about 15 cm of tender vine tip can be picked, retaining two or three lower
+      leaves.
+    applicability:
+      conditions: Sakata product 923080, sold as a purple/green mixture in Japan; identified cultivated
+        Basella, supplier ground route. Confirm actual packet and local season; not a Singapore cutting
+        or global-density recommendation.
+    evidence:
+    - source_id: sakata-malabar923080
+      relation: supports
+      locator: 収穫
   relations:
   - predicate: applies_to
     target: /crops/malabar-spinach.md
@@ -68,6 +83,14 @@ Harvest during a cooler part of the day and keep picked material cool and shaded
 
 This is the repeat-harvest branch from the recovered AVRDC guide, including plants established by the [field cutting method](plant-malabar-spinach-cuttings-taiwan.md). Confirm available young growth before each picking; the weekly interval is source guidance, not a recovery guarantee. The [Singapore planter method](plant-malabar-spinach-cuttings-singapore.md#harvest) instead provides its own height and retained-stem cue. Keep these methods separate.
 
+## Japanese supplier harvest branch
+
+<a id="sakata-pick"></a>
+Harvest when about 15 cm of tender vine tip can be picked, retaining two or three lower leaves.[^sakata-malabar923080]
+
+Use this with the matched [sowing](sow-malabar-spinach.md#sakata-sow) and [care](care-for-malabar-spinach.md#sakata-support) branches. Inspect regrowth before another harvest; no universal interval or mass is supplied. Do not substitute Singapore's retained stem-height rule for this leaf-retention cue.
+
+
 ## Follow up
 
 Record the part picked and date; inspect subsequent branching and available young growth before another picking. The original supplier branch supplies no fixed cut height, harvest mass, days-to-first-pick or recovery interval. Check the [flowering and moisture branch](care-for-malabar-spinach.md#flowering) when leaf quality changes.
@@ -79,3 +102,6 @@ This task ends at picking. A separate [plain stir-fry task](stir-fry-malabar-spi
 
 
 [^worldveg-basella2003]: [Palada and Chang — Suggested Cultural Practices for Basella, AVRDC 03-553 (May 2003)](https://worldveg.tind.io/record/39500/files/e03421.pdf).
+
+
+[^sakata-malabar923080]: [Sakata Seed — ツルムラサキ つるむらさき, product 923080 (undated)](https://www.sakataseed.co.jp/product/item/?code=923080).

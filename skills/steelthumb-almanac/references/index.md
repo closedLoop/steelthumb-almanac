@@ -2331,6 +2331,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lulo historical production evidence](guides/lulo-historical-production-evidence.md): Use an older Colombian manual without mistaking provisional settings for a complete current route.
 - [Malabar spinach: greenhouse NFT volume-study methods](guides/malabar-spinach-greenhouse-nft.md): Original thesis apparatus and seasonal conditions with unresolved home-operation inputs.
 - [Malabar spinach: indoor NFT evidence and operating gaps](guides/malabar-spinach-indoor-nft.md): Reported nutrient-concentration methods, mixed-crop reservoir scope and an unresolved light calculation.
+- [Malabar spinach: Japanese planter planning](guides/malabar-spinach-japan-planters.md): Sakata container layout, medium and watering evidence with a retained dimension disagreement.
 - [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
 - [Manna wattle identity and propagation evidence](guides/manna-wattle-growing.md): Taxonomic scope, sowing experiment and limitations of seed imaging.
 - [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
@@ -2813,6 +2814,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Malabar spinach cooking evidence](sources/malabar-spinach-cooking-research.md): Recipe-component attribution, measured batch and general produce-handling boundaries.
 - [Malabar spinach hydroponic thesis evidence](sources/malabar-spinach-thesis-research.md): Recovered thesis methods, publication lineage and retained unit/schedule questions.
 - [Malabar spinach indoor NFT research](sources/malabar-spinach-nft-research.md): Original article and supplement inspection with explicit replication and licensing boundaries.
+- [Malabar spinach Japanese supplier evidence](sources/malabar-spinach-japan-research.md): Product sowing/canopy/harvest instructions and separately scoped Yokohama container pages.
 - [Malabar spinach: inspected sources](sources/malabar-spinach-research.md): Source scopes, nomenclature and regional establishment differences.
 - [Malabar spinach: Taiwan and Singapore cutting evidence](sources/malabar-spinach-cuttings-research.md): Original field and planter methods with distinct scopes and remaining establishment inputs.
 - [Mandarin Research Synthesis](sources/mandarin-research.md): Curated taxonomic, horticultural extension, cold-hardiness, alternate-bearing thinning, and postharvest references for mandarin and satsuma cultivation (Citrus reticulata and hybrids).
