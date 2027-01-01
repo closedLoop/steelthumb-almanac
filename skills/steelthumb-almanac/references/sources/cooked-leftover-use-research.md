@@ -26,7 +26,7 @@ Original pages inspected 2026-12-31. Illinois Extension's Handling Leftovers tex
 
 FoodSafety.gov permits immediate refrigeration of uneaten reheated portions, whereas Canada favors reheating only the portion needed and discourages repeated cycles.[^foodsafety-restaurant-leftovers][^canada-leftovers2026] The task takes the latter approach and stops at eating the selected portion. It does not assemble a refreezing method from these different scopes. Canada's frozen-leftover handling is not generalized to already refrigerated leftovers.
 
-The [cooling task](../procedures/cool-cooked-food-leftovers.md) retains its existing U.S. prompt-refrigeration method. Canada's brief counter-cooling wording and broader warm-location exception were read but not spliced into it. Recipe-specific storage evidence, raw grain acceptance, power-failure handling and thermometer calibration remain separate research needs.
+The [cooling task](../procedures/cool-cooked-food-leftovers.md) retains its existing U.S. prompt-refrigeration method. Canada's brief counter-cooling wording and broader warm-location exception were read but not spliced into it. Recipe-specific storage evidence, raw grain acceptance and power-failure handling remain separate research needs. A [household thermometer check](../procedures/check-food-thermometer-ice-water.md) now supplies an equipment task; model-specific tolerances and full-range calibration remain unresolved.
 
 Original summaries only; no reproduced tables or images. External publications retain their rights. No food trials, contributor observations or validated outcomes invented.
 

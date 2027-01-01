@@ -866,6 +866,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Care, environmental control, strain monitoring, and cadmium risk management for almond mushroom](procedures/care-for-almond-mushroom.md)
 - [Care, misty humidity control, ventilation, and mold prevention for wood ear mushrooms](procedures/care-for-wood-ear.md)
 - [Care, water management, disease diagnostics, and sanitation for Agaricus bisporus](procedures/care-for-button-cremini-portobello.md)
+- [Check a food thermometer in ice water](procedures/check-food-thermometer-ice-water.md): A household reference-point check with instrument-specific adjustment and retest boundaries.
 - [Check and cut mature grain amaranth in Kenya](procedures/check-and-cut-grain-amaranth-kenya.md): Local leaflet readiness cues and gentle head cutting; downstream processing remains separately scoped.
 - [Check coffee moisture measurements](procedures/check-coffee-moisture-meter.md): Sample cooling, repeatability and calibration checks before relying on a moisture reading.
 - [Check poor dry-bean emergence in Ontario](procedures/check-dry-bean-emergence-ontario.md): Inspect seed, soil crust and root condition before choosing a response to an uneven stand.
@@ -2592,6 +2593,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
 - [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
+- [Food thermometer ice-check evidence](sources/food-thermometer-check-research.md): Original source inspection and limits of a household equipment check.
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
 - [Forcing chicory research sources](sources/chicory-forcing-research.md): Source inspection and distinct home/supplier forcing branches.
 - [Foxtail millet: inspected sources](sources/foxtail-millet-research.md): Indian production guidance and US identity context with retained regional differences.

@@ -25,3 +25,7 @@ All five claims were manually compared with their exact passages; body/frontmatt
 ## Skill reflection and checks
 
 Existing source-fidelity, conflict and single-owner rules handled this reuse correctly; no skill amendment needed. Recipe/navigation additions avoid duplicating the shared numerical settings. Validation PASS: regenerated inventory (540 candidates, 528 linked profiles, 22 system queues), index (3,001 concepts), canonical and standalone copied-bundle checks (3,002 documents, 9,688 claims, 18,528 local references each), five claim-statement/anchor/footnote checks, two review links and `git diff --check`. The incoming millet review link was also checked. Full specification conformance, independent food trials and global completeness remain untested.
+
+## Equipment follow-up — 2026-12-31
+
+[Food-thermometer check review](food-thermometer-check-review.md) records the new ice-water equipment task and manufacturer-specific limits. Navigation now reaches that task; no food-temperature claim changed.

@@ -69,7 +69,7 @@ steelthumb:
 
 # Store and reheat refrigerated cooked leftovers
 
-Use after [prompt cooling](cool-cooked-food-leftovers.md), with the preparation date, elapsed time and refrigerator conditions known. Have covered food containers, an appliance thermometer, a clean food thermometer and suitable reheating equipment. This task covers chilled cooked food; frozen-food thawing, commercial service and preservation are separate tasks.
+Use after [prompt cooling](cool-cooked-food-leftovers.md), with the preparation date, elapsed time and refrigerator conditions known. Have covered food containers, an appliance thermometer, a clean food thermometer and suitable reheating equipment. Use the [ice-water accuracy check](check-food-thermometer-ice-water.md) when compatible with the food thermometer's instructions. This task covers chilled cooked food; frozen-food thawing, commercial service and preservation are separate tasks.
 
 ## Plan storage before saving a portion
 
