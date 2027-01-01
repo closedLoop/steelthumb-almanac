@@ -2574,6 +2574,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [What Western Australian burdock trials establish](guides/burdock-western-australia-trials.md): Regional evidence for questioning soaking, bed-shape and spacing assumptions.
 - [Wild rocket soilless evidence: Foggia trial](guides/wild-rocket-soilless-evidence.md): Experimental system and salinity context, scoped yield comparisons and unresolved nutrient-formula mapping.
 - [Wine-cap containers: Johnny’s method and missing inputs](guides/wine-cap-container-planning.md): A top-fruiting container planning branch with species boundaries, bag-unit and drainage gaps retained.
+- [Wine-cap fruiting controls: Jiangsu seasonal beds](guides/wine-cap-jiangsu-fruiting.md): Regional environmental targets, conditional shed ventilation and a separate frost response.
 - [Winged bean in Japan: Okinawa and Nara routes](guides/winged-bean-japan.md): Regional season and training guidance without conflating cultivar or climate.
 - [Wirewood taxonomy and propagation boundaries](guides/wirewood-evidence.md): Current names and the limits of older treatment and performance reports.
 - [Xianyu kale hydroponic depth experiment](guides/kale-xianyu-hydroponic-depth.md): Original plant-factory methods with liquid-depth, circulation and transfer boundaries.
@@ -2902,6 +2903,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese spinach harvest and container evidence](sources/spinach-japan-harvest-research.md): Separate harvest cues, a supported whole-plant cut and unresolved product-specific container inputs.
 - [Japanese tamogitake log sources](sources/golden-oyster-japan-research.md): Kinokkusu short-log instructions, product wording and translation boundaries; regional block-study leads remain separate.
 - [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md): Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.
+- [Jiangsu wine-cap standard: inspection and limits](sources/wine-cap-jiangsu-research.md): Official original, scoped fruiting claims and unresolved implementation dependencies.
 - [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.
 - [Jujube Research Notes](sources/jujube-research.md)

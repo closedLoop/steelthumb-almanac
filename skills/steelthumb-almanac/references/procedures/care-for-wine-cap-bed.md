@@ -106,3 +106,5 @@ Once fruitbodies emerge, use the separate [identity and harvest task](harvest-wi
 [^ns-wine-spawn]: [Organic Wine Cap Mushroom Sawdust Spawn — North Spore](https://northspore.com/products/wine-cap-sawdust-spawn).
 
 [^ns-outdoor-troubleshooting]: [North Spore — Troubleshooting Your Outdoor Grow (undated)](https://north-spore.reamaze.io/kb/outdoor-grows/troubleshooting-your-outdoor-grow).
+
+For a separate Chinese regional branch, see [Jiangsu fruiting controls](../guides/wine-cap-jiangsu-fruiting.md). Its frost response is not a verified winter protocol for this North Spore bed.

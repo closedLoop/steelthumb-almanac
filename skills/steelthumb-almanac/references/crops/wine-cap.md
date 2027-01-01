@@ -55,3 +55,7 @@ This is a North American supplier route, not evidence for every regional climate
 ## Container planning
 
 [Johnny’s top-fruiting container branch](../guides/wine-cap-container-planning.md) preserves source-specific layering and dose units. Bag size, vessel preparation/drainage, environmental controls and winter persistence remain unresolved.
+
+## Jiangsu seasonal beds
+
+[Regional fruiting controls](../guides/wine-cap-jiangsu-fruiting.md) separate ambient conditions, shed ventilation and overwintering frost response. Matching establishment, equipment and harvest/reset tasks remain incomplete; these settings do not fill the container route’s gaps.
