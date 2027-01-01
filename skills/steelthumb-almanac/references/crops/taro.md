@@ -1,7 +1,7 @@
 ---
 type: Crop
 title: Taro
-description: Colocasia esculenta with an initial Hawaiʻi upland planting and harvest route.
+description: Colocasia esculenta with separate Hawaiʻi upland and Cyprus kolokasi task contexts.
 status: draft
 sources:
 - id: ctahr-upland-taro
@@ -70,6 +70,8 @@ Use labeled food-crop planting stock and retain its cultivar and source. Common 
 | Harvest | [Maturity cues and lifting](../procedures/harvest-upland-taro.md) |
 | Food boundary | [Cook before eating](#cook); [boil culinary corm pieces](../procedures/boil-taro-corm-pieces.md). Leaf preparation and preservation remain open |
 | Flooded / containers / protected / soilless | Complete protocols unresearched; moist-soil advice is not a flooded-system prescription |
+
+[Cyprus kolokasi context](../guides/kolokasi-cyprus.md) · [Cyprus cormel planting](../procedures/plant-kolokasi-cyprus.md). These do not inherit Hawaiʻi huli settings.
 
 [Source history and limitations](../sources/taro-research.md). Cultivar, local season, leaf-versus-corm allocation, global cultural uses and climate routes need expansion. No generalized yield or uninspected named-cultivar superiority is asserted.
 

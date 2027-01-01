@@ -462,7 +462,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Takayama mana](crops/takayama-mana.md): Toyono leafy brassica with distinct leaf and flower-stem uses; local harvest and basic preparation tasks.
 - [Tamarillo](crops/tamarillo.md)
 - [Tamarind](crops/tamarind.md): Long-lived wind-hardy tropical and warm-subtropical leguminous tree (Tamarindus indica) adapted to dry-season fruiting and neutral-to-sodic soils (pH 6.0-8.5, up to 49% ESP); split into clonally grafted sweet cultivars ('Makham Waan', 'Manila Sweet') vs sour selection lines ('PKM 1', 'Urigam', 'Pratishthan'), harvested across immature green, half-ripe ('malasebo'), and dry brittle cinnamon-brown rattling pod stages (~245 days from fruit set), with critical canine tartaric acid renal toxicity and Caryedon serratus storage beetle controls.
-- [Taro](crops/taro.md): Colocasia esculenta with an initial Hawaiʻi upland planting and harvest route.
+- [Taro](crops/taro.md): Colocasia esculenta with separate Hawaiʻi upland and Cyprus kolokasi task contexts.
 - [Tatsoi](crops/tatsoi.md): Baby-leaf soil route with Ontario field context and explicit protected-system gaps.
 - [Tea](crops/tea.md): Camellia sinensis for harvested young shoots; growing and finished-tea processing remain separate tasks.
 - [Teff for grain](crops/teff.md): Eragrostis tef food-grain reference with an A. L. White home-scale pilot and Ethiopian postharvest context.
@@ -1721,6 +1721,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant jalapeño peppers](procedures/plant-jalapeno-pepper.md): Jalapeño-type Capsicum annuum for fruit; warm-season beds and outdoor grow bags, cultivar unspecified.
 - [Plant Jerusalem artichokes](procedures/plant-jerusalem-artichoke.md): Establish tubers in garden soil or an outdoor grow bag with distinct source contexts.
 - [Plant kale](procedures/plant-kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
+- [Plant kolokasi using Cyprus field guidance](procedures/plant-kolokasi-cyprus.md): A regional cormel planting task with explicit hand-scale adaptation and unresolved later care.
 - [Plant leaf lettuce](procedures/plant-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Plant leek](procedures/plant-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
 - [Plant lima beans in a temperate garden](procedures/plant-lima-bean.md): Direct-sowing layout with local frost, cultivar and fertility inputs.
@@ -2160,6 +2161,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
 - [Jute-mallow food-use boundaries by growth stage](guides/jute-mallow-food-stage-boundaries.md): Distinguish established leaf harvest from seedlings, seeds and pods using Japanese public guidance.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
+- [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
 - [Lemon verbena propagation evidence from Chile](guides/lemon-verbena-chile.md): A Chilean project summary, its rooting limits and seasonal context.
 - [Lentil in Indian rice-fallow systems](guides/lentil-india-rice-fallow.md): Choose between relay and sequential establishment while retaining unresolved local inputs.
@@ -2420,6 +2422,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cumin: inspected sources](sources/cumin-research.md): Source locators, regional limits and unresolved production inputs for cumin.
 - [Curry leaf research sources](sources/curry-leaf-research.md): Identity, Tamil Nadu language differences and protected-culture limits.
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
+- [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.
 - [Desert-date research sources](sources/desert-date-research.md): Inspected taxonomy, regional synthesis and original germination methods with remaining evidence gaps.
