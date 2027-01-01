@@ -2329,6 +2329,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret lotus rhizome harvest evidence](guides/lotus-rhizome-harvest-evidence.md): Separate cultivar maturity research, regional lifting practices and missing home-harvest decisions.
 - [Interpret muntries cutting and seed propagation evidence](guides/muntries-propagation-evidence.md): Separate trial branches, rooting endpoints and seed denominators before choosing a nursery protocol.
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.
+- [Interpret saffron drying and moisture results](guides/saffron-moisture-results.md): Separate a practical snap check from laboratory mass-loss results and production drying.
 - [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
@@ -3056,6 +3057,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Rye moisture conversion evidence](sources/rye-moisture-table.md): Inspection of CGC rye table 6 and retained model, sample, conversion and storage boundaries.
 - [Rye: inspected sources](sources/rye-research.md): Irish hybrid winter-rye evidence and botanical/food-use context.
 - [Safflower: inspected sources](sources/safflower-research.md): Regional field guidance, scope distinctions and unresolved food processing.
+- [Saffron moisture-result interpretation evidence](sources/saffron-moisture-research.md): Original Greek laboratory methods and the boundary between assay and drying operations.
 - [Saffron research sources](sources/saffron-research.md): Inspected regional cultivation and post-harvest evidence, with retained differences.
 - [Safou Research Synthesis (Dacryodes edulis)](sources/safou-research.md): Source evaluation, taxonomic disambiguation from Vitex doniana and Prunus africana, recalcitrant seed physics, floral sex morphs, disease mapping, and research gaps for Dacryodes edulis.
 - [Sakai Takanotsume research notes](sources/sakai-takanotsume-research.md): Original-source scope, common-name ambiguity and unresolved growing and drying routes.

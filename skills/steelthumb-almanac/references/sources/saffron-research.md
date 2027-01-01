@@ -70,7 +70,7 @@ Inspected 2026-09-27 for the [saffron collection](../crops/saffron.md). Nine sou
 
 ## Unresolved coverage
 
-Complete container depth, substitute-medium nutrition, greenhouse temperatures/ventilation, objective irrigation thresholds, analytical drying method, local named planting stock and country-specific food quality requirements. Hydroponic, aquaponic and aeroponic corm flowering/regeneration need separate routes. Iran, Spain, Italy and other food traditions require local primary sources and attribution; UVM's mentions alone are not full cultural coverage. The UK/Vermont evidence does not prove success in Oakland, Osaka, Nairobi, Ontario, Sweden, Sudan, Poland or Cyprus.
+Complete container depth, substitute-medium nutrition, greenhouse temperatures/ventilation, objective irrigation thresholds, a validated small-harvest analytical service/method ([laboratory result interpretation](saffron-moisture-research.md) is now documented), local named planting stock and country-specific food quality requirements. Hydroponic, aquaponic and aeroponic corm flowering/regeneration need separate routes. Iran, Spain, Italy and other food traditions require local primary sources and attribution; UVM's mentions alone are not full cultural coverage. The UK/Vermont evidence does not prove success in Oakland, Osaka, Nairobi, Ontario, Sweden, Sudan, Poland or Cyprus.
 
 The UVM 2021 general brochure was inspected for orientation but supplies no adopted claim or price/profit estimate. No medicinal effects, copied diagrams, firsthand observations, guaranteed production or legal sales advice are included.
 

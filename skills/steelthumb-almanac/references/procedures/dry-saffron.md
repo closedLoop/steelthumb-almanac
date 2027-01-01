@@ -142,7 +142,7 @@ Cool dried saffron completely, then promptly seal it in airtight glass or metal 
 <a id="aging"></a>
 UVM notes that waiting one month before use for flavor improvement is reported but not scientifically confirmed.[^uvm-dry]
 
-Use the dehydrator branch for the main route; the RHS air method is retained for comparison and is not permission to assume a damp room will work. The source gives no universal dehydrator duration. Check the product rather than ending solely at a preset time. Snapping is a practical screen; it does not certify the numerical water content or market grade. For measured commercial acceptance, obtain a suitable laboratory/method and applicable product requirements.
+Use the dehydrator branch for the main route; the RHS air method is retained for comparison and is not permission to assume a damp room will work. The source gives no universal dehydrator duration. Check the product rather than ending solely at a preset time. Snapping is a practical screen; it does not certify the numerical water content or market grade. For measured commercial acceptance, obtain a suitable laboratory/method and applicable product requirements. The [moisture-result interpretation guide](../guides/saffron-moisture-results.md) distinguishes a reported moisture-plus-volatile mass loss from pure water content and from a production drying schedule.
 
 ## Follow-up and failure check
 
