@@ -51,3 +51,11 @@ No yield table, economic calculation, cultivar release date or superiority concl
 ## Plain cooking follow-up
 
 [Whole-teff cooking evidence](teff-cooking-research.md) documents separate basic-grain and cereal methods. These do not close harvested-grain drying/storage or regional fermentation gaps. Earlier growing claims were not re-reviewed in that addition.
+
+## Adet results follow-up
+
+On 2027-01-01, retrieved the original article's Europe PMC full-text XML again after the PMC webpage returned a browser challenge. Read the abstract, methods 2.1–2.5, grain-yield results 3.4.1, harvest-index discussion and conclusion; inspected original table cells and footnotes, especially Table 4.[^adet-teff] The [results guide](../guides/teff-adet-results.md) adopts only scoped yield/unit/comparison findings. XML row and column structure was checked directly; no chart-derived values or copied table are published.
+
+The earlier methods-only review remains historical. Its yield-table gap is now partly resolved, but this is not a statistical replication or a complete cultivar recommendation. Other table text was read for context; economic claims, causal explanations and national or multi-season extrapolations were not adopted. No standardized moisture basis, food-lot acceptance or storage endpoint is inferred. Raw experimental data were not obtained or reanalysed.
+
+The Ministry manual index was rediscovered, but web retrieval failed and direct retrieval timed out without content. No manual instructions were inspected or imported. Next obtain that regional manual and multi-season evidence, then resolve grain-specific inputs and measured drying/cleaning/storage. Preserve contributor credit and distinguish an authored trial from any future supplied garden outcome.

@@ -177,7 +177,7 @@ Both methods tested seed rates from 5 to 15 kg/ha.[^adet-teff]
 <a id="adet-weeding"></a>
 Researchers hand-weeded and cultivated twice.[^adet-teff]
 
-These observations provide a separate field comparison, not replacement instructions for A. L. White bunches. Select the cultivar and regional management plan before choosing a layout. The study does not establish the best density for a home garden, containers or a different climate. Its fertilizer treatment is not adopted as a household nutrient prescription. Obtain current local grain recommendations and soil-based advice; this trial does not resolve the supplier water discrepancy.
+These observations provide a separate field comparison, not replacement instructions for A. L. White bunches. Select the cultivar and regional management plan before choosing a layout. The [results interpretation](../guides/teff-adet-results.md) explains its yield units and overlapping treatment comparisons. The study does not establish the best density for a home garden, containers or a different climate. Its fertilizer treatment is not adopted as a household nutrient prescription. Obtain current local grain recommendations and soil-based advice; this trial does not resolve the supplier water discrepancy.
 
 ## Maintain and investigate
 

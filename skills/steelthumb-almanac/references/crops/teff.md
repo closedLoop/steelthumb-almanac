@@ -56,7 +56,7 @@ This collection concerns human-food grain, not hay, grazing or microgreen produc
 | Crop falling over | [Lodging investigation](../procedures/sow-teff-grain.md#lodging), not automatic extra fertilizer |
 | Harvest | [Dry seed rubs free](../procedures/harvest-and-clean-teff-grain.md#ripe); [physical cutting](../procedures/harvest-and-clean-teff-grain.md#cut) |
 | Clean grain | [Rub, screen and winnow](../procedures/harvest-and-clean-teff-grain.md#clean); equipment and storage endpoint still need evidence |
-| Maturity / yield | No universal day count, household area-to-food yield or guaranteed grain quantity established |
+| Maturity / yield | [Adet yield interpretation](../guides/teff-adet-results.md) retains units and comparison limits; no universal day count, household area-to-food yield or guaranteed quantity established |
 | Plain food preparation | [Stovetop grain or cereal](../procedures/cook-whole-teff.md); [method differences](../sources/teff-cooking-research.md) |
 | Other systems | Pot/bag dimensions, greenhouse grain setting, hydroponic/aquaponic/aeroponic production and microgreens remain unestablished |
 

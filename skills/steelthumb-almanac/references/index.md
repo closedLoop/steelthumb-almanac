@@ -2352,6 +2352,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret Polish aronia nitrogen rate units](guides/aronia-poland-nitrogen-basis.md): Distinguish nutrient mass, fertilized area and age before selecting a local nitrogen plan.
 - [Interpret saffron drying and moisture results](guides/saffron-moisture-results.md): Separate a practical snap check from laboratory mass-loss results and production drying.
 - [Interpret soil-water readings for irrigation](guides/interpret-soil-water-for-irrigation.md): Distinguish volumetric readings, available-water fractions and depth-integrated deficits.
+- [Interpret the Adet teff grain trial](guides/teff-adet-results.md): Quncho yield units, treatment comparisons and measurement limits for local planning.
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpret Tibish stock names and flowers](guides/tibish-stock-and-flowers.md): Named accession provenance and a flower-observation distinction, without a fruit-set or growing recipe.
