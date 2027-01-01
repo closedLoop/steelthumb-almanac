@@ -223,7 +223,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Tepary bean | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/tepary-bean.md) | Resolve supplier depth, regional cultivar and water/nutrient inputs; complete food/storage and container/protected-system evidence |
 | Rice bean | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/rice-bean.md) | Resolve grain sowing depth and local inputs; visually verify Assam table and inspect current edition; validate household drying/preparation and regional systems |
 | Guar | researching; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/guar.md) | Resolve vegetable cultivar support and local inputs, complete pod preparation, and assess grain/gum and other regions/systems |
-| Marama bean (Tylosema esculentum) | researching; southern-african-seed-tuber-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/marama-bean.md) | Namibian chapter and participating-grower attribution inspected. Resolve seed-lot treatment and original field depth/water guidance; obtain named trial methods, pollination, harvest and food handling before claiming a complete regional/system route. |
+| Marama bean (Tylosema esculentum) | researching; southern-african-seed-tuber-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/marama-bean.md) | PROTA/WRC propagation lineage inspected; soaking disagreement and preliminary sprout scope retained. Obtain original seed-treatment comparisons, field depth/water, pollination and food harvest methods before claiming a complete route. |
 
 ## grain-and-oil
 

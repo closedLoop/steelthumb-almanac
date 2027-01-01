@@ -13,20 +13,26 @@ sources:
   title: ECHO — Tylosema esculentum, Marama Bean, Plant Information Sheet; undated
   resource: https://assets-global.echocommunity.org/pdf/9e6b7a74-93c9-428e-928a-00b6dcb65d63/en/tylosema-esculentum.pdf?v=04a39a959a025e057db3a225f02830e4
 - id: takundwa2014
-  title: 'Mutsa M. Takundwa — Domestication in Marama Bean (Tylosema esculentum): Agronomy,
-    Phenotypic and Molecular Characterization for its Improvement; University of Namibia PhD
-    dissertation, March 2014'
+  title: 'Mutsa M. Takundwa — Domestication in Marama Bean (Tylosema esculentum): Agronomy, Phenotypic
+    and Molecular Characterization for its Improvement; University of Namibia PhD dissertation,
+    March 2014'
   resource: https://repository.unam.edu.na/bitstream/handle/11070/1605/Takundwa2014.pdf
 - id: travlos2008
   title: I. S. Travlos and A. J. Karamanos — Growth Responses of Marama Bean (Tylosema esculentum)
-    to Water Deficit Conditions; International Journal of Agricultural Research 3:155–160,
-    2008
+    to Water Deficit Conditions; International Journal of Agricultural Research 3:155–160, 2008
   resource: https://scialert.net/fulltext/?doi=ijar.2008.155.160
 - id: chimwamurombe2014
-  title: 'Percy Chimwamurombe — Chapter 8: Marama (Tylosema esculentum), pp. 113–115, in The
-    Commercialisation of Indigenous Natural Plant Products in Namibia; Venture Publications,
-    2014; ISBN 978-99916-852-6-7'
+  title: 'Percy Chimwamurombe — Chapter 8: Marama (Tylosema esculentum), pp. 113–115, in The Commercialisation
+    of Indigenous Natural Plant Products in Namibia; Venture Publications, 2014; ISBN 978-99916-852-6-7'
   resource: https://the-eis.com/elibrary/sites/default/files/downloads/literature/Indigenous%20Plant%20Products%20in%20Namibia.pdf
+- id: prota-marama2006
+  title: L. J. G. van der Maesen — Tylosema esculentum; PROTA, edited by M. Brink and G. Belay,
+    2006; Pl@ntUse article revision 198613
+  resource: https://plantuse.plantnet.org/en/Tylosema_esculentum_%28PROTA%29
+- id: modi-mabhaudhi2016
+  title: A. T. Modi and T. Mabhaudhi — Developing a research agenda for promoting underutilised,
+    indigenous and traditional crops; WRC Report KV 362/16, November 2016, pp. 100–102
+  resource: https://www.wrc.org.za/wp-content/uploads/mdocs/KV362_172.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -63,3 +69,17 @@ On 2027-01-01, downloaded the original book and read its title/publication pages
 A further archive request returned a rate-limit page; no PDF was recovered and no further archive retry was made. Candidate current government URLs failed certificate verification rather than returning usable source content. No settings were taken from those responses. Secondary planting-depth retellings differ in their wet/dry condition, so the original production guidance remains a priority. The recovered chapter improves attribution but does not resolve that operational gap.
 
 [^chimwamurombe2014]: [Percy Chimwamurombe — Chapter 8: Marama (Tylosema esculentum), pp. 113–115, in The Commercialisation of Indigenous Natural Plant Products in Namibia; Venture Publications, 2014; ISBN 978-99916-852-6-7](https://the-eis.com/elibrary/sites/default/files/downloads/literature/Indigenous%20Plant%20Products%20in%20Namibia.pdf).
+
+<a id="propagation-lineage-follow-up"></a>
+
+## Propagation source lineage
+
+On 2027-01-01, retrieved the original PROTA entry from Pl@ntUse as HTML after the older host failed. Read its propagation, growth, harvest, handling, prospects, bibliography and author/citation sections. The author is L. J. G. van der Maesen; the entry is dated 2006 and the displayed revision is 198613. The [decision guide](../guides/marama-seed-and-water-decisions.md#prota-soak) retains its categorical soaking warning as an attributed disagreement, not a universal treatment result. Its preliminary laboratory sprout statement supplies no home vegetative-propagation method.[^prota-marama2006]
+
+Also downloaded the original WRC report and read its title, executive summary and complete marama entry, printed pp. 100–102. Its listed origins include PROTA, a distribution review and other studies; this is a synthesis, not a new planting trial. Comparison shows that PROTA places its early-germination account in Kenyan field experiments, while the WRC text presents emergence without that local qualification. Neither account supplies an operational sowing depth. No emergence deadline, harvest age, tuber weight, nutrient value, storage life or global adaptation recommendation is adopted from these entries.[^modi-mabhaudhi2016]
+
+The remaining decisions need original trial methods and locally applicable outcomes. Source count must not substitute for those inputs; sprout feasibility is not a cutting or tuber-division Procedure. No newly supplied observation, field verification or complete growing route is recorded.
+
+[^prota-marama2006]: [L. J. G. van der Maesen — Tylosema esculentum, PROTA, 2006](https://plantuse.plantnet.org/en/Tylosema_esculentum_%28PROTA%29).
+
+[^modi-mabhaudhi2016]: [A. T. Modi and T. Mabhaudhi — Developing a research agenda for promoting underutilised, indigenous and traditional crops; WRC KV 362/16, November 2016](https://www.wrc.org.za/wp-content/uploads/mdocs/KV362_172.pdf).
