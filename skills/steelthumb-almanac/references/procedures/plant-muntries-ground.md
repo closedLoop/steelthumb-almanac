@@ -74,7 +74,7 @@ steelthumb:
 
 ## Resolve the planting plan
 
-Use correctly identified [muntries](../crops/muntries.md) nursery stock with a recorded supplier and clone where known. Choose a locally suitable planting period and site, resolve spacing for the actual groundcover or [trellis](train-muntries-trellis.md) arrangement, and obtain a soil/drainage and nutrition plan. These inputs are not supplied by the hole dimensions below.
+Use correctly identified [muntries](../crops/muntries.md) nursery stock with a recorded supplier and clone where known. Choose a locally suitable planting period and site, resolve spacing for the actual groundcover or [trellis](train-muntries-trellis.md) arrangement using the [irrigated-layout examples](../guides/muntries-irrigated-layout.md) only within their stated scope, and obtain a soil/drainage and nutrition plan. These inputs are not supplied by the hole dimensions below.
 
 <a id="roots"></a>Bunnings advises gently loosening potting mix to free roots; Tucker Bush advises avoiding root disturbance.[^bunnings-muntries][^tucker-muntries] Confirm how the supplying nursery wants this particular root ball handled before removing the pot. These directions may reflect different operations or stock conditions; the sources do not explain the boundary. Do not treat this task as authority to wash, prune or aggressively tease roots. Record the resolved handling instruction and any deviation.
 

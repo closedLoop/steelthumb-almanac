@@ -2399,6 +2399,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Moringa stenopetala: Kobo irrigation experiment](guides/moringa-stenopetala-kobo-irrigation.md): Research design and transfer limits for a species-specific supplemental-irrigation study.
 - [Mountain pepper site and heat-stress checks](guides/mountain-pepper-care.md): Tasmanian home-growing guidance and a supplier-scoped symptom check.
 - [Mungbean storage: pests, moisture and evidence limits](guides/mungbean-storage-evidence.md): Distinguish seed preservation research from a complete household grain-storage method.
+- [Muntries irrigated-trellis layout decisions](guides/muntries-irrigated-layout.md): Contextual orchard spacing examples, wind exposure and water-recording guidance with local limits.
 - [Muntries pollination: why stock identity matters](guides/muntries-pollination.md): Controlled-cross evidence and a cautious diagnostic path for poor fruit set.
 - [Murnong establishment evidence](guides/murnong-establishment-evidence.md): Distinguish dormant-tuber findings from complete nursery and food-production protocols.
 - [Murray's wattle propagation and site evidence](guides/murrays-wattle-growing.md): Distinct seed-treatment accounts, supplier sowing scope and unresolved nursery and food routes.

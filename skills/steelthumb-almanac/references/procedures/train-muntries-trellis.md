@@ -57,7 +57,7 @@ steelthumb:
 
 # Train established muntries on a low trellis
 
-Use for an already established, identified [muntries plant](../crops/muntries.md). Resolve planting and nutrition separately. Have a stable support and suitable ties ready; anchoring, wire gauge and structural loads are not specified by the source. Do not treat this as a construction certification or an automatic planter layout.
+Use for an already established, identified [muntries plant](../crops/muntries.md). Resolve planting and nutrition separately; [irrigated-layout examples](../guides/muntries-irrigated-layout.md) distinguish plant distances from support dimensions. Have a stable support and suitable ties ready; anchoring, wire gauge and structural loads are not specified by the source. Do not treat this as a construction certification or an automatic planter layout.
 
 1. <a id="height"></a><a id="wires"></a>Use a 1 m vertical support with wires about 10–20 cm apart.[^tucker-muntries]
 2. <a id="weave"></a>Carefully guide branches through and along it, securing with ties where needed.[^tucker-muntries] Stop if a branch cannot be positioned without damage; seek nursery advice rather than forcing it.
@@ -67,6 +67,6 @@ Use for an already established, identified [muntries plant](../crops/muntries.md
 
 Check the training after growth and weather events: look for slipping branches, tight ties and crowding, then adjust the support or ties without forcing stems. These are editorial inspection steps, not reported trial outcomes. The supplier places trellised-plant pruning just before winter.[^tucker-muntries] It does not give a cut position or removal fraction; obtain a local pruning demonstration before substantial cutting. Do not export this seasonal wording as a worldwide month.
 
-Trellising does not establish fruit set. If flowers produce little fruit, work through [pollination questions](../guides/muntries-pollination.md). Record actual observations before changing multiple inputs. Mature load, planter size and physical fruit picking remain [open](../sources/muntries-research.md).
+Trellising does not establish fruit set. If flowers produce little fruit, work through [pollination questions](../guides/muntries-pollination.md). Record actual observations before changing multiple inputs. Mature load and planter size remain [open](../sources/muntries-research.md); the [hand-harvest task](harvest-muntries.md) now supplies scoped collection guidance.
 
 [^tucker-muntries]: [Tucker Bush — Muntries, Kunzea pomifera, undated supplier page](https://tuckerbush.com.au/muntries-kunzea-pomifera/).

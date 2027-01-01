@@ -75,3 +75,7 @@ On 2027-01-01, read the original six-page PIRSA fact sheet, particularly p. 4 Fl
 The [hand-harvest task](../procedures/harvest-muntries.md) owns four new claims. No source images, historical prices, variety-rights status, yield figure, chemical instruction or water-stress recommendation was adopted. Readiness uncertainty is retained. Collection guidance is not a washing, freezing or preservation protocol; the source's qualitative cool-chain language lacks measured endpoints. Existing nursery, trellis and pollination claims were not re-audited in this pass.
 
 [^pirsa-muntries2006]: [Anthony Hele; updated by Carolyn Schultz with Yvonne Latham, Maarten Ryder and Marie O’Hanlon — Muntries production, PIRSA Fact Sheet 13/03, updated March 2006](https://ausbushfoods.com/bushfoodsonline/reports/Fact%20Sheets/pirsamuntries_prod.pdf).
+
+## Irrigated-layout follow-up
+
+On 2027-01-01, reinspected PIRSA printed p. 2 Orchard layout and p. 3 Wind protection and Water requirements.[^pirsa-muntries2006] The [layout guide](../guides/muntries-irrigated-layout.md) owns four new claims, retaining irrigation and trellis assumptions. Row and within-row distances remain distinct; no trial optimum, economic return, density-derived yield, windbreak dimensions or irrigation threshold is inferred. Tentative water-stress suggestions were not adopted as operational instructions. Existing trellis/planting pages gained navigation and the stale physical-harvest gap was corrected; their earlier claim records were unchanged.
