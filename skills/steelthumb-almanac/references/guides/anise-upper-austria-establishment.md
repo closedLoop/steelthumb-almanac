@@ -158,3 +158,5 @@ Record preparation, observed weed emergence, final cultivation and sowing dates 
 The existing [care](../procedures/tend-anise.md) and [harvest](../procedures/harvest-anise.md) pages describe separately sourced guidance. Regional nutrition, water settings, weed-control execution and physical harvest/drying still need a coherent matching plan. No fertilizer rate, pesticide use, yield guarantee or safe storage endpoint is supplied by this addition. Containers, greenhouse and hydroponic/aquaponic/aeroponic production remain separate research tasks. [Source inspection and limitations](../sources/anise-austria-research.md).
 
 [^lk-ooe-anise2026]: [Patrick Falkensteiner and Hubert Köppl, Landwirtschaftskammer Oberösterreich — Anis: Anbau und Kulturanleitung; February 2026](https://stmk.lko.at/media.php?filename=download%3D%2F2026.03.10%2F1773126233621763.pdf&rn=Anis+2026.pdf).
+
+[Two Egyptian field experiments](anise-egypt-field-irrigation.md) provide a separate regional comparison. Their hill geometry and drip schedules are not missing inputs for this Austrian method.

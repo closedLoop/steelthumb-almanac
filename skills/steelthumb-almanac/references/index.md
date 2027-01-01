@@ -2380,6 +2380,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
 - [Illawarra plum: stock sex and edible part](guides/illawarra-plum-food-and-pollination.md): Selection and investigation questions without inferring a complete production or seed-food route.
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
+- [Interpret Egyptian anise field-irrigation methods](guides/anise-egypt-field-irrigation.md): Two separately scoped field trials with shared layout and different irrigation runtimes.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret gooseberry storage and affected-fruit evidence](guides/gooseberry-storage-evidence.md): Historical cultivar observations, commercial-quality context and limits of mildew-specific food advice.
 - [Interpret Kenyan teff trial methods](guides/teff-kenya-trial-methods.md): Plot geometry, flowering and moisture-sampling conventions with unresolved maturity and measurement inputs.
@@ -2776,6 +2777,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Edamame: inspected regional sources](sources/edamame-research.md): Japanese source translation, illustrated planter guidance and Utah differences.
 - [Egusi melon: identity, production and Benin field study](sources/egusi-melon-research.md): Inspected originals and boundaries between Citrullus egusi and other seed crops.
 - [Egusi-itoo: taxonomy and growing evidence](sources/egusi-itoo-research.md): Current synonymy, regional field methods and unresolved supplier identity.
+- [Egyptian anise experiments: inspected methods](sources/anise-egypt-research.md): Original method inspection, access provenance and limitations on irrigation interpretation.
 - [Einkorn: inspected sources](sources/einkorn-research.md): Initial German field evidence and unresolved regional and household tasks.
 - [Elderberry research: species pruning regimes, cyanogenic distribution, and low-acid food safety](sources/elderberry-research.md): Inspected extension guides, cyanogenic glycoside assays, botanical taxonomy, and food-preservation advisories covering Sambucus canadensis vs. S. nigra.
 - [Emmer: inspected sources](sources/emmer-research.md): German field guidance, Vermont trial evidence and Ethiopian household emmer-processing context.

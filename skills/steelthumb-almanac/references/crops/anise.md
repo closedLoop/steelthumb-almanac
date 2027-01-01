@@ -73,3 +73,7 @@ Named cultivars, market trials, Mediterranean/West Asian/North African and South
 ## Upper Austrian field planning
 
 [Regional establishment targets and false-seedbed sequence](../guides/anise-upper-austria-establishment.md) extend the field-spice scope. Matching layout, water/feed and harvest/drying inputs remain open.
+
+## Egyptian field evidence
+
+[El-Maghara and Ali Mubarak Farm methods](../guides/anise-egypt-field-irrigation.md) retain separate stock origins and irrigation durations. These experiments do not establish a universal timer, salinity limit or complete household route.
