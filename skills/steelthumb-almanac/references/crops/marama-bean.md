@@ -56,7 +56,7 @@ steelthumb:
 
 <a id="raw-seed"></a>ECHO advises against eating the seeds raw.[^echo-marama]
 
-Use correctly identified cultivated seed with its origin retained. This profile concerns a candidate home-food crop, not a promise of dependable production. “Marama” and “morama” are navigation names here; community-specific names and practices need directly attributed sources. No wild identification or collecting protocol is supplied.
+Use correctly identified cultivated seed with its origin retained. This profile concerns a candidate home-food crop, not a promise of dependable production. [Attributed regional names and trial-participant credit](../guides/marama-namibia-context.md) are now available; community-specific practices still need further sources. No wild identification or collecting protocol is supplied.
 
 ## Quick reference
 

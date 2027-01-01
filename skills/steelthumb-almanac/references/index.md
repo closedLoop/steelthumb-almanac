@@ -2405,6 +2405,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
 - [Manna wattle identity and propagation evidence](guides/manna-wattle-growing.md): Taxonomic scope, sowing experiment and limitations of seed imaging.
 - [Marama seed and water decisions](guides/marama-seed-and-water-decisions.md): Preserve contrasting seed-water treatments and distinguish vegetative experiments from food production.
+- [Marama: attributed Namibian context](guides/marama-namibia-context.md): Names, participating-grower credit and product-development scope from an inspected Namibian chapter.
 - [Mashua container and winter decisions](guides/mashua-container-decisions.md): What inspected guidance supports and what is needed before a container food crop.
 - [Medlar regional evidence and planting decisions](guides/medlar-regional-decisions.md): Maritime and North Central US advice with trial exclusions and graft-depth conflict retained.
 - [Microgreen seedling failure: observations before diagnosis](guides/microgreen-seedling-failure.md): Distinguish failed emergence, damaged stems and uncertain surface growth before choosing a response.

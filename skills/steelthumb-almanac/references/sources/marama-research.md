@@ -22,6 +22,11 @@ sources:
     to Water Deficit Conditions; International Journal of Agricultural Research 3:155–160,
     2008
   resource: https://scialert.net/fulltext/?doi=ijar.2008.155.160
+- id: chimwamurombe2014
+  title: 'Percy Chimwamurombe — Chapter 8: Marama (Tylosema esculentum), pp. 113–115, in The
+    Commercialisation of Indigenous Natural Plant Products in Namibia; Venture Publications,
+    2014; ISBN 978-99916-852-6-7'
+  resource: https://the-eis.com/elibrary/sites/default/files/downloads/literature/Indigenous%20Plant%20Products%20in%20Namibia.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -37,7 +42,7 @@ Downloaded the original 172-page Takundwa dissertation. Read the title/date, Sec
 
 Read Travlos and Karamanos's original HTML abstract, introduction, methods, results discussion and conclusions.[^travlos2008] Embedded table images were not independently inspected, so no quantitative response or optimum was adopted. The [decision guide](../guides/marama-seed-and-water-decisions.md) uses only the stated vegetative scope.
 
-SANBI PlantZAfrica could not be retrieved through the web tool or direct request (blocked response). FarmBoss was used to locate the 2014 DAFF brochure; its estimates and quotations are not primary evidence. The archive returned a rewritten extraction, while direct PDF retrieval failed, so the brochure's planting and water settings remain unadopted. Obtain an original accessible copy before turning them into a task. A 2011 Chimwamurombe article was opened and its introductory marama sections read; no claim from it is adopted. The Namibian plant-products chapter, later reviews and community-led cultivation sources remain research leads, not completed cultural coverage.
+SANBI PlantZAfrica could not be retrieved through the web tool or direct request (blocked response). FarmBoss was used to locate the 2014 DAFF brochure; its estimates and quotations are not primary evidence. The archive returned a rewritten extraction, while direct PDF retrieval failed, so the brochure's planting and water settings remain unadopted. Obtain an original accessible copy before turning them into a task. A 2011 Chimwamurombe article was opened and its introductory marama sections read; no claim from it is adopted. The Namibian plant-products chapter was initially a lead and is now inspected as recorded below. Later reviews and community-led cultivation sources still need further work; cultural coverage is incomplete.
 
 Next resolve the seed-treatment disagreement using stock-specific methods and outcomes; verify the original field planting guidance, local water/nutrients, pollination/seed set, root and seed harvest, and food processing. Preserve cultural authorship when extending the food context. No supplied FieldReport or complete production route is asserted.
 
@@ -48,3 +53,13 @@ Next resolve the seed-treatment disagreement using stock-specific methods and ou
 [^takundwa2014]: [Mutsa M. Takundwa — Domestication in Marama Bean (Tylosema esculentum): Agronomy, Phenotypic and Molecular Characterization for its Improvement; University of Namibia PhD dissertation, March 2014](https://repository.unam.edu.na/bitstream/handle/11070/1605/Takundwa2014.pdf).
 
 [^travlos2008]: [I. S. Travlos and A. J. Karamanos — Growth Responses of Marama Bean (Tylosema esculentum) to Water Deficit Conditions; International Journal of Agricultural Research 3:155–160, 2008](https://scialert.net/fulltext/?doi=ijar.2008.155.160).
+
+<a id="namibian-chapter-follow-up"></a>
+
+## Namibian chapter follow-up
+
+On 2027-01-01, downloaded the original book and read its title/publication pages and all of Chapter 8, printed pp. 113–115.[^chimwamurombe2014] The [context guide](../guides/marama-namibia-context.md) retains names, participant credit and prototype status. No photo, nutrient comparison, harvest-age interval or pollination claim is reproduced. The chapter supplies no complete planting method. Its author also wrote the previously opened 2011 article; those accounts should not be counted as independent confirmation.
+
+A further archive request returned a rate-limit page; no PDF was recovered and no further archive retry was made. Candidate current government URLs failed certificate verification rather than returning usable source content. No settings were taken from those responses. Secondary planting-depth retellings differ in their wet/dry condition, so the original production guidance remains a priority. The recovered chapter improves attribution but does not resolve that operational gap.
+
+[^chimwamurombe2014]: [Percy Chimwamurombe — Chapter 8: Marama (Tylosema esculentum), pp. 113–115, in The Commercialisation of Indigenous Natural Plant Products in Namibia; Venture Publications, 2014; ISBN 978-99916-852-6-7](https://the-eis.com/elibrary/sites/default/files/downloads/literature/Indigenous%20Plant%20Products%20in%20Namibia.pdf).

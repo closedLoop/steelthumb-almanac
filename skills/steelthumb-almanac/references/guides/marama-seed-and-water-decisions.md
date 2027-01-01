@@ -104,7 +104,7 @@ A controlled water experiment can inform questions about early growth without es
 
 If emergence fails, retain the lot label and record treatment, elapsed time, sowing placement and whether the medium drains. Compare these with the producer’s method before retreating seed or changing watering. If seedlings deteriorate, inspect water delivery and drainage and seek diagnosis; a wet medium or slow emergence alone does not establish the cause. Follow the same marked sample after the agreed change and record the actual outcome.
 
-Blocking inputs remain: a usable abrasion endpoint, germination-versus-emergence criteria, sowing depth, retained plant layout, water delivery, later care and food harvest. [Source notes](../sources/marama-research.md) identify the unresolved primary leads. This is a decision guide, not a completed Procedure or proof of failure in any region.
+Blocking inputs remain: a usable abrasion endpoint, germination-versus-emergence criteria, sowing depth, retained plant layout, water delivery, later care and food harvest. [Source notes](../sources/marama-research.md) identify the unresolved primary leads. The [Namibian context guide](marama-namibia-context.md) adds attribution without filling these operational gaps. This is a decision guide, not a completed Procedure or proof of failure in any region.
 
 [^echo-marama]: [ECHO — Tylosema esculentum, Marama Bean, Plant Information Sheet; undated](https://assets-global.echocommunity.org/pdf/9e6b7a74-93c9-428e-928a-00b6dcb65d63/en/tylosema-esculentum.pdf?v=04a39a959a025e057db3a225f02830e4).
 
