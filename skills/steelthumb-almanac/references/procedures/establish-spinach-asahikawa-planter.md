@@ -101,7 +101,7 @@ Thin crowded, poorly growing seedlings in stages, reaching 10 cm between plants 
 
 Record the retained stand after thinning. For uneven emergence, first inspect for displaced seed, crusting or dry areas and compare with the placement and watering record; these are editorial checks, not a diagnosis or a sourced treatment. Avoid repeatedly adding water without checking the medium. Persistent failure needs packet-specific germination information and local assessment before resowing.
 
-Continue the agreed nutrient and water plan. The [existing harvest reference](harvest-spinach.md) is a disclosed UK/Utah transfer, not an Asahikawa harvest schedule. This route does not establish winter survival, bolting resistance, nutrient dosage or hydroponic suitability. Keep its settings separate from the [UK and Utah establishment alternatives](plant-spinach.md).
+Continue the agreed nutrient and water plan. The [existing harvest reference](harvest-spinach.md) is a disclosed UK/Utah transfer, not an Asahikawa harvest schedule. A [Japanese whole-plant cutting alternative](harvest-spinach-japan-whole.md) is also available, with a disclosed warm-temperate garden-to-planter transfer. This route does not establish winter survival, bolting resistance, nutrient dosage or hydroponic suitability. Keep its settings separate from the [UK and Utah establishment alternatives](plant-spinach.md).
 
 [Source inspection and missing inputs](../sources/spinach-asahikawa-research.md).
 

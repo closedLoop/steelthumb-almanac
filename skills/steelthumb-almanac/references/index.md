@@ -1541,6 +1541,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest white Guinea yam tubers carefully](procedures/harvest-white-yam-tubers.md): Manual lifting and separation adapted from IITA harvest management.
 - [Harvest white-lupin grain for assessment](procedures/harvest-white-lupin.md): Harvest-stage recognition, labeled collection and postharvest limits.
 - [Harvest whitecurrants](procedures/harvest-whitecurrant.md): Cultivar-dependent whole-truss or individual-fruit picking.
+- [Harvest whole spinach plants using Japanese garden guidance](procedures/harvest-spinach-japan-whole.md): Stage-based whole-plant cutting, with a separate branch for low-growing autumn plants.
 - [Harvest yacon storage roots in the Peruvian field route](procedures/harvest-yacon-andes.md): INIA field readiness and manual separation of edible roots from propagation crowns.
 - [Harvest yardlong-bean pods](procedures/harvest-yardlong-bean-pods.md): Immature-stage selection and careful physical picking across explicitly separate source contexts.
 - [Harvest young aibika tips](procedures/harvest-aibika-tips.md): Repeated shoot-tip harvest from an established identified edible-leaf plant.
@@ -2701,6 +2702,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese plum research: Japanese breeder and regional guidance](sources/japanese-plum-japan-research.md): NARO cultivar prose and a visually inspected Yamanashi compatibility matrix.
 - [Japanese plum research: Yilan red-fleshed plum](sources/japanese-plum-yilan-research.md): Ministry-hosted regional thinning guidance with explicit material and harvest-purpose scope.
 - [Japanese Quince (Chaenomeles spp.) Research Register](sources/japanese-quince-research.md)
+- [Japanese spinach harvest and container evidence](sources/spinach-japan-harvest-research.md): Separate harvest cues, a supported whole-plant cut and unresolved product-specific container inputs.
 - [Jerusalem artichoke source notes](sources/jerusalem-artichoke-research.md): Inspected sources, regional limits, exclusions, and unresolved grow-bag evidence.
 - [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.
