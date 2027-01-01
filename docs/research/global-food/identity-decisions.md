@@ -63,3 +63,7 @@ The 159-crop expansion keeps ambiguous trade and common names separated into dis
 ## Western golden currant discovery, 2026-12-31
 
 Added [western golden currant](../../../skills/steelthumb-almanac/references/crops/golden-currant.md) as `golden-currant`, status `researching`, with [partial-route review](golden-currant-review.md). The inspected landscape source uses Ribes aureum var. aureum; OSU flags confusion with Ribes odoratum nursery names. This does not settle modern taxonomic synonymy or identify all named clove-currant cultivars. The `currant` umbrella remains queued and unlinked. No distinct-species count or completed fruit route follows from this new candidate.
+
+### Golden currant Kew mapping follow-up, 2026-12-31
+
+Original POWO records now inspected: var. aureum is accepted; Ribes odoratum is a synonym of accepted var. villosum in Kew/WCVP 2026. The [dated claim](../../../skills/steelthumb-almanac/references/crops/golden-currant.md#kew-taxonomy) owns this mapping. This resolves the named-authority lookup from the prior entry, not nursery-stock identity or interchangeability of growing methods. No additional species is counted and the currant umbrella remains open.

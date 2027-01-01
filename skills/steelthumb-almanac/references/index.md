@@ -1878,6 +1878,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sun-dry partially dried shelled maize on a sheet](procedures/sun-dry-shelled-grain-maize.md): FAO smallholder drying actions with local conditions and endpoint requirements left explicit.
 - [Support naranjilla plants and fruiting branches](procedures/support-naranjilla.md): Individual supports for Ecuadorian field-grown juice naranjilla, with a separate branch-propping option.
 - [Support young Masui Dauphine fruiting shoots](procedures/support-young-masui-dauphine-fruiting-shoots.md): Seasonal support and tipping after young horizontal arms have been established.
+- [Tend a newly planted western golden currant](procedures/tend-new-golden-currant.md): Mulch and moisture follow-up after planting an identified shrub; planting geometry remains unresolved.
 - [Tend ajwain through establishment](procedures/tend-ajwain-india.md): Weeding, thinning and moisture checks without invented field-to-pot conversions.
 - [Tend and harvest celtuce stems](procedures/tend-and-harvest-celtuce.md): Moisture and nutrient decisions followed by single stem harvest.
 - [Tend and harvest DB3 African eggplant fruit](procedures/tend-and-harvest-db3-african-eggplant.md): Regional moisture priorities and physical cutting with selected market stage.

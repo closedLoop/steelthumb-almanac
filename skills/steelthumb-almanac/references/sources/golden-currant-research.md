@@ -15,6 +15,15 @@ sources:
   title: UC Master Gardener Program of Sonoma County — Ribes spp. (Currants and Gooseberries), September
     2023
   resource: https://www.ucanr.edu/site/mg-sonoma/ribes-spp-currants-and-gooseberries
+- id: kew-aureum-var
+  title: Royal Botanic Gardens, Kew — POWO, Ribes aureum var. aureum (WCVP 2026; accessed 2026-12-31)
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77223918-1
+- id: kew-odoratum
+  title: Royal Botanic Gardens, Kew — POWO, Ribes odoratum H.L.Wendl. (WCVP 2026; accessed 2026-12-31)
+  resource: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792883-1
+- id: egc-golden
+  title: Each Green Corner — Golden Currant Plant Guide (undated two-page PDF)
+  resource: https://www.eachgreencorner.org/wp-content/uploads/2023/07/Golden-Currant-Plant-Guide.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -25,13 +34,22 @@ steelthumb:
 Inspected 2026-12-31. Original summaries are MIT; external texts and images retain their owners' rights. No external text, image or source PDF is bundled.
 
 - Stephen Love, University of Idaho: read the full Western Native Plants page, especially Cultural Requirement, Fruit and Cultivars. It is an undated landscape account, not a replicated food-production trial. The institutional host and named author are distinguished. Adopted only the claims linked from the crop and maintenance pages.[^love-golden]
-- Oregon State: read the profile and variety/name-warning bullets. Source-specific taxonomy is retained; no contemporary global synonym authority or nursery-stock inspection is implied.[^osu-golden]
+- Oregon State: read the profile and variety/name-warning bullets. Source-specific taxonomy was retained in the initial review; the Kew follow-up below now adds a current name mapping. Nursery stock was not inspected.[^osu-golden]
 - UC Sonoma: read the full September 2023 article. Its stated ornamental scope prevents using it as a fruit-production protocol.[^uc-sonoma-ribes]
 
 Unadopted leads: USDA golden-currant guides and FEIS appeared in discovery results but were not opened; their seed treatments and historical cultural uses are not established here. Love's underlying propagation references were not inspected. No chemical cutting treatment, seed-storage specification or comparative cultivar recommendation is supplied.
 
-Next work: reconcile western and clove-currant taxon names with a current botanical authority and identified nursery material; obtain a complete fruit-garden establishment/harvest source; inspect local pollination, pruning and rust-site guidance. Investigate named communities' food practices only through attributable sources, without turning a native-range map into cultural-use evidence. [Crop hub](../crops/golden-currant.md).
+Next work: use the Kew mapping below while confirming identified nursery material; obtain a complete fruit-garden establishment/harvest source; inspect local pollination, pruning and rust-site guidance. Investigate named communities' food practices only through attributable sources, without turning a native-range map into cultural-use evidence. [Crop hub](../crops/golden-currant.md).
 
 [^love-golden]: [Stephen Love, University of Idaho — Golden Currant in the Landscape (undated; Western Native Plants)](https://cwelwnp.usu.edu/westernnativeplants/plantlist_view.php?id=77&name=ribesaureumvaraureum).
 [^osu-golden]: [Oregon State University Landscape Plants — Ribes aureum (undated)](https://landscapeplants.oregonstate.edu/plants/ribes-aureum).
 [^uc-sonoma-ribes]: [UC Master Gardener Program of Sonoma County — Ribes spp. (Currants and Gooseberries), September 2023](https://www.ucanr.edu/site/mg-sonoma/ribes-spp-currants-and-gooseberries).
+
+## Taxonomy and aftercare follow-up, 2026-12-31
+
+Read the original POWO accepted-name records for the species and both relevant varieties, plus the odoratum synonym record. The [crop claim](../crops/golden-currant.md#kew-taxonomy) records that treatment, not a global assertion that alternative floras are wrong. Named cultivar assignment and actual nursery identity remain separate. Kew credits IPNI/WCVP 2026; its database content is attributed under the linked source terms, while these short original summaries remain MIT.[^kew-aureum-var][^kew-odoratum]
+
+Read both pages of Each Green Corner's PDF, particularly the Planting Guide. Adopted only mulch and initial-water claims for the [aftercare task](../procedures/tend-new-golden-currant.md). No author or revision date appears in the document; a URL folder date is not a verified publication date. Its source list names Calscape and two article titles without fully identifying the latter. Calscape returned an error in both browser and direct retrieval, so independent confirmation remains pending. No seed-temperature optimum, cold limit, fruiting timetable, nutrient rule or pruning protocol was adopted.[^egc-golden]
+[^kew-aureum-var]: [Royal Botanic Gardens, Kew — POWO, Ribes aureum var. aureum (WCVP 2026; accessed 2026-12-31)](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77223918-1).
+[^kew-odoratum]: [Royal Botanic Gardens, Kew — POWO, Ribes odoratum H.L.Wendl. (WCVP 2026; accessed 2026-12-31)](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792883-1).
+[^egc-golden]: [Each Green Corner — Golden Currant Plant Guide (undated two-page PDF)](https://www.eachgreencorner.org/wp-content/uploads/2023/07/Golden-Currant-Plant-Guide.pdf).
