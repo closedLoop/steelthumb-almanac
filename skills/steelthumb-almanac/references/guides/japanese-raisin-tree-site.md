@@ -80,7 +80,7 @@ Editorial observation plan: distinguish a tree that never flowered from flowers 
 
 For seeds, first compare the [treatment and test-basis evidence](japanese-raisin-tree-seed-evidence.md). Select the route with the nursery, then obtain its complete material selection, preparation, medium, moisture, environment, readiness and aftercare instructions. A list of propagation methods cannot supply those missing settings. Do not transpose calendar seasons to another hemisphere without local evidence.
 
-[Source notes](../sources/japanese-raisin-tree-research.md) retain inspection boundaries. Harvest and established controlled-system production are still unresolved.
+[Source notes](../sources/japanese-raisin-tree-research.md) retain inspection boundaries. [Stalk assessment and picking](../procedures/harvest-japanese-raisin-tree.md) are now documented; food handling and established controlled-system production remain unresolved.
 
 
 [^osu-hovenia]: [Oregon State University — Hovenia dulcis, Landscape Plants; undated](https://landscapeplants.oregonstate.edu/plants/hovenia-dulcis).

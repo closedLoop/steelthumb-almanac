@@ -1739,6 +1739,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
+- [Pick Japanese raisin tree stalks](procedures/harvest-japanese-raisin-tree.md): Stage assessment and collection of edible stalks from identified cultivated trees; storage remains unresolved.
 - [Pick kale leaves using Kenyan SHEP guidance](procedures/harvest-kale-kenya.md): Repeated lower-leaf picking with a retained top and partial leaf stalk.
 - [Pick lemon myrtle leaves for culinary use](procedures/pick-lemon-myrtle-leaves.md): Supplier-scoped picking from established culinary stock; drying and storage are unresolved.
 - [Pick mature dried Australian bush tomato](procedures/pick-australian-bush-tomato.md): Physical collection from authenticated Solanum centrale, excluding green fruit and leaving food processing separate.

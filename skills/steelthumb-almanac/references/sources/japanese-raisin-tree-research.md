@@ -32,6 +32,13 @@ sources:
     northern Thailand, 1. The fruits, seeds and seedlings of Hovenia dulcis Thunb.
     (Rhamnaceae), Natural History Bulletin of the Siam Society 44:41–52
   resource: https://cdn.forru.org/publications/files/forru-0000018-0001-en.pdf
+- id: crfg-raisin1996
+  title: California Rare Fruit Growers — Raisin Tree, Fruit Facts; copyright 1996,
+    webpage revision unspecified
+  resource: https://crfg.org/homepage/library/fruitfacts/raisin-tree/
+- id: wa-raisin
+  title: Rare Fruit Club WA — Hovenia dulcis; undated
+  resource: https://rarefruitclub.au/wp/fruit-trees/hovenia-dulcis/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -77,3 +84,15 @@ Also read Owen Johnson's 2024 H. dulcis article in Trees and Shrubs Online as co
 [^forru-hovenia]: [FORRU–Chiang Mai University — Hovenia dulcis Thunb. (RHAMNACEAE) – Mhon Hin; undated species page](https://www.forru.org/species/hovenia-dulcis?from=seedlings).
 
 [^kopachon-hovenia1996]: [Siriporn Kopachon and colleagues (1996) — Forest restoration research in northern Thailand, 1. The fruits, seeds and seedlings of Hovenia dulcis Thunb. (Rhamnaceae), Natural History Bulletin of the Siam Society 44:41–52](https://cdn.forru.org/publications/files/forru-0000018-0001-en.pdf).
+
+## Harvest follow-up
+
+Inspected 2027-01-01: CRFG's full substantive Fruit Facts entry and Rare Fruit Club WA's full crop entry.[^crfg-raisin1996][^wa-raisin] The [picking procedure](../procedures/harvest-japanese-raisin-tree.md) adopts only the named stage, collection and edible-part passages. CRFG's copyright year is not a verified webpage revision date; WA authorship/revision remains unspecified. No claim of current cultivar availability is taken from either page.
+
+Similar CRFG and agroforestry wording is not independent replication; the bibliography's Lee Reich book was not inspected. No thermal seed-treatment recipe, universal maturity interval, nutrient rate, hardiness boundary, self-fertility guarantee or pest-free claim is adopted. WA's fruit-size unit wording was not normalized into a measurement; storage, composition and preservation assertions lack an inspected operational basis here. Ground fall is a phenological cue in these accounts, not validation of food handling.
+
+Read the short Rare Fruit Council Australia March 1986 archival article, credited there to a CRFG newsletter; no additional claim was adopted or independent trial inferred. The UC ANR article and FDA produce-handling page could not be retrieved in this review. Search snippets were not used as source passages. Next inspect applicable fresh-produce handling and crop-specific storage/preparation evidence, plus locally documented picking performance. Physical tree establishment, complete nursery aftercare and controlled-system production remain unresolved.
+
+[^crfg-raisin1996]: [California Rare Fruit Growers — Raisin Tree, Fruit Facts; copyright 1996, webpage revision unspecified](https://crfg.org/homepage/library/fruitfacts/raisin-tree/).
+
+[^wa-raisin]: [Rare Fruit Club WA — Hovenia dulcis; undated](https://rarefruitclub.au/wp/fruit-trees/hovenia-dulcis/).

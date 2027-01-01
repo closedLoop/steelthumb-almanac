@@ -54,7 +54,7 @@ Check [regional identity and provenance](../guides/japanese-raisin-tree-identity
 | Mature space / planting depth / spacing | Obtain local mature dimensions and physical planting instructions before allocating a site. |
 | Water / nutrition / pruning | Local establishment and maintenance guidance remains unresolved. |
 | Flowering failure | Use the [wood-ripening check](../guides/japanese-raisin-tree-site.md#wood); do not infer a cause from absent food production alone. |
-| Harvest / food handling | Edible-part identity is supported above; collection readiness, cleaning and storage remain unresolved. |
+| Harvest / food handling | [Stalk assessment and picking](../procedures/harvest-japanese-raisin-tree.md) are documented; local maturity confirmation, cleaning and storage still need evidence. |
 | Pots / greenhouse / hydroponics / aquaponics / aeroponics | Food-production routes unassessed; no settings transferred from ground guidance. |
 
 This is a partial research profile. [Source boundaries and next research](../sources/japanese-raisin-tree-research.md) distinguish evidence from leads. Cultural practices and global climate suitability remain unassessed.
