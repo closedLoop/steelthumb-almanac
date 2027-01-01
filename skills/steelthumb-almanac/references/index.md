@@ -2130,6 +2130,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start mauka from seed](procedures/start-mauka-seed.md): Grower-scoped surface sowing and nursery follow-up, with a seedling-size handoff.
 - [Start Pinetree W558 jicama indoors](procedures/start-jicama-pinetree.md): Product-scoped seed starting and transplant timing, with later root-production limits.
 - [Start Porto Spineless cardoon](procedures/start-porto-spineless-cardoon.md): Named sowing and transplant settings with an explicit field-care handoff.
+- [Start Russian tarragon from seed](procedures/start-russian-tarragon-seed.md): RHS indoor nursery sequence, with a seed-lot pretreatment check and a separate outdoor handoff.
 - [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
 - [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
 - [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
@@ -2520,6 +2521,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Rocoto field care and wilt investigation](guides/rocoto-field-care.md): Separate commercial support and local watering from research-plot practices.
 - [Root parsley storage evidence](guides/root-parsley-storage-evidence.md): Polish cold-storage conditions and limits of transfer to home equipment.
 - [Roselle: select purpose, material and regional season](guides/roselle-regional-evidence.md): Compare regional evidence before transferring a flowering calendar, irrigation interval or production system.
+- [Russian tarragon: Swedish seed options](guides/russian-tarragon-sweden-seed.md): Separate Swedish supplier sowing branches and the decisions needed before nursery or outdoor use.
 - [Rutabaga in Ontario field production](guides/rutabaga-ontario.md): Regional establishment and harvest controls, with a retained storage-source conflict.
 - [Sea kale blanching and forcing](guides/sea-kale-blanching.md): Light-excluded vegetative shoots, kept separate from the flower-shoot harvest.
 - [Seasonal care decisions for European pears](guides/pear-seasonal-care.md): UK water, mulch, nutrient and pruning decisions linked to establishment and harvest.
@@ -3176,6 +3178,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Inspected regional cultivation sources, crop-purpose decisions and unresolved reporting conflicts.
 - [Rosemary research sources](sources/rosemary-research.md): Original RHS identity and UK cultivation guidance with remaining regional gaps.
 - [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
+- [Russian tarragon: seed-source comparison](sources/russian-tarragon-seed-research.md): Inspection scope and unresolved seed treatment, timing and product metadata differences.
 - [Rutabaga household and commercial storage evidence](sources/rutabaga-storage-research.md): Traced household advice and a separate higher-humidity commercial account.
 - [Rutabaga research sources](sources/rutabaga-research.md): Inspected US, UK, Ontario and Swedish rutabaga guidance with regional differences retained.
 - [Rutgers Raritan and Monmouth research](sources/rutgers-hazelnut-pair-research.md): Named selection and pairing evidence with a retained harvest-date discrepancy.

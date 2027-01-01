@@ -44,7 +44,7 @@ French and Russian tarragon are types of Artemisia dracunculus with different vi
 <a id="material"></a>
 French tarragon is propagated chiefly by cuttings or divisions; purchase plants from a nursery that confirms the intended type.[^usu-tarragon]
 
-This first collection authors French-tarragon growing tasks. Russian tarragon remains a distinct seed-propagation and regional-use research task; it does not inherit the French route automatically. [Mexican tarragon](mexican-tarragon.md) has a separate crop collection. Retain the supplier's exact type label; the sources' naming variants are not converted into a newly asserted cultivar taxonomy.
+The collection separates French-tarragon growing tasks from a [Russian indoor seed task](../procedures/start-russian-tarragon-seed.md) and [Swedish supplier options](../guides/russian-tarragon-sweden-seed.md). Russian tarragon does not inherit the French route automatically. [Mexican tarragon](mexican-tarragon.md) has a separate crop collection. Retain the supplier's exact type label; the sources' naming variants are not converted into a newly asserted cultivar taxonomy.
 
 ## Quick reference
 
@@ -62,7 +62,7 @@ This first collection authors French-tarragon growing tasks. Russian tarragon re
 
 [Grow and harvest](../procedures/grow-french-tarragon.md) · [Sources and regional differences](../sources/tarragon-research.md).
 
-Hot/humid climates, cold continental overwintering, Russian seed culture, perennial division, preservation, regional cuisines and hydro/aqua/aeroponic production remain uncompleted. UK winter shelter is not a controlled-greenhouse production recipe. No medical or nutrient-composition claims are supplied.
+Hot/humid climates, cold continental overwintering, complete Russian seed-to-harvest culture, perennial division, preservation, regional cuisines and hydro/aqua/aeroponic production remain uncompleted. UK winter shelter is not a controlled-greenhouse production recipe. No medical or nutrient-composition claims are supplied.
 
 
 [^rhs-tarragon]: [RHS Advice Team — How to Grow Tarragon](https://www.rhs.org.uk/herbs/tarragon/grow-your-own).

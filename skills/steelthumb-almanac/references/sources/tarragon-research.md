@@ -29,3 +29,7 @@ Next evidence: named nursery material and complete propagation protocol; local w
 
 [^rhs-tarragon]: [RHS Advice Team — How to Grow Tarragon](https://www.rhs.org.uk/herbs/tarragon/grow-your-own).
 [^usu-tarragon]: [Benjamin Hudson and Dan Drost — French Tarragon in the Garden, USU, May 2020](https://extension.usu.edu/yardandgarden/research/french-tarragon-in-the-garden).
+
+## Russian seed-route follow-up
+
+The [seed-source comparison](russian-tarragon-seed-research.md) adds RHS nursery guidance and separate Swedish supplier directions. Seed-lot pretreatment, complete outdoor care and regional use remain unresolved; the earlier French collection is not reclassified as Russian guidance.
