@@ -42,7 +42,7 @@ Start with labeled edible-crop seed. This page does not identify plants collecte
 | Stunted young plants | [Compare cool conditions with root-zone dryness](../procedures/care-for-purslane.md#investigate-small-plants-and-poor-quality-leaves) |
 | Harvest | [Leave a basal section for regrowth](../procedures/harvest-purslane.md#cut) |
 | Unwanted spread | [Seedling versus stem-fragment check](../procedures/care-for-purslane.md#spread) |
-| Hydroponics | [Cyprus NFT experiment](../guides/purslane-cyprus-hydroponic-evidence.md); research evidence, not a complete home system |
+| Hydroponics | [Cyprus NFT studies](../guides/purslane-cyprus-hydroponic-evidence.md), including [later nursery stages](../guides/purslane-cyprus-hydroponic-evidence.md#nursery-2025); research evidence, not a complete home system |
 | Containers / feeding | Pot depth/layout, medium, complete nutrient programme and irrigation volumes remain unresolved |
 
 [Sources](../sources/purslane-research.md). Baby-leaf sowing is not a microgreen protocol. Drought or salt tolerance does not determine a leaf-production irrigation or salinity optimum. No medical claim, universal yield, nutrition table, cultural completeness or food-storage shelf life is established here.

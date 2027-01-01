@@ -74,3 +74,21 @@ UF/IFAS explicitly reports no crop-specific fertilizer recommendation. Its cited
 Care Procedure ratings I/S/F/C/Q/T/D/G/O/N **3/4/4/4/3/3/3/4/4/4**: research **37.5/40**, usefulness **31.25/40**, structure **20/20**, total **88.75/100**. Deductions: regional/cultivar transfer, incomplete feeding and narrow diagnosis → local crop nutrition and pest evidence. Source-catalog extension uses the same scoped inspection standard; no whole-collection re-score or re-review of earlier source passages claimed. No release blocker within the explicit care scope.
 
 Repository and standalone-copy checks passed: **534 documents, 1814 claims, 4018 local references**. All eight care-page claim statements match their bodies. Crop-card links were checked; registry validation passed with **445 candidates, 93 linked profiles, 22 system queues**. `git diff --check` passed. Full OKF/PROV conformance, independent review and field outcomes remain untested.
+
+## Later Cyprus nursery and nutrient-design review — 2026-12-31
+
+Codex author review of working tree after `2e8f5d2`. Prior turn made progress through committed thermometer guidance. Added three descriptive claims to the existing hydroponic guide and extended its source ledger; crop navigation and target next action updated. No new concept type or complete NFT route introduced.
+
+Read the original 2025 publisher HTML methods §§2.1–2.2 and 2.4. Direct local HTML access was denied; browser text was available. Nursery medium basis, first-true-leaf transfer and starter interval were checked against their passages. Paired P/K changes do not isolate either nutrient. No table-derived quantities or outcome claims imported; no supplementary data reviewed. The earlier study's unresolved questions were retained. PMC access to a separate discovery lead showed a browser check and supplied no adopted evidence.
+
+| Changed concept scope | Identity/source/fidelity/conflicts/summary/task/troubleshooting/gaps/structure/navigation | Weighted groups / total |
+| --- | --- | --- |
+| [Hydroponic guide, added section](../../../skills/steelthumb-almanac/references/guides/purslane-cyprus-hydroponic-evidence.md#nursery-2025) | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| [Source ledger, added section](../../../skills/steelthumb-almanac/references/sources/purslane-research.md) | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop, navigation only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+These scores cover the added sections and their dependencies; prior claims are not newly certified. Deductions: nursery environment, sowing placement, media-product details, independent replication and complete system operation remain unresolved. Next evidence: the actual seed lot and NFT channel/flow/root-support instructions, plus complete water-adjusted solution preparation. The guide offers research-stage selection and diagnostic planning, not a full transplant procedure. No known blocker for the scoped descriptive addition.
+
+Reader walk: identify material, distinguish nursery from starter period, retain paired treatments, resolve missing setup before operation, and investigate establishment/root contact/flow before making nutrient attributions. Harvest and food handling remain separately scoped soil-route guidance. Neither Cyprus cultivation nor any global system axis is complete. No firsthand outcomes or yield forecast invented.
+
+Skill reflection: existing rules for units, growth stages, treatment scope and incomplete routes handled this evidence; no skill change warranted. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,003 concepts), canonical and standalone copied-bundle checks (3,004 documents, 9,694 claims, 18,539 local references each), three new claim/body/anchor/footnote checks, two added review links and `git diff --check`. All new claims and scope boundaries were manually compared with original passages. Full specification conformance, replication and global completeness remain untested.

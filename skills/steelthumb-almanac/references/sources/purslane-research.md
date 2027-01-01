@@ -30,6 +30,10 @@ sources:
 - id: uf-purslane
   title: 'Xueyan Zhang, Mary Dixon and Guodong Liu — UF/IFAS HS1484: Purslane'
   resource: https://ask.ifas.ufl.edu/publication/HS1484
+- id: cyprus-purslane-npk2025
+  title: Chrysargyris and Tzortzakis (2025) — Nitrogen, Phosphorus, and Potassium Requirements to Improve
+    Portulaca oleracea L. Growth, Nutrient and Water Use Efficiency in Hydroponics
+  resource: https://www.mdpi.com/2073-4395/15/1/111
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -70,3 +74,11 @@ These sources strengthen [soil-crop care](../procedures/care-for-purslane.md#reg
 
 [^wisconsin-purslane]: [Susan Mahr; updated Bruce Spangenberg, 2025 — Common Purslane, Portulaca oleracea, Wisconsin Extension](https://hort.extension.wisc.edu/articles/common-purslane-portulaca-oleracea/).
 [^uf-purslane]: [Xueyan Zhang, Mary Dixon and Guodong Liu — UF/IFAS HS1484: Purslane](https://ask.ifas.ufl.edu/publication/HS1484).
+
+## Later Cyprus nursery/design inspection
+
+Inspected 2026-12-31: Chrysargyris and Tzortzakis, Agronomy 2025, 15(1), 111; published 4 January 2025. Read original HTML §§2.1–2.2 and 2.4. No tables, supplementary data, outcome estimates or underlying data adopted.[^cyprus-purslane-npk2025]
+
+The [hydroponic guide](../guides/purslane-cyprus-hydroponic-evidence.md#nursery-2025) owns the added nursery and paired-design claims. A locally attempted direct HTML retrieval returned access denial; the browser's original publisher text was available. This is document inspection, not independent replication. The earlier study's unresolved biomass and experimental-unit questions remain open.
+
+[^cyprus-purslane-npk2025]: [Chrysargyris and Tzortzakis (2025) — Nitrogen, Phosphorus, and Potassium Requirements to Improve Portulaca oleracea L. Growth, Nutrient and Water Use Efficiency in Hydroponics](https://www.mdpi.com/2073-4395/15/1/111).
