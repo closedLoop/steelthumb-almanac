@@ -384,6 +384,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prickly Pear (Opuntia ficus-indica Fruit)](crops/prickly-pear.md): Arid-adapted CAM cactus crop grown specifically for sweet, low-acid tunas (cactus pears); separates fruiting orchard nutrition and twist-harvesting from vegetable nopalitos while enforcing cladode curing, chilling-injury limits, and glochid safety.
 - [Proso millet for grain](crops/proso-millet.md): Panicum miliaceum with Indian establishment and Great Plains harvest/emergence evidence.
 - [Pápalo](crops/papalo.md): Fresh-leaf Porophyllum ruderale with supplier sowing and scoped garden care.
+- [Quandong](crops/quandong.md): Santalum acuminatum fruit crop with host-dependent establishment questions.
 - [Quince](crops/quince.md): Common quince for fruit, with a UK ground route and separately attributed Toronto harvest practice.
 - [Quinoa for mature seed](crops/quinoa.md): Home-garden establishment, maturity and seed cleaning with regional climate limits.
 - [Radicchio](crops/radicchio.md): Heading chicory with distinct sowing, transplant, care and harvest references.
@@ -1644,6 +1645,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
 - [Pick cultivated Davidsonia jerseyana fruit](procedures/pick-davidson-jerseyana-fruit.md): A community-garden ripeness and picking route with botanical handling limits.
+- [Pick cultivated quandong fruit](procedures/harvest-quandong.md): A physical harvest task with stock-specific ripening and separate food-handling prerequisites.
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
 - [Pick holy-basil leaves and plan repeated cuts](procedures/harvest-holy-basil-leaves.md): Separate light picking, Rama cutback and another supplier’s full-cut method.
@@ -2274,6 +2276,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Protected winged bean: Japanese trial evidence](guides/winged-bean-protected-japan.md): Ogasawara protected production and an unsuccessful shade treatment, with replication limits.
 - [Purslane: interpreting the Cyprus NFT experiment](guides/purslane-cyprus-hydroponic-evidence.md): Study context and nutrient-comparison limits before designing a home hydroponic route.
 - [Pápalo: interpreting germination evidence](guides/papalo-germination-evidence.md): Mexican accession evidence for investigating variable seed establishment.
+- [Quandong hosts and establishment](guides/quandong-host-and-establishment.md): Select a host arrangement and avoid transferring mature-tree drought assumptions to nursery stock.
 - [Quince ground care and leaf-spot investigation](guides/quince-ground-care.md): Establishment moisture, mulch and preliminary leaf-blight checks for a UK ground-grown tree.
 - [Quince orchard planning in Turkey](guides/quince-turkey-orchard-planning.md): Yalova guidance on layout, season, pollination, irrigation and cultivar-label ambiguity.
 - [Radicchio: Washington winter trial evidence](guides/radicchio-washington-winter-evidence.md): Historical outdoor trial context and cultivar harvestability, with limits on transfer.
@@ -2780,6 +2783,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Proso millet: inspected sources](sources/proso-millet-research.md): Indian and Great Plains field guidance with historical food-use context.
 - [Purslane: sources, regional alternatives and hydroponic limits](sources/purslane-research.md): Supplier, California, Pacific-atoll and Cyprus evidence with preserved conflicts.
 - [Pápalo research sources](sources/papalo-research.md): Species/product identity, inspected instructions and unresolved regional production.
+- [Quandong research sources and gaps](sources/quandong-research.md): Inspected horticultural sources, host-stage distinctions and incomplete growing routes.
 - [Quince container research sources](sources/quince-container-research.md): Book geometry and current RHS care, with source differences preserved.
 - [Quince research sources](sources/quince-research.md): Inspected UK and Toronto guidance, explicit transfers and remaining regional coverage.
 - [Quinoa: inspected sources](sources/quinoa-research.md): Regional garden and Utah trial guidance with unresolved Andean and processing coverage.
