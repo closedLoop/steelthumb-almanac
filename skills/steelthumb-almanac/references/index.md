@@ -2389,6 +2389,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Interpret the Castellón pomegranate variety trial](guides/pomegranate-castellon-trial-evidence.md): What the early trial supports, and why its numerical summaries need caution.
 - [Interpret the He-2 lion’s mane substrate study](guides/lions-mane-he2-substrates.md): Separate culture stages and a documented supplement comparison from unresolved block-production inputs.
 - [Interpret the jute-mallow floating-system study](guides/jute-mallow-floating-study.md): Experimental setup and harvest descriptions, with unresolved commissioning and food-stage evidence.
+- [Interpret the Lokoja jute-mallow hydroponic methods](guides/jute-mallow-lokoja-hydroponics.md): Screen-house drip and NFT study context, manual delivery and unresolved operating inputs.
 - [Interpret the New York rice nursery comparison](guides/rice-nursery-trial-new-york.md): Failed plots, combined treatment differences and unresolved protocol deviations.
 - [Interpret Tibish stock names and flowers](guides/tibish-stock-and-flowers.md): Named accession provenance and a flower-observation distinction, without a fruit-set or growing recipe.
 - [Interpreting New England protected-fig evidence](guides/fig-new-england-trial-evidence.md): Trial fruit counts, comparison limits and production risks without converting them into yield promises.
@@ -2951,6 +2952,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lion’s mane totem research](sources/lions-mane-totem-research.md): Assembly-method separation, local adaptation limits and original inspection.
 - [Lion’s mane: inspected sources](sources/lions-mane-research.md): Supplier kit route, species scope and unresolved rehydration differences.
 - [Little millet: inspected sources](sources/little-millet-research.md): Indian agronomic guidance and attributed farmer-reported processing constraints.
+- [Lokoja jute-mallow hydroponic evidence](sources/jute-mallow-lokoja-research.md): Original methods inspection with product, delivery and assay limitations.
 - [Longan (Dimocarpus longan): Verified Research Sources](sources/longan-research.md)
 - [Loquat Research Sources](sources/loquat-research.md)
 - [Lotus rhizome: initial source review](sources/lotus-rhizome-research.md): Plant identity, Australian establishment advice and a Kentucky container trial with retained limitations.

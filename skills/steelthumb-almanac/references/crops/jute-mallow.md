@@ -64,3 +64,5 @@ This is cultivated leaf-production guidance, not a wild-food identification key;
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
 
 The [original floating-study guide](../guides/jute-mallow-floating-study.md) records experimental setup and sampling stage without authorizing baby-leaf food use or a home nutrient recipe.
+
+The separate [Lokoja screen-house study](../guides/jute-mallow-lokoja-hydroponics.md) reports drip/NFT methods with manual delivery. It does not resolve a complete operating recipe or food-stage approval.

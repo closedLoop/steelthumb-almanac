@@ -136,3 +136,5 @@ A weak stand should first be separated into failed germination, failed root cont
 No nutrient optimum, household yield, raw-leaf authorization, aquaponic compatibility or full greenhouse operating program is established here. The [source inspection](../sources/jute-mallow-floating-research.md) distinguishes the article from the partially accessible thesis and preserves the limits of this review.
 
 [^giro-ferrante-jute2016]: [Andrea Giro and Antonio Ferrante — Yield and quality of Corchorus olitorius baby leaf grown in a floating system, 2016, DOI 10.1080/14620316.2016.1200955](https://www.researchgate.net/publication/305281294_Yield_and_quality_of_Corchorus_olitorius_baby_leaf_grown_in_a_floating_system).
+
+For a distinct Nigerian experimental branch, see [Lokoja drip/NFT methods](jute-mallow-lokoja-hydroponics.md). Its product names and delivery description are not missing inputs that can be inserted into this floating study.
