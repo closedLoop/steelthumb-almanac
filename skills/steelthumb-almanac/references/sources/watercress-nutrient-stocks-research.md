@@ -2,7 +2,7 @@
 type: Source
 title: Watercress nutrient-stock evidence
 description: Original stock recipe, final-volume distinction and unresolved current-product substitution
-  and tank dosing.
+  and EC interpretation.
 status: draft
 sources:
 - id: ctahr-watercress-vc7
@@ -19,9 +19,9 @@ steelthumb:
 
 # Watercress nutrient-stock evidence
 
-Inspected 2027-01-01: downloaded the original VC-7 PDF after web-reader failure. Re-read Fertilizer pp. 9–10, including small-batch instructions, final-volume explanation, dedicated tools, concentrate separation and EC limitations. Visually inspected p. 9 and Figure 11 against the ingredient prose. The [stock task](../procedures/prepare-watercress-nutrient-stocks.md) adopts eight statements and three mass-per-final-volume quantities.[^ctahr-watercress-vc7]
+Inspected 2027-01-01: downloaded the original VC-7 PDF after web-reader failure. Re-read Fertilizer pp. 9–10, including small-batch instructions, final-volume explanation, dedicated tools, concentrate separation and EC limitations. Visually inspected p. 9 and Figure 11 against the ingredient prose. The [stock task](../procedures/prepare-watercress-nutrient-stocks.md) adopts ten statements: three mass-per-final-volume quantities and two separate tank-dose quantities.[^ctahr-watercress-vc7]
 
-No ingredient analysis is inferred merely from N–P–K numbers. The task is conditional on matching the named formulation and actual ingredients. No current Chem-Gro label, product availability or replacement equivalence was established in this inspection. The gallon quantities remain in the publication’s units; no metric conversion is introduced. Numerical tank-dose and EC settings, nutrient optima, acid/ammonium corrections, costs and stock shelf life are not adopted. Current supplier guidance and source-water information are the next inputs for the root-solution handoff.
+No ingredient analysis is inferred merely from N–P–K numbers. The task is conditional on matching the named formulation and actual ingredients. No current Chem-Gro label, product availability or replacement equivalence was established in this inspection. The gallon quantities remain in the publication’s units; no metric conversion is introduced. The p. 10 no-meter dose is retained in tablespoons per gallon of tank water, independently for A and B, for initial fill only. It is not merged with the nearby approximate milliliter/EC example or older handouts. Numerical EC settings, nutrient optima, acid/ammonium corrections, costs and stock shelf life are not adopted. Current supplier guidance and source-water information are the next inputs for the root-solution handoff.
 
 Read Masterblend’s current 8-15-36 Lettuce Formula page, including guaranteed-analysis and Directions for Use text. It calls for water-quality analysis and expert discussion, but does not establish that its product is interchangeable with the bulletin’s Chem-Gro formula or provide a watercress program. The rendered magnesium entry also contains a typographic irregularity. This page is comparison evidence only, not a substitute recipe.[^masterblend-lettuce-product]
 
