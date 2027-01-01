@@ -49,6 +49,7 @@ Keep this crop separate from [turnip](turnip.md). Select labeled root-purpose se
 | Feed | [Soil-test inputs](../procedures/care-for-rutabaga.md#soil-test) and [Minnesota side-dress example](../procedures/care-for-rutabaga.md#side-dress) |
 | Water | [Rain plus irrigation](../procedures/care-for-rutabaga.md#water); inspect actual soil |
 | Harvest | [Root-size cue](../procedures/harvest-rutabaga.md#size), [dig with a fork](../procedures/harvest-rutabaga.md#dig) |
+| Household storage | [Trim and pack in sawdust](../procedures/pack-rutabaga-root-cellar.md), with measured-condition prerequisites; no keeping guarantee. |
 | Containers | Baby-purpose boundary above; dimensions, medium and feed remain incomplete |
 
 [Sow](../procedures/sow-rutabaga.md) · [Care](../procedures/care-for-rutabaga.md) · [Harvest](../procedures/harvest-rutabaga.md) · [Sources](../sources/rutabaga-research.md).

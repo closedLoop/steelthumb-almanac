@@ -1677,6 +1677,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Open Japanese plum anthers at room temperature](procedures/open-japanese-plum-anthers-room-temperature.md): Release pollen from previously separated anthers using the Yamanashi room-temperature branch.
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
+- [Pack rutabagas for household root-cellar storage](procedures/pack-rutabaga-root-cellar.md): OSU sawdust packing with traced Missouri storage targets and an explicit humidity alternative.
 - [Pick anise myrtle leaves](procedures/pick-anise-myrtle-leaves.md): Supplier leaf-selection and plucking guidance, ending before preservation.
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
@@ -2919,6 +2920,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Roselle: inspected sources, conflicts and remaining work](sources/roselle-research.md): Inspected regional cultivation sources, crop-purpose decisions and unresolved reporting conflicts.
 - [Rosemary research sources](sources/rosemary-research.md): Original RHS identity and UK cultivation guidance with remaining regional gaps.
 - [Runner bean: inspected sources](sources/runner-bean-research.md): UK crop guidance, named hybrid claims, BC picking and a German food-use boundary.
+- [Rutabaga household and commercial storage evidence](sources/rutabaga-storage-research.md): Traced household advice and a separate higher-humidity commercial account.
 - [Rutabaga research sources](sources/rutabaga-research.md): Inspected US, UK, Ontario and Swedish rutabaga guidance with regional differences retained.
 - [Rutgers Raritan and Monmouth research](sources/rutgers-hazelnut-pair-research.md): Named selection and pairing evidence with a retained harvest-date discrepancy.
 - [Rye moisture conversion evidence](sources/rye-moisture-table.md): Inspection of CGC rye table 6 and retained model, sample, conversion and storage boundaries.

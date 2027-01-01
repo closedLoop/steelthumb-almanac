@@ -55,3 +55,19 @@ Scores cover this addition, not all earlier evidence. Deductions: source-specifi
 Reader walk: select labeled material and fresh-versus-storage purpose; choose the supplier layout without averaging regional alternatives; resolve local timing and establishment inputs; record sowing/transplanting separately; inspect root readiness; investigate moisture/spacing before assigning a cultivar cause. Ground route remains conditional; containers, greenhouse and recirculating systems are unassessed. No observed outcome or yield invented.
 
 Existing skill rules handled supplier estimates and inaccessible originals; no amendment needed. Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues), index (3,006 concepts), canonical and standalone copied-bundle checks (3,007 documents, 9,703 claims, 18,563 local references each), four claim/body/anchor/footnote checks, two added review links and `git diff --check`. All new claims and navigation links were checked manually against their source scope. Full specification conformance, independent regional performance and global completeness remain untested.
+
+## Household packing and storage lineage — 2027-01-01
+
+Codex author review of working-tree additions after `cc32ca0`: [packing task](../../../skills/steelthumb-almanac/references/procedures/pack-rutabaga-root-cellar.md), [source comparison](../../../skills/steelthumb-almanac/references/sources/rutabaga-storage-research.md), navigation and target update. Four new assertions checked against original OSU household/commercial HTML and Missouri Rutabaga bullets. Missouri was read through direct retrieval after browser failure. No image/table inference or underlying Canadian trial inspection claimed.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Packing task | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source comparison | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader confirms lifted-root condition and suitable monitored space, trims and separates roots in packing material, labels the lot and inspects condition. Deductions: local acceptance/cleaning, ventilation and material suitability remain prerequisites; qualitative material moisture and inspection frequency need local resolution; no household keeping trial. Temperature conversion rounded explicitly. OSU's household citation to Missouri is one lineage. The commercial alternative does not resolve Ontario's contradictory ranges. This passes as a scoped packing task; full storage validation and global routes remain incomplete. Earlier Ontario values not recertified.
+
+Skill reflection: existing source-lineage, unit-basis and conflict rules suffice. Distinguish packing-material moisture from air RH and do not count a linked source as independent confirmation. No amendment needed.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); regenerated index (3,042 concepts); canonical and standalone copied-bundle checks (3,043 documents, 9,787 claims, 18,780 local references each); four claim/body/anchor joins; rounded temperature conversion; manual source-lineage, numeric and navigation review; `git diff --check`. Full OKF/PROV conformance, independent review, household outcomes and global completeness remain untested.

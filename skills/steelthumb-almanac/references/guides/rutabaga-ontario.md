@@ -130,7 +130,7 @@ The rutabaga chapter specifies 90–95% storage relative humidity.[^ontario-839-
 <a id="table-humidity"></a>
 The general storage table lists 98–100% relative humidity for rutabagas.[^ontario-839-2024]
 
-These values appear in different parts of the same manual. Neither is independently corroborated here; do not average them. Ask for an applicable corrected storage recommendation before specifying a controlled storage program. Storage temperature, duration and monitoring must be assessed together rather than selecting humidity alone.
+These values appear in different parts of the same manual. Both have counterparts in [other extension storage guidance](../sources/rutabaga-storage-research.md), but that does not resolve this manual’s discrepancy; do not average them. Ask for an applicable corrected storage recommendation before specifying a controlled storage program. Storage temperature, duration and monitoring must be assessed together rather than selecting humidity alone.
 
 [Source inspection](../sources/rutabaga-research.md). This addition does not close Ontario-wide, Nordic or controlled-system coverage.
 
