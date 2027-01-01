@@ -78,7 +78,7 @@ Mark positions on the ground and record the chosen row separation. Walk the prop
 
 ## Before planting
 
-Retain the sketch, cultivar record and any deviations. Obtain stock-specific planting season, depth, root preparation and establishment watering instructions. A nursery delivery window is not a planting calendar. This task finishes at a checked layout; planting remains pending until those inputs are available.
+Retain the sketch, cultivar record and any deviations. Obtain stock-specific planting season, depth, root preparation and establishment watering instructions. The [container planting branch](plant-crandall-currant.md) now supplies these within its explicit source and stock limits; bare-root handling remains unresolved. A nursery delivery window is not a planting calendar. This task finishes at a checked layout; planting remains pending until those inputs are available.
 
 Later observations should record growth and access problems separately from any presumed spacing effect. See the [crop's open fruit-growing tasks](../crops/clove-currant.md) and [source review](../sources/clove-currant-research.md).
 

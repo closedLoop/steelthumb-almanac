@@ -1603,6 +1603,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant a bare-root nectarine: California route](procedures/plant-bare-root-nectarine.md): Establish dormant nursery stock without burying its graft.
 - [Plant a blackcurrant bush](procedures/plant-blackcurrant.md): Establish an ordinary bush in ground or a large container.
 - [Plant a compact raspberry in a container](procedures/plant-compact-raspberry-container.md): A scoped RHS pot route for a nursery selection labeled suitable for containers.
+- [Plant a container-grown Crandall currant](procedures/plant-crandall-currant.md): An explicit combination of regional container-stock guidance and cultivar-specific supplier planting instructions.
 - [Plant a European pear in the ground](procedures/plant-european-pear.md): UK quince-rooted free-standing pear establishment with explicit general-tree adaptations.
 - [Plant a grapevine: Oregon establishment](procedures/plant-grape-vine-oregon.md): Young-vine planting and initial support, with type-specific layout and explicit training limits.
 - [Plant a nursery apple tree](procedures/plant-apple-tree.md): Minnesota ground-planting route for a selected grafted tree, with establishment checks.

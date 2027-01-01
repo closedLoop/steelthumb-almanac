@@ -17,6 +17,13 @@ sources:
 - id: groene-crandall
   title: Groene Kruidenvelden — Gele ribes Crandall (undated Dutch nursery instructions)
   resource: https://groenekruidenvelden.nl/product/gele-ribes-crandall/
+- id: eden-crandall
+  title: Restoring Eden — Clove Currant (Crandall), undated planting and care instructions
+  resource: https://restoringeden.co/product/black-currant-crandall/
+- id: barney-fallahi-2009
+  title: Danny L. Barney and Esmaeil Fallahi (2009) — Growing Currants, Gooseberries & Jostaberries in
+    the Inland Northwest & Intermountain West, BUL 855
+  resource: https://agresearch.montana.edu/warc/documents_ADA_accessible/cold_hardy_fruits/Uof%20Idaho-%20growing%20currants%20gooseberries%20jostaberries.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -47,3 +54,15 @@ Missouri Botanical Garden's Crandall page failed browser retrieval; direct acces
 [^xera-crandall]: [Xera Plants — Ribes odoratum Crandall (undated)](https://xeraplants.com/plants/ribes-odoratum-crandall/).
 
 [^groene-crandall]: [Groene Kruidenvelden — Gele ribes Crandall (undated Dutch nursery instructions)](https://groenekruidenvelden.nl/product/gele-ribes-crandall/).
+
+## Container planting follow-up, 2026-12-31
+
+The earlier Idaho retrieval failure is resolved through Montana State's institutional copy. Inspected cover/authorship, introduction, cultivar context and printed pp.12–14, 18. Adopted only container timing and circling-root handling for the [planting task](../procedures/plant-crandall-currant.md). Broad crop categories do not justify transferring every pruning or harvest instruction to Crandall. No table-derived outcome, fertilizer table, historic legal statement or resistance rating adopted; tables/figures were not visually audited.[^barney-fallahi-2009]
+
+Read Restoring Eden's Growing Details and Planting & Care sections. Adopted only planting geometry, backfill/watering, mulch placement and first-season irrigation. Supplier performance, pollination and pruning claims remain unreviewed for adoption. Customer reviews are not Almanac field reports.[^eden-crandall]
+
+The resulting procedure explicitly separates general regional guidance from cultivar-specific supplier advice. Nursery stock condition, local fit and unquantified water remain limits. Bare-root handling, fruit management and food storage still need evidence.
+
+[^eden-crandall]: [Restoring Eden — Clove Currant (Crandall), undated planting and care instructions](https://restoringeden.co/product/black-currant-crandall/).
+
+[^barney-fallahi-2009]: [Danny L. Barney and Esmaeil Fallahi (2009) — Growing Currants, Gooseberries & Jostaberries in the Inland Northwest & Intermountain West, BUL 855](https://agresearch.montana.edu/warc/documents_ADA_accessible/cold_hardy_fruits/Uof%20Idaho-%20growing%20currants%20gooseberries%20jostaberries.pdf).
