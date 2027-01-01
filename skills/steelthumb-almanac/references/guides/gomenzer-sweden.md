@@ -88,7 +88,7 @@ Runåbergs suggests unheated greenhouse sowing before spring tomatoes or after o
 
 These are directions for Runåbergs product 1370, not a trial establishing suitability throughout Sweden. Its table lists plant height differently from the prose harvest cue; the latter is retained as the actual harvest-stage description. The table’s maturity number is not adopted because its starting event is unestablished here.
 
-The supplier does not give a full physical cutting method, feeding/watering protocol or greenhouse temperature/light controls on this page. Resolve those inputs before claiming an executable protected crop. The [African leaf-harvest methods](../procedures/harvest-ethiopian-kale.md) are alternatives from another context, not demonstrated steps for this dense product. A household container also needs geometry and medium evidence.
+The supplier does not give a full physical cutting method, feeding/watering protocol or greenhouse temperature/light controls on this page. Resolve those inputs before claiming an executable protected crop. The [African leaf-harvest methods](../procedures/harvest-ethiopian-kale.md) are alternatives from another context, not demonstrated steps for this dense product. For another supplier, the [Carina container branch](../procedures/grow-carina-potted-greens.md) supplies a nominal pot/count and picking method. It does not validate those settings for Runåbergs stock; medium and full geometry remain unresolved.
 
 [Crop hub](../crops/ethiopian-kale.md) · [Sources](../sources/ethiopian-kale-research.md).
 

@@ -1242,6 +1242,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow broccoli microgreens in coir trays](procedures/grow-broccoli-microgreens.md): One indoor broccoli microgreen crop using USU settings and explicit general-care additions.
 - [Grow BSR 1 pigeon pea in a Tamil Nadu garden](procedures/grow-pigeon-pea-bsr-1.md): Named perennial garden establishment, with missing depth and product grade kept as inputs.
 - [Grow calendula for fresh petals](procedures/grow-calendula-for-petals.md): Direct sowing, maintenance and investigation for a UK spring garden planting.
+- [Grow Carina Ethiopian kale as potted young greens](procedures/grow-carina-potted-greens.md): Supplier-scoped seed placement, pot thinning and leaf picking; substrate and indoor controls remain local inputs.
 - [Grow collards in containers](procedures/grow-collards-in-containers.md): A North Carolina container route combining collard geometry with general transplant and care instructions.
 - [Grow coriander for seed spice](procedures/grow-coriander-seed.md): Establish a seed-purpose layout and retain flowering plants.
 - [Grow corn shoots in substrate trays](procedures/grow-corn-shoots.md): An explicit supplier-based sequence with remaining environment and food-handling inputs.

@@ -41,7 +41,8 @@ Choose labeled seed intended for vegetable leaves. This profile is separate from
 | Leaf picking | [About five weeks after transplant, fortnightly half-leaf removal](../procedures/harvest-ethiopian-kale.md#leaves), with regrowth checks |
 | Swedish young greens | [Gomenzer supplier branch](../guides/gomenzer-sweden.md): separate density and harvest purpose |
 | Season / light / depth | Local African calendar, exposure and nursery depth need packet/site guidance; Swedish values remain in that branch |
-| Containers and controlled systems | Complete pot/bag geometry, greenhouse controls and hydro/aqua/aeroponic recipes unestablished |
+| Carina potted greens | [Supplier pot layout and picking](../procedures/grow-carina-potted-greens.md); substrate, pot depth and indoor controls still need local inputs. |
+| Other controlled systems | Complete bag geometry, greenhouse controls and hydro/aqua/aeroponic recipes unestablished |
 
 [Raise plants](../procedures/raise-ethiopian-kale.md) · [Care](../procedures/care-for-ethiopian-kale.md) · [Harvest](../procedures/harvest-ethiopian-kale.md) · [Sources](../sources/ethiopian-kale-research.md).
 

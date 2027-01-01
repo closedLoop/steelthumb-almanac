@@ -22,6 +22,13 @@ sources:
   title: Working Food — Ethiopian Kale, Brassica carinata; supplier growing notes and Gainesville seed-production
     context
   resource: https://workingfoodseeds.org/products/ethiopian-kale?variant=46304244727997
+- id: culinaris-carina
+  title: Culinaris — Abyssinian Cabbage Carina; supplier product and growing directions, undated
+  resource: https://culinaris-saatgut.de/en/varieties/vegetables/cabbage/brassica-cutting-greens/carina/
+- id: culinaris-carinata-leaflet
+  title: Culinaris — Abessinischer Kohl, Äthiopischer Senf (Brassica carinata A. Braun.); Gomenzer and
+    Carina leaflet, one page, undated
+  resource: https://culinaris-saatgut.de/wp-content/uploads/2017/04/20Nutzung.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -37,7 +44,7 @@ Inspected 2026-09-28. Original summaries are MIT; source prose/images retain the
 
 The African chapter’s field-sowing depth differs from the Swedish product instruction and from its own general thin-cover wording; nursery depth is left to inspected local seed instructions. No universal sowing depth, fertilizer rate, maturity date or optimum density is synthesized. Oilseed calendars, defoliation effects on seed yield and industrial cultivars need their own evidence and purpose boundaries.
 
-[Crop hub](../crops/ethiopian-kale.md) links tasks and [Swedish guidance](../guides/gomenzer-sweden.md). African local nursery completion, exact cultivars, pots/bags, greenhouse controls and hydro/aqua/aeroponic methods remain open.
+[Crop hub](../crops/ethiopian-kale.md) links tasks and [Swedish guidance](../guides/gomenzer-sweden.md). African local nursery completion, exact cultivars, bags, greenhouse controls and hydro/aqua/aeroponic methods remain open. The Carina follow-up below adds a partial pot route with remaining physical and environmental inputs.
 
 
 [^aiv-mustard]: [Ojiewo and colleagues — Ethiopian mustard chapter, Good Agricultural Practices for African Indigenous Vegetables, ISHS 2012](https://www.researchgate.net/publication/253342196_Good_Agricultural_Practices_for_Production_of_Ethiopian_Mustard_Brassica_carinata_A_Braun_in_Sub-Saharan_Africa).
@@ -58,3 +65,17 @@ Opened Working Food's original Ethiopian Kale product page, botanical identity, 
 This is supplier guidance, not independently checked trial evidence. The linked Working Food kale-trial article failed retrieval. Egerton's African indigenous vegetable manual failed at both original and alternate host URLs; no nursery recommendation derives from its search snippets. Infonet's existing planting prose was reopened but did not resolve seed depth or root placement. No stock availability, prices, nutrition figures, claimed trial superiority, testimonials or industrial oilseed directions adopted. Next: complete local nursery/seedbed inputs and retrieve the actual trial, then regional harvest and protected/soilless systems.
 
 [^workingfood-ethiopian]: [Working Food — Ethiopian Kale](https://workingfoodseeds.org/products/ethiopian-kale?variant=46304244727997).
+
+<a id="carina-container-follow-up"></a>
+
+## Carina container follow-up — 2027-01-01
+
+Read Culinaris's original English Carina product identity, growing sections, harvest and supplier address, then followed its cultivation link and downloaded the original one-page German leaflet. Read all leaflet text; images were not used for measurements or identification. The leaflet explicitly covers Gomenzer and Carina. Its URL upload directory is not treated as a publication date. The [potted-greens task](../procedures/grow-carina-potted-greens.md) combines the product's seed depth with the leaflet's nominal pot/count and physical picking methods; this editorial combination is not independently field-tested.[^culinaris-carina][^culinaris-carinata-leaflet]
+
+Pot depth, internal diameter, volume, substrate, feeding and controlled indoor light are not supplied. Plant height is a harvest cue, not cutting height. The leaflet's elapsed weeks lack an explicit starting event, so no maturity clock is adopted. Outdoor dates, germination settings, disease-resistance marketing, historical origin and food/seed-oil claims were not adopted. The leaflet's pest wording is used as a candidate association, not identification from holes alone. No repeated whole-plant harvest or container yield is promised.
+
+The current Egerton alternate-host PDF still failed certificate verification. The original PROTA Brassica carinata HTML was retrieved and its propagation, management, pest, harvest and author/citation sections inspected as a research lead; it does not settle nursery seed depth, and no new claim is assigned to it here. The newly supported Carina pot branch does not fill African nursery depth or field insertion depth. Complete the source-specific pot inputs before describing a reproducible indoor environment.
+
+[^culinaris-carina]: [Culinaris — Abyssinian Cabbage Carina; supplier product and growing directions, undated](https://culinaris-saatgut.de/en/varieties/vegetables/cabbage/brassica-cutting-greens/carina/).
+
+[^culinaris-carinata-leaflet]: [Culinaris — Abessinischer Kohl, Äthiopischer Senf (Brassica carinata A. Braun.); Gomenzer and Carina leaflet, one page, undated](https://culinaris-saatgut.de/wp-content/uploads/2017/04/20Nutzung.pdf).
