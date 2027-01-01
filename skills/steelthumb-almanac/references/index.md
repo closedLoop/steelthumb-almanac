@@ -973,6 +973,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Direct-sow McGregor’s water spinach](procedures/sow-water-spinach-mcgregor.md): Named product depth, sowing interval and thinning for a warm, moist soil bed.
 - [Direct-sow moringa for leaves](procedures/direct-sow-moringa-leaves.md): Taiwan leaf-row establishment with unresolved local care inputs.
 - [Direct-sow napa cabbage in UK beds](procedures/sow-napa-cabbage-uk.md): Heading-crop sowing, thinning and care with local seed and nutrient inputs.
+- [Direct-sow rampion using Québec supplier guidance](procedures/sow-rampion-quebec.md): Surface sowing, moisture observation and thinning with distinct row and plant spacing.
 - [Direct-sow seeded watermelon in Iowa gardens](procedures/sow-watermelon-iowa.md): One regional hill-sowing branch with temperature, depth, layout and thinning.
 - [Direct-sow sweet marjoram in Poland](procedures/direct-sow-marjoram-poland.md): Field seed placement and early care from a Polish institute report.
 - [Direct-sow Swiss chard in South African beds](procedures/sow-swiss-chard-south-africa.md): Conditional outdoor sowing task from the 2012 WRC training manual.

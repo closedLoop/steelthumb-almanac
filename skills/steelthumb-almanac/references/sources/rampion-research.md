@@ -15,6 +15,10 @@ sources:
 - id: rhs-rampion
   title: Royal Horticultural Society — Campanula rapunculus plant profile; undated
   resource: https://www.rhs.org.uk/plants/41753/campanula-rapunculus/details
+- id: lsdp-rampion
+  title: La Société des Plantes — raiponce bio, Campanula rapunculus; Kamouraska,
+    Québec; undated product page
+  resource: https://www.lasocietedesplantes.com/produits/raiponce/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -36,3 +40,17 @@ The Missouri Botanical Garden page could not be retrieved. A Québec supplier an
 [^chiltern-rampion]: [Chiltern Seeds — Campanula rapunculus, catalogue 265J; undated](https://www.chilternseeds.co.uk/item_265j_campanula_rapunculus_seeds).
 
 [^rhs-rampion]: [Royal Horticultural Society — Campanula rapunculus plant profile; undated](https://www.rhs.org.uk/plants/41753/campanula-rapunculus/details).
+
+<a id="quebec-direct-sowing-follow-up"></a>
+
+## Québec direct-sowing follow-up
+
+On 2027-01-01, retrieved the original La Société des Plantes page directly after web retrieval failed; read identity, Description, supplementary lot/test fields and producer location.[^lsdp-rampion] The [outdoor sowing task](../procedures/sow-rampion-quebec.md) is an original English summary. Calendar guidance and test conditions remain distinct; the description's temperature basis is unspecified. Test metadata does not establish germination percentage or continued availability of the same lot.
+
+The page quotes an older household text for an informal edible-root size cue. That original was not inspected; the quotation is not promoted to a modern harvest endpoint. Poor storage wording supplies no temperature/time protocol. No product certification, stock, price or seed-count claim is used as permanent crop knowledge. The earlier lead-only inspection statement is historical; this page has now been inspected.
+
+Also retrieved and read Isabelle C.'s Gerbeaud article, updated 23 December 2018, including sowing, care and harvest sections. It describes harvesting after self-seeding, which was not reconciled with an annual vegetable route. Its planting calendars, pest-resistance and food-use generalizations were not adopted. Read the Graines Baumaux product description as another seasonal lead; no additional claim adopted. No source is treated as a comparative trial or a community-wide cultural account.
+
+Next resolve the Québec seedbed broadcast/row arrangement with the producer, local water/nutrients and physical harvest/readiness. The new plant and row spacing belong to that supplier route; differences from Florida and Chiltern remain unresolved rather than averaged into one optimum.
+
+[^lsdp-rampion]: [La Société des Plantes — raiponce bio, Campanula rapunculus; Kamouraska, Québec; undated product page](https://www.lasocietedesplantes.com/produits/raiponce/).

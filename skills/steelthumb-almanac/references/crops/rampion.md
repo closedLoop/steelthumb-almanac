@@ -54,7 +54,7 @@ Obtain correctly labeled cultivated seed. This entry concerns the named species,
 | Seed / sowing depth | [Indoor surface-sowing task](../procedures/sow-rampion-indoors.md#surface); confirm the actual seed lot. |
 | Germination temperature / time | [Supplier conditions](../procedures/sow-rampion-indoors.md#temperature) and [expected interval](../procedures/sow-rampion-indoors.md#interval). |
 | Nursery transfer | [Handleable seedlings and pots](../procedures/sow-rampion-indoors.md#pot); later hardening and planting need a local plan. |
-| Outdoor season / spacing | [Florida evidence and failure](../guides/rampion-regional-decisions.md); resolve vegetable versus ornamental spacing before planting. |
+| Outdoor season / spacing | [Québec direct-sowing and thinning](../procedures/sow-rampion-quebec.md) and [regional differences](../guides/rampion-regional-decisions.md); choose the applicable stock/route. |
 | Light / soil | [Site guidance](#site); water quantities, nutrients and soil-specific amendments unresolved. |
 | Failure | [Emergence and seedling-collapse checks](../procedures/sow-rampion-indoors.md#follow-up); [regional timing uncertainty](../guides/rampion-regional-decisions.md#failure). |
 | Harvest / handling | Food parts identified above; operational root/leaf readiness, picking, washing and storage need evidence. |

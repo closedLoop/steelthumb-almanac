@@ -51,7 +51,7 @@ The broad window does not guarantee every sowing within it succeeds. The sheet d
 
 ## Keep nursery and crop layout separate
 
-The [indoor nursery task](../procedures/sow-rampion-indoors.md) is a UK supplier sequence, not a Florida trial. Outdoor calendar transfer needs local evidence. Vegetable spacing in the Florida sheet and the supplier's much wider planting-out spacing have not been reconciled; no single layout is adopted here. Obtain an explicit root/leaf-production layout and aftercare plan before planting out.
+The [indoor nursery task](../procedures/sow-rampion-indoors.md) is a UK supplier sequence, not a Florida trial. Outdoor calendar transfer needs local evidence. The [Québec direct-sowing task](../procedures/sow-rampion-quebec.md) now provides a separate supplier layout through thinning. Florida vegetable spacing and Chiltern’s much wider planting-out spacing remain unreconciled; no universal layout is adopted. Select the actual stock, route and aftercare plan before planting.
 
 Next resolve sowing-to-harvest stage cues, physical harvest and food handling for the selected stock. Ornamental flowering directions are not automatically root-crop instructions. [Source notes](../sources/rampion-research.md) retain attribution and exclusions; no regional or climate queue is closed by these accounts.
 
