@@ -135,6 +135,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Common chives](crops/chives.md): Allium schoenoprasum for repeated leaf harvest from rooted clumps.
 - [Common Juniper (Juniperus communis)](crops/juniper-berry.md): Dioecious evergreen conifer producing aromatic seed cones (galbuli) over a 2–3 year ripening cycle; strict exclusion of toxic ornamental Savin juniper (Juniperus sabina) and therapeutic renal/pregnancy dosing bounds.
 - [Common thyme](crops/thyme.md): Common culinary thyme with an initial UK purchased-plant route.
+- [Coojong — Acacia saligna](crops/coojong.md): Food-seed research candidate with a supplier nursery route and regional spread limits.
 - [Coonavittra wattle — Acacia jennerae](crops/coonavittra-wattle.md): Food-seed research candidate with a scoped propagation collection task.
 - [Coriander seed spice](crops/coriander-seed.md): Seed-purpose Coriandrum sativum with a Utah garden route.
 - [Corn shoots](crops/corn-shoots.md): Young corn shoots grown in substrate trays, distinct from mature grain.
@@ -1960,6 +1961,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow biennial caraway](procedures/sow-caraway.md): Direct sowing for a temperate seed crop; source-specific layout and unresolved establishment inputs retained.
 - [Sow chervil](procedures/sow-chervil.md): Select and retain a source-specific sowing method for leaf chervil.
 - [Sow clove currant in an autumn seedbed](procedures/sow-clove-currant.md): A source-scoped seed placement task with winter suitability and later nursery management left explicit.
+- [Sow Coojong using the ABCeeds method](procedures/sow-coojong.md): Supplier seed preparation through individual potting, with regional and food-use limits.
 - [Sow cultivated edible purslane](procedures/sow-purslane.md): Purpose-specific supplier sowing routes and an explicit atoll surface-sowing alternative.
 - [Sow gai lan for leaves or flowering shoots](procedures/sow-gai-lan.md): Choose a harvest purpose before selecting the ground or baby-leaf container route.
 - [Sow garden cress for leaf picking](procedures/sow-garden-cress.md): Named seed depth and spacing, with local season and nutrient decisions explicit.
@@ -2181,6 +2183,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
 - [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
 - [Container nectarine care: UK guidance](guides/nectarine-container-care-uk.md): Position, moisture and one labeled feeding branch for compact nectarines.
+- [Coojong suitability and growing evidence](guides/coojong-growing.md): Regional spread evidence and an investigation route for nursery and tree problems.
 - [Coonavittra wattle growing evidence](guides/coonavittra-wattle-growing.md): Dormancy and regeneration evidence with nursery and food-production gaps.
 - [Corn shoots: substrate-tray evidence](guides/corn-shoots-production.md): Blanching, substrate and cutting guidance with unresolved soak and food-handling decisions.
 - [Crandall currant: conflicting pruning guidance](guides/crandall-pruning-evidence.md): Compare two supplier prescriptions before selecting a fruit-pruning system.
@@ -2510,6 +2513,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Compact nectarine and pollen-transfer research](sources/nectarine-container-research.md): RHS Nectarella identity and crop-level container and pollination directions.
 - [Condiment mustard: inspected Prairie production source](sources/mustard-seed-research.md): Class-specific seeding and harvest with explicit garden and processing limits.
 - [Container pear: inspected guidance and limits](sources/pear-container-research.md): Pear-specific dimensions and care compared with general container-fruit guidance.
+- [Coojong sources and unresolved growing decisions](sources/coojong-research.md): Original botanical and forestry evidence with a directly inspected supplier method.
 - [Coonavittra wattle sources and research gaps](sources/coonavittra-wattle-research.md): Botanical, historical food-candidate and seed-bank guidance with inspection limits.
 - [Coriander seed research sources](sources/coriander-seed-research.md): Seed-purpose evidence distinct from existing cilantro leaf guidance.
 - [Corn shoots: inspected supplier evidence](sources/corn-shoots-research.md): Inspected corn-shoot supplier methods and general microgreen hygiene, with explicit branch boundaries.
