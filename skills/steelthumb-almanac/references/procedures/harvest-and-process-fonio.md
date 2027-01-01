@@ -131,3 +131,5 @@ The route remains partial until a processor supplies measured drying, cleaning a
 [^fibl-fonio]: [La culture biologique du fonio — Adeoluwa and Weidmann, FiBL, version 1.0, 2021](https://www.organic-africa.net/fileadmin/organic-africa/documents/training-manual/French/chapitre-09/Manuel_M09-05_Fonio.pdf).
 
 [^av-cvf109]: [Fiche technique: production conventionnelle du fonio CVF 109 — Afrique Verte, January 2011](https://www.afriqueverte.org/r2_public/media/fck/File/Documentation/Semences/production-conventionnelle-fonio-cvf-109.pdf).
+
+For an accepted, cleaned culinary lot, see [steaming fonio](steam-fonio.md). That cooking method does not close the upstream drying, dehulling or food-quality gaps above.

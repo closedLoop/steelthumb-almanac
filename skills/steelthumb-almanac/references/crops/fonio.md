@@ -42,6 +42,7 @@ Use identified white-fonio planting seed, retaining cultivar, locality and suppl
 | Poor stand | [Inspect gaps, clumping and weeds](../procedures/sow-and-maintain-fonio.md#investigate); identify actual cause |
 | Harvest | [Maturity decision and cutting](../procedures/harvest-and-process-fonio.md#cut); [CVF 109 signs](../procedures/harvest-and-process-fonio.md#cvf-ripe); other cultivars need confirmation |
 | Processing | [Threshing surface](../procedures/harvest-and-process-fonio.md#thresh) and [dehulling stages](../procedures/harvest-and-process-fonio.md#hull); method/endpoints partial |
+| Food preparation | [Steam food-ready grain](../procedures/steam-fonio.md); field-processing and food-lot acceptance remain prerequisites |
 | Other systems | Pots, bags, greenhouse, hydroponic, aquaponic, aeroponic and microgreen routes unassessed |
 | Performance | No universal maturity interval, yield or storage duration adopted |
 

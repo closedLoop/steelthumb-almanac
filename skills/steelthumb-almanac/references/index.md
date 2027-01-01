@@ -2117,6 +2117,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Start stevia from seed](procedures/start-stevia-from-seed.md): Supplier-scoped indoor sowing before an annual transplant crop.
 - [Start tomato seedlings](procedures/start-tomato-seedlings.md): Indoor sowing, nursery spacing and gradual outdoor acclimation.
 - [Start Truelove Managu for a frost-free field season](procedures/start-managu-truelove.md): Supplier-specific Solanum scabrum sowing and field-spacing branch with diaspora grower credit.
+- [Steam food-ready fonio](procedures/steam-fonio.md): Pierre Thiam’s two-stage steaming method, separated from field processing and instant-product instructions.
 - [Stir-fry Malabar spinach leaves and tender stems](procedures/stir-fry-malabar-spinach.md): Plain vegetable component from a Singapore recipe with separate household handling guidance.
 - [Store and reheat refrigerated cooked leftovers](procedures/use-refrigerated-cooked-leftovers.md): Regional storage windows, protected refrigeration and measured reheating for household leftovers.
 - [Store chicory roots before forcing](procedures/store-chicory-roots.md): A supplier cold-storage branch with humidity, packaging and inspection controls.
@@ -2780,6 +2781,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Finnish home-garden blackcurrant growing research](sources/blackcurrant-finnish-home-pruning-research.md): Inspection and limits of Finnish advisory establishment, care and harvest evidence.
 - [Finnish supplier whitecurrant planting evidence](sources/whitecurrant-finnish-planting-research.md): Original Lepaan Valkea product-care instructions and limits on transferring their depth.
 - [Flax: inspected sources](sources/flax-research.md): Current North Dakota extension and Pacific Northwest grower guidance with limits.
+- [Fonio cooking evidence](sources/fonio-cooking-research.md): Attributed steaming method and limits of product-specific cooking instructions.
 - [Food lupin research sources](sources/lupin-food-research.md): Inspected agronomic and food-risk originals, with household processing and cultivar limits.
 - [Food thermometer ice-check evidence](sources/food-thermometer-check-research.md): Original source inspection and limits of a household equipment check.
 - [Food-pumpkin research sources](sources/pumpkin-research.md): Named stock and regional guidance, with conflicts and shared task ownership.
