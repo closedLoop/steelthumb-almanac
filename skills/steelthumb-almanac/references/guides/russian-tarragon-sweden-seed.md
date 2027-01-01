@@ -129,7 +129,7 @@ If seedlings become elongated, compare their light exposure and nursery temperat
 | Complete nursery setup | Lot-specific pretreatment, medium, light/temperature and feed guidance |
 | Final ground placement | Root-ball insertion, watering-in and local nutrient plan |
 | Winter survival | Identified stock and site-specific cold/wet exposure; no universal Swedish survival claim |
-| Leaf picking and food use | Matched physical harvest guidance and preparation/storage method |
+| Leaf picking and food use | [Shared RHS fresh-tip harvest](../procedures/harvest-culinary-tarragon.md) is a UK reference; regional transfer and preparation/storage still need evidence |
 | Container or controlled production | Complete geometry, nutrition and operating method; an indoor seed pot is not hydroponics |
 
 

@@ -41,3 +41,7 @@ The [earlier source catalog](tarragon-research.md) retains French propagation an
 [^rhs-russian]: [RHS — Artemisia dracunculus Russian, plant profile; revision unspecified](https://www.rhs.org.uk/plants/217003/artemisia-dracunculus-russian/details).
 [^runaberg-russian]: [Runåbergs fröer — Dragon, Rysk, ekofrö, K240; revision unspecified](https://www.runabergsfroer.se/?p=538).
 [^impecta-russian]: [Impecta — Rysk Dragon, article 3035; revision unspecified](https://www.impecta.se/froer/kryddvaxt/rysk-dragon).
+
+## Ground-care follow-up
+
+Re-inspected the RHS growing guide’s Planting, Watering and Harvesting sections on 2027-01-01. Added a [Russian ground continuation](../procedures/grow-russian-tarragon-ground.md) and linked [shared fresh-leaf harvest](../procedures/harvest-culinary-tarragon.md). Opened the linked [RHS hardening guide](https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants), reading Why, When, How and Problems; used only the gradual sheltered-day/indoor-night principle, not a crop-specific duration or frost guarantee. Planting mechanics are labeled editorial adaptations. No new nutrient, winter-survival or preservation endpoint is established.

@@ -105,16 +105,6 @@ steelthumb:
     - source_id: rhs-tarragon
       relation: supports
       locator: Winter protection
-  - id: harvest
-    kind: recommendation
-    statement: Pick shoot tips regularly during active growth, then strip leaves from the stems for fresh
-      use.
-    applicability:
-      conditions: French tarragon, RHS UK garden/container guidance.
-    evidence:
-    - source_id: rhs-tarragon
-      relation: supports
-      locator: Harvesting
   relations:
   - predicate: applies_to
     target: /crops/tarragon.md
@@ -151,7 +141,7 @@ Check pots regularly in summer and water as needed; avoid persistently damp cond
 Move French-tarragon pots to dry winter shelter, such as a porch or greenhouse, to reduce cold-and-wet exposure.[^rhs-tarragon]
 
 <a id="harvest"></a>
-Pick shoot tips regularly during active growth, then strip leaves from the stems for fresh use.[^rhs-tarragon]
+Follow the shared [fresh tarragon leaf-harvest task](harvest-culinary-tarragon.md#harvest).
 
 ## Observe and investigate
 

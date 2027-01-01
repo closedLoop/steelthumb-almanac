@@ -92,7 +92,7 @@ As an editorial handling sequence, prepare individual pots with suitable seedlin
 <a id="readiness"></a>
 For outdoor transfer in late spring to early summer, wait for well-rooted, strongly growing plants.[^rhs-tarragon]
 
-Observe renewed growth after moving seedlings; potting on alone is not evidence that they are established. Confirm outdoor frost conditions and obtain a hardening-off and planting plan before transfer. The linked source comparison keeps Swedish frost-based instructions separate from the UK seasonal window. No guaranteed first harvest or survival rate follows from reaching this stage.
+Observe renewed growth after moving seedlings; potting on alone is not evidence that they are established. Confirm outdoor frost conditions and follow an appropriate hardening-off and planting plan; the [UK ground-care task](grow-russian-tarragon-ground.md) provides one scoped continuation. The linked source comparison keeps Swedish frost-based instructions separate from the UK seasonal window. No guaranteed first harvest or survival rate follows from reaching this stage.
 
 
 [^rhs-tarragon]: [RHS Advice Team — How to Grow Tarragon; revision unspecified](https://www.rhs.org.uk/herbs/tarragon/grow-your-own).

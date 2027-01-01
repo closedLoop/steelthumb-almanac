@@ -33,3 +33,7 @@ Next evidence: named nursery material and complete propagation protocol; local w
 ## Russian seed-route follow-up
 
 The [seed-source comparison](russian-tarragon-seed-research.md) adds RHS nursery guidance and separate Swedish supplier directions. Seed-lot pretreatment, complete outdoor care and regional use remain unresolved; the earlier French collection is not reclassified as Russian guidance.
+
+## Shared harvest follow-up
+
+Re-read RHS Harvesting on 2027-01-01. Its scope includes both culinary types, supporting a [shared leaf-picking task](../procedures/harvest-culinary-tarragon.md). The former French procedure’s harvest anchor now directs readers there; growing conditions remain type-specific. Drying/freezing mentions were not converted into complete preservation instructions.

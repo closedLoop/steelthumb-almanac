@@ -1284,6 +1284,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Grow pea shoots in beds](procedures/grow-pea-shoots-in-beds.md): Pacific Northwest field row route for a shoot-first crop.
 - [Grow radish microgreens indoors](procedures/grow-radish-microgreens.md): One early true-leaf radish crop in a shallow substrate tray; not mature roots or sprouts.
 - [Grow roots for forcing chicory](procedures/grow-forcing-chicory-roots.md): UK root establishment with explicitly attributed supplier soil and cultivation guidance.
+- [Grow Russian tarragon in the ground](procedures/grow-russian-tarragon-ground.md): RHS UK ground planting and establishment care, linked to nursery and shared fresh-leaf harvest.
 - [Grow sand ginger in a tropical pot](procedures/grow-sand-ginger-in-pots.md): Singapore container setup with moisture and heat checks.
 - [Grow small mizuna plants in Japanese planters](procedures/grow-mizuna-in-japanese-planters.md): An explicitly combined Japanese container route with source-specific layout and unresolved feeding inputs.
 - [Grow snow peas in a container](procedures/grow-snow-pea-container.md): Dwarf mangetout container establishment with an explicit rooting-depth gap.
@@ -1449,6 +1450,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest culinary mint](procedures/harvest-mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
 - [Harvest culinary nigella seeds](procedures/harvest-culinary-nigella.md): Collect dry heads and separate seed from capsule debris.
 - [Harvest culinary sorrel leaves](procedures/harvest-sorrel.md): Pick early side leaves and preserve the crown when cutting established plants.
+- [Harvest culinary tarragon leaves](procedures/harvest-culinary-tarragon.md): Shared fresh shoot-tip collection for established French or Russian tarragon.
 - [Harvest cultivated golden oysters](procedures/harvest-golden-oyster.md): Supplier harvest mechanics and culinary cue, with food-storage and preservation gaps explicit.
 - [Harvest cultivated goumi fruit](procedures/harvest-goumi.md): Assess fruit maturity and collect gently, keeping regional timing and food-processing gaps explicit.
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.

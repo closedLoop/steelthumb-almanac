@@ -44,7 +44,7 @@ French and Russian tarragon are types of Artemisia dracunculus with different vi
 <a id="material"></a>
 French tarragon is propagated chiefly by cuttings or divisions; purchase plants from a nursery that confirms the intended type.[^usu-tarragon]
 
-The collection separates French-tarragon growing tasks from a [Russian indoor seed task](../procedures/start-russian-tarragon-seed.md) and [Swedish supplier options](../guides/russian-tarragon-sweden-seed.md). Russian tarragon does not inherit the French route automatically. [Mexican tarragon](mexican-tarragon.md) has a separate crop collection. Retain the supplier's exact type label; the sources' naming variants are not converted into a newly asserted cultivar taxonomy.
+The collection separates French-tarragon growing tasks from a [Russian indoor seed task](../procedures/start-russian-tarragon-seed.md) and [Swedish supplier options](../guides/russian-tarragon-sweden-seed.md). Continue Russian plants through the [UK ground-care task](../procedures/grow-russian-tarragon-ground.md) and the shared [fresh leaf harvest](../procedures/harvest-culinary-tarragon.md). Russian tarragon does not inherit the French route automatically. [Mexican tarragon](mexican-tarragon.md) has a separate crop collection. Retain the supplier's exact type label; the sources' naming variants are not converted into a newly asserted cultivar taxonomy.
 
 ## Quick reference
 
@@ -57,7 +57,7 @@ The collection separates French-tarragon growing tasks from a [Russian indoor se
 | Moisture | [Establishment versus established plants](../procedures/grow-french-tarragon.md#water); [UK pot checks](../procedures/grow-french-tarragon.md#pot-water) |
 | Nutrition | [Soil-test-led ground inputs](../procedures/grow-french-tarragon.md#fertility); pot product guidance still needed |
 | UK winter | [Move pots to dry shelter](../procedures/grow-french-tarragon.md#winter) |
-| Fresh harvest | [Pick shoot tips and strip leaves](../procedures/grow-french-tarragon.md#harvest) |
+| Fresh harvest | [Pick shoot tips and strip leaves](../procedures/harvest-culinary-tarragon.md#harvest) |
 | Yield / maturity | No guaranteed mass or first-harvest date adopted |
 
 [Grow and harvest](../procedures/grow-french-tarragon.md) · [Sources and regional differences](../sources/tarragon-research.md).
