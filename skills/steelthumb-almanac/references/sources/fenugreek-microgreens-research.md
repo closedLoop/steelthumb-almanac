@@ -79,6 +79,17 @@ steelthumb:
       relation: supports
       note: Original published PDF §§2.4–2.5 and §§3.1, 3.4; growth measurements across dates are
         not repeated sensory harvest comparisons.
+  - id: muller-fenugreek-cohort-scope
+    kind: descriptive
+    statement: Muller et al. report fenugreek sensitization in 61 of 92 tested children and fenugreek
+      allergy in six of those 61; these denominators differ from the full 195-child peanut-allergic
+      clinic cohort.
+    confidence: medium
+    evidence:
+    - source_id: muller_2022_legumes
+      relation: supports
+      note: Methods §§2.1–2.3, labeled HTML Table 2 fenugreek row, Results §3.3 and Discussion; original
+        publisher full text inspected.
 sources:
 - id: ars_grin_fenugreek
   title: Trigonella foenum-graecum L. - USDA ARS GRIN-Global Taxonomy
@@ -142,6 +153,9 @@ sources:
   title: Optimizing Soilless Media for Superior Microgreen Production and Sensory Acceptance — Shetty
     et al. (2024)
   resource: https://journaljsrr.com/index.php/JSRR/article/download/2708/5831/4325
+- id: muller_2022_legumes
+  title: Relevance of sensitization to legumes in peanut-allergic children — Muller et al. (2022)
+  resource: https://onlinelibrary.wiley.com/doi/full/10.1111/pai.13846
 ---
 # Research Inventory: Fenugreek Microgreens (*Trigonella foenum-graecum*)
 
@@ -176,7 +190,12 @@ Visuvanathan et al. (2022), §2, is a review of seed, leaf and stem chemistry. I
 ## Clinical allergy evidence
 
 <a id="takei-allergy-scope"></a>
-Takei et al. (2024) report emesis, urticaria and throat pain in the case described above. Inhibition assays support peanut–fenugreek cross-reactivity; the authors describe the approximately 50-kDa protein as thought to be Tri fg 1, not newly confirmed molecular identification. Their cited cohort's 10% figure concerns six of 61 sensitized children, not all peanut-allergic children. That cohort and the earlier proteomics study need separate original-source review. This case cannot supply a safe serving or sanitation standard for microgreens.[^pmc11260561_takei]
+Takei et al. (2024) report emesis, urticaria and throat pain in the case described above. Inhibition assays support peanut–fenugreek cross-reactivity; the authors describe the approximately 50-kDa protein as thought to be Tri fg 1, not newly confirmed molecular identification. Their cited cohort's 10% figure concerns six of 61 sensitized children, not all peanut-allergic children. The cohort is scoped below; the earlier proteomics study still needs original-source review. This case cannot supply a safe serving or sanitation standard for microgreens.[^pmc11260561_takei]
+
+<a id="muller-fenugreek-cohort-scope"></a>
+**Muller et al. (2022):** retrospective records from Nancy University Hospital, France, 2017–2020, included peanut-allergic children aged 1–17 with other-legume information. Table 2 separates prior consumption, sensitization testing and oral challenges: four of 25 fenugreek challenges were positive. This is distinct from the six allergy diagnoses among sensitized children reported in §3.3.[^muller_2022_legumes]
+
+Evaluation was not uniform: tolerated consumption could replace testing, and incomplete retrospective records limited prevalence estimates. Sensitization and clinical allergy are different outcomes. The fenugreek challenge endpoint was chosen for spice-scale consumption; it does not establish a safe microgreen dose or justify treating every peanut-allergic person as fenugreek-allergic. These findings require their clinic population and testing context when reused.[^muller_2022_legumes]
 
 ## Home harvest and storage scope
 
@@ -221,3 +240,5 @@ The reported panel comprised 99 participants and used nine-category intensity ra
 [^nishanth_2025]: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1677009/full
 
 [^shetty_2024_sensory]: https://journaljsrr.com/index.php/JSRR/article/download/2708/5831/4325
+
+[^muller_2022_legumes]: https://onlinelibrary.wiley.com/doi/full/10.1111/pai.13846
