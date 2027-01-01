@@ -1266,6 +1266,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hand-pollinate nectarines: UK route](procedures/hand-pollinate-nectarines-uk.md): Transfer pollen between open flowers and observe subsequent set.
 - [Hand-pollinate peaches with fresh donor pollen in Japan](procedures/hand-pollinate-peaches-japan.md): Direct donor-flower transfer and two bloom-stage passes for pollen-deficient peaches.
 - [Handle and prepare harvested Osaka shirona](procedures/prepare-osaka-shirona.md): Freshness selection, refrigerated holding arrangement and cooked-greens preparation.
+- [Harden cabbage seedlings using Kenyan SHEP guidance](procedures/harden-cabbage-kenya.md): A nursery-to-field transition task with source timing and unresolved local controls.
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
 - [Harvest & Juice Culinary Wheatgrass (Pre-Jointing Cut & Gluten Safety)](procedures/harvest-wheatgrass-culinary.md)
@@ -1312,6 +1313,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Handle Yuzu](procedures/harvest-yuzu.md): Distinguishing immature green aoyuzu zest harvests from mature yellow winter harvests, clipping thorny fruit cleanly, and handling cold-pressed peel oil safely.
 - [Harvest and hang-dry Japanese bucket rice](procedures/harvest-japanese-bucket-rice.md): JA bucket harvest actions with approximate cues and distinct pre/postharvest intervals.
 - [Harvest and Overwinter Vana Tulsi (Ocimum gratissimum)](procedures/harvest-and-overwinter-vana-tulsi.md): Multi-cut tropical perennial vs seasonal temperate leaf harvests, eugenol-rich drying and Thai culinary preparation, and pre-frost container overwintering indoors.
+- [Harvest and pack cabbage using Kenyan SHEP guidance](procedures/harvest-cabbage-kenya.md): Head readiness, cutting, sorting and clean ventilated collection.
 - [Harvest and peel true-cinnamon stems](procedures/harvest-and-peel-true-cinnamon.md): Readiness-based stem cutting and inner-bark collection.
 - [Harvest and Postharvest Handling for Blackberry](procedures/harvest-blackberry.md): Identify shiny-black vs dull-black ripeness, pick gently with receptacle intact, precool without water contact, and hold at 31-32 degF and 90-95% RH to avoid red drupelet reversion and Botrytis.
 - [Harvest and postharvest handling for land seaweed Salsola](procedures/harvest-land-seaweed-salsola.md): Separate protocols for sanitized 10–15 day okahijiki microgreens versus pre-lignification 40–55 day field shoots, oxalate and sodium precautions, and cold storage.
@@ -2300,6 +2302,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kakadu plum stock and care](guides/kakadu-plum-stock-and-care.md): Keep graft identity, supplier climate advice and seasonal leaf loss distinct.
 - [Kale hydroponics in Kenyan arid and semi-arid contexts](guides/kale-asal-hydroponics.md): Reported regional experience and explicit requirements for an operational crop route.
 - [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
+- [Kenyan cabbage establishment inputs](guides/cabbage-kenya-establishment.md): Nursery geometry, transplant age basis and field layout with missing operational details.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
@@ -2743,6 +2746,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan ASAL hydroponic kale evidence review](sources/kale-asal-hydroponic-research.md): Original report inspection, experience limits and a nutrient-table labeling discrepancy.
 - [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
+- [Kenyan SHEP cabbage evidence](sources/cabbage-kenya-research.md): Inspected 2019 nursery, establishment and harvest guidance with a fertilizer-basis conflict.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
 - [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
