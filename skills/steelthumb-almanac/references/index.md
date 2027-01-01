@@ -223,7 +223,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ginger](crops/ginger.md): Edible ginger rhizomes: Florida containers, regional soil guidance and distinct harvest stages.
 - [Globe artichoke](crops/globe-artichoke.md): Flower-bud crop with separate first-year Imperial Star and perennial establishment purposes.
 - [Goji berry](crops/goji-berry.md): Solanaceous Lycium barbarum L. and L. chinense Mill. shrubs requiring sharp drainage in neutral-to-alkaline soil to prevent Phytophthora and Fusarium root rots, Solanaceae mildew/gall-mite checks, gentle non-bruising harvest, and low-heat tray drying.
-- [Golden oyster mushroom (Pleurotus citrinopileatus)](crops/golden-oyster.md): Warm-summer fungi fruiting bodies (not true plants) forming fragile bright-yellow clusters with heavy spore loads, requiring indoor spore containment and strict non-composting disposal in North America and Europe due to confirmed invasive hardwood spread.
+- [Golden oyster mushroom (Pleurotus citrinopileatus)](crops/golden-oyster.md): Cultivated golden oyster with scoped supplier methods, regional decisions and explicit food/disposal gaps.
 - [Golden wattle for seed](crops/golden-wattle.md): Acacia pycnantha identity, regional sowing and seed-crop limitations.
 - [Good King Henry](crops/good-king-henry.md): Perennial leaves and young shoots, with UK supplier guidance and Nordic grower evidence.
 - [Gooseberry (Ribes uva-crispa and Ribes hirtellum)](crops/gooseberry.md): Cultivation hub for European (Ribes uva-crispa), American (Ribes hirtellum), and hybrid gooseberries: WPBR regional permit and buffer rules, open-goblet versus spur-cordon pruning, American powdery mildew triage, sawfly scouting, and green culinary versus ripe dessert picking.
@@ -718,6 +718,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 ## Procedures
 
 - [Acai 24-Hour Cold-Chain Harvesting, Chagas-Safe Blanching, and Staggered Regeneration](procedures/harvest-acai.md): Harvest and postharvest food-safety workflow for Euterpe oleracea: staggered multi-stem clump harvesting preserving regeneration vs single-stem felling, <24-hour cold-chain pulping to preserve anthocyanins, mandatory 200 ppm Cl2 wash + 80-90 C blanching against Trypanosoma cruzi, and clump/nutrient diagnostics.
+- [Arrange disposal of golden oyster kits](procedures/dispose-golden-oyster-blocks.md): Canadian advice and local waste handoff, with unvalidated sunlight and crushing claims kept separate.
 - [Assess an aeroponic root chamber before planting](procedures/assess-aeroponic-root-chamber.md): An evidence and equipment readiness check; incomplete inputs remain explicit stop conditions.
 - [Assess an aquaponic media bed before planting](procedures/assess-aquaponic-media-bed-readiness.md): Readiness gate for adding lettuce to an operating fish–plant system.
 - [Assess and harvest arracacha in the Peruvian field route](procedures/harvest-arracacha-peru.md): INIA sampling, lifting and root-separation guidance with maturity limits retained.
@@ -1083,7 +1084,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish garlic chives from seed](procedures/plant-garlic-chives.md): Green Road nursery and field-clump route with stage-aware planting.
 - [Establish ginger from planting rhizomes](procedures/establish-ginger.md): Presprout and establish a Florida container crop from prepared healthy planting stock.
 - [Establish goji berry plantings](procedures/establish-goji-berry.md): Site goji in fast-draining neutral-to-alkaline soil to prevent Solanaceae root rots, space and trellis sprawling canes, quarantine arrival stock against gall mites, and feed lightly on drip.
-- [Establish golden oyster mushroom (Pleurotus citrinopileatus) indoor blocks with invasive-escape containment](procedures/establish-golden-oyster.md): Indoor-only establishment, pasteurized straw/sawdust setup, warm summer fruiting, particulate exhaust filtration, and respirator hygiene for fungi fruiting bodies rather than true plants.
 - [Establish Gooseberry](procedures/establish-gooseberry.md): Gooseberry site, permit, soil chemistry, propagation, and spacing procedure: WPBR legality and pine/sedge buffers, morning-sun/afternoon-shade siting, pH 5.5-7.0 and non-chloride potassium, European mound layering vs hardwood cuttings, and bush/cordon planting.
 - [Establish greater galangal and maintain the rhizome crop](procedures/establish-and-care-for-galangal.md): Warm-season field and nursery-container branches with explicit nutrient and climate limits.
 - [Establish Guarana](procedures/establish-guarana.md)
@@ -1409,6 +1409,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest culinary mint](procedures/harvest-mint.md): Culinary spearmint and peppermint for leaves; identified plants in beds or outdoor containers.
 - [Harvest culinary nigella seeds](procedures/harvest-culinary-nigella.md): Collect dry heads and separate seed from capsule debris.
 - [Harvest culinary sorrel leaves](procedures/harvest-sorrel.md): Pick early side leaves and preserve the crown when cutting established plants.
+- [Harvest cultivated golden oysters](procedures/harvest-golden-oyster.md): Supplier harvest mechanics and culinary cue, with food-storage and preservation gaps explicit.
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
 - [Harvest cultivated purslane leaves and stems](procedures/harvest-purslane.md): Physical picking with a retained base and separately scoped leaf-age flavour guidance.
 - [Harvest cultivated watercress shoots](procedures/harvest-watercress.md): Keep harvest height, retained stems and food-safety decisions separate.
@@ -1609,7 +1610,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest, Ferment, and Extract Marula Fruit and Kernels](procedures/harvest-marula.md): Maturity grading after abscission, Ceratitis cosyra fruit-fly sanitation, steam-vs-cold juice extraction for Vitamin C retention, spontaneous fermentation parameters, and kernel oil recovery for marula (Sclerocarya birrea).
 - [Harvest, handle aroma, and safely cook almond mushroom (Agaricus subrufescens)](procedures/harvest-almond-mushroom.md)
 - [Harvest, Handle, and Cook Safou Fruits](procedures/harvest-safou.md): Maturity picking by violet exocarp color, rapid rot prevention against Botryodiplodia and Rhizopus, controlled 60-85 °C culinary softening vs boiling, and dehydrated safou flour processing for Dacryodes edulis.
-- [Harvest, handle, and dispose of golden oyster mushrooms (Pleurotus citrinopileatus)](procedures/harvest-golden-oyster.md): Early fragile-cap harvest before flattening and heavy spore drop, delicate single-layer storage, lookalike distinctions, and non-composting biosecure block disposal for fungi fruiting bodies rather than true plants.
 - [Harvest, Handle, and Troubleshoot White Sapote (Casimiroa edulis)](procedures/harvest-white-sapote.md): Stem-stub clipping before tree drop, foam-padded single-layer trays to prevent black bitter bruises, postharvest temperature regimes (FL vs CTAHR), Rutaceae pest/scab triage, and bitter-skin/toxic-seed exclusion for Casimiroa edulis.
 - [Harvest, handle, ripen off-plant, and prepare plantain across green to yellow-blackened stages](procedures/harvest-plantain.md): Judging physiological harvest (~100 d post-anthesis mature-green), male bud differences between French and Horn groups, de-latexing, 55 °F chilling floor protection, and distinct cooking routes for green starchy vs yellow-blackened sweet plantain stages on Musa × paradisiaca.
 - [Harvest, Humidity-Pack, and Store Rambutan (Nephelium lappaceum)](procedures/harvest-rambutan.md)
@@ -1724,6 +1724,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plan a dryland moth-bean planting](procedures/plan-moth-bean-planting.md): Resolve cultivar, soil, season and missing establishment inputs before sowing.
 - [Plan Aklamkpa establishment and ground care](procedures/plan-aklamkpa-establishment.md): Trial layout and species-level care with unresolved seed-placement and local inputs.
 - [Plan Aklamkpa seed harvest and handling](procedures/plan-aklamkpa-seed-harvest.md): Selection-specific maturity context with explicit processing and transfer limits.
+- [Plan and open a purchased golden oyster block](procedures/establish-golden-oyster.md): Conditional North Spore prepared-block guidance with conflicting opening instructions and regional dependencies retained.
 - [Plan and sow Bambara groundnut](procedures/plant-bambara-groundnut.md): Seed identity and soil-specific establishment decisions; stand density remains a local input.
 - [Plan basil propagation in rockwool](procedures/sow-basil-in-rockwool.md): Inputs needed before selecting a product-specific rockwool propagation method.
 - [Plan black-fonio grain collection](procedures/plan-black-fonio-harvest.md): Physical harvest action with unresolved maturity and storage endpoints.
@@ -2279,6 +2280,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden currant flowering, fruit set and harvest evidence](guides/golden-currant-fruit-set.md): Latvian cultivar research informs investigation of poor fruit set without prescribing a western-stock pollinizer.
 - [Golden currant: harvest cues and pruning purpose](guides/golden-currant-harvest-pruning.md): Separate Alberta ripeness advice and Utah flowering-shrub pruning from a complete fruit-production protocol.
 - [Golden currant: identity and regional boundaries](guides/golden-currant-contexts.md): Keep western landscape guidance, California ornamental advice and fruit-crop requirements distinct.
+- [Golden oyster: regional growing and disposal decisions](guides/golden-oyster-regional-planning.md): Separate species range, prevention advice, supplier decisions and proposed policy before selecting a growing route.
 - [Golden wattle site and production evidence](guides/golden-wattle-care.md): Temperate site guidance, seedling frost limits and unresolved seed-crop performance.
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
@@ -2688,7 +2690,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Ginger: inspected research sources](sources/ginger-research.md): Source passages, regional applicability and unresolved storage conflict.
 - [Globe artichoke research sources](sources/globe-artichoke-research.md): Annual/perennial distinctions, inspected source scope and unresolved container inputs.
 - [Goji berry research: neutral-alkaline drainage, Solanaceae pathogens, gall mites, and non-bruising harvest](sources/goji-berry-research.md): Inspected extension guides, quarantine risk assessments, phytopathology reports, postharvest bruising/drying trials, and clinical warfarin pharmacology for Lycium barbarum and L. chinense.
-- [Golden oyster mushroom (Pleurotus citrinopileatus) research sources and evidence notes](sources/golden-oyster-research.md): Source synthesis covering fungi biology, North American/European invasive spread, spore biosecurity, HEPA exhaust/PPE containment, and fragile harvest handling.
+- [Golden oyster: source inspection and unresolved differences](sources/golden-oyster-research.md): Supplier document disagreement, regional prevention advice and unvalidated disposal suggestions kept distinct.
 - [Golden wattle sources and gaps](sources/golden-wattle-research.md): Regional sowing, age-sensitive frost guidance and historical food-crop evidence.
 - [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
 - [Gooseberry Research Sources](sources/gooseberry-research.md): Verified HTTP 200 primary taxonomic, state WPBR quarantine regulations, North American extension, Cornell Fruit Quarterly, UK RHS, and cold-storage references grounding Gooseberry.

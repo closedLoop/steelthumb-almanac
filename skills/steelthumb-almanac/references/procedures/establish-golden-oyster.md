@@ -1,194 +1,120 @@
 ---
 type: Procedure
-title: 'Establish golden oyster mushroom (Pleurotus citrinopileatus) indoor blocks with invasive-escape containment'
-description: 'Indoor-only establishment, pasteurized straw/sawdust setup, warm summer fruiting, particulate exhaust filtration, and respirator hygiene for fungi fruiting bodies rather than true plants.'
+title: Plan and open a purchased golden oyster block
+description: Conditional North Spore prepared-block guidance with conflicting opening
+  instructions and regional dependencies retained.
 status: draft
 sources:
-- id: cornell-indoor
-  title: 'Indoor Mushroom Production — Cornell Small Farms'
-  resource: https://smallfarms.cornell.edu/resources/indoor-production/
+- id: ns-fruiting-booklet
+  title: North Spore Fruiting Block Instruction Booklet — Golden Oyster and general
+    care sections
+  resource: https://cdn.shopify.com/s/files/1/2418/8179/files/FruitingBlockBookletUpdated.pdf?v=1675891153
 - id: ns-golden
-  title: 'Golden Oyster Fruiting Block — North Spore'
+  title: Golden Oyster Fruiting Block — North Spore
   resource: https://northspore.com/products/golden-oyster-fruiting-block
-- id: mm-golden
-  title: 'Golden Oyster (Pleurotus citrinopileatus) — Mushroom Mountain'
-  resource: https://mushroommountain.com/golden-oyster-pleurotus-citrinopileatus/
-- id: uiuc-ext
-  title: 'Golden Opportunity to Learn Mushrooms Can Be Invasive Too — University of Illinois Extension'
-  resource: https://extension.illinois.edu/blogs/everyday-environment/2026-05-14-golden-opportunity-learn-mushrooms-can-be-invasive-too
-- id: isc-canada
-  title: 'Golden Oyster Mushroom Invasive Profile — Invasive Species Centre'
-  resource: https://www.invasivespeciescentre.ca/golden-oyster-mushroom/
-- id: gb-rra
-  title: 'GB Non-native Species Rapid Risk Assessment: Pleurotus citrinopileatus — GB NNSS'
-  resource: https://www.nonnativespecies.org/assets/Uploads/Pleurotus-citrinopileatus-RRA-final.pdf
-- id: ff-golden-blog
-  title: 'What We Know About the Invasive Nature of Golden Oyster — Field & Forest Products'
-  resource: https://fieldforest.net/blog/what-we-know-about-the-invasive-nature-of-golden-oyster/
-- id: eppo-2026
-  title: 'EPPO Reporting Service 2026/245: Pleurotus citrinopileatus, an invasive fungus escaping from cultivation — EPPO'
-  resource: https://gd.eppo.int/reporting/article-8541
-- id: psu-resp
-  title: 'Farm Respiratory Hazards — Penn State Extension'
-  resource: https://extension.psu.edu/farm-respiratory-hazards
-- id: ccohs-hp
-  title: 'Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS'
-  resource: https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf
-- id: rcr-mwl-2018
-  title: 'Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms — Respiratory Case Reports, 2018'
-  resource: https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf
-- id: osha-resp
-  title: 'Respiratory Protection Fit Testing and Particulate Filtration (N95/N100/P100) — OSHA'
-  resource: https://www.osha.gov/laws-regs/standardinterpretations/2020-04-03
 steelthumb:
   ontology_version: '0.2'
   license: MIT
   claims:
-  - id: fungi-not-plant
+  - id: ns-booklet-opening
     kind: descriptive
-    statement: 'Pleurotus citrinopileatus is a saprotrophic wood-decay fungus cultured from live mycelial spawn on pasteurized straw, hulls, or sawdust rather than a seed-bearing true plant.'
+    statement: The booklet’s golden-oyster method folds spare plastic back, positions
+      the block face upward, and opens it with a diagonal cut or an X across the top.
     applicability:
-      conditions: 'Indoor cultivation outside native East Asian range or native-region indoor farms using verified spawn.'
+      conditions: Existing labeled North Spore golden oyster prepared block; regional
+        growing/disposal suitability and matching lot instructions must be resolved
+        first.
     evidence:
-    - source_id: cornell-indoor
+    - source_id: ns-fruiting-booklet
       relation: supports
-      locator: 'Fungal saprotrophic biology and clean toxin-free substrate requirements'
-    - source_id: mm-golden
-      relation: supports
-      locator: 'Indoor colonization on wheat straw or cottonseed hulls in 2-3 weeks'
-  - id: ban-outdoor-hardwood-escape
-    kind: recommendation
-    statement: 'Never inoculate outdoor hardwood logs or beds with P. citrinopileatus outside its native East Asian range; wild-escaped commercial strains now span at least 25 US states, southern Canada, and UK sites, cutting native deadwood fungal species diversity roughly in half on host trees.'
+      locator: Printed p. 5 (PDF p. 4), Golden Oyster, How to initiate fruiting
+  - id: ns-web-opening
+    kind: descriptive
+    statement: The product webpage instead specifies a 2–3-inch slit below the top
+      seam, pinning inside the upright bag, then removal of the top with sidewalls
+      about 4 inches above the block.
     applicability:
-      conditions: 'North America, Europe, and all non-native regions; use native Pleurotus ostreatus or P. pulmonarius strains outdoors instead.'
-    evidence:
-    - source_id: uiuc-ext
-      relation: supports
-      locator: 'Escaped commercial farms/outdoor logs/kits in Midwest & Northeast US; use native varieties instead'
-    - source_id: isc-canada
-      relation: supports
-      locator: '25 US states + ON & QC; ~50 percent native fungal diversity drop (22 vs 40 spp on elm)'
-    - source_id: gb-rra
-      relation: supports
-      locator: 'Naturalized across ~2M km2 in US from 2012; high long-distance wind-borne spore spread risk'
-    - source_id: ns-golden
-      relation: supports
-      locator: 'Discontinued outdoor Golden Oyster plug/totem spawn due to invasive risk'
-    - source_id: ff-golden-blog
-      relation: supports
-      locator: 'Suspended Golden Oyster RTF block sales after research showed escape from indoor cultivation'
-    - source_id: eppo-2026
-      relation: supports
-      locator: 'Recommends restricting commercial sales where non-native and enforcing safe kit containment'
-  - id: indoor-top-opening-substrate
-    kind: recommendation
-    statement: 'When permitted indoors, inoculate pasteurized wheat straw, cottonseed hulls, or hardwood sawdust inside filter-patch bags; open top-fruiting blocks with a 2 to 3 inch top seam slit to initiate pins and trim away plastic leaving ~4 inch sidewalls once fruiting bodies emerge.'
-    applicability:
-      conditions: 'Indoor contained fruiting rooms or scrubbed tents using existing legal blocks.'
-    quantity:
-      property: retained_bag_sidewall
-      unit: in
-      value: 4
-      basis: 'North Spore top-fruiting collar specification for Golden Oyster fruiting blocks.'
+      conditions: Existing labeled North Spore golden oyster prepared block; regional
+        growing/disposal suitability and matching lot instructions must be resolved
+        first.
     evidence:
     - source_id: ns-golden
       relation: supports
-      locator: '2-3 inch top seam slit, then trim to ~4 inch sidewalls after pinning'
-    - source_id: mm-golden
-      relation: supports
-      locator: 'Pasteurized wheat straw or cottonseed hulls; fruits within 2-3 weeks'
-  - id: warm-fruiting-environment
-    kind: recommendation
-    statement: 'Fruit P. citrinopileatus in warm summer-like temperatures between 65 and 80 F (18 to 26 C, tolerating up to 90 F in high humidity) with 88 to 95 percent fruitbody relative humidity (98 to 100 percent priming), CO2 below 1,000 ppm, and ~12 hours per day of light.'
+      locator: How to initiate fruiting
+  - id: ns-stage-settings
+    kind: descriptive
+    statement: The webpage lists 65–80°F, 98–100% RH for primordia, 88–95% RH for
+      fruitbodies, and CO₂ below 1,000 ppm for both stages.
     applicability:
-      conditions: 'Indoor contained grow tent with mechanical filtration and airflow control.'
-    quantity:
-      property: fruiting_temperature
-      unit: degF
-      min: 65
-      max: 80
-      basis: 'North Spore specifies 65-80 F (18-26 C) indoors; Mushroom Mountain extends upper range to 75-90 F.'
+      conditions: Existing labeled North Spore golden oyster prepared block; regional
+        growing/disposal suitability and matching lot instructions must be resolved
+        first.
     evidence:
     - source_id: ns-golden
       relation: supports
-      locator: '65-80 F, 98-100% priming RH / 88-95% fruitbody RH, CO2 <1,000 ppm, 12 h light'
-    - source_id: mm-golden
-      relation: supports
-      locator: '75-90 F summer-fruiting thermal niche'
-  - id: filtered-exhaust-and-ppe
+      locator: Temp, Humidity, & CO2 Guide
+  - id: ns-light
     kind: recommendation
-    statement: 'Scrub tent exhaust through high-efficiency particulate filtration (HEPA/P100-grade >=99.97 percent at 0.3 um) before air leaves the tent to stop both indoor living-space contamination and wind-borne non-native spore escape, and wear a fitted NIOSH N95 or N100 respirator when servicing crops.'
+    statement: For artificial lighting, the booklet recommends a daily 12-hour light
+      period.
     applicability:
-      conditions: 'Enclosed Pleurotus fruiting tents outside East Asia (dual respiratory PPE + biosecurity containment).'
+      conditions: North Spore general prepared-block guidance applied to its golden-oyster
+        branch; light intensity and geometry not supplied.
     evidence:
-    - source_id: psu-resp
+    - source_id: ns-fruiting-booklet
       relation: supports
-      locator: 'Ventilation controls and fitted NIOSH N95/N100 respirators against Hypersensitivity Pneumonitis'
-    - source_id: rcr-mwl-2018
+      locator: PDF p. 2, Environmental Conditions, Light
+  - id: ns-airflow-check
+    kind: recommendation
+    statement: For elongated stems and unusual growth, the booklet identifies high
+      CO₂ as a possible cause and suggests increasing fan speed or cleaning the filter
+      to improve air exchange.
+    applicability:
+      conditions: North Spore general prepared-block troubleshooting applied to golden
+        oyster; not a complete diagnosis or environmental containment specification.
+    evidence:
+    - source_id: ns-fruiting-booklet
       relation: supports
-      locator: 'Basidiospores 1-5 um shed heavily indoors cause Mushroom Workers Lung'
-    - source_id: ccohs-hp
-      relation: supports
-      locator: 'Process enclosure, filtered ventilation, and respirator program'
-    - source_id: osha-resp
-      relation: supports
-      locator: 'HEPA/N100/P100 >=99.97 percent and N95 >=95 percent at 0.3 um stop 5-10 um Pleurotus spores'
-    - source_id: gb-rra
-      relation: supports
-      locator: 'Wind-borne spores escape buildings to travel tens/hundreds of km'
-    - source_id: ff-golden-blog
-      relation: supports
-      locator: 'Even indoor fruiting operations contributed to feral spore escape'
+      locator: Printed p. 17 (PDF p. 10), Elongated stems and unusual growth
   relations:
   - predicate: applies_to
     target: /crops/golden-oyster.md
 ---
 
-# Establish golden oyster mushroom (*Pleurotus citrinopileatus*) indoor blocks with invasive-escape containment
+# Plan and open a purchased golden oyster block
 
-Before opening or ordering spawn for [golden oyster mushroom (*Pleurotus citrinopileatus*)](../crops/golden-oyster.md), review regional biosecurity alerts: **outside native East Asia, switch outdoor log or garden projects to native North American oyster strains** and apply strict indoor spore containment wherever remaining kits are fruited.[^uiuc-ext][^ff-golden-blog]
+This conditional procedure concerns an existing labeled [golden oyster](../crops/golden-oyster.md) prepared block, not spawn production or an instruction to introduce the species into a new region. Read the [regional planning guide](../guides/golden-oyster-regional-planning.md) before obtaining or opening a block. Confirm a suitable local growing and [spent-block handling plan](dispose-golden-oyster-blocks.md); a chamber is not a demonstrated escape-prevention system.
 
-## Biological identity (fungi, not a plant crop)
+Have the matching product instructions, a controllable growing space, temperature/RH/CO₂ monitoring appropriate to that space, lighting, a cutting tool and a harvest plan. The source's settings do not specify airflow capacity, filter design or sensor placement. Obtain those details for the actual equipment. Record the supplier, lot and instruction version; this recordkeeping is an editorial addition.
 
-<a id="fungi-not-plant"></a>
-*Pleurotus citrinopileatus* is a saprotrophic wood-decay fungus cultured from live mycelial spawn on pasteurized straw, hulls, or sawdust rather than a seed-bearing true plant.[^cornell-indoor][^mm-golden]
+## Resolve the opening method
 
-## Biosecurity prohibition on outdoor logs and open venting
+<a id="ns-booklet-opening"></a>
+The booklet’s golden-oyster method folds spare plastic back, positions the block face upward, and opens it with a diagonal cut or an X across the top.[^ns-fruiting-booklet]
 
-<a id="ban-outdoor-hardwood-escape"></a>
-Never inoculate outdoor hardwood logs or beds with *P. citrinopileatus* outside its native East Asian range; wild-escaped commercial strains now span at least 25 US states, southern Canada, and UK sites, cutting native deadwood fungal species diversity roughly in half on host trees.[^uiuc-ext][^isc-canada][^gb-rra][^ns-golden][^ff-golden-blog][^eppo-2026]
+<a id="ns-web-opening"></a>
+The product webpage instead specifies a 2–3-inch slit below the top seam, pinning inside the upright bag, then removal of the top with sidewalls about 4 inches above the block.[^ns-golden]
 
-Even indoor fruiting tents pose a documented feral-escape vector when exhaust fans expel heavy spore clouds outdoors near urban or woodland elms and hardwoods.[^ff-golden-blog][^gb-rra]
+These are alternatives in the supplier’s own documents, not sequential steps. Before cutting, confirm which applies to the delivered block. The webpage also includes an optional refrigerator treatment; the booklet’s golden-oyster section does not. No combined chill-and-opening route is adopted here. The product page shows a discontinued label alongside generic sales copy; do not infer current availability from this reference.
 
-## Indoor substrate setup and top-opening technique
+## Configure the matched growing space
 
-<a id="indoor-top-opening-substrate"></a>
-When permitted indoors, inoculate pasteurized wheat straw, cottonseed hulls, or hardwood sawdust inside filter-patch bags; open top-fruiting blocks with a 2 to 3 inch top seam slit to initiate pins and trim away plastic leaving ~4 inch sidewalls once fruiting bodies emerge.[^ns-golden][^mm-golden]
+<a id="ns-stage-settings"></a>
+The webpage lists 65–80°F, 98–100% RH for primordia, 88–95% RH for fruitbodies, and CO₂ below 1,000 ppm for both stages.[^ns-golden]
 
-Unlike chill-intolerant [pink oyster](../crops/pink-oyster.md) or cool [king oyster](../crops/king-oyster.md), *P. citrinopileatus* grows rapidly at moderate-warm indoor room temperatures (~7–21 d to first fruiting clusters).[^ns-golden][^mm-golden]
+These values agree with the booklet’s golden-oyster panel. They are supplier settings, not a universal physiological range. The separate Mushroom Mountain strain description is not used to extend this product’s upper temperature limit. Match the measurement locations to the equipment instructions rather than assuming room, bag interior and substrate readings are interchangeable.
 
-## Warm fruiting parameters
+<a id="ns-light"></a>
+For artificial lighting, the booklet recommends a daily 12-hour light period.[^ns-fruiting-booklet]
 
-<a id="warm-fruiting-environment"></a>
-Fruit *P. citrinopileatus* in warm summer-like temperatures between 65 and 80 °F (18 to 26 °C, tolerating up to 90 °F in high humidity) with 88 to 95 percent fruitbody relative humidity (98 to 100 percent priming), CO2 below 1,000 ppm, and ~12 hours per day of light.[^ns-golden][^mm-golden]
+## Observe development
 
-## Filtered exhaust containment and respiratory PPE
+<a id="ns-airflow-check"></a>
+For elongated stems and unusual growth, the booklet identifies high CO₂ as a possible cause and suggests increasing fan speed or cleaning the filter to improve air exchange.[^ns-fruiting-booklet]
 
-<a id="filtered-exhaust-and-ppe"></a>
-Scrub tent exhaust through high-efficiency particulate filtration (HEPA/P100-grade >=99.97 percent at 0.3 um) before air leaves the tent to stop both indoor living-space contamination and wind-borne non-native spore escape, and wear a fitted NIOSH N95 or N100 respirator when servicing crops.[^psu-resp][^rcr-mwl-2018][^ccohs-hp][^osha-resp][^gb-rra][^ff-golden-blog]
+Editorial task check: compare actual CO₂ and humidity readings, fan operation and filter condition with the matched equipment plan before adjusting. Record the change and subsequent development. Cleaning a filter or increasing airflow is not evidence that escaping spores have been eliminated. If growth remains abnormal or the block's identity/condition is uncertain, seek the supplier's assessment before harvesting for food.
 
-Because *P. citrinopileatus* margins flatten abruptly and shatter during delayed harvest, proceed early to [Harvest and dispose of golden oyster mushrooms](../procedures/harvest-golden-oyster.md).
+Continue to [harvest and food-use limits](harvest-golden-oyster.md). Substrate formulation, pasteurization/inoculation, repeat-flush treatment, complete chamber engineering and region-specific production remain unresolved. [Source notes](../sources/golden-oyster-research.md) preserve the document disagreement and inspection scope.
 
-
-[^cornell-indoor]: [Indoor Mushroom Production — Cornell Small Farms](https://smallfarms.cornell.edu/resources/indoor-production/).
+[^ns-fruiting-booklet]: [North Spore Fruiting Block Instruction Booklet — Golden Oyster and general care sections](https://cdn.shopify.com/s/files/1/2418/8179/files/FruitingBlockBookletUpdated.pdf?v=1675891153).
 [^ns-golden]: [Golden Oyster Fruiting Block — North Spore](https://northspore.com/products/golden-oyster-fruiting-block).
-[^mm-golden]: [Golden Oyster (Pleurotus citrinopileatus) — Mushroom Mountain](https://mushroommountain.com/golden-oyster-pleurotus-citrinopileatus/).
-[^uiuc-ext]: [Golden Opportunity to Learn Mushrooms Can Be Invasive Too — University of Illinois Extension](https://extension.illinois.edu/blogs/everyday-environment/2026-05-14-golden-opportunity-learn-mushrooms-can-be-invasive-too).
-[^isc-canada]: [Golden Oyster Mushroom Invasive Profile — Invasive Species Centre](https://www.invasivespeciescentre.ca/golden-oyster-mushroom/).
-[^gb-rra]: [GB Non-native Species Rapid Risk Assessment: Pleurotus citrinopileatus — GB NNSS](https://www.nonnativespecies.org/assets/Uploads/Pleurotus-citrinopileatus-RRA-final.pdf).
-[^ff-golden-blog]: [What We Know About the Invasive Nature of Golden Oyster — Field & Forest Products](https://fieldforest.net/blog/what-we-know-about-the-invasive-nature-of-golden-oyster/).
-[^eppo-2026]: [EPPO Reporting Service 2026/245: Pleurotus citrinopileatus, an invasive fungus escaping from cultivation — EPPO](https://gd.eppo.int/reporting/article-8541).
-[^psu-resp]: [Farm Respiratory Hazards — Penn State Extension](https://extension.psu.edu/farm-respiratory-hazards).
-[^ccohs-hp]: [Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS](https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf).
-[^rcr-mwl-2018]: [Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms — Respiratory Case Reports, 2018](https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf).
-[^osha-resp]: [Respiratory Protection Fit Testing and Particulate Filtration (N95/N100/P100) — OSHA](https://www.osha.gov/laws-regs/standardinterpretations/2020-04-03).
