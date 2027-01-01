@@ -160,7 +160,7 @@ Ask the supplier which N109 range applies to the delivered lot; neither averagin
 
 After obtaining a complete matching inoculation instruction, follow the [Japanese seasonal management guide](nameko-japanese-log-management.md) for site, incubation stages and harvest-stage decisions. If plugs fail to establish, compare recorded cutting/inoculation dates, actual tool fit and log condition with the supplier's instructions. Ask for assessment before adding new holes or another culture; record any later response separately. This is an editorial investigation sequence, not a diagnosis or field outcome.
 
-The full route still needs inoculation depth and physical insertion/sealing instructions, local moisture management, harvest detachment and food preparation/storage. The existing guide preserves the different movement advice for Kinokkusu and Field & Forest logs. [Original-source inspection](../sources/nameko-japanese-research.md).
+The full route still needs inoculation depth and physical insertion/sealing instructions, local moisture management and Kinokkusu-specific harvest detachment. Separate [Fukushima harvesting](../procedures/harvest-nameko-fukushima.md) and [Yamagata food preparation](../procedures/prepare-nameko-daikon.md) are available; neither closes this supplier’s missing inputs or validated storage endpoints. The existing guide preserves the different movement advice for Kinokkusu and Field & Forest logs. [Original-source inspection](../sources/nameko-japanese-research.md).
 
 [^kinokkusu-nameko]: [Kinokkusu — なめこの自然栽培・原木栽培法(長木); revision unspecified](https://www.kinokkusu.co.jp/saibai/sa-g-name.html).
 [^kinokkusu-nameko-products]: [Kinokkusu — なめこの品種; revision unspecified](https://www.kinokkusu.co.jp/shouhin/s-k-name.html).

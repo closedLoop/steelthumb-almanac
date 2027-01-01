@@ -1528,6 +1528,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest myoga flower buds](procedures/harvest-myoga-buds.md): Pre-flowering bud cutting with establishment and crowding checks.
 - [Harvest mâche leaves or whole rosettes](procedures/harvest-mache.md): Distinct cutting methods and observable harvest stages.
 - [Harvest nagaimo from buried pipes](procedures/harvest-nagaimo-pipes.md): Recognize the supplier’s harvest stage and remove tubers from the buried equipment.
+- [Harvest nameko from long logs: Fukushima guidance](procedures/harvest-nameko-fukushima.md): A separate cap-opening cue and gentle stem-base removal with bark protection.
 - [Harvest napa cabbage heads](procedures/harvest-napa-cabbage.md): Firmness cue and whole-head cutting; prompt harvest differs from standing winter cabbage.
 - [Harvest nasturtium leaves and flowers](procedures/harvest-nasturtium.md): Garden Tropaeolum grown for edible leaves and flowers in beds or outdoor bags; cultivar unspecified.
 - [Harvest nutmeg fruit and separate mace](procedures/harvest-nutmeg-and-mace.md): Ripe-fruit selection and clean separation before a researched drying process.
@@ -2810,6 +2811,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Foxtail millet: inspected sources](sources/foxtail-millet-research.md): Indian production guidance and US identity context with retained regional differences.
 - [Fresh cobnut handling research](sources/fresh-cobnut-handling-research.md): Fresh and dried product boundaries, grower-association guidance and missing endpoints.
 - [Fruit-tree chilling model research](sources/fruit-tree-chilling-model-research.md): Model labels, daily aggregation and explicit limits on numerical implementation.
+- [Fukushima nameko harvest evidence](sources/nameko-fukushima-research.md): Visual inspection of the original spawn guide and comparison with Kinokkusu harvest timing.
 - [Fuzzy Kiwi (Actinidia deliciosa and Actinidia chinensis) Research Register](sources/fuzzy-kiwi-research.md)
 - [Gai lan: inspected sources](sources/gai-lan-research.md): Regional scope, harvest differences and unresolved systems for Chinese broccoli.
 - [Garden Angelica Research Summary](sources/angelica-research.md): Synthesized botanical, extension, toxicology, and commercial agronomic literature supporting Angelica archangelica cultivation, furocoumarin handling, and Apiaceae lookalike safety.

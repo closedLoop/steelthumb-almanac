@@ -40,7 +40,7 @@ Use labeled cultivated spawn and retain its strain/batch identity. This profile 
 | Moisture | [Rainfall/sprinkler guidance](../procedures/grow-nameko-on-logs.md#water); no substrate-moisture percentage established |
 | Fruiting | [Fall monitoring](../procedures/grow-nameko-on-logs.md#season); no guaranteed calendar or yield |
 | Food | [Cooked nameko with grated daikon](../procedures/prepare-nameko-daikon.md); culinary sequence and separate general cold handling, with finished-dish shelf life unresolved. |
-| Harvest | [Lift logs and twist off young clusters](../procedures/grow-nameko-on-logs.md#harvest) after identity confirmation |
+| Harvest | [Field & Forest young-cluster method](../procedures/grow-nameko-on-logs.md#harvest) or [Fukushima cap-opening and gentle hand-picking](../procedures/harvest-nameko-fukushima.md); distinct source routes, after identity confirmation. |
 
 [Grow on logs](../procedures/grow-nameko-on-logs.md) · [Japanese seasonal log management](../guides/nameko-japanese-log-management.md) · [Inspected source details](../sources/nameko-research.md).
 

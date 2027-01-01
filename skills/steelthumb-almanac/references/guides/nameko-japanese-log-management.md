@@ -138,3 +138,5 @@ Kinokkusu specifies a cluster harvest stage but the inspected passage does not t
 
 
 [^kinokkusu-nameko]: [Kinokkusu — なめこの自然栽培・原木栽培法(長木); revision unspecified](https://www.kinokkusu.co.jp/saibai/sa-g-name.html).
+
+A separate [Fukushima long-log harvest task](../procedures/harvest-nameko-fukushima.md) supplies gentle hand detachment with bark protection, but uses a later cap-opening cue. It does not resolve the missing Kinokkusu-specific demonstration or authorize changing this guide’s harvest stage.
