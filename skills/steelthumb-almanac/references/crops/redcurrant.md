@@ -40,6 +40,7 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 | Ontario establishment | [Early spring, root placement and row spacing](../procedures/plant-redcurrant.md#ground) |
 | UK layout | [Conflicting RHS bush-spacing ranges](../procedures/plant-redcurrant.md#uk-spacing) |
 | Container | [Supported width and medium](../procedures/plant-redcurrant.md#container); numeric depth and winter protection unresolved |
+| Compost renewal | [Repotting and surface replacement](../procedures/care-for-redcurrant.md#repot); difficult root work needs plant-specific instruction |
 | Water / nutrition | [Ground versus container care](../procedures/care-for-redcurrant.md) |
 | Pruning | [Choose a regional bush-training method](../procedures/prune-redcurrant.md); avoid combining cuts |
 | Harvest | [Fruit readiness and whole-truss cutting](../procedures/harvest-redcurrant.md#cut) |
@@ -48,7 +49,7 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 
 [Plant](../procedures/plant-redcurrant.md) → [care](../procedures/care-for-redcurrant.md) → [prune](../procedures/prune-redcurrant.md) → [harvest](../procedures/harvest-redcurrant.md) · [Sources](../sources/redcurrant-research.md).
 
-A nursery's regional cultivar recommendation is still needed. This collection establishes no universal chilling requirement, mature yield, first-bearing date, nutritional composition, shelf-stable preservation method, greenhouse forcing programme or recirculating-system settings. Container renewal, full Nordic/Polish adaptation and warm-climate fruiting remain research work, not implied by a ground route.
+A nursery's regional cultivar recommendation is still needed. This collection establishes no universal chilling requirement, mature yield, first-bearing date, nutritional composition, shelf-stable preservation method, greenhouse forcing programme or recirculating-system settings. Detailed same-pot root work, full Nordic/Polish adaptation and warm-climate fruiting remain research work, not implied by a ground route.
 
 
 [^rhs-red]: [RHS Advice Team — How to grow redcurrants](https://www.rhs.org.uk/fruit/redcurrants/grow-your-own).

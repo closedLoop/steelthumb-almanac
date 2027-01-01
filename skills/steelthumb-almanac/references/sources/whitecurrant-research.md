@@ -42,3 +42,5 @@ Read the [planting gaps](../procedures/plant-whitecurrant.md) before selecting a
 [^rhs-blanka]: [RHS — Ribes rubrum Blanka (W)](https://www.rhs.org.uk/plants/109083/ribes-rubrum-blanka-w/details).
 [^rhs-red-prune]: [RHS Advice Team — Redcurrants and whitecurrants: pruning and training](https://www.rhs.org.uk/fruit/redcurrants/redcurrant-pruning-and-training).
 [^rhs-sawfly]: [RHS Advice Team — Gooseberry sawfly](https://www.rhs.org.uk/biodiversity/gooseberry-sawfly).
+
+Inspected 2027-01-01: RHS Plant Care — Repotting supports the shared [compost-renewal branch](../procedures/care-for-redcurrant.md#repot). Root-cut extent is unspecified; linked RHS pages are one institutional guidance lineage, not independent trials.

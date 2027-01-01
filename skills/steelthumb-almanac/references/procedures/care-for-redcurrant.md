@@ -73,6 +73,47 @@ steelthumb:
     - source_id: rhs-sawfly
       relation: supports
       locator: Management; Biology
+  - id: repot
+    kind: recommendation
+    statement: Repot container redcurrants and whitecurrants every few years, preferably in spring, using
+      a larger pot and peat-free compost.
+    applicability:
+      conditions: RHS UK guidance for established container-grown redcurrants and whitecurrants; no cold-continental
+        or hydroponic validation.
+    evidence:
+    - source_id: rhs-red
+      relation: supports
+      locator: Plant Care — Repotting
+    - source_id: rhs-white
+      relation: supports
+      locator: Plant Care — Repotting
+  - id: same-pot
+    kind: recommendation
+    statement: When a larger pot is impractical, RHS advises reusing the pot, replacing loose compost
+      and trimming roots lightly.
+    applicability:
+      conditions: RHS UK guidance for established container-grown redcurrants and whitecurrants; no cold-continental
+        or hydroponic validation.
+    evidence:
+    - source_id: rhs-red
+      relation: supports
+      locator: Plant Care — Repotting
+    - source_id: rhs-white
+      relation: supports
+      locator: Plant Care — Repotting
+  - id: topdress
+    kind: recommendation
+    statement: Between repotting years, remove the upper compost layer and replace it with fresh compost.
+    applicability:
+      conditions: RHS UK guidance for established container-grown redcurrants and whitecurrants; no cold-continental
+        or hydroponic validation.
+    evidence:
+    - source_id: rhs-red
+      relation: supports
+      locator: Plant Care — Repotting
+    - source_id: rhs-white
+      relation: supports
+      locator: Plant Care — Repotting
   relations:
   - predicate: applies_to
     target: /crops/redcurrant.md
@@ -84,7 +125,7 @@ steelthumb:
 
 Use this after [planting](plant-redcurrant.md). Have access to water, a rainfall record for the ground branch, and the exact feed label for the pot branch. Cultivar, soil and local growing season remain part of the care record.
 
-[Whitecurrants](../crops/whitecurrant.md) share only the pot-care and sawfly sections here; use their [own ground-care page](care-for-whitecurrant.md). Ontario ground water guidance remains redcurrant-only.
+[Whitecurrants](../crops/whitecurrant.md) share the pot-care, compost-renewal and sawfly sections here; use their [own ground-care page](care-for-whitecurrant.md). Ontario ground water guidance remains redcurrant-only.
 
 ## Moisture and nutrients
 
@@ -94,7 +135,24 @@ Ontario guidance calls for about 25 mm weekly rain plus irrigation from bloom th
 <a id="pot-care"></a>
 Keep container compost evenly moist; during active growth, RHS offers fortnightly organic high-potassium liquid feeding. Use the actual product dilution.[^rhs-red][^rhs-white]
 
-The Ontario water figure is not a universal indoor irrigation schedule. Editorial practice: compare rainfall and soil moisture before irrigation, and investigate poor drainage rather than interpreting every wilted leaf as a need for more water. For ground nutrition, obtain a soil-based recommendation and product instructions; for pots, the stated interval does not determine concentration. Container repotting, topdressing and winter protection still need a complete route.
+The Ontario water figure is not a universal indoor irrigation schedule. Editorial practice: compare rainfall and soil moisture before irrigation, and investigate poor drainage rather than interpreting every wilted leaf as a need for more water. For ground nutrition, obtain a soil-based recommendation and product instructions; for pots, the stated interval does not determine concentration. For compost renewal, use the section below. Cold-winter root protection remains unresolved; seek local container guidance for the named cultivar and winter exposure.
+
+## Renew container compost
+
+Use this branch for an established plant in a container whose setup is already suitable. Have fresh medium matching the [container planting specification](plant-redcurrant.md#container), a record of previous renewal, and access to the plant without damaging its training supports. This is maintenance of an existing setup, not a specification for selecting pot depth or volume.
+
+<a id="repot"></a>
+Repot container redcurrants and whitecurrants every few years, preferably in spring, using a larger pot and peat-free compost.[^rhs-red][^rhs-white]
+
+<a id="same-pot"></a>
+When a larger pot is impractical, RHS advises reusing the pot, replacing loose compost and trimming roots lightly.[^rhs-red][^rhs-white]
+
+<a id="topdress"></a>
+Between repotting years, remove the upper compost layer and replace it with fresh compost.[^rhs-red][^rhs-white]
+
+The sources do not quantify the root cut, surface-layer thickness or pot-size increment. Do not turn “lightly” into an invented fraction of the root system. If the roots prevent straightforward renewal or the pot cannot be moved safely, obtain a nursery demonstration for that plant before cutting. This leaves difficult same-pot root work conditional, rather than supplying a complete root-pruning protocol.
+
+Editorial follow-up: record the date, medium and work performed; resume the [container moisture and feeding branch](#pot-care), and monitor new growth and water behaviour. If decline continues, compare moisture conditions and visible feeding damage before assuming another repot will solve it. Do not combine liquid feeding with the source's alternative granular treatment merely because compost was replaced.
 
 ## Distinguish feeding damage from unexplained decline
 

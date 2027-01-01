@@ -30,7 +30,7 @@ Accessed 2026-09-28. Original summaries are MIT; source material retains its rig
 - RHS pruning guide: inspected Fruiting and ordinary-bush formative and established pruning. Trained forms were read for scope but are not authored as executable routes.[^rhs-red-prune]
 - RHS sawfly guide: inspected Symptoms, Management and Biology.[^rhs-sawfly]
 
-The [planting procedure](../procedures/plant-redcurrant.md) retains conflicting RHS layout ranges. The [pruning procedure](../procedures/prune-redcurrant.md) keeps regional methods separate. Pot depth, cold-winter protection and complete renewal remain unresolved. Source recommendations do not establish comparative trial performance. No cultivar trial, greenhouse forcing or recirculating-system experiment was inspected.
+The [planting procedure](../procedures/plant-redcurrant.md) retains conflicting RHS layout ranges. The [pruning procedure](../procedures/prune-redcurrant.md) keeps regional methods separate. Pot depth, cold-winter protection and detailed same-pot root work remain unresolved. Source recommendations do not establish comparative trial performance. No cultivar trial, greenhouse forcing or recirculating-system experiment was inspected.
 
 The pruning page's stock-selection stem length appears internally inconsistent with its paired imperial units; that value is not adopted. Nursery stock form and applicable training stage need confirmation before pruning. No uncalibrated fertilizer handful, disease immunity, crop yield or universal geographic calendar is imported.
 
@@ -41,3 +41,5 @@ The pruning page's stock-selection stem length appears internally inconsistent w
 [^ontario-currant]: [OMAFRA (November 2022), factsheet 22-033 — Growing Currants and Gooseberries for Home Gardens](https://files.ontario.ca/omafra-growing-currants-and-gooseberries-for-home-gardens-22-033-en-2023-03-23.pdf).
 [^rhs-red-prune]: [RHS Advice Team — Redcurrants and whitecurrants: pruning and training](https://www.rhs.org.uk/fruit/redcurrants/redcurrant-pruning-and-training).
 [^rhs-sawfly]: [RHS Advice Team — Gooseberry sawfly](https://www.rhs.org.uk/biodiversity/gooseberry-sawfly).
+
+Inspected 2027-01-01: RHS Plant Care — Repotting supports the shared [compost-renewal branch](../procedures/care-for-redcurrant.md#repot). Root-cut extent is unspecified; linked RHS pages are one institutional guidance lineage, not independent trials.

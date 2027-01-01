@@ -37,6 +37,7 @@ This practical crop entry retains pale-fruit harvest decisions separately from [
 | Plant | [Dormant UK season and site](../procedures/plant-whitecurrant.md#season); stock-specific depth needs the nursery instructions |
 | Layout | [Conflicting RHS bush ranges](../procedures/plant-whitecurrant.md#spacing) |
 | Container | [Width and medium](../procedures/plant-whitecurrant.md#pot); depth and overwintering unresolved |
+| Compost renewal | [Repotting and surface replacement](../procedures/care-for-redcurrant.md#repot); difficult root work needs plant-specific instruction |
 | Water / mulch | [Whitecurrant care](../procedures/care-for-whitecurrant.md) |
 | Pot feeding | [Shared RHS container branch](../procedures/care-for-redcurrant.md#pot-care); use actual dilution |
 | Prune | [Shared RHS initial](../procedures/prune-redcurrant.md#uk-initial), [second-stage](../procedures/prune-redcurrant.md#uk-second), and [established-bush](../procedures/prune-redcurrant.md#uk-established) tasks |
