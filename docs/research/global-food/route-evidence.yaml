@@ -196,3 +196,30 @@ records:
     sha256: 9f0c1c7b9be040526948e021a985b2f55fa1ab6df53b2898a55ce1044e292514
   - path: skills/steelthumb-almanac/references/crops/lemon-balm.md
     sha256: 9813d2bc59e2ae6fc5d15b8b5c2a50347959ad0e04299f946c853b3dba8d6afc
+- id: bambara-cameroon-historical-patterns
+  target_ids:
+  - bambara-groundnut
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - central-africa
+  scope: 'Five descriptive claims from the original Cameroon country report for the 1995 workshop, published
+    1997: distinct ridge/mound sowing counts and credited food context. Current cultivation and other
+    regional claims are not re-certified.'
+  limits: Current landrace, depth, thinning/final stand, full water/nutrients, earthing, food/storage
+    and controlled-system guidance remain unresolved. Historical surveyed practice is not region-wide
+    suitability or a current production recommendation.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/bambara-cameroon-review.md
+    sha256: 588263d81f281b0f485baf4986b95f422ad1ff81809d4bb3bea144e5082048c7
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/bambara-cameroon-patterns.md
+    sha256: 4460f391d16c82794fece3391b73e1b24199f89c1f894cfc86f52f8c8d8df14f
+  - path: skills/steelthumb-almanac/references/sources/bambara-cameroon-research.md
+    sha256: a0c9c69d41fbf0ac073b59a8061e58e240a2ba008c112a91ce04bbe112ee327f
+  - path: skills/steelthumb-almanac/references/crops/bambara-groundnut.md
+    sha256: ab1aed40808e95e6dbdc922fcf1a0b075dcce547c4c812b3d9a9384edd7c5e7f
+  - path: skills/steelthumb-almanac/references/procedures/plant-bambara-groundnut.md
+    sha256: 9334135faacd907e1b2a3b188aa748d082faa33043cdc8612306bc33ddfbe5e0

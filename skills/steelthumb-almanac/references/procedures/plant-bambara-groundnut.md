@@ -153,3 +153,5 @@ The route remains partial until local stand and moisture inputs are resolved. [C
 [^mpumalanga-bambara-2012]: [Bambara Groundnut — Mpumalanga DARDLA, January 2012](https://dardlea.mpg.gov.za/documents/publications/tips/bambara_nuts.pdf).
 
 [^daff-bambara-2016]: [Bambara Groundnuts — Department of Agriculture, Forestry and Fisheries, 2016](https://www.nda.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Bambara.pdf).
+
+[Historical Cameroon ridge and mound patterns](../guides/bambara-cameroon-patterns.md) provide separately attributed sowing counts. Do not borrow them to fill the missing seed/station input of a different regional branch.

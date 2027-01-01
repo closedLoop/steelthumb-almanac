@@ -2204,6 +2204,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Assess the DeBay passive hydroponic chayote method](guides/chayote-passive-hydroponic-assessment.md): A credited cool-season grower account with explicit barriers to a reproducible nutrient and refill procedure.
 - [Australian bush tomato care evidence](guides/australian-bush-tomato-care.md): Drainage, frost exposure and conditional irrigation without importing ordinary-tomato settings.
 - [Australian bush tomato propagation evidence](guides/australian-bush-tomato-propagation.md): Seed-lot treatment differences and root-sucker evidence with nursery transfer questions left explicit.
+- [Bambara groundnut planting patterns reported from Cameroon](guides/bambara-cameroon-patterns.md): Historical ridge and mound sowing counts, with cultural attribution and transfer limits.
 - [Basil growing conditions](guides/basil-growing-conditions.md): Choose an outdoor site or container route and distinguish lamp settings from sun exposure.
 - [Basil use and storage options](guides/basil-storage.md): A sourced dehydrator route for basil leaves; other preservation methods remain separate.
 - [Bele layout in Fiji school gardens](guides/aibika-fiji-layout.md): A visually checked crop-table reference with planting-method limits retained.
@@ -2593,6 +2594,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Calamansi Research Bibliography and Source Gaps](sources/calamansi-research.md)
 - [Calendula research](sources/calendula-research.md): Inspected identity, seed-growing and edible-petal guidance with regional and purpose limits.
 - [Camelina: inspected establishment and handling sources](sources/camelina-research.md): Winter supplier guidance, regional differences and food-oil processing limits.
+- [Cameroon Bambara-groundnut country report](sources/bambara-cameroon-research.md): Credited historical survey evidence, kept distinct from national recommendations and crop trials.
 - [Canistel Research Bibliography and Source Gaps](sources/canistel-research.md): Verified botanical taxonomy, UF/IFAS extension production and invasive-risk clearance, Morton historical pomology, Singapore NParks and UH-CTAHR synonym disambiguation, and peer-reviewed Sapotaceae latex and carotenoid studies for Pouteria campechiana.
 - [Cape Gooseberry Research Notes and Source Registry](sources/cape-gooseberry-research.md)
 - [Caper research: field and protected branches](sources/capers-research.md): Inspected UC and RHS guidance with nursery, spacing and processing limits.

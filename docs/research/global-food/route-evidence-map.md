@@ -4,9 +4,26 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-7 map records refer to 5 of 545 candidate names/purposes; 540 have no map record yet. These are mapping counts, not research-quality counts.
+8 map records refer to 6 of 545 candidate names/purposes; 539 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
+
+### bambara-cameroon-historical-patterns
+
+Targets: bambara-groundnut. Mapped: 2027-01-01.
+
+Five descriptive claims from the original Cameroon country report for the 1995 workshop, published 1997: distinct ridge/mound sowing counts and credited food context. Current cultivation and other regional claims are not re-certified.
+
+**Not established:** Current landrace, depth, thinning/final stand, full water/nutrients, earthing, food/storage and controlled-system guidance remain unresolved. Historical surveyed practice is not region-wide suitability or a current production recommendation.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: central-africa.
+
+[Scoped review](../../../docs/research/global-food/bambara-cameroon-review.md). Snapshotted concept files:
+
+- [bambara-cameroon-patterns](../../../skills/steelthumb-almanac/references/guides/bambara-cameroon-patterns.md)
+- [bambara-cameroon-research](../../../skills/steelthumb-almanac/references/sources/bambara-cameroon-research.md)
+- [bambara-groundnut](../../../skills/steelthumb-almanac/references/crops/bambara-groundnut.md)
+- [plant-bambara-groundnut](../../../skills/steelthumb-almanac/references/procedures/plant-bambara-groundnut.md)
 
 ### como-swedish-ground-branch
 
@@ -142,7 +159,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 3 |
+| outdoor-ground-bed | 4 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -202,7 +219,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | north-africa-maghreb | 0 |
 | west-africa-sahel | 0 |
 | west-africa-humid | 0 |
-| central-africa | 0 |
+| central-africa | 1 |
 | southern-africa | 0 |
 | western-europe-atlantic | 0 |
 | southern-europe | 0 |

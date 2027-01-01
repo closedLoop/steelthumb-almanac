@@ -64,6 +64,7 @@ Choose the seed source, landrace or named selection, local season and fresh-vers
 | Site | [Sun and drained sandy loam](../procedures/plant-bambara-groundnut.md#site); allow access to soil around developing pods |
 | Starting material | Labeled food-crop seed with origin and local performance information; seed color is not a complete cultivar identity |
 | Sowing depth | [South African sandy-soil branch](../procedures/plant-bambara-groundnut.md#national-sand-layout); [historical example](../procedures/plant-bambara-groundnut.md#depth) remains separately scoped |
+| Cameroon historical patterns | [Ridge versus mound sowing counts](../guides/bambara-cameroon-patterns.md); current local depth and final stand unresolved |
 | Density / regional season | [Mpumalanga layout and planting window](../procedures/plant-bambara-groundnut.md#mpumalanga-layout); local landrace, seed depth and station count still need confirmation |
 | Season | [Day length can delay pod formation](../procedures/care-for-bambara-groundnut.md#photoperiod); flowering alone does not prove seed maturity |
 | Maintenance | [Pod-zone soil, weeds and symptom checks](../procedures/care-for-bambara-groundnut.md) |
