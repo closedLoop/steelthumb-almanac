@@ -70,6 +70,6 @@ Editorial sequence: select growing plants with tender shoots, identify the termi
 
 Record harvest date, shoot length removed and subsequent side-shoot growth. If regrowth stalls, check flowering, repeated soil drying and visible injury using [leaf-production care](grow-leaf-amaranth.md#moisture). That diagnostic linkage remains an editorial adaptation of the South African source, not a validated Kenyan response. Inspect again after a justified moisture correction or seek local diagnosis; do not promise that watering reverses flowering.
 
-This procedure ends at collected shoots. It does not establish raw edibility, cooking, storage life or a guaranteed repeat-harvest duration. Obtain a separately supported preparation method for the identified vegetable material. [Source inspection and harvest distinctions](../sources/leaf-amaranth-kenyan-research.md).
+This procedure ends at collected shoots. It does not establish raw edibility, cooking, storage life or a guaranteed repeat-harvest duration. Consult the separately scoped [Pacific plain preparation](cook-leaf-amaranth-pacific.md) and retain its identity and batch limitations; it is not a Kenyan recipe validation. [Source inspection and harvest distinctions](../sources/leaf-amaranth-kenyan-research.md).
 
 [^kenya-urban-leafy]: [Onyango et al. — Sustainable Urban Agriculture Food Systems in Kenya](https://www.kisumu.go.ke/wp-content/uploads/SUSTAINABLE-URBAN-AGRICULTURE-FOOD-SYSTEMS-IN-KENYA0210202301-final-copy.pdf).

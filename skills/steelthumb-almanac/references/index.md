@@ -859,6 +859,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Collect, Chill, Evaporate, and Hot-Pack Sugar Maple Sap into Syrup](procedures/harvest-sugar-maple.md): Freeze-thaw daily sap pickup, cold storage <=38 F, two-stage filtration, lead-free boiling to 66-67% Brix (7.1-7.25 F rise), hot-pack at 185 F, and bud-swell spile removal.
 - [Condition and ripen selected European pears](procedures/ripen-european-pears.md): Separate Bartlett, Comice and Anjou conditioning from the warmer ripening stage.
 - [Condition stored Japanese pear pollen in a cooler](procedures/condition-japanese-pear-pollen.md): Saga humid-conditioning setup with explicit viability and temperature limitations.
+- [Cook leaf amaranth: Pacific leaflet method](procedures/cook-leaf-amaranth-pacific.md): A simple covered-pot preparation with an observable texture endpoint and explicit identity limits.
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
 - [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.
@@ -2548,6 +2549,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Land cress: inspected sources and route limits](sources/land-cress-research.md): Florida archival production, current supplier instructions and UK botanical/salad guidance.
 - [Land seaweed Salsola research sources](sources/land-seaweed-salsola-research.md): Verified botanical, horticultural, hydroponic, aquaponic, and food-safety sources inspected for Salsola komarovii (okahijiki) with provenance notes and evidence gaps.
 - [Large cardamom: regional sources and unresolved inputs](sources/large-cardamom-research.md): Sikkim cultivation evidence, source conflicts and 2024 disease-screening guidance.
+- [Leaf-amaranth cooking research](sources/leaf-amaranth-cooking-research.md): Pacific preparation evidence and limits of Kenyan and Tanzanian recipe leads.
 - [Lemon balm research sources](sources/lemon-balm-research.md): Inspection scope and limits for the initial container collection.
 - [Lemon Research Bibliography and Source Gaps](sources/lemon-research.md)
 - [Lemon verbena research sources](sources/lemon-verbena-research.md): Identity reconciliation, inspected care passages and regional limits.

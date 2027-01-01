@@ -33,6 +33,8 @@ The manual treats leaf amaranth as Amaranthus spp., a leafy-vegetable crop group
 
 [Kenyan direct sowing](../procedures/sow-leaf-amaranth-kenya.md) and [shoot harvesting](../procedures/harvest-leaf-amaranth-kenya.md) are separately scoped alternatives to the South African route below. [Kenyan source notes](../sources/leaf-amaranth-kenyan-research.md).
 
+[Pacific cooking method](../procedures/cook-leaf-amaranth-pacific.md) provides a separately scoped plain preparation; [cooking evidence limits](../sources/leaf-amaranth-cooking-research.md).
+
 ## Quick reference
 
 | Decision | Scoped guidance |
@@ -49,9 +51,9 @@ The manual treats leaf amaranth as Amaranthus spp., a leafy-vegetable crop group
 
 [Establish, maintain, harvest and investigate](../procedures/grow-leaf-amaranth.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
 
-A cultivar-specific spacing choice remains a required input. Species-specific germination temperature, flowering response and harvest intervals need a named packet or trial. Grain harvest, microgreens, food preparation, container dimensions and protected/soilless routes are separate research tasks.
+A cultivar-specific spacing choice remains a required input. Species-specific germination temperature, flowering response and harvest intervals need a named packet or trial. Grain harvest, microgreens, locally matched recipes, container dimensions and protected/soilless routes are separate research tasks.
 
-This is cultivated leaf-production guidance, not a wild-food identification key or a researched recipe. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
+This is cultivated leaf-production guidance, not a wild-food identification key. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
 
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
 
