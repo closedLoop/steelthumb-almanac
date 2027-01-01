@@ -1,8 +1,7 @@
 ---
 type: Crop
 title: Spider plant (leaf vegetable)
-description: South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material,
-  not wild-plant identification. Cleome gynandra leaf crop; starting route is identified seedlings.
+description: Cleome gynandra leaf vegetables with separate South African transplant and Kenyan direct-sown soil-bed guidance.
 status: draft
 sources:
 - id: wrc-alv-2012
@@ -39,7 +38,7 @@ The leafy vegetable in the manual is Cleome gynandra.[^wrc-alv-2012]
 | Season / soil | [Warm season; poor growth below 15 °C](../procedures/grow-spider-plant.md#season); [organic-rich soil](../procedures/grow-spider-plant.md#soil). |
 | South African transplant layout | [15 cm between plants, 25–50 cm between rows](../procedures/grow-spider-plant.md#spacing). |
 | South African transplant care | [Wet soil at transplanting; water through growth](../procedures/grow-spider-plant.md#moisture). |
-| Harvest | [Pick leaves/tips or cut back 10–40 cm above ground](../procedures/grow-spider-plant.md#harvest). |
+| Harvest | South Africa: [leaves/tips or 10–40 cm cutback](../procedures/grow-spider-plant.md#harvest). Kenyan monocrop: [10 cm cutback](../procedures/grow-spider-plant.md#kenya-cutback); first-cut readiness and repeat interval remain unresolved. |
 | Investigate | [Look for actual bagrada bugs with leaf-edge puncture patches](../procedures/grow-spider-plant.md#bagrada). |
 | Timing and systems | The Kenyan guide reports [6–8 days to emergence](../procedures/grow-spider-plant.md#kenya-emergence), not a seed-lot guarantee; use the [delayed-emergence investigation](../guides/spider-plant-seed-emergence.md). Maturity remains unresolved. Ground-bed route only. Pot, bag, greenhouse and nutrient-solution layouts require separate research. |
 

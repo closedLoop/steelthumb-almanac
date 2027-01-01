@@ -168,6 +168,30 @@ steelthumb:
     - source_id: bvat-spider-guide
       relation: supports
       locator: PDF page 2, section 4 Propagation and Planting; thinning attributed to EcoPort
+  - id: kenya-cutback
+    kind: recommendation
+    statement: For the Kenyan monocrop branch, cut tops 10 cm above the soil to encourage side shoots.
+    applicability:
+      conditions: BvAT/EOA advisory for cultivated Cleome gynandra leaf vegetables in soil beds;
+        cultivar and first-cut stage unspecified.
+    evidence:
+    - source_id: bvat-spider-guide
+      relation: supports
+      locator: PDF page 1, section 7 Harvesting and Post-harvest Management
+    quantity:
+      property: cutback_height
+      unit: cm
+      value: 10
+      basis: Remaining height above ground in the monocrop harvest branch.
+  - id: kenya-repeat
+    kind: descriptive
+    statement: Repeat harvests depend on soil fertility and moisture; the guide supplies no fixed interval.
+    applicability:
+      conditions: BvAT/EOA advisory for cultivated Cleome gynandra leaf vegetables in soil beds.
+    evidence:
+    - source_id: bvat-spider-guide
+      relation: supports
+      locator: PDF page 1, section 7 Harvesting and Post-harvest Management
   relations:
   - predicate: applies_to
     target: /crops/spider-plant.md
@@ -216,7 +240,19 @@ Sow at the onset of rains; water during vegetative growth when rainfall is inade
 
 Editorial sequence: mark the rows, sow and cover, record the sowing date and seed lot, check moisture and emergence, then record the emergence date for the thinning interval. Use this branch's spacing rather than overlaying the transplant layout. Keep weeds from crowding the young stand and continue moisture checks through leaf growth. Do not treat delayed emergence alone as proof of seed failure: inspect moisture, crusting and seed condition before deciding whether to resow. Use the [seed-lot investigation guide](../guides/spider-plant-seed-emergence.md) for dormancy and test-method limitations.
 
-Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Follow the existing leaf/tip harvest and pest-investigation sections as separately attributed South African guidance; their performance in this Kenyan seed-grown route has not been verified. This is not a cooked-food preparation method.
+Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Use the Kenyan cutback branch below for its separately sourced harvest setting. The bagrada investigation remains South African guidance; its performance in this Kenyan seed-grown route has not been verified. This is not a cooked-food preparation method.
+
+## Kenyan cutback harvest
+
+Use this branch for an established, identified vegetable stand; obtain local first-cut readiness guidance because this source does not define plant size or age for the initial cut. Have a cutting tool and collection container ready.
+
+<a id="kenya-cutback"></a>
+For the Kenyan monocrop branch, cut tops 10 cm above the soil to encourage side shoots.[^bvat-spider-guide]
+
+<a id="kenya-repeat"></a>
+Repeat harvests depend on soil fertility and moisture; the guide supplies no fixed interval.[^bvat-spider-guide]
+
+Editorial follow-up: record the cut date and remaining height, observe side-shoot recovery, and assess moisture and plant condition before another cut. If regrowth is weak, investigate water availability and local nutrient needs before repeating. This is a regional alternative to the South African range above, not evidence that one height is optimal everywhere. Preparation and storage require a separate supported method; the source review records the [culinary evidence boundary](../sources/african-leafy-vegetables-research.md#spider-kenya-food).
 
 ## Actions and follow-up
 

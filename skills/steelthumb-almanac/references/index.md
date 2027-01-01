@@ -418,7 +418,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Soursop](crops/soursop.md): Strictly warm tropical evergreen Annona fruit crop (Annona muricata L.) grown for creamy subacid fibrous pulp; requires freeze-free humid lowland conditions, hand pollination where nitidulid beetles are scarce, and strict separation of toxic seeds and herbal extracts.
 - [Soybean for mature grain](crops/soybean-grain.md): Mature soybean production with Tamil Nadu establishment and Japanese hand-harvest guidance.
 - [Spelt for food grain](crops/spelt.md): Hulled wheat with initial NSW field establishment and harvest guidance.
-- [Spider plant (leaf vegetable)](crops/spider-plant.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Cleome gynandra leaf crop; starting route is identified seedlings.
+- [Spider plant (leaf vegetable)](crops/spider-plant.md): Cleome gynandra leaf vegetables with separate South African transplant and Kenyan direct-sown soil-bed guidance.
 - [Spinach](crops/spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
 - [Sprouting broccoli](crops/sprouting-broccoli.md): Repeated shoot harvest, distinct from heading broccoli, with initial UK soil-bed guidance.
 - [Stalk celery](crops/celery.md): Outdoor stalk celery from transplants, with type selection and moisture-sensitive care.

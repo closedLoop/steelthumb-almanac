@@ -112,3 +112,12 @@ Inspected an International Scholars Journals PDF carrying Ochuodho and Modi's *L
 The Kenyatta-hosted *Overcoming Seed Dormancy* PDF failed browser retrieval and direct connection timed out. Its snippets support no claim. Next: retrieve original methods, resolve discrepancies, and match evidence to actual seed lots. Original summaries are MIT; external theses and articles retain their rights, and no PDF or figure is bundled.
 
 [^blalogoe-2018]: [Seho Jelila Blalogoe (2018) — The physiology of germination and dormancy in seeds of Gynandropsis gynandra, MSc thesis, University of KwaZulu-Natal](https://researchspace.ukzn.ac.za/server/api/core/bitstreams/771da9ad-16b1-4264-9e19-174a3bfc5709/content).
+
+## Kenyan spider-plant harvest and culinary scope, 2026-12-31
+
+Reopened BvAT/EOA's original two-page leaflet, sections 7–8. Two claims extend the [harvest owner](../procedures/grow-spider-plant.md#kenya-cutback). Its harvest section cites AVRDC without a resolvable item; that underlying source remains uninspected. No numerical trial table or figure underlies these advisory settings.[^bvat-spider-guide]
+
+<a id="spider-kenya-food"></a>
+The leaflet describes cooked leaves, sometimes combined with other vegetables or milk, but does not identify particular communities or supply a complete cooking protocol. Its sour-milk account lacks controlled preparation/storage conditions. Neither that account nor its medicinal assertions becomes an Almanac recipe or health recommendation. Seek a locally attributed recipe with quantities, cooking endpoint and handling instructions before closing food preparation. No raw-food, soaking or shelf-life protocol is established here.[^bvat-spider-guide]
+
+WorldVeg's 2024 PDF could not be reopened in this follow-up; no new claim depends on that failed retrieval. Regional harvest evidence improves this route without validating other climates, cultivars or systems. Original summaries only; no source images or full passages bundled.
