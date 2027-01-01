@@ -1479,7 +1479,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest leaf lettuce](procedures/harvest-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Harvest leaf-amaranth shoots: Kenyan branch](procedures/harvest-leaf-amaranth-kenya.md): Direct-sown harvest window and shoot-tip measurement, distinct from basal cutback.
 - [Harvest leek](procedures/harvest-leek.md): UK leeks for shanks; direct sowing and deep-transplant blanching, with partial pot guidance.
-- [Harvest lemon balm shoots](procedures/harvest-lemon-balm.md): Fresh stem picking with recovery checks.
+- [Harvest lemon balm shoots](procedures/harvest-lemon-balm.md): Fresh picking with a separate Cyprus fresh-top and drying-crop branch.
 - [Harvest lima beans for shelling or dry seed](procedures/harvest-lima-beans.md): Two seed-harvest stages with physical handling and explicit food-processing gaps.
 - [Harvest lovage leaves](procedures/harvest-lovage-leaves.md): Retain the source disagreement about first harvest and pick conservatively.
 - [Harvest makrut lime leaves](procedures/harvest-makrut-lime-leaves.md): Selective culinary leaf collection from an identified healthy plant.
@@ -2277,6 +2277,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Creek wattle growing evidence](guides/creek-wattle-growing.md): Landscape site guidance, seed dormancy and limited regeneration evidence.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Cyprus caper planting and harvest decisions](guides/capers-cyprus-field.md): Regional field layout and product-specific harvest cues, with nursery and processing gaps.
+- [Cyprus lemon-balm field planning](guides/lemon-balm-cyprus-field.md): Regional soil, season and row layout with links to distinct harvest products.
 - [Davidsonia jerseyana reproductive evidence](guides/davidson-jerseyana-reproductive-evidence.md): Recovery-plan findings that qualify nursery timing, pollination and local calendars.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Desert dogwood growing evidence](guides/desert-dogwood-growing.md): Seed swelling, supplier soil guidance and regeneration with clear task limits.
@@ -2664,6 +2665,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cypriot carob landrace research](sources/carob-cyprus-landrace-research.md): Cypriot carob landrace research; source scope and plant-selection implications.
 - [Cyprus caper cultivation source](sources/capers-cyprus-research.md): Original Greek department guidance, translation decisions and unresolved stock/product inputs.
 - [Cyprus kolokasi research](sources/taro-cyprus-research.md): Greek primary guidance, translation checks and food-context boundaries.
+- [Cyprus lemon-balm field evidence](sources/lemon-balm-cyprus-research.md): Original Greek field and harvest guidance with measurement and regional limits.
 - [Cyprus sweet-marjoram field evidence](sources/marjoram-cyprus-research.md): Original Greek transplant and product-specific cutting guidance, kept separate from other regional routes.
 - [Daikon research sources](sources/daikon-research.md): Named fall stock, supplemental regional guidance and unresolved storage distinctions.
 - [Date Palm Research Sources](sources/date-palm-research.md): Verified USDA ARS GRIN taxonomy, FAO Date Palm Cultivation manual chapters, and University of Arizona Cooperative Extension palm management bulletin supporting the date palm OKF collection.

@@ -169,3 +169,30 @@ records:
     sha256: 59a6b7e5760298787b6b205c5ed5e6f956492f8689d6dd99587285b453d95238
   - path: skills/steelthumb-almanac/references/crops/capers.md
     sha256: 291b306589c32228ddc79af5a7f690b5e2f24033b8b698f01b954b2202468887
+- id: cyprus-lemon-balm-field-decisions
+  target_ids:
+  - lemon-balm
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - east-mediterranean
+  scope: 'Six reviewed Cyprus field and harvest statements: soil, planting season, plant/row layout, fresh-top
+    readiness and preflowering cut for a crop intended for drying. Existing Illinois and UK branches remain
+    separately scoped.'
+  limits: Nursery readiness/depth, water/nutrients, fresh-cut retention and recovery, drying/holding,
+    named-stock and wider regional/system performance remain unresolved. No climate class or complete
+    East Mediterranean suitability is inferred.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/lemon-balm-cyprus-review.md
+    sha256: b8e79c985b2fa52651f31ff5d8de8131b4f61c285a5e602fb33cb679a8074cfd
+  concepts:
+  - path: skills/steelthumb-almanac/references/guides/lemon-balm-cyprus-field.md
+    sha256: a9b9360157c1053e1faa480bdbadd39424bc769bbfb61bbfcc0b6393f80a1fc4
+  - path: skills/steelthumb-almanac/references/sources/lemon-balm-cyprus-research.md
+    sha256: 5ae1843b079aae5489adee22e9eee3d77ef86c7d954576d3d331857ca6a8d7cd
+  - path: skills/steelthumb-almanac/references/procedures/harvest-lemon-balm.md
+    sha256: 9f0c1c7b9be040526948e021a985b2f55fa1ab6df53b2898a55ce1044e292514
+  - path: skills/steelthumb-almanac/references/crops/lemon-balm.md
+    sha256: 9813d2bc59e2ae6fc5d15b8b5c2a50347959ad0e04299f946c853b3dba8d6afc

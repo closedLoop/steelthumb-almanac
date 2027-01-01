@@ -35,6 +35,7 @@ Scope: labeled cultivated lemon balm for fresh leafy shoots. Lemon verbena and l
 | --- | --- |
 | Starting material | Outdoor-ready labeled plant or [indoor seed starts](../procedures/start-lemon-balm-seed.md); [division and replanting](../procedures/divide-lemon-balm.md); stem-cutting method unresolved |
 | Site / time | [UK spring, sun or partial shade](../procedures/grow-lemon-balm-container.md#site) |
+| Cyprus field | [Soil, autumn–spring calendar and row layout](../guides/lemon-balm-cyprus-field.md); nursery inputs remain unresolved |
 | Container / medium | [Minimum dimensions and potting medium](../procedures/grow-lemon-balm-container.md#pot) |
 | Water | [Evenly moist medium](../procedures/grow-lemon-balm-container.md#water) |
 | Spread | [Remove flower stalks before seed set](../procedures/grow-lemon-balm-container.md#seed) |
@@ -45,7 +46,7 @@ Scope: labeled cultivated lemon balm for fresh leafy shoots. Lemon verbena and l
 
 ## Remaining coverage
 
-Ground planting geometry, named cultivars, direct sowing/cuttings, feed dose, renewal cutting and local winter survival remain open. Division is now documented, with stock-specific piece size and recovery inputs unresolved. UK seasonal directions do not establish tropical wet-season performance or cold-region pot survival. African, Asian, Mediterranean and continental regional originals, greenhouse/indoor production, hydroponic/aquaponic/aeroponic settings, yield and preservation need further work. No field outcomes or fabric-bag comparison supplied.
+Cyprus field geometry is linked; stock-specific planting depth and nursery readiness, named cultivars, direct sowing/cuttings, feed dose, renewal cutting and local winter survival remain open. Division is now documented, with stock-specific piece size and recovery inputs unresolved. UK seasonal directions do not establish tropical wet-season performance or cold-region pot survival. Further African, Asian, Mediterranean and continental regional originals, greenhouse/indoor production, hydroponic/aquaponic/aeroponic settings, yield and preservation need further work. No field outcomes or fabric-bag comparison supplied.
 
 
 [^illinois-lemon-balm]: [Illinois Extension — Lemon Balm; date unspecified](https://extension.illinois.edu/herbs/lemon-balm).

@@ -4,7 +4,7 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-6 map records refer to 4 of 545 candidate names/purposes; 541 have no map record yet. These are mapping counts, not research-quality counts.
+7 map records refer to 5 of 545 candidate names/purposes; 540 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
 
@@ -43,6 +43,23 @@ Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-med
 - [capers-cyprus-field](../../../skills/steelthumb-almanac/references/guides/capers-cyprus-field.md)
 - [capers-cyprus-research](../../../skills/steelthumb-almanac/references/sources/capers-cyprus-research.md)
 - [capers](../../../skills/steelthumb-almanac/references/crops/capers.md)
+
+### cyprus-lemon-balm-field-decisions
+
+Targets: lemon-balm. Mapped: 2027-01-01.
+
+Six reviewed Cyprus field and harvest statements: soil, planting season, plant/row layout, fresh-top readiness and preflowering cut for a crop intended for drying. Existing Illinois and UK branches remain separately scoped.
+
+**Not established:** Nursery readiness/depth, water/nutrients, fresh-cut retention and recovery, drying/holding, named-stock and wider regional/system performance remain unresolved. No climate class or complete East Mediterranean suitability is inferred.
+
+Contexts: systems: outdoor-ground-bed; climates: not assigned; regions: east-mediterranean.
+
+[Scoped review](../../../docs/research/global-food/lemon-balm-cyprus-review.md). Snapshotted concept files:
+
+- [lemon-balm-cyprus-field](../../../skills/steelthumb-almanac/references/guides/lemon-balm-cyprus-field.md)
+- [lemon-balm-cyprus-research](../../../skills/steelthumb-almanac/references/sources/lemon-balm-cyprus-research.md)
+- [harvest-lemon-balm](../../../skills/steelthumb-almanac/references/procedures/harvest-lemon-balm.md)
+- [lemon-balm](../../../skills/steelthumb-almanac/references/crops/lemon-balm.md)
 
 ### lettuce-aeroponic-methods-readiness
 
@@ -125,7 +142,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 2 |
+| outdoor-ground-bed | 3 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -181,7 +198,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | nordic | 1 |
 | northeast-africa | 0 |
 | central-europe | 0 |
-| east-mediterranean | 1 |
+| east-mediterranean | 2 |
 | north-africa-maghreb | 0 |
 | west-africa-sahel | 0 |
 | west-africa-humid | 0 |
