@@ -1690,6 +1690,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Manage Fertility, Staking, Pests, and Rotation in Cape Gooseberry](procedures/care-for-cape-gooseberry.md)
 - [Manage water and weeds in Tamil Nadu SRI rice](procedures/tend-tamil-nadu-sri-rice.md): Stage-dependent irrigation and physical weeding, without imported nutrient doses.
 - [Manual Spathe Pollination and Bunch Thinning in Date Palm](procedures/pollinate-date-palm.md): Pollination and fruit-load management procedure for dioecious date palm (Phoenix dactylifera): male pollen collection/drying/cold storage, cultivar stigma receptivity timing, strand or dried-pollen application, metaxenia maturity adjustment, and post-set bunch thinning.
+- [Measure a pearl millet portion with a PM-650](procedures/measure-pearl-millet-pm650.md): Manufacturer-specific moisture measurement with separate lot-sampling and storage boundaries.
 - [Monitor Brule Zones, Harvest with Trained Dogs, and Handle Fresh Truffles](procedures/harvest-truffle-host-systems.md)
 - [Net sweet cherries against birds](procedures/net-sweet-cherries-against-birds.md): Install and maintain supported netting over reachable fruit.
 - [Net, harvest, diagnose, and preserve saskatoon](procedures/harvest-saskatoon.md): Protect ripening clusters with bird netting, pick cool dry morning pomes at dark purple-blue, distinguish Entomosporium, Microsphaeropsis, juniper rust, fire blight, witches broom, brown rot, and pear sawfly, and preserve safely.
@@ -2900,6 +2901,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pear: cultivar ripening evidence](sources/pear-ripening-research.md): OSU Table 2 and storage/ripening prose, with absence codes and stage limits preserved.
 - [Pear: ground-establishment evidence](sources/pear-establishment-research.md): UK rootstock layout and pear care combined with disclosed general-tree planting guidance.
 - [Pear: initial selection and harvest research](sources/pear-research.md): Regional guidance, named exceptions and unadopted care and storage claims.
+- [Pearl millet moisture measurement evidence](sources/pearl-millet-moisture-research.md): Instrument calibration, operating instructions and unresolved reference-method scope.
 - [Pearl millet rice-style cooking evidence](sources/pearl-millet-cooking-research.md): Historical millet recipe, crop-specific food use and explicit editorial adaptation.
 - [Pearl millet: inspected sources and regional boundaries](sources/pearl-millet-research.md): Taxonomy, Indian field guidance and separately scoped Georgia grain evidence.
 - [Pecan Research Sources](sources/pecan-research.md)

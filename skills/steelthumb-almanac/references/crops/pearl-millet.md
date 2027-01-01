@@ -61,7 +61,7 @@ The older production references use Pennisetum glaucum for pearl millet.[^icrisa
 | Nutrients | [Soil/product plan and ICAR nitrogen timing](../procedures/care-for-pearl-millet.md#nitrogen-timing) |
 | Weeds / dry spells | [Indian care](../procedures/care-for-pearl-millet.md) or [Zimbabwe soil, moisture and weed checks](../procedures/care-for-pearl-millet.md#zimbabwe-soil). |
 | Harvest | [Maturity and mechanical handling](../procedures/harvest-pearl-millet.md), or [Zimbabwe hand threshing and winnowing](../procedures/harvest-pearl-millet.md#zimbabwe-maturity). Threshing readiness does not verify storage moisture. |
-| Storage | [Measured moisture and unresolved measurement protocol](../procedures/harvest-pearl-millet.md#storage-boundary) |
+| Storage | [PM-650 portion measurement](../procedures/measure-pearl-millet-pm650.md); [lot sampling, calibrated reference and storage gaps](../procedures/harvest-pearl-millet.md#storage-boundary) |
 | Kitchen | [Rice-style boiling of dehulled food-grade grain](../procedures/cook-pearl-millet-grain.md); food-lot acceptance and dehulling remain separate gaps |
 | Time / yield | No cultivar-specific global maturity interval or yield promise established here. |
 

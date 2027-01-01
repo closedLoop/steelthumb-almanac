@@ -167,6 +167,8 @@ Readiness for threshing does not establish storage moisture or food-grade accept
 
 The two endpoints above are source-specific: the Georgia range includes a boundary excluded by ICRISAT's stricter long-storage condition. Do not average them or treat their durations as identical. The sources do not establish a calibrated household moisture-measurement method, sample protocol, drying layer thickness or a universal sealed-bin design. Arrange those decisions with a grain service before storing a food lot; apparent hardness does not substitute for the missing measurement.
 
+A separate [PM-650 measurement task](measure-pearl-millet-pm650.md) now documents operation for a supplied portion when the instrument has the applicable pearl-millet calibration. It does not close representative lot sampling, reference-method validation or drying/storage decisions.
+
 This procedure reaches threshed grain. It does not validate long-term home storage, cleaning of contaminated food, milling, malting, dehulling or a kitchen preparation method. A separate [cooking task](cook-pearl-millet-grain.md) begins with accepted dehulled grain; it does not close those processing gaps. Obtain a food-purpose processor's acceptance criteria; a feed-grain guide alone does not establish food-grade suitability. Record measured moisture, method and intended duration when a supported storage route becomes available. [Crop](../crops/pearl-millet.md) · [Source limits](../sources/pearl-millet-research.md).
 
 
