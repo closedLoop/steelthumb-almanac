@@ -59,6 +59,7 @@ Use labeled cultivated planting material; retain its green/red selection and sup
 | Kitchen | [Plain stir-fried leaves and tender stems](../procedures/stir-fry-malabar-spinach.md); preparation from a Singapore recipe component |
 | Flowering | [Review dryness and seasonal day length](../procedures/care-for-malabar-spinach.md#flowering) |
 | South Indian planting evidence | [Kerala calendar and Tamil Nadu layout comparison](../guides/malabar-spinach-south-india.md); incomplete regional procedure. |
+| Greenhouse NFT | [Thesis volume-study method](../guides/malabar-spinach-greenhouse-nft.md); mixed-crop volumes and unresolved operating inputs |
 | Indoor NFT | [Original mixed-crop experiment and operating gaps](../guides/malabar-spinach-indoor-nft.md); light figures need clarification, no complete home protocol |
 | Pot / bag / controlled systems | Final container dimensions, medium, irrigation and nutrient programme remain unresolved; seek crop-specific production instructions before selecting equipment. |
 

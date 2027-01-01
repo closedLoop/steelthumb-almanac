@@ -2329,6 +2329,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lifted-crown rhubarb forcing: evidence and gaps](guides/rhubarb-lifted-crown-forcing.md): Protected forcing branch with unresolved chilling and physical setup inputs.
 - [Lima beans in Hawaiʻi: habit and establishment limits](guides/lima-bean-hawaii.md): Regional perennial habit, direct sowing and unresolved pole-vine footprint.
 - [Lulo historical production evidence](guides/lulo-historical-production-evidence.md): Use an older Colombian manual without mistaking provisional settings for a complete current route.
+- [Malabar spinach: greenhouse NFT volume-study methods](guides/malabar-spinach-greenhouse-nft.md): Original thesis apparatus and seasonal conditions with unresolved home-operation inputs.
 - [Malabar spinach: indoor NFT evidence and operating gaps](guides/malabar-spinach-indoor-nft.md): Reported nutrient-concentration methods, mixed-crop reservoir scope and an unresolved light calculation.
 - [Malabar spinach: South Indian planting evidence](guides/malabar-spinach-south-india.md): Regional calendars and contrasting layouts from Kerala and Tamil Nadu extension sources.
 - [Manna wattle identity and propagation evidence](guides/manna-wattle-growing.md): Taxonomic scope, sowing experiment and limitations of seed imaging.
@@ -2810,6 +2811,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Magenta spreen research sources](sources/magenta-spreen-research.md): Identity, direct sowing and leaf picking with nursery and winter-system gaps.
 - [Makrut lime: leaf production and care boundaries](sources/makrut-lime-research.md): Species guidance, seasonal citrus adaptation and a bounded Indonesian pruning study.
 - [Malabar spinach cooking evidence](sources/malabar-spinach-cooking-research.md): Recipe-component attribution, measured batch and general produce-handling boundaries.
+- [Malabar spinach hydroponic thesis evidence](sources/malabar-spinach-thesis-research.md): Recovered thesis methods, publication lineage and retained unit/schedule questions.
 - [Malabar spinach indoor NFT research](sources/malabar-spinach-nft-research.md): Original article and supplement inspection with explicit replication and licensing boundaries.
 - [Malabar spinach: inspected sources](sources/malabar-spinach-research.md): Source scopes, nomenclature and regional establishment differences.
 - [Malabar spinach: Taiwan and Singapore cutting evidence](sources/malabar-spinach-cuttings-research.md): Original field and planter methods with distinct scopes and remaining establishment inputs.

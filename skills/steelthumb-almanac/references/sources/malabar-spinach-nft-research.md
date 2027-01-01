@@ -27,3 +27,8 @@ The supplement clarifies the arrangement, but does not resolve the guide's light
 [^subedi-nft-ec2026]: [Subedi et al. — Growth, Nutrient Accumulation, and Harvest Quality of Four Leafy Crops Supplied with Two Nutrient Solution Concentrations in Recirculating Indoor Hydroponics (2026)](https://doi.org/10.1007/s42729-026-03750-3).
 
 [^subedi-nft-ec2026-supp]: [Subedi et al. (2026) — Supplementary Material 1](https://static-content.springer.com/esm/art%3A10.1007%2Fs42729-026-03750-3/MediaObjects/42729_2026_3750_MOESM1_ESM.docx).
+
+
+## Original-thesis follow-up, 2027-01-01
+
+The [recovered thesis record](malabar-spinach-thesis-research.md) now supplies additional indoor pH and pump-rating facts, alongside a separate greenhouse volume-study method. It retains the light discrepancy and documents schedule and nutrient-unit questions. The later greenhouse article remains uninspected. These additions do not establish a complete home operating recipe.
