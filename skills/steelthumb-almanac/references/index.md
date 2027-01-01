@@ -2104,6 +2104,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Assess lupin grain before food use](guides/lupin-food-assessment.md): Separate low-alkaloid breeding, harvested-batch testing, processing and allergy considerations.
 - [Assess the DeBay passive hydroponic chayote method](guides/chayote-passive-hydroponic-assessment.md): A credited cool-season grower account with explicit barriers to a reproducible nutrient and refill procedure.
 - [Australian bush tomato care evidence](guides/australian-bush-tomato-care.md): Drainage, frost exposure and conditional irrigation without importing ordinary-tomato settings.
+- [Australian bush tomato propagation evidence](guides/australian-bush-tomato-propagation.md): Seed-lot treatment differences and root-sucker evidence with nursery transfer questions left explicit.
 - [Basil growing conditions](guides/basil-growing-conditions.md): Choose an outdoor site or container route and distinguish lamp settings from sun exposure.
 - [Basil use and storage options](guides/basil-storage.md): A sourced dehydrator route for basil leaves; other preservation methods remain separate.
 - [Bele layout in Fiji school gardens](guides/aibika-fiji-layout.md): A visually checked crop-table reference with planting-method limits retained.
@@ -2400,7 +2401,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Asian Persimmon Research Notes](sources/persimmon-asian-research.md)
 - [Asparagus research sources](sources/asparagus-research.md): Inspected Minnesota and UK guidance, retained differences and container limits.
 - [Atemoya (Annona x atemoya Mabb.): Primary Source Verification and Research Notes](sources/atemoya-research.md): Verified botanical, UF/IFAS extension, Queensland DPI interstock, postharvest ethylene/cracking, and phytochemistry references informing the Atemoya OKF collection.
-- [Australian bush tomato research sources and gaps](sources/australian-bush-tomato-research.md): Species and maturity boundaries, historical production uncertainties and inaccessible handbook methods.
+- [Australian bush tomato research sources and gaps](sources/australian-bush-tomato-research.md): Bush tomato production and propagation evidence, treatment scope and unresolved nursery methods.
 - [Avocado research: Ecogeographical races, Type A/B dichogamy, Phytophthora mounding, dry-matter maturity, and persin safety](sources/avocado-research.md): Inspected USDA GRIN-Global taxonomy, UF/IFAS CIR1034 and CREC Florida bulletins, UC Riverside flowering/dry-matter protocols, UC IPM & UCCE root-rot and planting guides, Purdue Morton monograph, Merck Veterinary Manual, and ASPCA toxicosis guidance.
 - [Bael Research Notes and Source Registry](sources/bael-research.md)
 - [Bambara groundnut: inspected sources and unresolved routes](sources/bambara-groundnut-research.md): Identity, African context, source-specific methods and incomplete agronomy.

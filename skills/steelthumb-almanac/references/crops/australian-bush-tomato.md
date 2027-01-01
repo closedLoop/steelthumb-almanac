@@ -45,7 +45,7 @@ steelthumb:
 | Decision | Supported route or next check |
 | --- | --- |
 | Starting material | Documented S. centrale nursery stock; keep propagation seed separate from food fruit. |
-| Seed / cutting propagation | Full material preparation, germination/rooting and transfer methods unresolved. |
+| Seed / cutting propagation | [Seed-lot and root-sucker evidence](../guides/australian-bush-tomato-propagation.md); nursery preparation and transfer methods remain unresolved. |
 | Site / climate | [Drainage and frost guidance](../guides/australian-bush-tomato-care.md#site). |
 | Planting date / depth / spacing | Obtain inputs for the selected material and local season; no universal calendar adopted. |
 | Water / fertility | [Irrigation scope](../guides/australian-bush-tomato-care.md#water); rates and thresholds unresolved. |
