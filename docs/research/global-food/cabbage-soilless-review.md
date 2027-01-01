@@ -11,3 +11,13 @@ Reader walk: distinguish crop identity and experimental setup, inspect pot capac
 Skill reflection: existing claim-basis and research-to-procedure rules prevent dry mass becoming marketable yield and an abstract becoming a full recipe. No amendment needed. Next obtain original missing methods and fresh-head/system-completion evidence.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,096 concepts); canonical and standalone copied-bundle checks (3,097 documents, 9,941 claims, 19,081 local references each); eight claim/body/anchor joins, manual original-methods/rendered-table and abstract/units review, review links and `git diff --check`. Independent review, full specification conformance, household field performance and global completeness remain untested.
+
+## Predecessor access follow-up
+
+Codex, 2027-01-01, after `8245e7d`. Identified the exact predecessor as Tetsuo Hara and Yoji Sonoda, *The role of macronutrients for cabbage-head formation (preliminary report): Growth performance of a cabbage plant, and potassium nutrition in the plant*, Soil Science and Plant Nutrition **25(1):103–111 (1979)**, [DOI 10.1080/00380768.1979.10433150](https://doi.org/10.1080/00380768.1979.10433150). Publisher discovery metadata distinguishes the 1979 publication from the 19 April 2012 online date. Search OCR incorrectly rendered the volume as 15; retain the publisher bibliographic volume 25.
+
+The publisher PDF returned HTTP 403 to direct download and an inaccessible-document error in the web reader. No original methods passage was inspected. Search snippets and the abstract do not resolve micronutrient concentrations, chemical forms, solution preparation or aeration controls. No growing claim or recipe was added, and the existing guide's missing-methods qualification remains in force.
+
+Do not substitute the neighboring article, DOI 10.1080/00380768.1979.10433151, pp. 113–120, on nutrient supply at different growth stages. It is a different experiment. Next seek an authorized institutional repository or supplied copy of the preliminary report and inspect its methods and referenced nutrient formulation before adopting any settings. Full Ruhuna methods remain another independent research path.
+
+This is a discovery/access log, not a horticultural evidence review or a new rubric pass. Skill reflection: the existing inaccessible-source and inspect-original rules cover this case; no skill amendment is warranted. No bundle content, claim, target status or global-completeness assertion changed. Validation: checked the DOI against publisher discovery metadata, the local guide/source links and `git diff --check`; bundle checks were not rerun for this contributor-only note.
