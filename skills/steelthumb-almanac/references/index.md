@@ -661,6 +661,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Rama Tulsi — supplier-scoped selection](cultivars/rama-tulsi.md): Rama planting material and distinctions from other tulsi labels.
 - [Raritan hazelnut](cultivars/raritan-hazelnut.md): Rutgers nut-purpose selection with regional habit, bloom and tolerance evidence.
 - [Raspberry Shortcake (NR7)](cultivars/raspberry-shortcake.md): Named compact raspberry with supplier-specific container and cane-retention guidance.
+- [Red Express cabbage](cultivars/cabbage-red-express.md): OSC’s small-garden red cabbage description and cultivar-specific spacing.
 - [Roselle Thai Red](cultivars/roselle-thai-red.md): Named roselle selection with supplier-scoped seasonal and nursery evidence.
 - [Runner bean Moonlight](cultivars/runner-bean-moonlight.md): Named runner/French hybrid; supplier pollination claims remain attributed.
 - [Sakata early Osaka shirona](cultivars/sakata-early-osaka-shirona.md): Supplier-specific seed temperature and spacing for the early named selection.
@@ -1438,6 +1439,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest heading broccoli](procedures/harvest-broccoli.md): Heading broccoli (calabrese), excluding sprouting broccoli and broccoli raab; UK ground and Oregon compact-pot guidance.
 - [Harvest heading cabbage](procedures/harvest-cabbage.md): Heading cabbage for fresh use; ground route and compact summer pot branch. Fabric-bag suitability unresolved.
 - [Harvest heading cabbage using Japanese guidance](procedures/harvest-cabbage-japan.md): Head assessment and cutting from JA Kyoto and Takii, with cultivar limits.
+- [Harvest heading cabbage using OSC guidance](procedures/harvest-cabbage-osc.md): Assess firmness and cut at ground level using the supplier’s stated method.
 - [Harvest herb fennel leaves or seed](procedures/harvest-herb-fennel.md): Separate repeated foliage picking from retained flowering stems.
 - [Harvest horned melon without spine damage](procedures/harvest-horned-melon.md): Selection-specific maturity and careful cutting and placement.
 - [Harvest Hot Paper Lantern peppers](procedures/harvest-hot-paper-lantern.md): Choose named maturity stage and remove fruit without tearing branches.
@@ -2342,6 +2344,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Okra leaves: food use and harvest decisions](guides/okra-leaf-decisions.md): Young-leaf use, handling and the unresolved balance between leaf and pod harvests.
 - [Okra: regional and protected-growing evidence](guides/okra-regional-evidence.md): Keep regional thresholds, cultivar claims and protected-culture limits distinct.
 - [Ontario flax: field establishment and harvest cues](guides/flax-ontario.md): Scoped Ontario field settings with distinct swathing and combining endpoints.
+- [Ontario supplier cabbage planning inputs](guides/cabbage-ontario-seed-guidance.md): OSC seed and field settings alongside a separate Brant County calendar.
 - [Ostrich fern cultivation orientation](guides/ostrich-fern-cultivation.md): Forest-bed conditions and division, with setup details requiring further evidence.
 - [Papaya ground-care and decline checks](guides/papaya-ground-care.md): Distinguishing moisture problems and fruit lesions before choosing a response.
 - [Papaya nursery decisions in Indian regional guidance](guides/papaya-india-nursery-decisions.md): Separate Kerala and Tamil Nadu nursery settings and Goa protection advice.
@@ -2853,6 +2856,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Oilseed rape and canola: inspected sources](sources/oilseed-rape-research.md): Food-oil identity and Oklahoma winter field guidance with unresolved household routes.
 - [Okra: inspected sources](sources/okra-research.md): Source passages, regional differences and outstanding production contexts.
 - [Olive Research Notes](sources/olive-research.md)
+- [Ontario cabbage supplier evidence](sources/cabbage-ontario-research.md): Original catalog and local calendar inspection with region and crop-type boundaries.
 - [Ontario dry-bean emergence evidence](sources/dry-bean-emergence-ontario-research.md): Regional extension inspection guidance, seasonal context and limits of garden-scale adaptation.
 - [Ontario stevia research](sources/ontario-stevia-research.md): Historical provincial production profile and its limits for modern local adaptation.
 - [Ontario white dry-bean planting evidence](sources/dry-bean-ontario-planting-research.md): Original planting tables, seed-rate interpretation and links to complete cultivar comparisons.

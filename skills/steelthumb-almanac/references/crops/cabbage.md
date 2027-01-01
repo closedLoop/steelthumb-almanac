@@ -69,7 +69,11 @@ Named Japanese material: [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus]
 
 ## Canadian prairie tasks
 
-[Sow transplants](../procedures/sow-cabbage-prairies.md), [plant outdoors](../procedures/transplant-cabbage-prairies.md) and [harvest](../procedures/harvest-cabbage-prairies.md) retain USask’s regional scope. [Source comparison](../sources/cabbage-prairie-research.md) records direct-sowing and nursery differences; Ontario and far-north coverage remain separate work.
+[Sow transplants](../procedures/sow-cabbage-prairies.md), [plant outdoors](../procedures/transplant-cabbage-prairies.md) and [harvest](../procedures/harvest-cabbage-prairies.md) retain USask’s regional scope. [Source comparison](../sources/cabbage-prairie-research.md) records direct-sowing and nursery differences; Ontario and far-north coverage require distinct local evidence.
+
+## Ontario supplier planning
+
+[OSC and Brant County planning inputs](../guides/cabbage-ontario-seed-guidance.md), [Red Express](../cultivars/cabbage-red-express.md) and [OSC harvest](../procedures/harvest-cabbage-osc.md) add supplier-specific guidance. This remains a partial local collection, not province-wide field validation.
 
 ## Remaining decisions
 
