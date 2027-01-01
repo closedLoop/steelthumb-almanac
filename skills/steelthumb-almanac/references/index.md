@@ -261,6 +261,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jostaberry (Ribes x nidigrolaria)](crops/jostaberry.md): Cultivation hub for thornless interspecific blackcurrant x gooseberry hybrid Ribes x nidigrolaria: tri-species parentage, pollination set challenges, 1-to-3-year spur-wood renewal pruning, mildew resistance vs WPBR quarantine/vCr breakdown nuance, and purple-black harvest.
 - [Jujube](crops/jujube.md)
 - [Jute mallow](crops/jute-mallow.md): South African homestead soil-bed guidance, WRC 2012; labeled vegetable planting material, not wild-plant identification. Corchorus olitorius for young leafy growth; starts with identified transplants.
+- [Kakadu plum](crops/kakadu-plum.md): Terminalia ferdinandiana fruit identity, grafted nursery stock and physical harvest scope.
 - [Kale](crops/kale.md): Culinary Brassica oleracea kale for mature or baby leaves; Dwarf Green Curled container example, UK guidance.
 - [Kale microgreens](crops/kale-microgreens.md): Species taxonomy, mild sweet tray cultivation, strict bottom-watering to keep hypocotyls dry, expanded-cotyledon to first-true-leaf harvest, diagnostics, and food-safety profile for Brassica oleracea and Brassica napus kale microgreens.
 - [Kapoor / Temperate Tulsi (Ocimum × africanum)](crops/kapoor-temperate-tulsi.md): Fast-maturing annual temperate basil chemotype with sweet tutti-frutti foliage and practical downy mildew resistance, botanically distinct from sacred O. tenuiflorum and woody O. gratissimum.
@@ -1646,6 +1647,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
 - [Pick cultivated Davidsonia jerseyana fruit](procedures/pick-davidson-jerseyana-fruit.md): A community-garden ripeness and picking route with botanical handling limits.
+- [Pick cultivated Kakadu plum fruit](procedures/harvest-kakadu-plum.md): A physical picking task for authenticated stock with separate postharvest handling.
 - [Pick cultivated quandong fruit](procedures/harvest-quandong.md): A physical harvest task with stock-specific ripening and separate food-handling prerequisites.
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
@@ -2222,6 +2224,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Japanese sweet corn: bag-route evidence and open decisions](guides/sweet-corn-japan.md): Takii establishment and ear-management instructions with unresolved container and pollination inputs.
 - [Japanese white-asparagus forcing evidence](guides/asparagus-japanese-white-forcing-evidence.md): UC157 tunnel methods and sex-related outcomes kept distinct from perennial green-spear guidance.
 - [Jute-mallow food-use boundaries by growth stage](guides/jute-mallow-food-stage-boundaries.md): Distinguish established leaf harvest from seedlings, seeds and pods using Japanese public guidance.
+- [Kakadu plum stock and care](guides/kakadu-plum-stock-and-care.md): Keep graft identity, supplier climate advice and seasonal leaf loss distinct.
 - [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
@@ -2621,6 +2624,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jicama: inspected regional sources and gaps](sources/jicama-research.md): Singapore cultivation, supplier nursery instructions and harvest evidence with unresolved photoperiod and storage questions.
 - [Jostaberry Research Sources](sources/jostaberry-research.md): Verified HTTP 200 primary botanical, North American extension, WPBR statutory, and postharvest publications grounding Jostaberry.
 - [Jujube Research Notes](sources/jujube-research.md)
+- [Kakadu plum research sources and gaps](sources/kakadu-plum-research.md): Inspected botanical, nursery and industry accounts with separate wild-harvest and cultivated-stock scope.
 - [Kale microgreens: research sources and evidence gaps](sources/kale-microgreens-research.md): Source registry and evidence assessment for Brassica napus ('Red Russian') and Brassica oleracea ('Toscano'/'Lacinato') kale microgreens covering taxons, seeding schedules, bottom watering, LED physiology, and produce safety.
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
