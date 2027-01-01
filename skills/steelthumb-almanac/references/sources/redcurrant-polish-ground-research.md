@@ -12,6 +12,10 @@ sources:
   title: Instytut Ogrodnictwa — Metodyka integrowanej ochrony porzeczki, adviser edition
     (2013, updated 2016)
   resource: https://www.agrofagi.com.pl/plik,915,metodyka-integrowanej-ochrony-porzeczki-materialy-dla-doradcow.pdf
+- id: poradnik-red
+  title: 'Redakcja PoradnikOgrodniczy.pl — Porzeczka czerwona: odmiany, uprawa, sadzenie,
+    cięcie (2013-09-28)'
+  resource: https://poradnikogrodniczy.pl/porzeczka-czerwona.php
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -34,3 +38,12 @@ All four [guide claims](../guides/redcurrant-polish-ground-planning.md) were che
 
 [^inhort-2016]: [Instytut Ogrodnictwa — Metodyka integrowanej ochrony porzeczki, adviser edition (2013, updated 2016)](https://www.agrofagi.com.pl/plik,915,metodyka-integrowanej-ochrony-porzeczki-materialy-dla-doradcow.pdf).
 
+
+<a id="household"></a>
+## Household establishment follow-up
+
+Read the original PoradnikOgrodniczy.pl article’s planting, initial pruning, care and bibliography on 2026-12-31.[^poradnik-red] Its editorial byline and 2013-09-28 publication date are retained; no later revision was established. It cites Jean-Marie Polese (2008, pp. 36–44), Joanna Filipczak’s catalog (2011, pp. 283–284), and Katarzyna Król in Działkowiec 3/2010 (pp. 42–43). Those underlying works were not inspected; the article is household editorial guidance, not an original trial.
+
+The [planting task](../procedures/plant-redcurrant-polish-ground.md) adds four checked claims. Its depth differs from DODR’s general-currant wording; the household branch stays intact. Physical planting is combined editorially with the earlier layout decision. No generic nursery cuttings instruction is treated as an executable propagation route. The household article’s unspecified pH method, amendment handful, disease ratings, yield and storage claims are not adopted. A later full Polish pruning cycle remains unresolved.
+
+[^poradnik-red]: [Redakcja PoradnikOgrodniczy.pl — Porzeczka czerwona (2013-09-28)](https://poradnikogrodniczy.pl/porzeczka-czerwona.php).

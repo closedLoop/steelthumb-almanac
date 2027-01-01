@@ -36,6 +36,7 @@ This entry concerns identified cultivated redcurrant fruit, not wild-plant ident
 | Decision | Owner and evidence boundary |
 | --- | --- |
 | Stock / site | [Dormant nursery plants, regional site assessment](../procedures/plant-redcurrant.md#site) |
+| Polish establishment | [Bare-root household planting and initial cut](../procedures/plant-redcurrant-polish-ground.md); local layout and soil decisions retained |
 | Ontario establishment | [Early spring, root placement and row spacing](../procedures/plant-redcurrant.md#ground) |
 | UK layout | [Conflicting RHS bush-spacing ranges](../procedures/plant-redcurrant.md#uk-spacing) |
 | Container | [Supported width and medium](../procedures/plant-redcurrant.md#container); numeric depth and winter protection unresolved |

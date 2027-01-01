@@ -88,7 +88,7 @@ steelthumb:
 
 # Plan a Polish redcurrant ground planting
 
-Use this guide to prepare a soil, layout and water-monitoring plan for identified [redcurrant](../crops/redcurrant.md) bushes. It translates selected Polish ground-currant advice into questions for a local nursery and soil laboratory. It is not a complete Polish planting or irrigation procedure.
+Use this guide to prepare a soil, layout and water-monitoring plan for identified [redcurrant](../crops/redcurrant.md) bushes. It translates selected Polish ground-currant advice into questions for a local nursery and soil laboratory. A separately attributed [household planting task](../procedures/plant-redcurrant-polish-ground.md) is available; this guide is not a complete irrigation procedure.
 
 ## Soil test and bush form
 
@@ -118,7 +118,7 @@ No trigger tension, volumetric-water threshold, emitter flow, duration or liters
 
 ## Choose the rest of the route explicitly
 
-Existing [planting](../procedures/plant-redcurrant.md), [care](../procedures/care-for-redcurrant.md), [pruning](../procedures/prune-redcurrant.md) and [harvest](../procedures/harvest-redcurrant.md) pages retain Ontario/UK branches. Reading this guide does not turn those branches into a tested Polish production package. Resolve local stock, planting depth/timing, establishment watering, nutrition and training with region-appropriate evidence. Cultivar performance, containers, winter protection and protected systems remain open. [Source inspection and differences](../sources/redcurrant-polish-ground-research.md).
+Existing [planting](../procedures/plant-redcurrant.md), [care](../procedures/care-for-redcurrant.md), [pruning](../procedures/prune-redcurrant.md) and [harvest](../procedures/harvest-redcurrant.md) pages retain Ontario/UK branches. Reading this guide does not turn those branches into a tested Polish production package. Use the household task for its scoped planting depth/timing and initial cut; resolve local stock, establishment watering, nutrition and continuing training separately. Cultivar performance, containers, winter protection and protected systems remain open. [Source inspection and differences](../sources/redcurrant-polish-ground-research.md).
 
 [^dodr-2021]: [Magdalena Kuryś / DODR — Zakładanie plantacji porzeczki (Wrocław, 2021)](https://dodr.pl/sites/default/files/userfiles/contents/publikacje/159/zakladanie-plantacji-porzeczki.pdf).
 

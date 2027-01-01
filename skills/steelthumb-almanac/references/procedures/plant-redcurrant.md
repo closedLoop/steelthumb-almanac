@@ -87,6 +87,8 @@ steelthumb:
 
 Start with nursery-labeled redcurrant stock and a known intended training form. This task covers bushes; obtain a separate support and training plan for cordons, fans or grafted standards. Have a planting tool, water, the nursery instructions and a soil assessment. Choose one regional route before laying out the planting.
 
+For the separately scoped Polish household method, use [bare-root ground planting](plant-redcurrant-polish-ground.md). Do not combine regional depth or initial-pruning instructions.
+
 ## Ground route and site decision
 
 <a id="site"></a>

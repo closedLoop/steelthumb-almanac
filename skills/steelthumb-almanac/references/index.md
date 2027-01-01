@@ -1635,6 +1635,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Plant a bare-root black walnut in Missouri](procedures/plant-bare-root-black-walnut-missouri.md): Place suitable nursery stock and follow establishment moisture.
 - [Plant a bare-root European plum: Minnesota branch](procedures/plant-bare-root-european-plum-minnesota.md): Place labeled dormant nursery stock and follow establishment moisture.
 - [Plant a bare-root nectarine: California route](procedures/plant-bare-root-nectarine.md): Establish dormant nursery stock without burying its graft.
+- [Plant a bare-root redcurrant in a Polish garden](procedures/plant-redcurrant-polish-ground.md): Attributed household planting and initial pruning, with separate local layout and soil decisions.
 - [Plant a blackcurrant bush](procedures/plant-blackcurrant.md): Establish an ordinary bush in ground or a large container.
 - [Plant a compact raspberry in a container](procedures/plant-compact-raspberry-container.md): A scoped RHS pot route for a nursery selection labeled suitable for containers.
 - [Plant a container-grown Crandall currant](procedures/plant-crandall-currant.md): An explicit combination of regional container-stock guidance and cultivar-specific supplier planting instructions.
