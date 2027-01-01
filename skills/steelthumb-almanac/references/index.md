@@ -277,7 +277,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Katuk (cekur manis)](crops/katuk.md): Perennial leaf and shoot vegetable with Singapore growing guidance and a cooked-use boundary.
 - [Kava (Piper methysticum)](crops/kava.md): Sterile triploid/dioecious Pacific Island Piperaceae cultigen propagated solely via clonal woody stem-node cuttings for noble chemotype roots and peeled basal stumps, excluding hepatotoxic peelings and green aerial parts.
 - [Kei Apple (Dovyalis caffra)](crops/kei-apple.md): Dioecious, fiercely spined Southern African evergreen shrub or small tree grown for coastal salt-wind barriers and aromatic golden-yellow high-acid, high-pectin fruits.
-- [King oyster mushroom (Pleurotus eryngii)](crops/king-oyster.md): Fungi fruiting bodies (not true plants) grown on sterilized supplemented hardwood sawdust or straw under cool fruiting temperatures and calibrated early-CO2 collars for thick edible stipes.
+- [King oyster mushroom (Pleurotus eryngii)](crops/king-oyster.md): Cultivated king oysters with separate prepared-block routes and scoped experimental methods.
 - [Kodo millet / varagu](crops/kodo-millet.md): Indian field grain guidance with maturity cues and an explicitly incomplete food-processing route.
 - [Kohlrabi](crops/kohlrabi.md): Edible swollen-stem crop with a UK direct-sown route and explicit US care and harvest transfers.
 - [Kola Nut: Cola nitida and Cola acuminata](crops/kola-nut.md)
@@ -1101,7 +1101,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish Kapoor / Temperate Tulsi (Ocimum × africanum)](procedures/establish-kapoor-temperate-tulsi.md): Light-dependent surface sowing, warm frost-free transplanting, field spacing, drip irrigation, and early vegetative pinching for fast-bolting Temperate tulsi.
 - [Establish Kava (Piper methysticum)](procedures/establish-kava.md): Propagating sterile Noble kava cultivars via woody mid-stem node cuttings, shading, windbreaks, nematode-safe spacing, and disease/false-kava screening.
 - [Establish Kei Apple: Clean-Seed Sowing vs. Clonal Cuttings, Male Pairing, and Hedgerow vs. Orchard Spacing](procedures/establish-kei-apple.md): How to propagate known-sex Dovyalis caffra without pulp-inhibitor seed failure, pair windward males with females, space defensive barriers vs. harvestable orchards, and shield young frost-tender shrubs.
-- [Establish King oyster mushroom (Pleurotus eryngii) substrate and fruiting collars](procedures/establish-king-oyster.md): Sterilized supplemented substrate setup, top-fruiting collar opening, cool temperature initiation, and CO2/air-exchange balancing for fungi fruiting bodies rather than true plants.
 - [Establish Kola Nut](procedures/establish-kola-nut.md)
 - [Establish komatsuna microgreens: tray sowing and early care](procedures/establish-komatsuna-microgreens.md)
 - [Establish land seaweed Salsola](procedures/establish-land-seaweed-salsola.md): Seed storage, direct warm sowing, transplant spacing, freshwater vs moderate saline substrate boundaries, and marine aquaponic acclimation for Salsola komarovii.
@@ -1127,6 +1126,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish pigeon pea: Kenyan planning and sowing decisions](procedures/plant-pigeon-pea-kenya.md): Duration-specific layout and rainfed timing with depth and nutrition conflicts left explicit.
 - [Establish Pineapple: Propagule Curing, Acidic Mounds, and Planting](procedures/establish-pineapple.md): How to prepare and cure pineapple crowns, slips, hapas, or suckers, amend coarse sharply drained acidic beds or containers, and set propagules without inducing basal heart rot.
 - [Establish Prickly Pear Orchards: Cured Cladode Mounding, East-West Orientation, Zero-N Fruit Feeding, and Scozzolatura](procedures/establish-prickly-pear.md): How to cure mature Opuntia ficus-indica cladode cuttings, plant on raised arid ridges oriented east-west, space fruit hedgerows for sunlight and pruning height <=1.8 m, feed 0-10-0/0-10-10 without nitrogen excess, and use Sicilian scozzolatura to shift harvests.
+- [Establish purchased king oyster blocks](procedures/establish-king-oyster.md): Separate Field & Forest and North Spore opening and care instructions, with unresolved product details retained.
 - [Establish Rama Tulsi and investigate early decline](procedures/establish-rama-tulsi.md): Surface sowing, field layout and observation-based care for a named holy-basil selection.
 - [Establish Rose Petals and Hips](procedures/establish-rose-petals-and-hips.md): Planting, pesticide-free transition hold, basal irrigation, mulching, and pruning strategy for culinary rose petals and autumn rose hips.
 - [Establish Safou Clonal Orchards and Fresh-Sown Rootstocks](procedures/establish-safou.md): Clonal air layering (marcotting) to preserve female fruiting selection, rapid recalcitrant seed handling, nursery shade management, and 10 x 10 m agroforestry planting for safou (Dacryodes edulis).
@@ -1314,6 +1314,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and handle acerola](procedures/harvest-acerola.md): Gloved early-morning harvest, orange-red vs. bright-red picking stage, shallow <=2-layer clamshell packing, dry rapid cooling (never water tanks), and seed-ingestion safety for Malpighia emarginata.
 - [Harvest and handle amaranth microgreens: home harvest and storage](procedures/harvest-amaranth-microgreens.md)
 - [Harvest and handle buckwheat microgreens: cut above hulls before true-leaf bitterness](procedures/harvest-buckwheat-microgreens.md)
+- [Harvest and handle cultivated king oysters](procedures/harvest-king-oyster.md): Product-specific harvest cues, supplier refrigeration advice and a separately scoped retail-study interval.
 - [Harvest and handle jaboticaba](procedures/harvest-jaboticaba.md): Rapid ripening cueing, bird/mammal cluster bagging, shallow vented clamshell packing, immediate cold-wash pre-cooling against 1–3 day fermentation, and tannin-safe preparation for Plinia cauliflora.
 - [Harvest and handle komatsuna microgreens: crisp cotyledon cut and food-safety care](procedures/harvest-komatsuna-microgreens.md)
 - [Harvest and handle mizuna microgreens: home harvest and storage](procedures/harvest-mizuna-microgreens.md)
@@ -1353,7 +1354,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and sort ulluco: INIA Andean route](procedures/harvest-ulluco-andes.md): Regional maturity assessment, careful lifting and pre-storage sorting.
 - [Harvest and Store Home-Grown Fenugreek Microgreens](procedures/harvest-fenugreek-microgreens.md)
 - [Harvest and store Jerusalem artichokes](procedures/harvest-jerusalem-artichoke.md): Lift tubers, handle a grow-bag harvest, retain planting material, and record usable yield.
-- [Harvest and store King oyster mushrooms (Pleurotus eryngii)](procedures/harvest-king-oyster.md): Pre-spore-drop picking stage, single-flush block sanitation, cold storage handling, cooking safety, and respirator protection for fungi fruiting bodies rather than true plants.
 - [Harvest and store potatoes](procedures/harvest-potato.md): Solanum tuberosum for edible tubers in soil and grow bags; general guidance with separate cultivar scope.
 - [Harvest and Store Sudachi](procedures/harvest-sudachi.md): Harvesting immature green Citrus × sudachi before yellowing destroys characteristic peel fragrance and executing the cured 0.02–0.03 mm LDPE 1–2 °C storage protocol.
 - [Harvest and thresh ajwain](procedures/harvest-ajwain.md): Observe maturity, cut plants and separate the culinary fruits.
@@ -2321,6 +2321,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kale hydroponics in Kenyan arid and semi-arid contexts](guides/kale-asal-hydroponics.md): Reported regional experience and explicit requirements for an operational crop route.
 - [Kenyan amaranth and cowpea: local selection and food context](guides/kenyan-amaranth-cowpea-food-context.md): Attributed project-visit preferences and food uses, separate from growing instructions and health claims.
 - [Kenyan cabbage establishment inputs](guides/cabbage-kenya-establishment.md): Nursery geometry, transplant age basis and field layout with missing operational details.
+- [King oyster Fengyuan No.2: research-method boundaries](guides/king-oyster-fengyuan-research.md): Named Chinese strain and experimental environment kept separate from prepared-block supplier instructions.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
@@ -2774,7 +2775,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [Kenyan SHEP cabbage evidence](sources/cabbage-kenya-research.md): Inspected 2019 nursery, establishment and harvest guidance with a fertilizer-basis conflict.
 - [Kenyan SHEP kale nursery and harvest evidence](sources/kale-kenya-research.md): Mixed crop-category scope and inspected nursery/harvest passages from the 2019 manual.
-- [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.
+- [King oyster: inspected sources, differences and research gaps](sources/king-oyster-research.md): Source-specific instructions and study boundaries, with unresolved claims and research leads distinguished.
 - [Kodo millet: inspected sources](sources/kodo-millet-research.md): Regional agronomy, harvest-table inspection and limits of food-processing evidence.
 - [Kohlrabi research sources](sources/kohlrabi-research.md): Inspected UK and US guidance, source limitations and retained regional differences.
 - [Kola Nut Research Sources](sources/kola-nut-research.md)
