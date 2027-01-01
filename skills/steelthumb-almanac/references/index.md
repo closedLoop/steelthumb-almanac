@@ -290,6 +290,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Komatsuna microgreens: home trays and research scope](crops/komatsuna-microgreens.md)
 - [Komatsuna — 小松菜](crops/komatsuna.md): Japanese leafy Brassica crop, with a named Wakami soil-bed route and separate container research.
 - [Konjac (Amorphophallus konjac)](crops/konjac.md)
+- [Koshiabura](crops/koshiabura.md): Japanese culinary tree shoots with a scoped Niigata woodland harvest route.
 - [Kumquat: Cold-Hardy Edible-Rind Citrus (Citrus japonica)](crops/kumquat.md)
 - [Land cress / upland cress](crops/land-cress.md): Barbarea verna for repeated leaves or whole rosettes, with separate Florida and supplier sowing routes.
 - [Land seaweed Salsola](crops/land-seaweed-salsola.md): Source-linked knowledge hub for East Asian coastal halophyte cultivation of Salsola komarovii (okahijiki), separated from Mediterranean agretti and split by microgreen versus pre-lignification mature shoot harvest.
@@ -1510,6 +1511,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest kodo millet and assess processing needs](procedures/harvest-kodo-millet.md): Observable field cues and cutting, with drying, dehulling and food-lot assessment still unresolved.
 - [Harvest kohlrabi stems](procedures/harvest-kohlrabi.md): Choose an ordinary-size or mini endpoint and remove the plant.
 - [Harvest komatsuna leafy plants](procedures/harvest-komatsuna.md): Whole-plant harvesting with distinct named-cultivar and regional size cues.
+- [Harvest koshiabura woodland shoots](procedures/harvest-koshiabura-woodland-shoots.md): Select established trees and cut spring shoots while preserving neighboring buds.
 - [Harvest large-cardamom spikes](procedures/harvest-large-cardamom-spikes.md): Sikkim maturity preparation and capsule collection, before validated drying.
 - [Harvest leaf lettuce](procedures/harvest-leaf-lettuce.md): Loose-leaf lettuce for repeated picking outdoors; UK route and distinct Minnesota spacing by harvest goal.
 - [Harvest leaf-amaranth shoots: Kenyan branch](procedures/harvest-leaf-amaranth-kenya.md): Direct-sown harvest window and shoot-tip measurement, distinct from basal cutback.
@@ -2449,6 +2451,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [King oyster Fengyuan No.2: research-method boundaries](guides/king-oyster-fengyuan-research.md): Named Chinese strain and experimental environment kept separate from prepared-block supplier instructions.
 - [Knol-khol in Jammu and Kashmir](guides/kohlrabi-jammu-kashmir.md): Distinct Kashmir transplant and subtropical Jammu direct-sown references for kohlrabi.
 - [Kolokasi in Cyprus: crop and food context](guides/kolokasi-cyprus.md): Regional taro identity, attributed culinary uses and navigation to bounded growing tasks.
+- [Koshiabura: separate woodland and garden evidence](guides/koshiabura-site-evidence.md): Compare incompatible site-preparation branches and investigate decline without inventing a diagnosis.
 - [Land cress: Welsh seed context and route choice](guides/land-cress-welsh-seed-context.md): Retain grower credit and distinguish a regional seed account from a complete protocol.
 - [Learn to grow basil](guides/basil-learning-guide.md): A practical learning sequence from planting to harvest and replacement.
 - [Lemon aspen postharvest evidence](guides/lemon-aspen-postharvest-evidence.md): Two historical sources assign a similar interval to different cold-handling operations.
@@ -2979,6 +2982,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Komatsuna microgreens research dossier: growth stages, hydroponic feeds, and bioactives](sources/komatsuna-microgreens-research.md)
 - [Komatsuna: Japanese sources and regional alternatives](sources/komatsuna-japan-research.md): Inspected Japanese-language guidance, translation choices, container gaps and source-specific practices.
 - [Konjac (Amorphophallus konjac) Research Notes and Source Assessment](sources/konjac-research.md)
+- [Koshiabura: woodland and garden source boundaries](sources/koshiabura-research.md): Historical Japanese cultivation, modern name reconciliation and retained preparation disagreement.
 - [Kumquat Research Bibliography and Source Gaps](sources/kumquat-research.md)
 - [Land cress: inspected sources and route limits](sources/land-cress-research.md): Florida archival production, current supplier instructions and UK botanical/salad guidance.
 - [Land cress: UK supplier routes and Welsh seed history](sources/land-cress-uk-research.md): Inspection boundaries, conflicting fields and unresolved nursery/container decisions.

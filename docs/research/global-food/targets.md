@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-571 candidate names/purposes; 13 queued, 230 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+571 candidate names/purposes; 12 queued, 231 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -89,7 +89,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Uwabamiso | researching; ffpri-forest-plants-2011 | [Page](../../../skills/steelthumb-almanac/references/crops/uwabamiso.md) | Resolve nursery depth, spacing, pot geometry and calendar conflict; inspect Chubu woodland trial and complete cooking guidance; controlled-system and global regional routes remain unassessed. |
 | Oonarukoyuri | queued; ffpri-forest-plants-2011 | — | Resolve exact cultivated Polygonatum identity and edible part/stage; inspect Niigata establishment and food-preparation evidence before transferring any Solomon’s-seal advice. |
 | Ooba-giboshi | queued; ffpri-forest-plants-2011 | — | Reconcile Japanese spelling and current Hosta identity; inspect cultivated planting stock, harvest stage and preparation; do not infer all ornamental hostas share the food route. |
-| Koshiabura | queued; ffpri-forest-plants-2011 | — | Resolve modern identity from the historical name; inspect young-shoot production, propagation, sustainable picking and preparation before creating a wooded-garden route. |
+| Koshiabura | researching; ffpri-forest-plants-2011 | [Page](../../../skills/steelthumb-almanac/references/crops/koshiabura.md) | Resolve complete nursery/planting inputs and divergent woodland/garden soil advice; obtain cooking and recovery evidence; retrieve original field/forcing publication behind closed service. Global and controlled-system routes remain unassessed. |
 | Zenmai | queued; ffpri-forest-plants-2011 | — | Confirm cultivated fern identity and food-part/stage; inspect Niigata nursery, transplant and harvest practice plus preparation; retain distinction from ostrich fern and warabi. |
 | Tamabuki | queued; ffpri-forest-plants-2011 | — | Resolve current identity and edible parts from historical Cacalia label; inspect bulbil propagation and plant harvest separately, including complete preparation evidence. |
 | Taranoki shoots | queued; ffpri-forest-plants-2011 | — | Inspect named cultivated Aralia elata stock, shoot production and pruning/forcing methods; retain distinction from Aralia cordata udo and verify edible-stage preparation. |

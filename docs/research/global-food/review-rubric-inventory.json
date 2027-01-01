@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Current registry-linked review files; notation only, not evidence quality or completion.",
-  "registry_sha256": "bad763c4bb117f72c2c756f6af2b39eefea686655b541cd689ce2b2a1691e27e",
+  "registry_sha256": "7cb2758fb680984d71e5eba6258f2a42d21958788a7d36013abdeb1cb60b3b6f",
   "rubric_sha256": "ce19b6778d80a4e9ae373310abdc41623ad15da7a8cfbb2c9ff25096d22e8c54",
   "target_count": 571,
   "unlinked_target_ids": [
@@ -9,7 +9,6 @@
     "ginkgo-seed",
     "hangonso",
     "ippon-warabi",
-    "koshiabura",
     "momijigasa",
     "ooba-giboshi",
     "oonarukoyuri",
@@ -8965,6 +8964,36 @@
         {
           "line": 34,
           "notation": "4/4/4/4/4/3/4/4/4/4",
+          "kind": "raw-range"
+        }
+      ],
+      "findings": []
+    },
+    {
+      "path": "docs/research/global-food/koshiabura-review.md",
+      "sha256": "fa43ab35826c0f97a8a220c83615cd96bf2ea8ffa0c797adafdd6cbd0be6ac5f",
+      "target_ids": [
+        "koshiabura"
+      ],
+      "records": [
+        {
+          "line": 25,
+          "notation": "4/3/4/4/3/2/2/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 26,
+          "notation": "4/3/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 27,
+          "notation": "4/3/4/4/3/3/3/4/4/4",
+          "kind": "raw-range"
+        },
+        {
+          "line": 28,
+          "notation": "4/4/4/4/4/3/3/4/4/4",
           "kind": "raw-range"
         }
       ],
