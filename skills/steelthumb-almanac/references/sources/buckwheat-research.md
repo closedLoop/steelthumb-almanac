@@ -31,6 +31,10 @@ sources:
   title: Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture
     Rural Culture Association
   resource: https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html
+- id: matsumoto-buck2024
+  title: Matsumoto Agricultural and Rural Support Center — 夏まき そば栽培のポイント (Summer-sown buckwheat cultivation
+    points), 19 July 2024
+  resource: https://www.pref.nagano.lg.jp/matuchi/nosei-aec/kannai/documents/r6soba.pdf
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -76,3 +80,11 @@ Read MAFF’s original English Teuchi soba page, including Nagano attribution, e
 [^usu-buckwheat]: [Utah State University Extension, Food Sense — Cooking Buckwheat / Begging for Buckwheat; undated three-page handout](https://extension.usu.edu/fscreate/files/handout_buckwheat.pdf).
 
 [^maff-nagano-soba]: [Japan MAFF, Our Regional Cuisines — Teuchi soba, Nagano Prefecture; recipe provider Nagano Prefecture Rural Culture Association](https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1848/index.html).
+
+## Matsumoto summer-field extension, inspected 2027-01-01
+
+Read both pages of the original Japanese bulletin 夏まき そば栽培のポイント by 松本農業農村支援センター (Matsumoto Agricultural and Rural Support Center). Its R6.7.19 revision is 19 July 2024. Visually checked page 2 against extracted text, including the inclusive 800 m calendar limit, rate denominator, depth, row context and combine-specific blackening cue. Photographs on page 1 were not used for measurements or efficacy claims.[^matsumoto-buck2024]
+
+The [local sowing task](../procedures/sow-buckwheat-matsumoto.md) translates the operational passages and labels hand-scale conversion/adaptation. Its row interval occurs in a conditional weed-management discussion; it is not a comparative spacing optimum. The bulletin’s nutrient and herbicide passages are not adopted as prescriptions. Current named cultivars, local nutrient/water inputs, higher-elevation calendars, hand-harvest timing and protected/soilless production remain unresolved. Seven claims are added across sowing and harvest; no trial yield, field outcome or national suitability is inferred.
+
+[^matsumoto-buck2024]: [Matsumoto Agricultural and Rural Support Center — 夏まき そば栽培のポイント (Summer-sown buckwheat cultivation points), 19 July 2024](https://www.pref.nagano.lg.jp/matuchi/nosei-aec/kannai/documents/r6soba.pdf).

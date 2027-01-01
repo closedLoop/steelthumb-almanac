@@ -96,7 +96,7 @@ The Polish source is named “Uprawa gryki” (buckwheat cultivation), by Teresa
 
 ## Open global coverage
 
-Identify region-suited named material and current guidance for Sweden, Japan, Nairobi, Sudan and other climates; do not substitute a Polish calendar for all of northern Europe. Common and Tartary buckwheat need separate species decisions. Food traditions need local sources, not inference from export markets. The mature-grain profile does not establish microgreen safety or a greenhouse pollination route. Soil weed suppression is not proof of hydroponic feasibility.
+The [Matsumoto summer-field task](../procedures/sow-buckwheat-matsumoto.md) adds one Japanese local context, not nationwide coverage. Identify region-suited named material and current guidance for Sweden, other Japanese regions, Nairobi, Sudan and other climates; do not substitute a Polish calendar for all of northern Europe. Common and Tartary buckwheat need separate species decisions. Food traditions need local sources, not inference from export markets. The mature-grain profile does not establish microgreen safety or a greenhouse pollination route. Soil weed suppression is not proof of hydroponic feasibility.
 
 [Crop](../crops/buckwheat.md) · [Care](../procedures/care-for-buckwheat.md) · [Sources](../sources/buckwheat-research.md).
 

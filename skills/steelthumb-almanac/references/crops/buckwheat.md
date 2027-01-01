@@ -50,7 +50,7 @@ The edible purpose here is mature grain for later processing. This does not esta
 | Decision | Owning guidance |
 | --- | --- |
 | Material | [Choose a grain-purpose lot and processor requirements](../procedures/plant-buckwheat.md#material); no named cultivar performance is established |
-| Site and season | [Ontario frost-free seasonal branch](../procedures/plant-buckwheat.md#season); [soil and clean seedbed](../procedures/plant-buckwheat.md#seedbed) |
+| Site and season | [Matsumoto summer-sowing branch](../procedures/sow-buckwheat-matsumoto.md#season), limited by elevation; [Ontario frost-free seasonal branch](../procedures/plant-buckwheat.md#season); [soil and clean seedbed](../procedures/plant-buckwheat.md#seedbed) |
 | Sow | [Ontario rate, depth and row layout](../procedures/plant-buckwheat.md#sow); mass per area is not seed count |
 | Water and nutrition | [Regional care](../procedures/care-for-buckwheat.md), with soil-test and moisture inputs |
 | Pollination | [Flowering and bee activity](../procedures/care-for-buckwheat.md#pollination) |

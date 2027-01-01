@@ -2089,6 +2089,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow scorzonera using Lindbloms Swedish guidance](procedures/sow-scorzonera-sweden.md): Named-stock seed density, depth and retained stand kept separate from the Utah route.
 - [Sow seed flax](procedures/sow-flax.md): Separate field depth and stand targets from a Pacific Northwest grower layout.
 - [Sow sesame](procedures/sow-sesame.md): Choose a regional method and retain its seed-depth and layout settings.
+- [Sow summer buckwheat in the Matsumoto context](procedures/sow-buckwheat-matsumoto.md): A local elevation-limited calendar and field sowing method, with explicit hand-scale adaptation.
 - [Sow sweet corn outdoors](procedures/sow-sweet-corn.md): Choose material and pollen context before establishing a soil-grown block.
 - [Sow Tabasco pepper seed](procedures/sow-tabasco-pepper.md): Supplier sowing settings with a separately attributed RHS seedling handoff.
 - [Sow Tahitian chestnut for nursery establishment](procedures/sow-tahitian-chestnut.md): Whole-fruit sowing and initial nursery care from a Pacific agroforestry profile.

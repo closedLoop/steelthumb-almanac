@@ -108,7 +108,7 @@ For a measured small plot, the Ontario mass rate converts arithmetically to 5–
 
 Editorial establishment check: record emergence and gaps. Compare failed positions with depth, crusting, wet spots and the seed-lot germination result before resowing. Avoid diagnosing every gap as low fertility. Obtain local advice if repeated failure remains unexplained. Continue with [care](care-for-buckwheat.md).
 
-No optimal greenhouse or pot geometry, seedling transplant procedure, light-hour target or universal emergence interval is supplied. Consult local cultivar guidance before moving these seasonal and soil settings to a new climate. [Crop](../crops/buckwheat.md).
+No optimal greenhouse or pot geometry, seedling transplant procedure, light-hour target or universal emergence interval is supplied. For the Japanese regional alternative see [summer sowing in Matsumoto](sow-buckwheat-matsumoto.md). Consult local cultivar guidance before moving these seasonal and soil settings to a new climate. [Crop](../crops/buckwheat.md).
 
 
 [^mu-buck]: [Rob Myers, University of Missouri Extension — Growing Buckwheat for Grain or Cover Crop Use, G4163](https://extension.missouri.edu/publications/g4163).
