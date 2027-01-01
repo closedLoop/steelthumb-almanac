@@ -950,6 +950,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Direct-sow napa cabbage in UK beds](procedures/sow-napa-cabbage-uk.md): Heading-crop sowing, thinning and care with local seed and nutrient inputs.
 - [Direct-sow seeded watermelon in Iowa gardens](procedures/sow-watermelon-iowa.md): One regional hill-sowing branch with temperature, depth, layout and thinning.
 - [Direct-sow sweet marjoram in Poland](procedures/direct-sow-marjoram-poland.md): Field seed placement and early care from a Polish institute report.
+- [Direct-sow Swiss chard in South African beds](procedures/sow-swiss-chard-south-africa.md): Conditional outdoor sowing task from the 2012 WRC training manual.
 - [Direct-sow Veronica Romanesco](procedures/sow-veronica-romanesco.md): Named field spacing with direct-sowing settings and colored-head care boundary.
 - [Divide and replant myoga: Saku Asama spring branch](procedures/divide-myoga-saku.md): Pre-bud-growth rhizome division and a separately scoped single-row bed layout.
 - [Dry and refrigerate home-grown almonds](procedures/dry-and-refrigerate-almonds.md): Air-drying endpoint and cold storage for hulled sweet almonds.
@@ -1510,6 +1511,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest Shum leafy shoots](procedures/harvest-shum-shoots.md): Distinct repeat-picking and whole-plant harvest choices for established Shum.
 - [Harvest snow peas](procedures/harvest-snow-peas.md): Recognize flat-pod readiness and separate picking from preservation tasks.
 - [Harvest sour cherries](procedures/harvest-sour-cherries.md): Judge flavour and softness and choose handling for intended use.
+- [Harvest South African Swiss chard repeatedly](procedures/harvest-swiss-chard-south-africa.md): Outer-leaf cutting from WRC with separately attributed supplier handling advice.
 - [Harvest spinach](procedures/harvest-spinach.md): Annual spinach for leaves; UK sowing/container route and separate Utah temperature and spacing context.
 - [Harvest sprouting broccoli shoots](procedures/harvest-sprouting-broccoli.md): Repeated central and side-shoot cutting before bud opening.
 - [Harvest stalk celery](procedures/harvest-celery.md): Whole-plant harvest and an explicitly separate outer-stalk option.
@@ -3017,6 +3019,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet-cherry rootstock research](sources/sweet-cherry-rootstock-research.md): Two related extension publications with an unresolved soil-adaptation disagreement.
 - [Sweet-potato leaf research sources](sources/sweet-potato-leaves-research.md): Singapore guidance and an archived Ethiopia-project presentation, with explicit lineage and scope.
 - [Sweet-sorghum research sources](sources/sweet-sorghum-research.md): Inspected Kentucky originals and named supplier guidance, with processing gaps retained.
+- [Swiss chard WRC and supplier evidence](sources/swiss-chard-wrc-research.md): Original publications, secondary lineage and an unresolved density discrepancy.
 - [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
 - [Takayama mana research notes](sources/takayama-mana-research.md): Original-source inspection, local harvest scope and unresolved establishment and preservation decisions.
 - [Takii taro planting: inspected source](sources/takii-taro-research.md): Original planting diagrams, distinct dimensions and a bounded unsprouted-corm branch.

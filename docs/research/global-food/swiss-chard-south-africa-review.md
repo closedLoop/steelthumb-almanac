@@ -15,3 +15,24 @@ Deductions: older undetailed advice, unauthenticated retrieval, no regional map 
 Skill reflection: existing source-inspection and uncertainty rules cover the cross-panel reading order and access problem. No skill amendment needed. Next work should obtain a verified publisher copy and local named-stock establishment/harvest guidance before increasing confidence.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,060 concepts); canonical and standalone copied-bundle checks (3,061 documents, 9,839 claims, 18,892 local references each); three claim/body/anchor joins, manual calendar and panel-order review, source footnotes, review links and `git diff --check`. The initial inventory attempt correctly rejected the not-yet-created review path; it passed after the review was written. Global completeness, full specification conformance, independent review and field performance remain untested.
+
+## WRC sowing and harvest follow-up — 2027-01-01
+
+Codex working-tree author review after `26ca5ae`. Added [direct sowing](../../../skills/steelthumb-almanac/references/procedures/sow-swiss-chard-south-africa.md), [outer-leaf harvest](../../../skills/steelthumb-almanac/references/procedures/harvest-swiss-chard-south-africa.md) and [WRC/supplier source ledger](../../../skills/steelthumb-almanac/references/sources/swiss-chard-wrc-research.md), seven claims and crop/target navigation. Read original-host WRC title/imprint and Module 9d, pages 268–270, and all four Starke Ayres PDF pages. Both downloads used verified HTTPS. Visually inspected WRC harvest page to confirm the cut height and superscript source attribution. Supplier PDF metadata says 2014 despite its 2019 filename; no revision date was inferred.
+
+| Changed concept | I/S/F/C/Q/T/D/G/O/N | Groups / total |
+| --- | --- | --- |
+| Direct sowing | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Harvest | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points; no normalized total |
+
+Reader walk: identify chard and locally suitable seed/season, resolve prepared-bed nutrition and irrigation inputs, lay out rows and retained plants, use the source maximum depth with lot-specific instructions, inspect emergence, and later cut selected outer leaves while protecting younger leaves. Initial seed count and thinning stage remain prerequisites; final plant spacing is not silently a sowing rate. Harvest readiness uses locally chosen leaf size, not a maturity promise. Bunch handling is separately attributed supplier guidance, not evidence of a tested combined route.
+
+Deductions: historical advice, no seed-lot trial or numeric leaf readiness, incomplete direct-sown water/nutrient controls and postharvest chain. These scoped conditional tasks pass; a complete regional lifecycle remains unproved. WRC’s explicit KZN harvest lineage is preserved; the KZN original remains unread. Supplier direct-sowing population conflicts with its stated rectangular spacing; arithmetic checked, neither density nor a correction adopted. No nursery spacing, historic pesticide advice, fertilizer dose, ambiguous seasonal irrigation total, repeat interval, yield or storage life was imported. Earlier claims were not recertified.
+
+Skill reflection: existing rules adequately distinguish an inspected secondary passage from its uninspected ancestor, and metadata from edition dates. No skill change needed. Next work should resolve current local seed-lot and water/nutrient inputs and supplier density before expanding this route.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,063 concepts); canonical and standalone copied-bundle checks (3,064 documents, 9,846 claims, 18,909 local references each); seven claim/body/anchor joins, manually checked passage support, lineage, units and density arithmetic, review links and `git diff --check`. Field performance, full specification conformance, independent review and global completeness remain untested.
+
+Further discovery: FarmBoss links a purported 2011 DAFF spinach/Swiss chard leaflet at [archived Veg_Spinach.pdf](https://web.archive.org/web/20141002180014/http%3A/www.nda.agric.za/docs/Infopaks/Veg_Spinach.pdf). Browser retrieval failed. Inspect that original or a publisher copy before adopting the quoted depth, thinning, leaf-height or alternative calendar values; none was adopted here.

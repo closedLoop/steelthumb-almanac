@@ -54,7 +54,7 @@ Each value links to its owning claim. Select one regional/material route before 
 
 ## South African seasonal evidence
 
-[Historical regional sowing windows](../guides/swiss-chard-south-africa-seasons.md) distinguish frost-free, very cold and other South African areas. Local classification and a complete establishment/harvest route remain open. [Source and access limits](../sources/swiss-chard-south-africa-research.md).
+[Historical regional sowing windows](../guides/swiss-chard-south-africa-seasons.md) distinguish frost-free, very cold and other South African areas. [WRC direct sowing](../procedures/sow-swiss-chard-south-africa.md) and [outer-leaf harvest](../procedures/harvest-swiss-chard-south-africa.md) add scoped tasks. Local classification, seed-lot details, water and nutrient inputs remain open. [WRC/supplier lineage and spacing discrepancy](../sources/swiss-chard-wrc-research.md). [Source and access limits](../sources/swiss-chard-south-africa-research.md).
 
 ## Remaining decisions
 
