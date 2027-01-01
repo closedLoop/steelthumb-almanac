@@ -24,6 +24,13 @@ sources:
   title: Danny L. Barney and Esmaeil Fallahi (2009) — Growing Currants, Gooseberries & Jostaberries in
     the Inland Northwest & Intermountain West, BUL 855
   resource: https://agresearch.montana.edu/warc/documents_ADA_accessible/cold_hardy_fruits/Uof%20Idaho-%20growing%20currants%20gooseberries%20jostaberries.pdf
+- id: baker-currants
+  title: 'Dani Baker — The Captivating Currant: Growing & Pruning, Chelsea Green web excerpt from The
+    Home-Scale Forest Garden (undated webpage)'
+  resource: https://www.chelseagreen.com/blog/the-captivating-currant-growing-pruning/
+- id: foodforest-crandall
+  title: Food Forest Nursery — Crandall Black Currant, Planting & Care (undated)
+  resource: https://www.foodforestnursery.com/product/crandall-black-currant/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -66,3 +73,15 @@ The resulting procedure explicitly separates general regional guidance from cult
 [^eden-crandall]: [Restoring Eden — Clove Currant (Crandall), undated planting and care instructions](https://restoringeden.co/product/black-currant-crandall/).
 
 [^barney-fallahi-2009]: [Danny L. Barney and Esmaeil Fallahi (2009) — Growing Currants, Gooseberries & Jostaberries in the Inland Northwest & Intermountain West, BUL 855](https://agresearch.montana.edu/warc/documents_ADA_accessible/cold_hardy_fruits/Uof%20Idaho-%20growing%20currants%20gooseberries%20jostaberries.pdf).
+
+## Harvest and pruning follow-up, 2026-12-31
+
+Read Chelsea Green's original web-adapted Dani Baker excerpt, particularly Clove Currant and Growing & Enjoying Clove Currant. Adopted three qualitative fresh-picking claims. This is a published account with a named grower, not a newly supplied field report. The printed diameter conversion is inconsistent and was not adopted. Refrigeration lacks a stated temperature/packaging protocol, so no duration is transferred.[^baker-currants]
+
+Compared Restoring Eden's previously inspected pruning paragraph with Food Forest Nursery's current Planting & Care section. The [conflict guide](../guides/crandall-pruning-evidence.md) preserves both prescriptions; no optimal system or disease-resistance claim inferred.[^eden-crandall][^foodforest-crandall]
+
+Also inspected NMSU's [H-326 Currants and Gooseberries section](https://pubs.nmsu.edu/_h/H326/). Its grouped directions and brief trial mention do not establish a Crandall-specific pruning comparison. No settings adopted. Missouri Botanical Garden direct retrieval again failed certificate verification; its snippet remains uninspected. CRFG's page was opened but its detailed buffalo-currant passage was not inspected in this pass. Next: original pruning comparisons, local practice with identified material, pollination and a specified food-storage protocol.
+
+[^baker-currants]: [Dani Baker — The Captivating Currant: Growing & Pruning, Chelsea Green web excerpt from The Home-Scale Forest Garden (undated webpage)](https://www.chelseagreen.com/blog/the-captivating-currant-growing-pruning/).
+
+[^foodforest-crandall]: [Food Forest Nursery — Crandall Black Currant, Planting & Care (undated)](https://www.foodforestnursery.com/product/crandall-black-currant/).

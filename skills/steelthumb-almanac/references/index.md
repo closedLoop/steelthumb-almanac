@@ -1569,6 +1569,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Open Japanese plum anthers at room temperature](procedures/open-japanese-plum-anthers-room-temperature.md): Release pollen from previously separated anthers using the Yamanashi room-temperature branch.
 - [Overwinter a container fig using New England guidance](procedures/overwinter-fig-container-new-england.md): Dormant-pot moisture care and gradual spring return, with storage-temperature limits.
 - [Overwinter a lemongrass pot](procedures/overwinter-lemongrass.md): Retain a tender clump in a bright, temperature-monitored shelter.
+- [Pick Crandall currants for fresh use](procedures/pick-crandall-currant.md): A named grower’s qualitative fresh-harvest approach, with weather and storage limitations.
 - [Pick culinary sage leaves](procedures/harvest-culinary-sage.md): Physical fresh picking with recovery monitoring.
 - [Pick garden cress leaves](procedures/harvest-garden-cress-leaves.md): A repeated older-leaf harvest with young growth retained.
 - [Pick Good King Henry leaves and young shoots](procedures/harvest-good-king-henry.md): Selective picking with first-year restraint and explicit recovery uncertainty.
@@ -2034,6 +2035,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Container European plum care: UK branch](guides/european-plum-container-care-uk.md): Named stock, linked pot geometry and one labeled feeding option.
 - [Container nectarine care: UK guidance](guides/nectarine-container-care-uk.md): Position, moisture and one labeled feeding branch for compact nectarines.
 - [Corn shoots: substrate-tray evidence](guides/corn-shoots-production.md): Blanching, substrate and cutting guidance with unresolved soak and food-handling decisions.
+- [Crandall currant: conflicting pruning guidance](guides/crandall-pruning-evidence.md): Compare two supplier prescriptions before selecting a fruit-pruning system.
 - [Culantro in protected and substrate production](guides/culantro-protected-production.md): Choose a production arrangement without treating an incomplete nutrient diagram as a recipe.
 - [Dendrocalamus asper: tropical shoot-growing evidence](guides/dendrocalamus-asper-growing.md): Initial stock, space and seasonal decisions, with harvest and nursery tasks still incomplete.
 - [Dry common beans: kidney-bean cooking boundary](guides/dry-common-bean-food-preparation.md): Distinguish raw dry seed from cooked food and retain FDA preparation requirements.
