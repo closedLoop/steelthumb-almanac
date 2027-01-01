@@ -91,3 +91,5 @@ Keep batch identity, environmental readings, transition observations and actual 
 [Crop hub](../crops/oyster-mushroom.md) · [Straw heat-treatment alternatives](heat-treat-oyster-straw.md) · [Source inspection](../sources/oyster-mushroom-research.md).
 
 [^ufifas-funguide-2025]: [UF/IFAS SL448](https://ask.ifas.ufl.edu/publication/SS662/pdf), Steps 6–8 and following note.
+
+A separate [supplier inoculation method](inoculate-oyster-straw-bags.md) now documents an explicit wet-mass basis. It is not evidence that combining these sources produces a tested protocol.

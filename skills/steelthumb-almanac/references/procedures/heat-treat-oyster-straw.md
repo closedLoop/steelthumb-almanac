@@ -110,3 +110,5 @@ Before starting a growing batch, obtain the actual spawn dose and its wet/dry ma
 
 [^cornell-straw]: [Four Methods of Commercial Cultivation — Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/), Hot Pasteurization.
 [^nama-straw]: [Preparation of Mushroom Growing Substrates — NAMA](https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/), Preparation of Straw Substrate.
+
+A separate [supplier inoculation method](inoculate-oyster-straw-bags.md) now documents an explicit wet-mass basis. It is not evidence that combining these sources produces a tested protocol.

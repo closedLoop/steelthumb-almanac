@@ -33,6 +33,7 @@ This first route uses a labeled North Spore oyster Spray & Grow kit. The supplie
 
 | Decision | Guidance |
 | --- | --- |
+| Spawn dosing / packing | [Wet-straw-mass supplier method](../procedures/inoculate-oyster-straw-bags.md); confirm the complete compatible route before starting. |
 | Inoculated straw bags | [Incubation and fruiting transition](../procedures/incubate-oyster-straw-bags.md); requires complete strain-compatible preparation. |
 | Raw straw preparation | [Separate hot-water methods and inoculation prerequisites](../procedures/heat-treat-oyster-straw.md); full spawn-to-harvest route still incomplete. |
 | Starting material | [Purchased colonized kit; inspect and retain batch label](../procedures/fruit-oyster-mushroom-kit.md#inspect) |

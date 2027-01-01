@@ -1536,6 +1536,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Incubate and fruit inoculated oyster straw bags](procedures/incubate-oyster-straw-bags.md): UF/IFAS environmental stages for prepared bags, with strain and inoculation prerequisites.
 - [Incubate shiitake logs](procedures/incubate-shiitake-logs.md): Maintain shaded logs while shiitake colonizes the wood.
 - [Initiate nameko block fruiting: Kinokkusu method](procedures/initiate-nameko-block-fruiting.md): Capped-bag opening and moisture sequence for supplier-confirmed ready nameko blocks.
+- [Inoculate prepared oyster straw bags](procedures/inoculate-oyster-straw-bags.md): Field & Forest wet-mass spawn dosing and bag packing, conditional on compatible preparation and care.
 - [Inoculate shiitake logs](procedures/inoculate-shiitake-logs.md): Select fresh logs and introduce purchased shiitake sawdust spawn.
 - [Inspect and lift daikon roots](procedures/harvest-daikon.md): Use cultivar size and a sample root, then loosen and lift carefully.
 - [Inspect and lift jicama roots](procedures/lift-jicama.md): Root-stage inspection, manual lifting and damage checks without a storage-life promise.

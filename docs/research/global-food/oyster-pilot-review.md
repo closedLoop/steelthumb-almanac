@@ -78,3 +78,21 @@ Material gaps: the preparation dose lacks an explicit wet/dry mass definition; o
 Usable partial drafts; no release blocker within declared scope. Scores concern these changes only and are not a complete renewal of historical supplier/thermal evidence reviews. No field attempt, outcome or revision-qualified verification event is invented. Existing skill rules cover the denominator and temperature distinctions; no skill change was needed.
 
 Validation: repository and standalone copied-bundle checks passed (**2747 documents, 9073 claims, 17085 local references**). Index generation passed (**2746 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual source/prose/claim quantity comparison and `git diff --check` passed. These checks do not establish exhaustive OKF conformance, global coverage, food safety or field efficacy.
+
+## Wet-mass inoculation extension — 2026-12-31
+
+Previous turn: **progress**, `094a8c3` committed/pushed; clean worktree verified. Codex author review of four new claims in [supplier inoculation](../../../skills/steelthumb-almanac/references/procedures/inoculate-oyster-straw-bags.md), navigation and source notes. Read the original Field & Forest preparation/inoculation/incubation/fruiting prose and confirmed it by direct HTML retrieval after the web tool labeled its result a rewritten summary. Diagram/video were not inspected; no claim depends on them. Publication date unspecified.
+
+The task now has an explicit denominator and a documented beginner endpoint selected from the supplier's instructions. Mass calculation was checked arithmetically: spawn mass = 0.10 × prepared drained straw mass, excluding container mass. This is not a percentage of final mixture. Cooling retains the substrate-internal measurement basis. Packing uses the source's alternative layering method. Container/strain compatibility and hole diameter require provider confirmation; no numeric input is fabricated. The method is not silently merged with Cornell/NAMA heating or UF/IFAS care. Supplier humidity disagreement is visible in the source catalog; clarification is required before extending that full route.
+
+| Entity / extension only | I/S/F/C/Q/T/D/G/O/N | Research /40 | Usefulness /40 | Structure /20 | Total /100 | Deduction / next evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crop and existing-procedure navigation | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Matched full production route remains open; older claims not re-reviewed. |
+| Supplier inoculation | 3/4/4/4/3/2/3/4/4/4 | 37.5 | 27.5 | 20 | 85 | Confirm exact spawn/container and care instructions; no rescue protocol. |
+| Source-catalog addition | 3/4/4/4/4/3/3/4/4/4 | 37.5 | 33.75 | 20 | 91.25 | Resolve internal humidity disagreement; no independent comparison inspected. |
+
+Usable scoped drafts without a release blocker in their stated partial scope. No complete global route or field outcome is claimed. Skill rules already require explicit denominators, separate source methods and preserved conflicts; no skill edit needed.
+
+Regional research lead: read the web tool's original two-page [ICAR North Goa extension folder 23/2019](https://cms.kvk7.in/assets/uploads/1718873503.Oyster%20Mushroom%20Cultivation.pdf), including preparation, spawning and cropping prose. It is a separate paddy-straw method, not confirmation of the supplier method. No claims from it are adopted in this increment. A direct download for visual layout/credit verification remained live without producing images and was deliberately canceled; it was not treated as a terminal failure or restarted. Next review should verify the folded-page attribution/layout, preserve the wet-straw dose basis, and inspect the full regional thermal-to-harvest route. Its chemical-treatment and food-storage statements require separate applicability review before any adoption.
+
+Validation: repository and standalone copied-bundle checks passed (**2748 documents, 9077 claims, 17095 local references**). Index generation passed (**2747 concepts / 7 types**); inventory passed (**499 candidates, 487 linked profiles, 22 system queues**). Manual quantity/basis/locator checks and `git diff --check` passed. Structural checks do not establish exhaustive conformance, field efficacy, food safety or global completion.

@@ -25,6 +25,9 @@ sources:
 - id: ufifas-funguide-2025
   title: 'D.I.Y. FunGuide: Grow Your Own Oyster Mushrooms at Home — UF/IFAS SL448'
   resource: https://ask.ifas.ufl.edu/publication/SS662/pdf
+- id: fieldforest-straw
+  title: How to Grow Oyster Mushrooms on Straw — Field & Forest Products
+  resource: https://fieldforest.net/how-to-grow-oyster-mushrooms-on-straw/
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -63,3 +66,11 @@ Retrieved the original five-page SL448 PDF: Hui-Ling Liao, Chih-Ming Hsu, Khalid
 [Bag care](../procedures/incubate-oyster-straw-bags.md) remains conditional on complete preparation. The spawn-rate wet/dry basis is unresolved; no dose conversion is adopted. Photographs, underlying cited studies and the companion spawn-making publication were not inspected. These are extension instructions, not field validation.
 
 [^ufifas-funguide-2025]: [UF/IFAS SL448](https://ask.ifas.ufl.edu/publication/SS662/pdf).
+
+## Field & Forest inoculation extension — 2026-12-31
+
+Read original webpage prose, checked by direct HTML retrieval; publication date unspecified. [Inoculation](../procedures/inoculate-oyster-straw-bags.md) uses supplier instructions, not independent efficacy evidence. The diagram and video were not inspected.[^fieldforest-straw]
+
+Fruiting humidity conflicts internally: the overview says ≤75%, while the detailed section says 85–90%. Neither becomes a setting here. Seek supplier clarification before adopting that care route. The beginner dose selection is explicitly editorial; other sources' denominators remain unresolved.
+
+[^fieldforest-straw]: [Field & Forest Products](https://fieldforest.net/how-to-grow-oyster-mushrooms-on-straw/).
