@@ -328,6 +328,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Melon: cantaloupe-style and honeydew fruit](crops/melon.md): Cucumis melo with a UK container route and type-specific harvest decisions.
 - [Mexican tarragon](crops/mexican-tarragon.md): Tagetes lucida culinary leaf crop with a direct-sown outdoor route.
 - [Mibuna (壬生菜)](crops/mibuna.md): Japanese leafy vegetable with a shared, explicitly supported UK small-leaf growing route.
+- [Midyim berry](crops/midyim-berry.md): Australian berry identity and partial garden guidance, with a linked physical harvest task.
 - [Mitsuba (Cryptotaenia japonica)](crops/mitsuba.md): Cool-woodland shade Apiaceae herb grown for crisp trifoliate stems, roots, and parsley-celery-cilantro aromatics; rapid heat bolting, fresh-seed establishment, and slug/lookalike cautions.
 - [Mizuna](crops/mizuna.md): Japanese leaf vegetable with a UK small-leaf route and separately scoped Japanese supplier guidance.
 - [Mizuna microgreens: home trays and cultivar evidence](crops/mizuna-microgreens.md)
@@ -1492,6 +1493,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest mature urdbean pods](procedures/harvest-urdbean.md): Readiness and selective picking, with postharvest decisions explicitly incomplete.
 - [Harvest mature winter squash](procedures/harvest-winter-squash.md): Select mature fruit and cut it for type-specific postharvest handling.
 - [Harvest melons according to type](procedures/harvest-melon-by-type.md): Separate easy-detaching muskmelons from non-slipping honeydew and other types.
+- [Harvest midyim berries](procedures/harvest-midyim-berries.md): Readiness and gentle collection from identified cultivated bushes, scoped to Melbourne advice.
 - [Harvest mizuna or mibuna leaves or rosettes](procedures/harvest-mizuna.md): Physical picking methods with different retained growth points.
 - [Harvest moringa leaves](procedures/harvest-moringa-leaves.md): Physical leaf picking and dense-stand cutting kept as separate branches.
 - [Harvest mungbean grain](procedures/harvest-mungbean.md): Repeated picking for uneven maturity, followed by seed recovery and cleaning.
@@ -2887,6 +2889,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Mexican tarragon: inspected sources](sources/mexican-tarragon-research.md): Tagetes lucida identity, direct-sown route and remaining care/harvest limits.
 - [Mibuna research sources](sources/mibuna-research.md): Inspection scope and boundaries for a shared UK leaf-harvest route.
 - [Microgreen handling: source inspection](sources/microgreen-handling-research.md): Source passages for production water and consumer preparation, kept distinct.
+- [Midyim berry research boundaries](sources/midyim-berry-research.md): Original source scope, deferred nursery inputs and limits of the first crop collection.
 - [Mie tamogitake trials: source scope](sources/tamogitake-mie-research.md): Original report, table and photograph inspection with experimental-design limits.
 - [Mizuna microgreens research dossier: taxonomy, harvest timing, compost nitrates, and yield trials](sources/mizuna-microgreens-research.md)
 - [Mizuna research sources](sources/mizuna-research.md): Inspected UK and Japanese guidance with crop-stage and container boundaries.

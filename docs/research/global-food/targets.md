@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-545 candidate names/purposes; 218 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+546 candidate names/purposes; 218 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -528,6 +528,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Desert Limes | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/desert-lime.md) | Desert Ice secondary cultivar description added; inspect original scion/rootstock trials, obtain establishment/pruning inputs and postharvest processing. Regional/container/controlled-system routes remain open. See desert-ice-review.md and desert-lime-review.md. |
 | Quandong | researching; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/quandong.md) | Inspect original host/cultivar trials and coherent propagation/establishment protocols; resolve local pollination and food handling. Regional/container/controlled-system routes remain open. See quandong-review.md. |
 | Finger Limes | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/finger-lime.md) | Resolve stock-specific planting, nutrient rate, rootstock/cultivar trials, first-bearing/pollination, container inputs and food handling/storage; retain distinct regional sources and unassessed water-based systems. See finger-lime-review.md. |
+| Midyim berry (midgen) | scoped-draft; australian-native-food-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/midyim-berry.md) | Complete named-stock nursery establishment and maintenance, plant-health diagnostics and food storage; historical site and Melbourne collection guidance are partial. Container/protected/water-based routes remain open. |
 
 ## cultivated-fungi
 
