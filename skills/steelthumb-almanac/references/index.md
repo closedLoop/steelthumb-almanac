@@ -585,8 +585,11 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Joi Choi F1 pak choi](cultivars/pak-choi-joi-choi.md): Supplier-scoped full-rosette selection with an explicit maturity-clock qualification.
 - [Jubileum European plum](cultivars/jubileum-european-plum.md): Swedish-origin plum with Nordic pollination and fruit-cluster guidance.
 - [Juliet dwarf sour cherry](cultivars/juliet-dwarf-sour-cherry.md): Named USask hybrid with a directly inspected ripeness card.
+- [KAT Gold](cultivars/amaranth-kat-gold.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [Kawanakajima Hakuto peach](cultivars/kawanakajima-hakuto-peach.md): Japanese peach selection with a specific pollen-source requirement.
 - [Kiwano Rund horned melon](cultivars/kiwano-rund.md): Supplier-defined selection whose skin color differs from orange-fruited descriptions.
+- [KK Livokoyi](cultivars/amaranth-kk-livokoyi.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
+- [KK Mrambi](cultivars/amaranth-kk-mrambi.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [Kodagu Cardamom-Suvasini](cultivars/kodagu-cardamom-suvasini.md): Named small-cardamom selection with regional adoption and propagation scope.
 - [Kohlrabi Rasko](cultivars/kohlrabi-rasko.md): Named supplier selection with separate outdoor and greenhouse layouts.
 - [Komatsuna Wakami — わかみ](cultivars/komatsuna-wakami.md): Named Sakata komatsuna selection; supplier claims and growing branches retain their scope.
@@ -645,6 +648,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tamatsukuri Kuromon shiro-uri](cultivars/tamatsukuri-kuromon-shiro-uri.md): Named Osaka selection with source-specific appearance and revival context.
 - [Tarraco almond](cultivars/tarraco-almond.md): IRTA almond selection with cultivar-specific flowering and fertility guidance.
 - [Tepary bean Serawi](cultivars/tepary-bean-serawi.md): Mayo/Yoreme seed lineage with an explicit distinction between variety and accession.
+- [Terere Smart](cultivars/amaranth-terere-smart.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
 - [Tiny Shushu napa cabbage](cultivars/napa-tiny-shushu.md): Named mini napa with system-specific transplant stages and field layout.
 - [TNAU Coccinia CO 1](cultivars/tnau-coccinia-co1.md): Named culinary ivy-gourd selection documented by TNAU.
 - [UCU-Nakati 1](cultivars/ucu-nakati-1.md): Institutionally named Shum selection with descriptive identity and unresolved growing inputs.
@@ -2099,6 +2103,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose culinary sage for an Iowa garden](guides/sage-iowa-selection.md): Cultivar and container distinctions for cold-season planning.
 - [Choose evidence for nagaimo pipe cultivation](guides/nagaimo-pipe-decisions.md): Distinguish buried pipe methods, yam identity, incompatible fill directions and reported failures.
 - [Choose feijoa material and layout](guides/feijoa-material-and-layout.md): Separate pollination, maturity and planting geometry when planning a fruiting planting.
+- [Choose Kenyan amaranth planting material](guides/choose-kenyan-amaranth.md): Match register identities and food purposes while keeping local growing inputs explicit.
 - [Choose Kenyan pigeon-pea sowing evidence](guides/pigeon-pea-kenyan-sowing-evidence.md): Farmer-training depth and stand alongside purpose-specific performance-trial settings.
 - [Choose pear material and harvest type](guides/pear-material-and-harvest-type.md): Resolve nursery identity and harvest category before applying pear picking or ripening guidance.
 - [Choose pollen arrangements for IRTA almonds](guides/irta-almond-pollination.md): Resolve named cultivar compatibility before applying general almond advice.
@@ -2562,6 +2567,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
+- [Kenyan amaranth variety-list evidence](sources/kenyan-amaranth-variety-list.md): Inspected register identities with maturity, yield and applicability limits.
 - [Kenyan leaf-amaranth research notes](sources/leaf-amaranth-kenyan-research.md): Original-source scope, harvest distinctions and cross-region adaptations.
 - [Kenyan pigeon-pea sowing research notes](sources/pigeon-pea-kenyan-sowing-research.md): Recovered source provenance, visual inspection and limits of training and trial settings.
 - [King oyster mushroom (Pleurotus eryngii) research sources and evidence notes](sources/king-oyster-research.md): Source synthesis covering fungi biology, supplemented substrates, collar CO2 dynamics, RH conflicts, respiratory PPE, and postharvest cold storage.

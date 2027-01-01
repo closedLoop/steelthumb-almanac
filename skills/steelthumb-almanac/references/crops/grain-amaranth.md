@@ -88,3 +88,7 @@ This initial regional branch does not establish settings for every grain-amarant
 ## Additional regional evidence
 
 The [Kenyan trial comparison](../procedures/sow-and-maintain-grain-amaranth.md#kenya-rows) and [Ontario field option](../procedures/sow-and-maintain-grain-amaranth.md#ontario-season) broaden the initial Peruvian collection. Both retain missing inputs and do not inherit INIA 430 settings. The Kenyan comparison does not identify a statistically superior row spacing.
+
+## Kenyan named planting material
+
+See [the selection guide](../guides/choose-kenyan-amaranth.md) and [register evidence](../sources/kenyan-amaranth-variety-list.md). [KAT Gold](../cultivars/amaranth-kat-gold.md) · [Terere Smart](../cultivars/amaranth-terere-smart.md). These identity records do not supply cultivar-specific sowing settings or make the existing procedures tested routes for those selections.

@@ -38,3 +38,7 @@ Ontario adds a separate seasonal/geometry branch and mechanical-harvest timing, 
 Previous dimension ratings and totals retained: crop, establishment and harvest 83.75; source 90. Regional scope improved but incomplete routes/food endpoints still justify task deductions. No new field report or complete-system claim. Full conformance and horticultural validation untested.
 
 Follow-up validation passed: repository and standalone-copy checks **659 documents, 2276 claims, 4881 local references**; inventory **447 candidates, 122 linked profiles, 22 system queues**. Twenty-three grain-amaranth statements match bodies; ten principal quantities checked. `git diff --check` passed. These checks do not establish global completeness or field/food efficacy.
+
+## Kenyan named-material follow-up
+
+The [2025 register identity review](kenyan-amaranth-varieties-review.md) adds cultivar navigation and a selection workflow. It does not revalidate this earlier growing route or establish that its trial material was one of those selections.

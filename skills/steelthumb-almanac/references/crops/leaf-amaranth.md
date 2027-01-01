@@ -58,3 +58,7 @@ This is cultivated leaf-production guidance, not a wild-food identification key.
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
 
 For mature seed, see the separate [grain-amaranth collection](grain-amaranth.md); retain the species and cultivar rather than transferring this leaf-harvest route.
+
+## Kenyan named planting material
+
+See [the selection guide](../guides/choose-kenyan-amaranth.md) and [register evidence](../sources/kenyan-amaranth-variety-list.md). [KK Livokoyi](../cultivars/amaranth-kk-livokoyi.md) · [KK Mrambi](../cultivars/amaranth-kk-mrambi.md) · [KAT Gold](../cultivars/amaranth-kat-gold.md) · [Terere Smart](../cultivars/amaranth-terere-smart.md). These identity records do not supply cultivar-specific sowing settings or make the existing procedures tested routes for those selections.

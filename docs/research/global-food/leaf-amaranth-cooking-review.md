@@ -31,3 +31,7 @@ No amendment needed. Existing source-inspection, measurement-basis and applicabi
 ## Checks
 
 Inventory passed: 512 candidates, 500 linked profiles and 22 system queues. Index passed: 2825 concepts across seven types. Checkout and standalone-copy checks passed: 2826 documents, 9263 claims and 17573 local references. Contributor relative links and `git diff --check` passed. The first inventory run preceded creation of this review and rejected its missing path; rerunning after creation passed. Manual review covered both new claims, source identity/date, prose/quantity agreement, optional-branch omissions, identity limits and incoming navigation. Full specification certification and global completeness remain untested.
+
+## Kenyan named-material follow-up
+
+The [2025 register identity review](kenyan-amaranth-varieties-review.md) adds cultivar navigation and a selection workflow. It does not revalidate this earlier growing route or establish that its trial material was one of those selections.
