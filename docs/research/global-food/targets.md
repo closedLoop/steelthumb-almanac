@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-551 candidate names/purposes; 223 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+552 candidate names/purposes; 224 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -534,6 +534,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Tahitian chestnut (Inocarpus fagifer) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tahitian-chestnut.md) | Resolve local selection-specific harvest readiness, collection/handling and preparation endpoints; complete physical planting and field water/nutrients; yield arithmetic conflict remains unresolved; controlled-system routes unassessed. |
 | Tava (Pometia pinnata) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tava.md) | Fruit-layout, early weed-control and sorting guidance added; yield remains an author estimate. Complete stock-specific nursery/field inputs, pruning, measured performance, physical harvest/storage and controlled-system routes. |
 | Dabai (Canarium odontophyllum) | researching; sarawak-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/dabai.md) | Obtain complete sowing and budding aftercare; inspect seed-study outcome tables and resolve harvest-versus-holding time origins; field care, pollination and food handling remain incomplete. |
+| Japanese raisin tree (Hovenia dulcis) | researching; east-asian-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/japanese-raisin-tree.md) | Resolve original propagation and regional planting/maintenance; inspect edible-stalk harvest and handling, taxonomic boundaries and local planting suitability before geographic expansion. |
 
 ## cultivated-fungi
 
