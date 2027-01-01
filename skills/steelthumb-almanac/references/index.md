@@ -1183,6 +1183,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hand-pollinate Japanese plum by alternating flowers](procedures/hand-pollinate-japanese-plum-alternating-flowers.md): A disclosed adaptation of Gunma college practice for overlapping donor and recipient bloom.
 - [Hand-pollinate nectarines: UK route](procedures/hand-pollinate-nectarines-uk.md): Transfer pollen between open flowers and observe subsequent set.
 - [Hand-pollinate peaches with fresh donor pollen in Japan](procedures/hand-pollinate-peaches-japan.md): Direct donor-flower transfer and two bloom-stage passes for pollen-deficient peaches.
+- [Handle and prepare harvested Osaka shirona](procedures/prepare-osaka-shirona.md): Freshness selection, refrigerated holding arrangement and cooked-greens preparation.
 - [Harden indoor-raised plants for outdoor planting](procedures/harden-indoor-raised-plants.md): A UK sheltered-position and fleece route for gradual acclimation.
 - [Harvest & Juice Culinary Barleygrass (Pre-Jointing Cut & Hordein Warning)](procedures/harvest-barleygrass-culinary.md)
 - [Harvest & Juice Culinary Wheatgrass (Pre-Jointing Cut & Gluten Safety)](procedures/harvest-wheatgrass-culinary.md)

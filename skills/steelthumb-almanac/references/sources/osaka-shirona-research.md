@@ -30,6 +30,12 @@ sources:
 - id: atariya-dcm-shirona
   title: Atariya Farm — 野菜の育て方 おおさかしろな（大阪白菜）, DCM (2021-07-31)
   resource: https://dcm-diyclub.com/diyer/article/21663
+- id: ja-sakai-shirona
+  title: JA Sakai City — シロナ
+  resource: https://www.ja-sakai.or.jp/agri-post/shirona/
+- id: maff-shirona-karashi
+  title: MAFF / Yumiko Yamanaka — 大阪しろ菜の辛子和え 大阪府
+  resource: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_27_osaka.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -56,7 +62,7 @@ The [early product](../cultivars/sakata-early-osaka-shirona.md) owns its own num
 
 ## Research still needed
 
-For the [crop](../crops/osaka-shirona.md), use the scoped autumn soil task below, then resolve light, ongoing irrigation/feeding, pest diagnosis, physical picking and cooking/keeping. The Hattori article supplies useful thinning and maturity cues but does not close all inputs. No fertilizer rate is transferred to a container.
+For the [crop](../crops/osaka-shirona.md), use the scoped autumn soil task below, then resolve light, ongoing irrigation/feeding, pest diagnosis, physical picking and keeping duration; the food follow-up below adds basic preparation. The Hattori article supplies useful thinning and maturity cues but does not close all inputs. No fertilizer rate is transferred to a container.
 
 The [emergence guide](../guides/osaka-shirona-emergence.md) preserves the paper's qualification about cover and drying. The study's methods, tables and figures were read; no trial yield, germination percentage, fertilizer amount or seed-grading threshold is adopted here. Do not merge the laboratory, planter, field and separate small-container settings. Container and greenhouse reports establish research contexts, not complete protocols for every requested system.
 
@@ -81,10 +87,23 @@ Utane's original named-product page was also read: it specifies about 30 cm fina
 
 Read the Atariya-supplied DCM article, dated 2021-07-31.[^atariya-dcm-shirona] It describes a larger-spaced route and a partly heading base, which needs reconciliation with the non-heading crop description before importing its method. Its physical lifting instruction is therefore a research lead, not silently attached to the close-spaced route. No pesticide, blanket liming or full fertilizer program from that article is adopted.
 
-The remaining question is a complete, selection-specific maintenance and food route; container performance still needs a separately specified method. A source's mention of planters does not supply pot size, medium volume, drainage or feeding dose.
+The remaining question is a complete, selection-specific maintenance and preservation route; container performance still needs a separately specified method. A source's mention of planters does not supply pot size, medium volume, drainage or feeding dose.
 
 [^hattori-shirona-seasonal]: [Kazuo and Aiko Hattori — 大阪シロナのお手入れ, Banraisha](https://www.banraisha.co.jp/saien/part1/yasai/sirona.htm).
 
 [^utane-shirona]: [Utane — 大阪しろ菜, product JAN 4962484061631](https://utane.co.jp/lineup/2222/).
 
 [^atariya-dcm-shirona]: [Atariya Farm — 野菜の育て方 おおさかしろな（大阪白菜）, DCM (2021-07-31)](https://dcm-diyclub.com/diyer/article/21663).
+
+<a id="food-handling"></a>
+## Food handling follow-up, 2026-12-31
+
+Read original JA Sakai HTML, especially selection and storage sections,[^ja-sakai-shirona] and MAFF's original cultural-food entry, including ingredients, method and credited recipe provider Yumiko Yamanaka.[^maff-shirona-karashi] No publication date was established for either inspected page. No photographs, full recipe, nutrition or health-effect claims are reproduced.
+
+The [handling task](../procedures/prepare-osaka-shirona.md) owns three new claims. Its cooking texture check is an editorial use of the description, not a timed safety standard. JA's refrigerator arrangement lacks numerical temperature and duration. Its freezing advice lacks a timed blanch/cooling schedule and frozen keeping duration, so no preservation protocol is authored from it. Selection cues concern freshness, not laboratory food-safety acceptance.
+
+These food sources do not resolve physical picking, continued crop care or the supplier-selection distinctions. The MAFF entry is cultural cooking guidance rather than a preservation study. New harvesting searches returned familiar general guidance without resolving the earlier identity question; the physical-harvest gap stays open.
+
+[^ja-sakai-shirona]: [JA Sakai City — シロナ](https://www.ja-sakai.or.jp/agri-post/shirona/).
+
+[^maff-shirona-karashi]: [MAFF / Yumiko Yamanaka — 大阪しろ菜の辛子和え 大阪府](https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_27_osaka.html).

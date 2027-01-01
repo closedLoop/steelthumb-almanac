@@ -57,12 +57,13 @@ Early, middle and late selections differ: the Hattoris choose early or middle ty
 | Thinning | [Existing-bed task](../procedures/thin-harvest-osaka-shirona.md#thin). |
 | Harvest stage | [Leaf count and height](../procedures/thin-harvest-osaka-shirona.md#harvest); no universal maturity interval. |
 | Nutrition and care | [Initial soil-bed amendment](../procedures/sow-osaka-shirona-autumn.md#prepare-bed); post-emergence water and feeding remain unresolved. |
+| Food handling | [Freshness, refrigerated holding and cooked preparation](../procedures/prepare-osaka-shirona.md); no keeping duration or preservation process. |
 | Containers and bags | Container research exists, but no complete household setup is established here. |
 | Greenhouse and water-based systems | Trial context is not a full greenhouse protocol; hydroponic, aquaponic and aeroponic routes unassessed. |
 
 ## Route still incomplete
 
-Confirm local seed and soil applicability before using the autumn sowing task. The linked tasks support material selection, soil sowing, review of uneven emergence and thinning/harvest decisions. They do not yet complete a seed-to-food route. Food preparation, keeping, seed saving, disease diagnosis, microgreens and climate transfer require separate evidence.
+Confirm local seed and soil applicability before using the autumn sowing task. The linked tasks support material selection, soil sowing, review of uneven emergence and thinning/harvest decisions. They do not yet complete a seed-to-food route. Basic food preparation is linked above; keeping duration, preservation, seed saving, disease diagnosis, microgreens and climate transfer require further evidence.
 
 [Source notes](../sources/osaka-shirona-research.md) distinguish inspected passages, incompatible crop labels and the next research questions.
 
