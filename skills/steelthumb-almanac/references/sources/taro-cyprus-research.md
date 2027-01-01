@@ -16,6 +16,10 @@ sources:
   title: Republic of Cyprus — Gastronomy in Cyprus, Kolokasi, printed p.43; undated
     inspected edition
   resource: https://publications.gov.cy/en/assets/user/publications/2022/2022_041/HTML/43/
+- id: kolokasi-single-document-2016
+  title: Kolokasi Sotiras / Kolokasi-Poulles Sotiras — published application single
+    document, OJ C 105, 19 March 2016, pp.12–15
+  resource: https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2016%3A105%3AFULL&uri=uriserv%3AOJ.C_.2016.105.01.0012.01.ENG
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -30,7 +34,7 @@ Read Konstantinou’s Greek article in Αγρότης 479, 2020, printed pp.10�
 
 Read the government-hosted English gastronomy booklet’s kolokasi passages on printed pp.43–44.[^cyprus-gastronomy-kolokasi-identity][^cyprus-gastronomy-kolokasi] The URL contains a year but no publication date was independently established in the inspected pages. Botanical organ terminology in the English booklet is imprecise; the growing task uses cormel terminology from the agricultural article. Neither source establishes a distinct cultivar.
 
-Attempted the 2016 EUR-Lex single document; the reader encountered a bot challenge. Search snippets are not treated as inspected certification requirements. No legal entitlement, protected-name compliance or current registration date is asserted. Inspect the current official specification separately for any labeling task.
+The initial EUR-Lex URL returned a bot challenge. On follow-up, the Official Journal URL succeeded: read the 2016 single document’s identity, geographical context and Human factors passages, including earthing up and postharvest handling.[^kolokasi-single-document-2016] This resolves access to that historical document, not current certification requirements. No legal entitlement or present compliance is asserted.
 
 Next work: confirm named planting stock, depth datum and orientation; inspect and author later local care, lifting and storage; compare regional seasonal differences; obtain actual Cypriot preparation methods with ingredient form and cooking endpoint. The broad food-use descriptions are not adequate recipes. No source passage is a new firsthand garden report or a field validation of the hand-planting adaptation.
 
@@ -40,3 +44,10 @@ Next work: confirm named planting stock, depth datum and orientation; inspect an
 [^cyprus-gastronomy-kolokasi]: [Republic of Cyprus — Gastronomy in Cyprus, Kolokasi, printed pp.43–44; undated inspected edition](https://publications.gov.cy/en/assets/user/publications/2022/2022_041/HTML/44/).
 
 [^cyprus-gastronomy-kolokasi-identity]: [Republic of Cyprus — Gastronomy in Cyprus, Kolokasi, printed p.43; undated inspected edition](https://publications.gov.cy/en/assets/user/publications/2022/2022_041/HTML/43/).
+
+
+## Later-care follow-up
+
+Six additional claims were compared with the 2016 text and the 2020 Greek article. The [earthing-up task](../procedures/earth-up-kolokasi-cyprus.md) retains stage and operation dimensions separately. The [regional guide](../guides/kolokasi-cyprus.md#later-season) retains harvest cues and the handling disagreement. The previously inspected PDF spread resolves the Greek column order; no new visual-derived claim is used. Pre-operation water management and a complete manual harvest/storage route remain unresolved. No claim of comparative performance is adopted.
+
+[^kolokasi-single-document-2016]: [2016 application single document](https://eur-lex.europa.eu/legal-content/EN/TXT/?toc=OJ%3AC%3A2016%3A105%3AFULL&uri=uriserv%3AOJ.C_.2016.105.01.0012.01.ENG).

@@ -136,7 +136,7 @@ Base fertilization on preplant soil analysis and agronomist advice.[^cyprus-kolo
 
 Label planting date and stock. Editorial follow-up: record emergence, soil wetness and irrigation. If water stands, check drainage and irrigation delivery before repeating watering; if emergence fails, compare stock condition, placement and temperature history with the supplier. These are investigation prompts, not a validated rescue recipe. No universal watering volume or emergence deadline is supplied.
 
-The task ends at planting and establishment observation. Obtain local later-care instructions before starting a full crop cycle. [Cyprus context and task boundaries](../guides/kolokasi-cyprus.md) and [source limitations](../sources/taro-cyprus-research.md) identify the next work. The Hawaiʻi planting/harvest branch remains separate.
+The task ends at planting and establishment observation. A separate [earthing-up task](earth-up-kolokasi-cyprus.md) covers one later operation. Obtain local later-care instructions before starting a full crop cycle. [Cyprus context and task boundaries](../guides/kolokasi-cyprus.md) and [source limitations](../sources/taro-cyprus-research.md) identify the next work. The Hawaiʻi planting/harvest branch remains separate.
 
 
 [^cyprus-kolokasi-2020]: [Θέκλα Κωνσταντίνου (Thekla Konstantinou), Department of Agriculture — Η καλλιέργεια του κολοκασιού, Αγρότης 479 (2020), pp.10–11](https://www.moa.gov.cy/moa/da/da.nsf/All/D5EF3A461DC7484EC22588250023CE96/%24file/479.pdf?OpenElement=).
