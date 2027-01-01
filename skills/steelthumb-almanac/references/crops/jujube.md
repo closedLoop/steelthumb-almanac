@@ -132,6 +132,8 @@ steelthumb:
 
 # Jujube
 
+For *Ziziphus spina-christi*, use the separate [Christ-thorn jujube profile](christ-thorn-jujube.md). Its methods are not inherited from this collection.
+
 Jujube (*Ziziphus jujuba* Mill.), also known as Chinese date, is a heat- and drought-resilient deciduous fruit tree domesticated in China from sour jujube (*Ziziphus spinosa*) [^grin_jujube] [^nmsu_h340]. <a id="jujube-late-leafing-phenology"></a>Because trees leaf out late (March to April), bloom over May to July on current-season shoots, and ripen fruit from August to October in one growing season, jujube reliably avoids late spring frost damage that wipes out stone fruits [^nmsu_h330] [^uf_jujube].
 
 ## Quick reference

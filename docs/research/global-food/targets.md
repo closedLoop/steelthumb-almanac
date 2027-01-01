@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-506 candidate names/purposes; 5 queued, 176 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
+506 candidate names/purposes; 4 queued, 177 researching, 16 reviewed-route, 309 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -489,7 +489,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Balanites aegyptiaca | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/desert-date.md) | Resolve seed/stone terminology and source-specific orientation; obtain complete nursery water/medium/transplant and mature fruit-production inputs. Resolve local ripe-fruit stage, picking and part-specific processing; assess containers and protected/soilless systems. |
 | Grewia tenax | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-tenax.md) | Complete local seed-to-transplant depth, medium, water volumes and shade; inspect fruit-production spacing, inputs and processing; assess mature containers and protected/soilless systems. Identified-stock seed cleaning is supported; full route remains partial. |
 | Grewia villosa | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/grewia-villosa.md) | Resolve supplier identity discrepancy; recover SANBI cultivation page and regional nursery depth, medium, water and transplant inputs. Complete fruit picking/processing and mature field/container/protected/soilless evidence; Ethiopian presowing task is partial coverage. |
-| Ziziphus spina-christi | queued; east-sudan-fps-2025 | — | Distinguish from existing jujube species and unrelated crown-of-thorns plants; research food stock, propagation, orchard/home space and edible-part handling. |
+| Ziziphus spina-christi | researching; east-sudan-fps-2025 | [Page](../../../skills/steelthumb-almanac/references/crops/christ-thorn-jujube.md) | Complete local nursery depth/medium/water/transplant protocol without merging experimental branches; recover 2020 climate study, named fruit stock/pollination and local harvest/processing. Assess mature containers and protected/soilless systems. |
 
 ## cultivated-fungi
 

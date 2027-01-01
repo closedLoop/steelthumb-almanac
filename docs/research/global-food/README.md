@@ -184,3 +184,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 ## Desert-date research increment, 2026-12-31
 
 [Desert-date review](desert-date-review.md) adds five draft concepts and ten inspected claims. Handbook preparation, experimental nursery settings and fruit-purpose care remain separate; source-specific ripeness descriptions and part-specific food-processing gaps are explicit. The registry now links **490 profiles across 506 candidates**. No global coverage axis closes. Continue regional operational evidence and the remaining East Sudan candidates, including Christ-thorn jujube.
+
+## Christ-thorn jujube increment, 2026-12-31
+
+[Christ-thorn review](christ-thorn-jujube-review.md) adds four draft concepts and eight inspected claims, with separate navigation from ordinary jujube. It preserves current identity, handbook preparation and the distinct branches of a recent propagation study. The contributor research skill now explicitly checks experimental branches before combining settings. The registry links **491 profiles across 506 candidates**; full nursery, mature production and food handling remain incomplete. No global coverage axis closes.

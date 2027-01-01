@@ -114,6 +114,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Chinese water chestnut](crops/chinese-water-chestnut.md): Eleocharis dulcis: regional growing tasks, named stocks, container evidence and food-handling limits.
 - [Chinese yam — nagaimo](crops/chinese-yam.md): Dioscorea polystachya with an initial Japanese long-form nagaimo ground route and regional restrictions.
 - [Choy sum (cai xin)](crops/choy-sum.md): Separate leaf and flowering-stem purposes with Singapore garden and Florida field evidence.
+- [Christ-thorn jujube (sidr)](crops/christ-thorn-jujube.md): Ziziphus spina-christi identity, seed preparation and fruit-production evidence gaps.
 - [Cilantro (coriander leaf)](crops/cilantro.md): Fresh-leaf coriander; Utah sowing route, UK care/picking guidance, and NC Piedmont pot-depth example combined editorially.
 - [Cilantro Microgreens (Coriandrum sativum)](crops/cilantro-microgreens.md)
 - [Citron](crops/citron.md): Ancient frost-tender ancestral Citrus medica prized for thick fragrant rind and non-bitter albedo (Diamante, Corsican, Etrog, Buddha’s Hand), distinct from cold-hardy ichandarin yuzu and sudachi.
@@ -1743,6 +1744,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pre-root arracacha in a Brazilian nursery bed](procedures/preroot-arracacha-nursery-brazil.md): Soil-nursery management and transplant selection from prepared offsets, with remaining setup inputs.
 - [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
 - [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
+- [Prepare Christ-thorn jujube seed using Ethiopian guidance](procedures/prepare-christ-thorn-seed.md): Mechanical opening and overnight soaking with an explicit nursery handoff.
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
@@ -2043,6 +2045,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Choose pollen arrangements for IRTA almonds](guides/irta-almond-pollination.md): Resolve named cultivar compatibility before applying general almond advice.
 - [Choose sour-cherry pruning guidance for Poland](guides/sour-cherry-pruning-context-poland.md): Separate tree stage, cultivar and orchard system before selecting cuts.
 - [Choosing a sumac propagation route](guides/sumac-propagation-evidence.md): Evidence for nursery-stock questions and unresolved Rhus coriaria seed protocols.
+- [Christ-thorn jujube growing and harvest decisions](guides/christ-thorn-growing-decisions.md): Separate nursery experiments, climate limits, spreading growth and edible-fruit scope.
 - [Coffee wet-processing decisions](guides/coffee-wet-processing-decisions.md): Stages, equipment and measurements to resolve before authoring a complete bean-processing procedure.
 - [Collards in a Washington winter trial](guides/collards-washington-winter.md): Historical field evidence with a uniformity endpoint and unresolved evaluation-date discrepancy.
 - [Compare sweet-sorghum syrup endpoints](guides/sweet-sorghum-syrup-endpoints.md): Process-specific concentration targets and measurement boundaries for Kentucky and ICRISAT food-grade syrup.
@@ -2329,6 +2332,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Chinese water chestnut: inspected evidence](sources/chinese-water-chestnut-research.md): Singapore and Australian regional instructions with cooking qualification and explicit route gaps.
 - [Chinese yam: Japanese nagaimo source review](sources/chinese-yam-research.md): Inspected identity, Japanese ground-route guidance and regional invasive-plant limits.
 - [Choy sum: inspected sources](sources/choy-sum-research.md): Identity, regional route differences and unadopted timing and nutrient claims.
+- [Christ-thorn jujube research sources](sources/christ-thorn-research.md): Taxonomic reconciliation, regional seed guidance and separated research methods.
 - [Citron Research Summary](sources/citron-research.md): Synthesized botanical, UCR cultivar, frost-tender horticultural, pest/mite, candying, and phytochemical evidence supporting Citrus medica documents.
 - [Claytonia: inspected sources and gaps](sources/claytonia-research.md): Supplier routes, UK botanical/pest guidance and winter-production boundaries.
 - [Clove currant: research sources](sources/clove-currant-research.md): Identity and seedbed evidence, with unresolved fruit-management and source-lineage questions.
