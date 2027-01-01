@@ -5,7 +5,7 @@ description: Reference the Open Knowledge Format specification when creating or 
 
 # Open Knowledge Format reference
 
-Use the [official OKF specification](https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md) ([raw text](https://raw.githubusercontent.com/GoogleCloudPlatform/open-knowledge-format/main/SPEC.md)). Version 0.2 was consulted on 2026-09-27. The main branch can change: record the version or commit used for implementation and validation.
+The Almanac currently targets [OKF v0.2](https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md) ([raw text](https://raw.githubusercontent.com/GoogleCloudPlatform/open-knowledge-format/main/SPEC.md)). Rechecked 2026-12-31: that document still declares v0.2, but its repository is deprecated and directs current development to [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format), with a newer specification. Select the specification matching the bundle’s declared version; do not silently apply newer requirements or change the bundle version during crop authoring. A format migration needs its own compatibility review. Branch URLs can change: record the version or commit used for implementation and validation.
 
 ## Workflow
 

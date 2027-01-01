@@ -1835,6 +1835,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Raise rice in a Diolla-inspired nursery: New York trial](procedures/raise-rice-diolla-nursery.md): Partial historical raised-bed nursery protocol with method-versus-outcome limits.
 - [Raise sweet marjoram transplants in Poland](procedures/start-marjoram-poland.md): A Polish protected-nursery route with a distinct supplier spacing alternative.
 - [Recognize and harvest ripe watermelon](procedures/harvest-watermelon.md): Combine cultivar-sensitive cues and remove the fruit with retained stalk.
+- [Refrigerate and prepare fresh lion’s mane](procedures/store-lions-mane.md): Breathable packaging, monitored cooling and cleaning; no guaranteed storage duration.
 - [Refrigerate dried English walnuts](procedures/refrigerate-dried-english-walnuts.md): Packaging and refrigerated quality storage after the drying endpoint.
 - [Remove peach bags and manage leaf cover in Nagano](procedures/unbag-kawanakajima-hakuto-peaches.md): Fruit-stage decisions and staged bag removal from the Nagano cultivar manual.
 - [Renew a young Masui Dauphine fig framework](procedures/renew-young-masui-dauphine-fig-framework.md): Separate annual fruiting-branch renewal from continuing permanent-arm extension.
@@ -2566,6 +2567,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Lime Research Bibliography and Source Gaps](sources/lime-research.md)
 - [Lingonberry research: acid evergreen beds, pollination gain, and two-flush harvests](sources/lingonberry-research.md): Inspected university extension, organic grower, and boreal pollination ecology sources covering Vaccinium vitis-idaea establishment, salt/N sensitivity, diagnostics, and cold benzoic-acid storage.
 - [Lion’s mane outdoor harvest research](sources/lions-mane-outdoor-harvest-research.md): Original site and harvest passages, unresolved forcing disagreement and transfer limits.
+- [Lion’s mane storage research](sources/lions-mane-storage-research.md): Species-scope tracing and separation of experimental equipment from storage advice.
 - [Lion’s mane totem research](sources/lions-mane-totem-research.md): Assembly-method separation, local adaptation limits and original inspection.
 - [Lion’s mane: inspected sources](sources/lions-mane-research.md): Supplier kit route, species scope and unresolved rehydration differences.
 - [Little millet: inspected sources](sources/little-millet-research.md): Indian agronomic guidance and attributed farmer-reported processing constraints.

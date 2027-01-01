@@ -47,9 +47,11 @@ This collection concerns cultivated edible fruiting bodies. The initial product 
 
 [Outdoor totem inoculation](../procedures/inoculate-lions-mane-totems.md) now supplies a separate assembly task; [source limits](../sources/lions-mane-totem-research.md). [Observe and harvest natural outdoor flushes](../procedures/harvest-lions-mane-outdoors.md) provides the next bounded task. Local incubation, measured watering and repeat-flush management remain open.
 
+[Fresh refrigeration and preparation](../procedures/store-lions-mane.md) covers packaging and cold handling without a promised storage duration.
+
 ## Remaining research
 
-Substrate production, sterilization, spawn work, complete outdoor log/totem cropping, regional wood choices, greenhouse climate control, storage, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
+Substrate production, sterilization, spawn work, complete outdoor log/totem cropping, regional wood choices, greenhouse climate control, validated storage duration, commercial handling and culinary traditions require separate work. A kitchen kit does not establish an economical market-garden method. Plant hydroponic/aquaponic/aeroponic settings are not fungal production instructions. Global climate coverage remains unassessed.
 
 
 [^cornell-hericium]: [Lion's Mane: A new candidate for profitable forest mushroom cultivation — Ken Mudge, Cornell, 2015-04-06](https://smallfarms.cornell.edu/2015/04/lions-mane/).

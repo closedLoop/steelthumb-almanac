@@ -105,7 +105,7 @@ Twist or cut the fruiting body at its base.[^johnnys-lions-mane-spawn]
 <a id="mold"></a>
 Do not eat moldy mushrooms.[^johnnys-lions-mane-spawn]
 
-If identity or condition is uncertain, withhold that specimen from food and seek qualified identification. Yellowing alone is not a contaminant diagnosis. Record date, appearance, collected mass and rejected specimens separately; this task supplies no shelf-life, storage or cooking process.
+If identity or condition is uncertain, withhold that specimen from food and seek qualified identification. Yellowing alone is not a contaminant diagnosis. Record date, appearance, collected mass and rejected specimens separately; continue with [fresh refrigeration and preparation](store-lions-mane.md). No shelf-life or cooking process is supplied here.
 
 ## Follow-up and limits
 
