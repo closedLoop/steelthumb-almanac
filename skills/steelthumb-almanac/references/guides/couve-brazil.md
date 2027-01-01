@@ -183,3 +183,7 @@ These details narrow the nursery gap but do not specify shoot cutting length, in
 For already-rooted plants, use the [IAC field and harvest route](../procedures/grow-couve-sao-paulo.md), which supplies explicit row/plant axes and a transplant-based harvest estimate. The earlier 1993 source's ambiguities remain historical limitations rather than silently corrected quotations.
 
 [^iac-couve-2015]: [Trani and colleagues, Instituto Agronômico — Couve de folha: do plantio à pós-colheita, Boletim Técnico IAC 214, 2015](https://www.iac.sp.gov.br/media/publicacoes/iacbt214.pdf).
+
+## Acre experimental nursery
+
+[The Rio Branco shoot method](couve-acre-shoot-nursery.md) now supplies a separate reference for shoot selection, rooting environment and transition. It does not resolve the historical sources’ missing instructions or validate combining their containers, media and seedling stages. Nursery operating details and the full slab-production route remain unfinished.

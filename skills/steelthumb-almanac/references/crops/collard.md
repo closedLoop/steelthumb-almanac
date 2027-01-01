@@ -50,3 +50,7 @@ Greenhouse, hydroponic, aquaponic, aeroponic and microgreen production need sepa
 
 
 [^nc-collard-identity]: [NC State Extension Gardener Plant Toolbox — Brassica oleracea Collards Group](https://plants.ces.ncsu.edu/plants/brassica-oleracea-collards-group/common-name/collard/).
+
+## Rio Branco vegetative nursery
+
+[Experimental shoot selection, rooting environment and transplant transition](../guides/couve-acre-shoot-nursery.md) add an Acre branch. Cutting placement, nursery water/feed and practical readiness assessment remain unresolved; this does not complete protected or nutrient-solution production.

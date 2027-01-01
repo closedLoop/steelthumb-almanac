@@ -85,3 +85,7 @@ Read the publisher PDF title/credits and printed pages 38–43 and 81–84. Adop
 ## IAC couve extension — inspected 2026-09-28
 
 Read actual publisher PDF, Boletim Técnico IAC 214 (2015), authors Trani and colleagues: section 4.1, section 4.3 opening, and section 5 harvest passages. Claims in the [field route](../procedures/grow-couve-sao-paulo.md) and [Brazilian guide](../guides/couve-brazil.md) preserve local scope. No figure/table, medicinal assertion, pesticide schedule, yield forecast or storage process adopted. General claims about all hybrids lacking shoots were not generalized to current material. The rooting method remains incomplete despite improved container/medium evidence.
+
+## Acre follow-up
+
+[The separately inspected Rio Branco thesis](couve-acre-research.md) extends shoot-nursery evidence on 2027-01-01. Its material and phases remain separate from IAC and Epagri; earlier source claims were not re-audited. Cutting execution and nursery operating inputs remain incomplete.

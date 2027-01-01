@@ -2380,6 +2380,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hazelnut selection under changing eastern filbert blight resistance](guides/hazelnut-eastern-filbert-blight-selection.md): Dated Pacific Northwest selection and investigation guidance for the 2026 EFB situation.
 - [Illawarra plum: stock sex and edible part](guides/illawarra-plum-food-and-pollination.md): Selection and investigation questions without inferring a complete production or seed-food route.
 - [Inspect rolled leaves on arrowroot and achira](guides/arrowroot-achira-leafroller-inspection.md): Evidence-led inspection for a possible larger canna leafroller, with food-crop treatment limits.
+- [Interpret couve shoot propagation in Rio Branco](guides/couve-acre-shoot-nursery.md): Experimental shoot selection, covered rooting and post-transplant transition, with operational gaps.
 - [Interpret Egyptian anise field-irrigation methods](guides/anise-egypt-field-irrigation.md): Two separately scoped field trials with shared layout and different irrigation runtimes.
 - [Interpret fruit-tree chilling model labels](guides/interpret-fruit-tree-chilling-models.md): Compare cultivar requirements and climate records without silently changing the model.
 - [Interpret gooseberry storage and affected-fruit evidence](guides/gooseberry-storage-evidence.md): Historical cultivar observations, commercial-quality context and limits of mildew-specific food advice.
@@ -3157,6 +3158,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Riberry research sources and gaps](sources/riberry-research.md): Inspected botanical and regional horticultural evidence with retained production limitations.
 - [Rice bean research sources](sources/rice-bean-research.md): Regional manuals, an inspected grain trial and unresolved establishment and food-handling inputs.
 - [Ridge-gourd research sources](sources/ridge-gourd-research.md): Species, photoperiod and food-stage evidence with regional limits.
+- [Rio Branco couve thesis: nursery evidence](sources/couve-acre-research.md): Original thesis inspection and limits of the vegetative nursery reference.
 - [Rocoto research sources](sources/rocoto-research.md): Peruvian field guidance, context boundaries and retained research gaps.
 - [Romanesco research sources](sources/romanesco-research.md): Named route, reused cauliflower tasks and unresolved covering and repeat-head claims.
 - [Roodeplaat Swiss chard harvest evidence](sources/swiss-chard-roodeplaat-research.md): Inspected methods, conflicting density lists and unresolved operational inputs.
