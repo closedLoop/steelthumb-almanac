@@ -254,3 +254,7 @@ The [lemon-aspen review](lemon-aspen-review.md) adds four concepts and eight cla
 ## Desert lime research increment, 2026-12-31
 
 The [desert-lime review](desert-lime-review.md) adds four concepts and six claims for species identity, grafted-stock questions, young-tree shelter and ripe-fruit collection. The registry now links **511 profiles across 528 candidates**. Rootstock-specific establishment, pruning and food handling remain open; no global coverage queue closes.
+
+## Historical review navigation, 2027-01-01
+
+The [navigation audit](review-navigation-audit.md) restores 35 missing registry links to existing scoped reviews. Research statuses and global coverage are unchanged; these links do not reassess later additions or establish complete growing routes.
