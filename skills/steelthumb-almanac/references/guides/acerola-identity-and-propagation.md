@@ -85,6 +85,8 @@ Compare several shoots, not one leaf. The published key uses tapered tips and re
 
 UH-CTAHR includes acerola in its general cuttings discussion, but the passage does not supply an acerola-specific hormone dose, mist cycle or readiness test.[^ctahr-fn49] Its general paragraph cannot independently validate every setting in a different author's recipe.
 
+The [Brazilian covered-tray mini-cutting task](../procedures/start-acerola-minicuttings.md) provides a sourced starting method, with [rooting and rootstock limits](../sources/acerola-nursery-research.md). It does not close every propagation input.
+
 For an actual propagation attempt, first obtain a matched protocol for identified parent material: cutting maturity, leaf retention, hormone product and dose, medium, insertion, humidity delivery, rooting assessment and acclimation. Record those inputs together. Do not assemble them from unrelated species or presume a rootstock is resistant because grafting is possible.
 
 A gardener with established nursery stock can instead use the [ground transplant task](../procedures/establish-acerola.md), subject to its site prerequisites. Full propagation and long-term crop care remain separate work; see the [source boundaries](../sources/acerola-research.md).

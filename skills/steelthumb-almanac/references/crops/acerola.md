@@ -61,6 +61,8 @@ This profile covers cultivated **Malpighia emarginata** DC., commonly called ace
 <a id="nematode-root-sensitivity"></a>
 ## Material and root health
 
+A [covered-tray mini-cutting task](../procedures/start-acerola-minicuttings.md) now supplies a nursery starting route. Rooting, potting and acclimation remain distinct steps; see its [nursery evidence](../sources/acerola-nursery-research.md).
+
 Confirm cultivar, propagation method and rootstock identity with the nursery. A claim of nematode resistance needs evidence for the actual rootstock and nematode, not the crop name. The [source catalog](../sources/acerola-research.md) identifies remaining selection and root-health work.
 
 <a id="stinging-leaf-hairs"></a>

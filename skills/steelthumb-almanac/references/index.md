@@ -2123,6 +2123,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sow wild rocket in garden beds](procedures/sow-wild-rocket.md): RHS outdoor garden sowing branch with explicit local and nutrient inputs.
 - [Start a gboma ground nursery: Benin guidance](procedures/start-gboma-benin-nursery.md): Regional sowing and field-layout instructions with unresolved nutrition and transplant handling.
 - [Start a supplier-method lion’s mane pellet block](procedures/start-lions-mane-pellet-block.md): Prepare, incubate and open a Field & Forest DIY block, retaining material and finishing limits.
+- [Start acerola mini-cuttings in a covered tray](procedures/start-acerola-minicuttings.md): Brazilian mini-cutting collection, tray preparation and plastic-cover management, with rooting and nursery-transfer limits.
 - [Start and lift tiger nut: Quebec supplier route](procedures/start-and-lift-tiger-nut-quebec.md): Supplier establishment and physical harvest tasks; intervening care remains incomplete.
 - [Start Brussels sprouts for a Minnesota fall crop](procedures/start-brussels-sprouts-minnesota.md): Indoor sowing and transplanting with stage-specific instructions and fertility inputs.
 - [Start common sage from seed for transplanting](procedures/start-culinary-sage-seed.md): Supplier sowing, thinning and outdoor-spacing route with explicit nursery inputs.
@@ -2608,6 +2609,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 
 - [Acai Research Sources](sources/acai-research.md): Verified HTTP 200 taxonomy, Embrapa Amazonian upland and floodplain cultivation guides, SciELO varzea ecology and thermal blanching protocols, and peer-reviewed Chagas disease, anthocyanin stability, and Euterpe conservation studies.
 - [Acerola harvest: inspected evidence and limits](sources/acerola-harvest-research.md): Passage-level harvest and field-packing evidence, with unresolved temperature, processing and storage decisions.
+- [Acerola nursery: mini-cuttings and rootstock evidence](sources/acerola-nursery-research.md): Inspected Brazilian nursery sources, their lineage and limits on rooting, rootstock resistance and growth-stimulant transfer.
 - [Acerola: identity and establishment evidence](sources/acerola-research.md): Inspected taxonomy, propagation boundaries and Brazilian transplant passages, with unresolved long-term cultivation decisions.
 - [Achira: initial source review](sources/achira-research.md): Colombian field manual and Kew name reconciliation, with processing and regional gaps.
 - [Adzuki bean: inspected sources](sources/adzuki-bean-research.md): Japanese cultivar, home-growing and seasonal evidence with explicit limits.
