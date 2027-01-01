@@ -129,3 +129,8 @@ WorldVeg retrieval succeeded on this follow-up. Read printed pp. 18–19, adopti
 Read Infonet's Harvesting and complementary-recipe sections. Two brief claims supply [selective-harvest cues](../procedures/grow-spider-plant.md#infonet-first-harvest). The height-based thinning account is not silently reconciled with BvAT's age-based instruction. Infonet cites AVRDC/IPGRI 2006 and Chweya/Mnzava 1997 for harvest guidance; those originals remain uninspected. Repeated cutback wording is not counted as independent experimental confirmation.[^infonet-spider]
 
 The page's Kisii and Tanzanian recipes are attributed to an unpublished IPGRI 2006 cookbook. The fried omonyenye entry differs internally on stalk removal versus use; its other recipes retain uncalibrated household measures. Locate the attributed original and clarify preparation inputs before promoting a complete cooking route. No recipe or image reproduced. These are documentary accounts, not Almanac field reports or claims to represent all Kenyan food practices.
+
+<a id="mgagani-review"></a>
+## Mgagani preparation review, 2026-12-31
+
+Inspected Infonet's displayed recipe and linked image. The image is a finished dish, not an original cookbook page. The attributed unpublished work remains uninspected. The [preparation draft](../procedures/prepare-mgagani-spider-plant.md) preserves that secondary-source boundary and marks its editorial additions. No photograph is bundled. Original factual summaries only; source rights remain with their holders. Culinary practice is not a clinical or preservation validation, and this account is not presented as representative of every Tanzanian community.

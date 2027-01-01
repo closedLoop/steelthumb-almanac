@@ -1735,6 +1735,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare fresh food-market bamboo shoots](procedures/prepare-food-market-bamboo-shoots.md): FSANZ preparation sequence with narrow material scope and no preservation claim.
+- [Prepare mgagani with cultivated spider-plant leaves](procedures/prepare-mgagani-spider-plant.md): Tanzanian recipe account with explicit editorial assembly and unresolved household measures.
 - [Process a small black-walnut harvest](procedures/process-black-walnuts-home-scale.md): Source-based home hulling, washing, air drying, cracking and freezer storage.
 - [Propagate and Establish Pandan](procedures/establish-pandan.md): Vegetative division of basal offsets and nodal stem cuttings, semi-shade moist-loam siting, container depth rules, and root-bound pest recovery for Pandanus amaryllifolius.
 - [Propagate and Establish Pepino Cuttings](procedures/establish-pepino.md)

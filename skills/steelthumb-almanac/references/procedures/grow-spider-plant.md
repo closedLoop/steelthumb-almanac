@@ -279,7 +279,7 @@ Sow at the onset of rains; water during vegetative growth when rainfall is inade
 
 Editorial sequence: mark the rows, sow and cover, record the sowing date and seed lot, check moisture and emergence, then record the emergence date for the thinning interval. Use this branch's spacing rather than overlaying the transplant layout. Keep weeds from crowding the young stand and continue moisture checks through leaf growth. Do not treat delayed emergence alone as proof of seed failure: inspect moisture, crusting and seed condition before deciding whether to resow. Use the [seed-lot investigation guide](../guides/spider-plant-seed-emergence.md) for dormancy and test-method limitations.
 
-Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Use the Kenyan cutback branch below for its separately sourced harvest setting. The bagrada investigation remains South African guidance; its performance in this Kenyan seed-grown route has not been verified. This is not a cooked-food preparation method.
+Local rain onset is an input, not a fixed calendar month. Exact irrigation amounts, seed-lot dormancy/viability, local nutrient products and cultivar performance remain unresolved. Use the Kenyan cutback branch below for its separately sourced harvest setting. The bagrada investigation remains South African guidance; its performance in this Kenyan seed-grown route has not been verified. For food preparation, see the separately scoped [mgagani draft](prepare-mgagani-spider-plant.md).
 
 <a id="kenya-moisture"></a>
 Keep soil moist without making it soggy, watering especially during dry periods.[^worldveg-kenya2024] This adds a qualitative target to the rain-dependent branch, not a universal frequency or volume. Inspect the actual bed before watering; local soil and weather still determine delivery.
@@ -316,7 +316,7 @@ For scorched-looking leaves, distinguish dry soil from visible puncture patches 
 
 ## Inputs and unresolved routes
 
-Before planting, resolve nutrient inputs through soil assessment and local vegetable fertilizer instructions; no universal fertilizer dose is established here. Daily liters per square metre from the historic source are not adopted as a climate-independent schedule. The Kenyan branch supplies seed depth, reported emergence and thinning; seed-lot conditions and transplant survival by seedling age still need evidence. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, recipes and other Cleome species are not covered.
+Before planting, resolve nutrient inputs through soil assessment and local vegetable fertilizer instructions; no universal fertilizer dose is established here. Daily liters per square metre from the historic source are not adopted as a climate-independent schedule. The Kenyan branch supplies seed depth, reported emergence and thinning; seed-lot conditions and transplant survival by seedling age still need evidence. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, other Cleome species and standardized storage recipes are not covered.
 
 [Crop card](../crops/spider-plant.md) · [Source scope and irrigation conflict](../sources/african-leafy-vegetables-research.md).
 

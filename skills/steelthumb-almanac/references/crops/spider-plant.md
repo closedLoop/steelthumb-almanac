@@ -50,8 +50,8 @@ The [transplant evidence conflicts](../sources/african-leafy-vegetables-research
 
 [Establish, maintain, harvest and investigate](../procedures/grow-spider-plant.md) · [Shared transplant handling](../procedures/transplant-african-leafy-vegetables.md) · [Source context](../sources/african-leafy-vegetables-research.md).
 
-Kenyan seed depth and thinning are documented separately; seed-lot emergence conditions and transplant survival by age still need regional evidence. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, recipes and other Cleome species are not covered.
+Kenyan seed depth and thinning are documented separately; seed-lot emergence conditions and transplant survival by age still need regional evidence. Exact temperature measurement basis, named varieties, local season, nutrition and harvest interval remain unresolved. Containers, hydroponics, aquaponics, aeroponics, other Cleome species and standardized storage recipes are not covered.
 
-This is cultivated leaf-production guidance, not a wild-food identification key or a researched recipe. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
+A [Tanzanian mgagani preparation draft](../procedures/prepare-mgagani-spider-plant.md) now links an attributed culinary account, with household measures and liquid handling still unresolved. This is not a wild-food identification key. Preserve the planting-material identity and local conditions in any garden record; no field outcome is asserted.
 
 [^wrc-alv-2012]: [Production Guidelines for African Leafy Vegetables — Jansen van Rensburg, van Averbeke, Beletse and Slabbert; WRC TT 536/12 (2012)](https://amanziforfood.co.za/wp-content/uploads/2017/08/PGALV.pdf).
