@@ -498,6 +498,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tamarind](crops/tamarind.md): Long-lived wind-hardy tropical and warm-subtropical leguminous tree (Tamarindus indica) adapted to dry-season fruiting and neutral-to-sodic soils (pH 6.0-8.5, up to 49% ESP); split into clonally grafted sweet cultivars ('Makham Waan', 'Manila Sweet') vs sour selection lines ('PKM 1', 'Urigam', 'Pratishthan'), harvested across immature green, half-ripe ('malasebo'), and dry brittle cinnamon-brown rattling pod stages (~245 days from fruit set), with critical canine tartaric acid renal toxicity and Caryedon serratus storage beetle controls.
 - [Taro](crops/taro.md): Colocasia esculenta with separate Hawaiʻi upland and Cyprus kolokasi task contexts.
 - [Tatsoi](crops/tatsoi.md): Baby-leaf soil route with Ontario field context and explicit protected-system gaps.
+- [Tava (Pometia pinnata)](crops/tava.md): Fruit-tree identity and nursery-source comparison with complete production routes still open.
 - [Tea](crops/tea.md): Camellia sinensis for harvested young shoots; growing and finished-tea processing remain separate tasks.
 - [Teff for grain](crops/teff.md): Eragrostis tef food-grain reference with an A. L. White home-scale pilot and Ethiopian postharvest context.
 - [Tepary bean](crops/tepary-bean.md): Phaseolus acutifolius for dry seed, with Sonoran growing guidance and named lineage.
@@ -2483,6 +2484,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Tahitian chestnut: plan the nursery-to-field transition](guides/tahitian-chestnut-outplanting.md): Readiness, gradual light exposure and context-specific layout alternatives with physical planting gaps retained.
 - [Tamil Nadu pumpkin: scope and unresolved instructions](guides/tamil-nadu-pumpkin-evidence.md): Regional cultivar leads and reasons a complete production procedure is still withheld.
 - [Taro in controlled systems: distinguish the experiments](guides/taro-controlled-systems-evidence.md): Aerated-reservoir and greenhouse-pot evidence with explicit operational and food-yield limits.
+- [Tava nursery evidence: preserve source and seed-lot context](guides/tava-nursery-evidence.md): Preparation direction and non-equivalent nursery metrics from Pacific agroforestry and Thai restoration sources.
 - [Thai straw-mushroom baskets: incubation and ventilation](guides/paddy-straw-mushroom-thai-baskets.md): Distinct Pathum Thani and Rayong basket guidance with transition and recipe gaps retained.
 - [Tiger nut: grower knowledge from two Togolese regions](guides/tiger-nut-togo-grower-knowledge.md): Attributed survey evidence that distinguishes regional practices from prescriptions and causal tests.
 - [Tiger nut: interpreting the New Jersey hoop-house trial](guides/tiger-nut-hoop-house-evidence.md): Protected pot evidence with unresolved nursery feeding and environmental transfer.
@@ -3170,6 +3172,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.
 - [Tarragon: inspected sources](sources/tarragon-research.md): French/Russian scope and regional planting, watering and winter boundaries.
 - [Tatsoi: inspected sources and route limits](sources/tatsoi-research.md): Supplier baby-leaf directions, northeastern US and Ontario guidance, and UK identification/pest context.
+- [Tava research boundaries](sources/tava-research.md): Food identity, Pacific nursery synthesis and Thai restoration metrics with their differences preserved.
 - [Tea research: Hawai‘i field and UK home routes](sources/tea-research.md): Initial crop, cultivar, care and picking guidance with regional limits.
 - [Teff: inspected sources](sources/teff-research.md): Ethiopian postharvest authorship, named grain supplier and forage-to-grain establishment limits.
 - [Tepary bean: inspected sources and unresolved settings](sources/tepary-bean-research.md): Sonoran guidance, seed lineage, source conflicts and food-preparation leads.
