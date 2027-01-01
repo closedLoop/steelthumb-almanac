@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-556 candidate names/purposes; 228 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+557 candidate names/purposes; 229 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -539,6 +539,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Tava (Pometia pinnata) | researching; pacific-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/tava.md) | Fruit-layout, early weed-control and sorting guidance added; yield remains an author estimate. Complete stock-specific nursery/field inputs, pruning, measured performance, physical harvest/storage and controlled-system routes. |
 | Dabai (Canarium odontophyllum) | researching; sarawak-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/dabai.md) | Obtain complete sowing and budding aftercare; inspect seed-study outcome tables and resolve harvest-versus-holding time origins; field care, pollination and food handling remain incomplete. |
 | Japanese raisin tree (Hovenia dulcis) | researching; east-asian-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/japanese-raisin-tree.md) | Resolve local maturity and fresh-produce handling/storage; complete identified-stock nursery and field establishment, preserving the Thai accession/species boundary. |
+| Goumi (Elaeagnus multiflora) | researching; rhs-nursery-fruit-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/goumi.md) | Resolve stock-specific planting depth/backfill, establishment water and nutrition; inspect named-cultivar and East Asian regional evidence, local spread assessments and container/controlled-system routes. |
 
 ## cultivated-fungi
 

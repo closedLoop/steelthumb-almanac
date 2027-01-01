@@ -230,6 +230,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden wattle for seed](crops/golden-wattle.md): Acacia pycnantha identity, regional sowing and seed-crop limitations.
 - [Good King Henry](crops/good-king-henry.md): Perennial leaves and young shoots, with UK supplier guidance and Nordic grower evidence.
 - [Gooseberry (Ribes uva-crispa and Ribes hirtellum)](crops/gooseberry.md): Cultivated gooseberry navigation with separately scoped regional establishment and remaining lifecycle audits.
+- [Goumi](crops/goumi.md): Cultivated Elaeagnus multiflora fruit, nursery planning and harvest with unresolved establishment inputs.
 - [Grain amaranth](crops/grain-amaranth.md): Mature-seed amaranth group with an initial Peruvian kiwicha cultivar route.
 - [Grain sorghum](crops/sorghum-grain.md): Mature grain with scoped African field establishment, care and hand-harvest guidance.
 - [Grapefruit](crops/grapefruit.md): High-heat-unit subtropical hybrid citrus (Citrus x paradisi, pomelo x sweet orange) grown on clonal grafted rootstocks with wide spacing, chilling sensitivity below 50 °F, strict HLB quarantine biosecurity, and clinically significant furanocoumarin medication interactions.
@@ -1446,6 +1447,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest culinary nigella seeds](procedures/harvest-culinary-nigella.md): Collect dry heads and separate seed from capsule debris.
 - [Harvest culinary sorrel leaves](procedures/harvest-sorrel.md): Pick early side leaves and preserve the crown when cutting established plants.
 - [Harvest cultivated golden oysters](procedures/harvest-golden-oyster.md): Supplier harvest mechanics and culinary cue, with food-storage and preservation gaps explicit.
+- [Harvest cultivated goumi fruit](procedures/harvest-goumi.md): Assess fruit maturity and collect gently, keeping regional timing and food-processing gaps explicit.
 - [Harvest cultivated paddy straw mushrooms](procedures/harvest-paddy-straw-mushroom.md): Stage-based picking from an established, identified cultivated crop.
 - [Harvest cultivated purslane leaves and stems](procedures/harvest-purslane.md): Physical picking with a retained base and separately scoped leaf-age flavour guidance.
 - [Harvest cultivated rampion leaves and roots](procedures/harvest-rampion.md): Pre-flowering root selection and young-leaf collection, with conflicting French harvest advice retained.
@@ -2461,6 +2463,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pea eggplant: growing boundaries and next decisions](guides/pea-eggplant-growing-boundaries.md): Cultivation orientation without inventing a complete seed-to-food route.
 - [Peach care decisions in the UK](guides/peach-uk-care.md): Compact-tree container care, flowering support and a scoped failed-set investigation.
 - [Peanut in Hokkaido: seedling and tunnel alternative](guides/peanut-hokkaido.md): Short-season regional orientation without inventing a complete protected-system protocol.
+- [Plan a goumi ground planting](guides/goumi-ground-planning.md): Separate nursery site, water, pollination and pruning guidance from unresolved planting execution.
 - [Plan a Polish redcurrant ground planting](guides/redcurrant-polish-ground-planning.md): Soil-test method, free-standing layout and distinct sensor and wetting depths.
 - [Plan an indoor paddy straw mushroom crop](guides/paddy-straw-mushroom-indoor-planning.md): Stage-specific reference conditions and unresolved controls for a warm-room crop.
 - [Plan and investigate a black-walnut nut orchard](guides/black-walnut-orchard-decisions.md): Resolve material, pollen, space and stage-specific crop losses.
@@ -2814,6 +2817,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden wattle sources and gaps](sources/golden-wattle-research.md): Regional sowing, age-sensitive frost guidance and historical food-crop evidence.
 - [Good King Henry research sources](sources/good-king-henry-research.md): UK supplier branches, botanical identity and inspected Nordic grower survey.
 - [Gooseberry research sources and inspection scope](sources/gooseberry-research.md): Current passage inspection for revised establishment and legal checks; older lifecycle bibliography awaits audit.
+- [Goumi research and unresolved routes](sources/goumi-research.md): Inspected identity and nursery guidance, conflicting inputs and next evidence for cultivated fruit.
 - [Grain amaranth cooking evidence](sources/grain-amaranth-cooking-research.md): Inspected Arizona boiling/popping directions and separate general cooling guidance with explicit transfer limits.
 - [Grain amaranth: inspected sources](sources/grain-amaranth-research.md): Peruvian cultivar and general kiwicha guidance, with a separate attributed food-use reference.
 - [Grain maize: inspected sources](sources/maize-grain-research.md): Initial source scope and unresolved regional, garden and processing decisions.
