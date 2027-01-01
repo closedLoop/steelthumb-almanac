@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-512 candidate names/purposes; 4 queued, 181 researching, 16 reviewed-route, 311 scoped-draft. Global coverage remains unassessed.
+512 candidate names/purposes; 3 queued, 181 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -81,7 +81,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Mitsuba | scoped-draft; editorial-candidate | [Page](../../../skills/steelthumb-almanac/references/crops/mitsuba.md) | Translate Tables 2-4 of Imazu & Oda (1964) for exact critical sowing/daylength dates and verify the compound behind NC State's repeated-handling contact dermatitis flag. |
 | Osaka kurona | researching; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-kurona.md) | Obtain maintained-stock sowing depth/spacing, quantified care and physical harvest; qualitative soil, bolting and processing-purpose evidence added. Current original growing directions, complete pot/protected/soilless routes and food handling remain unresolved. |
 | Osaka shirona | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/osaka-shirona.md) | Specify soil-based irrigation and continued feeding, disease checks, container/protected setup and food keeping duration; flea-beetle candidate check and bed-netting prevention now linked. |
-| Takayama mana | queued; osaka-prefecture-2026 | — | Resolve maintained food-stock identity and leaf versus flowering-shoot purposes; inspect local sowing, harvest and preparation evidence. |
+| Takayama mana | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/takayama-mana.md) | Obtain maintained-stock establishment and care directions; leaf-only and repeat shoot harvest, pest diagnosis, storage/preservation and container/protected/soilless routes remain unresolved. Bud-stage hand harvest and basic cooked preparation linked. |
 
 ## fruiting-vegetable
 

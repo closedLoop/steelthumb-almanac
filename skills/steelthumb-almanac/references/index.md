@@ -457,6 +457,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet Woodruff: Crop Profile](crops/sweet-woodruff.md): Galium odoratum (Rubiaceae) shade woodland groundcover, spread containment and Oregon invasiveness, melilotoside-to-coumarin release during wilting/drying, moldy dicoumarol risk, EFSA dosing limits, and anticoagulant precautions.
 - [Swiss chard](crops/swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
 - [Sword bean](crops/sword-bean.md): Canavalia gladiata, distinguishing a general climbing form from TNAU’s SBS 1 selection.
+- [Takayama mana](crops/takayama-mana.md): Toyono leafy brassica with distinct leaf and flower-stem uses; local harvest and basic preparation tasks.
 - [Tamarillo](crops/tamarillo.md)
 - [Tamarind](crops/tamarind.md): Long-lived wind-hardy tropical and warm-subtropical leguminous tree (Tamarindus indica) adapted to dry-season fruiting and neutral-to-sodic soils (pH 6.0-8.5, up to 49% ESP); split into clonally grafted sweet cultivars ('Makham Waan', 'Manila Sweet') vs sour selection lines ('PKM 1', 'Urigam', 'Pratishthan'), harvested across immature green, half-ripe ('malasebo'), and dry brittle cinnamon-brown rattling pod stages (~245 days from fruit set), with critical canine tartaric acid renal toxicity and Caryedon serratus storage beetle controls.
 - [Taro](crops/taro.md): Colocasia esculenta with an initial Hawaiʻi upland planting and harvest route.
@@ -1443,6 +1444,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest sweet-potato leaves and shoots](procedures/harvest-sweet-potato-leaves.md): Physical cutting and follow-up with an explicit root-production tradeoff.
 - [Harvest swiss chard](procedures/harvest-swiss-chard.md): Leaf-beet crop for repeated leaf/stalk picking, not swollen-root beet production; UK ground and pot routes.
 - [Harvest Swollen White Jiaobai Culms Before Sporulation and Rapidly Pre-Cool](procedures/harvest-water-bamboo-zizania-latifolia.md)
+- [Harvest Takayama mana flower stems](procedures/harvest-takayama-mana-shoots.md): A bud-stage and hand-snap task for an established identified food crop.
 - [Harvest tender chayote fruit](procedures/harvest-chayote.md): Readiness, physical detachment and gentle handling without a universal days-to-harvest claim.
 - [Harvest tender culinary bottle gourds](procedures/harvest-culinary-bottle-gourd.md): Young-fruit picking, clean cuts and exclusion of unexpectedly bitter fruit.
 - [Harvest tender guar pods](procedures/harvest-guar-pods.md): Repeated vegetable-pod collection with an explicit preparation boundary.
@@ -1760,6 +1762,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Prepare a buried nagaimo pipe bed](procedures/prepare-nagaimo-pipe-bed.md): Plus Y’s nagaimo-specific Clever Pipe preparation branch; Japanese buried garden-soil system, not a freestanding pot or jinenjo recipe.
 - [Prepare a white-yam planting site in India](procedures/prepare-white-yam-site-india.md): The ICAR-CTCRI pit-and-mound preparation task, with unresolved planting inputs retained.
 - [Prepare and boil Suita kuwai](procedures/prepare-suita-kuwai.md): Basic peeled-tuber preparation with a texture endpoint for immediate meal preparation.
+- [Prepare boiled Takayama mana](procedures/prepare-takayama-mana.md): Basic cooked-greens preparation from a local booklet, without a full dressing recipe or storage claim.
 - [Prepare Christ-thorn jujube seed using Ethiopian guidance](procedures/prepare-christ-thorn-seed.md): Mechanical opening and overnight soaking with an explicit nursery handoff.
 - [Prepare culinary ubi for mashing](procedures/prepare-ubi-for-mashing.md): A source-specific boiling and mashing step for a subsequent dish.
 - [Prepare desert-date seed using Ethiopian guidance](procedures/prepare-desert-date-seed.md): Cold-water preparation and sowing orientation, with nursery handoff gaps retained.
@@ -2765,6 +2768,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Sweet-potato leaf research sources](sources/sweet-potato-leaves-research.md): Singapore guidance and an archived Ethiopia-project presentation, with explicit lineage and scope.
 - [Sweet-sorghum research sources](sources/sweet-sorghum-research.md): Inspected Kentucky originals and named supplier guidance, with processing gaps retained.
 - [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
+- [Takayama mana research notes](sources/takayama-mana-research.md): Original-source inspection, local harvest scope and unresolved establishment and preservation decisions.
 - [Tamarillo Research Notes and Source Registry](sources/tamarillo-research.md)
 - [Tamarind Research Sources](sources/tamarind-research.md): Verified HTTP 200 USDA GRIN taxonomy, Fairchild and UF/IFAS extension profiles, ICAR-NBPGR cultivar monograph, sodic soil field evaluation, SciELO seed-coat scarification research, FAO AGRIS bruchid pest records, and ASPCApro/Merck Veterinary tartaric acid canine toxicology references.
 - [Taro research sources](sources/taro-research.md): Historic upland guidance, current-hosted planting context and food-use boundary.
