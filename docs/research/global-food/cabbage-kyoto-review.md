@@ -28,3 +28,15 @@ Reader checks intended head habit, assesses readiness, exposes the stem with the
 Skill reflection: existing stage, applicability and source-separation rules adequately handle head-type differences and wrapper-leaf interpretation. No amendment needed. Next inspect named material and bag setup without silently overriding RHS’s container limitation.
 
 Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,074 concepts); canonical and standalone copied-bundle checks (3,075 documents, 9,882 claims, 18,964 local references each); four claim/body/anchor joins, manual Japanese harvest/head-type review, source and navigation links and `git diff --check`. Independent review, field performance, full specification conformance and global completeness remain untested.
+
+## Takii bag comparison — 2027-01-01
+
+Codex working-tree author review after `3a6e7bc`. Added [comparison guide](../../../skills/steelthumb-almanac/references/guides/cabbage-takii-bags.md) and [source record](../../../skills/steelthumb-almanac/references/sources/cabbage-bag-research.md), four descriptive claims and navigation/target updates. Original Japanese cabbage, material, reuse and current product pages read; general methods, spring planting and placement inspected without transferring their crop-specific settings.
+
+Guide I/S/F/C/Q/T/D/G/O/N = 3/3/4/4/3/2/3/4/4/4: groups 35 + 27.5 + 20 = 82.5. Source record 3/3/4/4/3/3/3/4/4/4: 35 + 31.25 + 20 = 86.25. Navigation O/N 4/4 only, 20 assessed points, no normalized total. Deductions: undated commercial material; no cabbage-specific capacity, complete nutrition, climatic applicability or independent performance. Scoped explanatory guide passes; a bag planting procedure remains blocked by missing inputs. Existing claims not recertified.
+
+Reader walk: identify intended cabbage and bag input history, distinguish material aeration, reject the eggplant capacity as cabbage evidence, and resolve product/medium/nutrient inputs before planting. A solar-heating peak is not a validated sanitation exposure. RHS’s limitation is retained without treating different bag contexts as a resolved contradiction.
+
+Skill reflection: existing source-applicability, precursor lineage and complete-task rules adequately prevent merging reused medium with a precharged product. No skill amendment needed. Next inspect exact product and named cultivar documents, then operational inputs.
+
+Validation PASS: inventory (540 candidates, 528 linked profiles, 22 system queues); index (3,076 concepts); canonical and standalone copied-bundle checks (3,077 documents, 9,886 claims, 18,973 local references each); four claim/body/anchor joins, manual Japanese passage/applicability review, navigation and source links, and `git diff --check`. Independent review, full specification conformance, field performance and global completeness remain untested.

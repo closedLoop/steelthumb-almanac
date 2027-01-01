@@ -2415,6 +2415,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Udo cultivation and blanching routes](guides/udo-cultivation.md): Outdoor orientation and Japanese crown/forcing distinctions, with incomplete setup decisions.
 - [Understand grain-maize drying decisions](guides/grain-maize-drying.md): Separate grain moisture, regional bin drying and home-scale drying gaps.
 - [Understanding Cypriot carob names and landraces](guides/carob-cyprus-landrace-identity.md): Understanding Cypriot carob names and landraces; source scope and plant-selection implications.
+- [Understanding Takii’s cabbage bag route](guides/cabbage-takii-bags.md): Named cabbage material and distinct reused-bag and prefilled-product contexts; setup gaps retained.
 - [Use the Spanish almond rootstock trial in planting decisions](guides/almond-rootstock-trial-spain.md): Interpret cultivar-specific size and management evidence without exporting a universal stock ranking.
 - [Usui pea winter and support decisions](guides/usui-pea-winter-support.md): Supplier evidence for seasonal choice, winter stage and support, with local protection limits.
 - [Vegetable peas in Tamil Nadu: regional evidence](guides/shelling-pea-tamil-nadu.md): Named selections and site/layout context with unresolved executable inputs.
@@ -3032,6 +3033,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Swiss chard WRC and supplier evidence](sources/swiss-chard-wrc-research.md): Original publications, secondary lineage and an unresolved density discrepancy.
 - [Taiwan stevia hydroponic research](sources/stevia-taiwan-research.md): Primary-paper inspection with preserved measurement planes and sampling limits.
 - [Takayama mana research notes](sources/takayama-mana-research.md): Original-source inspection, local harvest scope and unresolved establishment and preservation decisions.
+- [Takii cabbage bag evidence](sources/cabbage-bag-research.md): Inspection record and missing inputs for distinct Japanese bag workflows.
 - [Takii taro planting: inspected source](sources/takii-taro-research.md): Original planting diagrams, distinct dimensions and a bounded unsprouted-corm branch.
 - [Tamarillo Research Notes and Source Registry](sources/tamarillo-research.md)
 - [Tamarind Research Sources](sources/tamarind-research.md): Verified HTTP 200 USDA GRIN taxonomy, Fairchild and UF/IFAS extension profiles, ICAR-NBPGR cultivar monograph, sodic soil field evaluation, SciELO seed-coat scarification research, FAO AGRIS bruchid pest records, and ASPCApro/Merck Veterinary tartaric acid canine toxicology references.

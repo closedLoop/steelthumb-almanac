@@ -39,7 +39,7 @@ Takii describes winter-head types as tightly wrapped and its spring-to-early-sum
 
 The practical implication is editorial: compare firmness with the actual cultivar’s intended head habit, rather than treating winter and spring descriptions as identical. The sources do not provide a pressure test or numeric firmness endpoint. The joint task is an editorial synthesis, not a trial or field report. No nutrient rates, pesticide program, health claims, shelf life or geographic calendar were adopted from the broader pages.
 
-Takii’s separate cabbage bag-growing page was also read: it names Ayakaze and Chorus and supplies a base-cut harvest method. Its fertilizer analysis, bag preparation, dimensions and seasonal applicability require further inspection before publishing that route. The presence of a bag page does not by itself resolve the existing RHS warning or establish fabric-container equivalence. Those details were not merged into the bed task.[^takii-cabbage-bag]
+Takii’s separate cabbage bag-growing page was also read: it names Ayakaze and Chorus and supplies a base-cut harvest method. Its fertilizer analysis, bag preparation, dimensions and seasonal applicability require further inspection before publishing that route. The presence of a bag page does not by itself resolve the existing RHS warning or establish fabric-container equivalence. Those details were not merged into the bed task. The subsequent [bag evidence review](cabbage-bag-research.md) separates input histories while retaining unresolved dimensions and nutrition.[^takii-cabbage-bag]
 
 Original summaries are MIT; external text and images retain their rights. Source images are not distributed.
 
