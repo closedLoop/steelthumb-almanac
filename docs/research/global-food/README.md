@@ -198,3 +198,7 @@ Validate crosswalk joins with `python scripts/check_regional_discovery.py docs/r
 [Osaka discovery review](osaka-discovery-review.md) maps the prefecture's 26 named entries in [an HTML-source crosswalk](osaka-discovery.csv). Seven entries create six queued candidates; nineteen flag local-selection or purpose work in existing hubs. The registry now has **512 candidates and 494 linked profiles**. These are research mappings, not species counts or completed Osaka routes. Start with the Suita kuwai pilot in the review.
 
 `python scripts/check_regional_discovery.py docs/research/global-food/osaka-discovery.csv` checks the new heading-locator format. The earlier East Sudan PDF format remains supported. Both are contributor administration; the installable bundle and its schemas are unchanged. All regional, climate and system coverage queues remain open.
+
+## Cyprus food-map reconciliation
+
+The [Cyprus discovery review](cyprus-discovery-review.md) records 18 research-owner joins from 17 plant-focused product entries in a government food map, plus explicit screening decisions for its remaining entries. Two missing candidates are queued; 15 existing-purpose reviews and one existing mapping preserve regional gaps. The [crosswalk](cyprus-discovery.csv) is administrative evidence, not a cultivation or processing protocol. Current totals belong to the generated registry; neither this selected map nor its reconciliation establishes complete Cyprus coverage.
