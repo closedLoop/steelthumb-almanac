@@ -40,3 +40,33 @@ Release status: partial draft; no whole-collection pass. Previously blended flus
 ## Checks
 
 Passed: global inventory (514 candidates, 502 linked profiles, 22 system queues); regenerated index (2,861 concepts); canonical and final standalone-copy checker (2,862 documents, 9,368 claims, 17,780 local references each); four contributor relative links; `git diff --check`. Manually compared the new storage claims and revised 48-hour claim with inspected passages and navigation. No full citation-ledger audit, global OKF-spec conformance, remaining pink-oyster claim fidelity or field validation is asserted.
+
+## Superseding cultivation review — 2026-12-31
+
+Working tree based on `c204855`. This section replaces the earlier incomplete cultivation assessment above; it does not turn that prior review into a full audit retroactively.
+
+Original sources inspected: Field & Forest RTF steps 1–5 and summary; original Figure 1 viewed at `https://cdn11.bigcommerce.com/s-vaypr1abh8/product_images/uploaded_images/oyster-mushroom-diagram.png`; Field & Forest pink grain-spawn Description; Mycelia M2708 original HTML including table row/column labels (direct HTTP retrieval succeeded after web-tool errors); Cornell Indoor Production, Choosing Ready to Fruit vs Making Your Own Blocks; CCOHS HTML prevention guidance and occupations table (fact sheet revision 2023-09-14). Source notes retain the FreshPoint and UNH findings from the preceding review. ICAR returned a scheduled-maintenance page; the yield methods were not inspected. Penn State could not be fetched; no respirator-rating assertion is retained from it.
+
+The earlier numeric synthesis was misleading: Mycelia's incubation substrate temperature was treated as a room target; supplier durations, fruiting ranges and flush intervals were pooled; fresh-substrate yield was called per-flush without explicit source support. Replaced the establishment and harvest text with one labeled RTF branch. Self-made block production remains a distinct, unfinished route. Crop values now link to the relevant claim owners. Source inventory no longer presents unreviewed studies as established guidance.
+
+Materially changed assertions receive new claim IDs. Old anchors remain as navigation aliases/retirement locations; no evidence is inherited. In particular, `supplier-prompt-use` replaces the reused `ultra-short-shelf-life` claim ID from the prior turn, correcting that turn's identity handling under the evidence contract. Historical statements remain in Git. No contributor observations, outcome counts or field verification were created.
+
+### Current entity ratings
+
+Same ten-dimension order as above. These replace earlier entity ratings for files changed in this cultivation review.
+
+| Concept | Ratings | Weighted groups and total |
+| --- | --- | --- |
+| Crop | 3/3/4/4/3/2/3/4/4/4 | 35 research + 27.5 usefulness + 20 OKF = 82.5 |
+| Establishment Procedure, supplier RTF branch | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| Harvest Procedure, same supplier branch | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Source | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Fresh storage Procedure, incoming link only | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | Link-only change; preceding scoped evaluation retained, not rescored |
+
+Deductions: supplier-labeled identity is not a formal synonymy review; directions establish a product route, not independent performance or global strain coverage. Humidity summary and detailed instruction differ, an upper limit and airflow design are unresolved, so establishment task completion is only 2. Selecting the detailed humidity branch is disclosed, not a newly validated range. Harvest picking/removal/rest are usable within the product scope; food preservation is explicitly outside the completed task. Failure handling distinguishes light versus ventilation and checks measured humidity but cannot diagnose pathogens or rescue aborted clusters. Source access, yield basis, taxonomy and regional gaps have concrete next steps. Structural scores depend on the recorded checks below.
+
+Reader task walkthrough: choose the correct RTF block rather than grain spawn; prepare and measure the growing environment; open the bag using the inspected X-cut arrangement; monitor pins and distinguish light/air/humidity failure candidates; harvest by cap development; keep living blocks under their own conditions while refrigerating food separately. Inspect new growth after adjustment and seek supplier help for unresolved failures. Ground, outdoor bed, self-made straw/sawdust, aquaponic, hydroponic and aeroponic production are not established by this product route. Local climate control must be assessed before purchase. General respiratory guidance requires hazard assessment, not a universal mask/filter design.
+
+Result: usable scoped draft with disclosed setup dependencies; not a full crop/global completion. No known source contradiction is silently resolved by combining ranges. Remaining priority: supplier humidity clarification/airflow design, complete substrate preparation and inoculation, verified regional strain trials, yield denominators, taxonomy and food preparation. The new skill instruction retains measurement location and yield basis across future reviews.
+
+Checks for this revision: inventory passed (514 candidates, 502 linked profiles, 22 system queues); index regenerated (2,861 concepts). The first structural run found a missing readable crop link in the harvest procedure; corrected and rerun. Final canonical and standalone-copy checks: 2,862 documents, 9,374 claims, 17,792 local references. Four contributor relative links passed; revised claim statements match their body text; `git diff --check` passed. Manual source/quantity/card comparison covered the rewritten cultivation and harvest claims, including the supplier’s minimum-light wording. No full citation-ledger check, universal OKF-spec conformance or field validation is asserted.

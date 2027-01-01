@@ -1,123 +1,156 @@
 ---
 type: Source
 title: Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes
-description: Pink oyster sources with explicit separation of living culture care,
-  harvested food storage and unresolved preservation evidence.
+description: Inspected supplier routes, storage distinctions and limits on incubation,
+  yield and occupational-safety interpretation.
 status: draft
 sources:
-- id: mycelia-djamor
-  title: M2708 Pleurotus djamor — Mycelia
-  resource: https://mycelia.be/m2708-pleurotus-djamor/
-- id: ff-pink-spawn
-  title: Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products
-  resource: https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/
 - id: ff-oyster-rtf
   title: How to Grow Oysters from Ready to Fruit Blocks — Field & Forest Products
   resource: https://fieldforest.net/how-to-grow-oysters-from-ready-to-fruit-blocks/
-- id: ff-spawn-terms
-  title: Spawn Storage, Use and Terms — Field & Forest Products
-  resource: https://fieldforest.net/mushroom-spawn-storage-use-and-terms/
-- id: ns-pink-sawdust
-  title: Pink Oyster Mushroom Sawdust Spawn — North Spore
-  resource: https://northspore.com/products/pink-oyster-mushroom-sawdust-spawn-5-5-lbs
-- id: ns-pink-grain
-  title: Pink Oyster Mushroom Grain Spawn — North Spore
-  resource: https://northspore.com/products/pink-oyster-mushroom-grain-spawn
-- id: mm-pink
-  title: Pink Oyster (Pleurotus djamor) — Mushroom Mountain
-  resource: https://mushroommountain.com/pink-oyster-pleurotus-djamor-main/
-- id: ncsu-biores
-  title: Cultural Studies and Yield Attributes of Pink Oyster Mushroom (Pleurotus
-    djamor) in West Bengal — BioResources (NC State)
-  resource: https://bioresources.cnr.ncsu.edu/resources/cultural-studies-and-yield-attributes-of-pink-oyster-mushroom-pleurotus-djamor-in-west-bengal/
-- id: icar-djamor-2022
-  title: Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in
-    Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022
-  resource: https://epubs.icar.org.in/index.php/IJAgS/article/view/124628
-- id: nayak-2018
-  title: Nayak et al., Effect of drying parameters on water activity of pink oyster
-    mushroom (Pleurotus djamor) powder — JPP, 2018
-  resource: https://www.phytojournal.com/archives/2018/vol7issue2/PartAG/7-2-261-585.pdf
-- id: tijer-morph-2023
-  title: Mala et al., Morphological characterization of some Pleurotus species — TIJER,
-    2023
-  resource: https://tijer.org/tijer/papers/TIJER2306261.pdf
-- id: freshpoint-pink
-  title: Pink Oyster Mushroom Produce Sheet — FreshPoint
-  resource: https://www.freshpoint.com/archive/product-379/
-- id: raman-2021
-  title: 'Raman et al., Cultivation and Nutritional Value of Prominent Pleurotus spp.:
-    An Overview — Mycobiology (PMC7832515), 2021'
-  resource: https://pmc.ncbi.nlm.nih.gov/articles/PMC7832515/
-- id: psu-resp
-  title: Farm Respiratory Hazards — Penn State Extension
-  resource: https://extension.psu.edu/farm-respiratory-hazards
-- id: rcr-mwl-2018
-  title: Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms —
-    Respiratory Case Reports, 2018
-  resource: https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf
-- id: ccohs-hp
-  title: Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS
-  resource: https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf
+- id: ff-pink-spawn
+  title: Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products
+  resource: https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/
+- id: mycelia-djamor
+  title: M2708 Pleurotus djamor — Mycelia
+  resource: https://mycelia.be/m2708-pleurotus-djamor/
 - id: cornell-indoor
   title: Indoor Mushroom Production — Cornell Small Farms
   resource: https://smallfarms.cornell.edu/resources/indoor-production/
+- id: ccohs-hp-html
+  title: CCOHS — Hypersensitivity Pneumonitis; fact sheet revised 2023-09-14, HTML
+    inspected 2026-12-31
+  resource: https://www.ccohs.ca/oshanswers/diseases/alveolitis.html
+- id: freshpoint-pink
+  title: Pink Oyster Mushroom Produce Sheet — FreshPoint
+  resource: https://www.freshpoint.com/archive/product-379/
 - id: unh-specialty-mushroom-quality
   title: Mary Saucier Choate, UNH Extension — Boosting the Quality and Safety of Specialty
     Mushrooms; undated HTML, inspected 2026-12-31
   resource: https://extension.unh.edu/resource/boosting-quality-safety-specialty-mushrooms-fact-sheet
+- id: icar-djamor-2022
+  title: Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in
+    Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022
+  resource: https://epubs.icar.org.in/index.php/IJAgS/article/view/124628
 steelthumb:
   ontology_version: '0.2'
   license: MIT
+  claims:
+  - id: m2708-incubation-air
+    kind: descriptive
+    statement: Mycelia M2708 lists incubation room temperature as 20–22°C.
+    applicability:
+      conditions: Supplier M2708 commercial strain sheet; documentary comparison,
+        not a complete home cultivation recipe.
+    quantity:
+      property: incubation_air_temperature
+      unit: degC
+      min: 20
+      max: 22
+      basis: Supplier strain M2708 table; not the substrate temperature.
+    evidence:
+    - source_id: mycelia-djamor
+      relation: supports
+      locator: Cultivation table, Incubation / room temperature
+  - id: m2708-incubation-substrate
+    kind: descriptive
+    statement: Mycelia M2708 lists incubation substrate temperature as 25–30°C.
+    applicability:
+      conditions: Supplier M2708 commercial strain sheet; documentary comparison,
+        not a complete home cultivation recipe.
+    quantity:
+      property: incubation_substrate_temperature
+      unit: degC
+      min: 25
+      max: 30
+      basis: Supplier strain M2708 table; not a room thermostat target.
+    evidence:
+    - source_id: mycelia-djamor
+      relation: supports
+      locator: Cultivation table, Incubation / substrate temperature
+  - id: m2708-yield-basis
+    kind: descriptive
+    statement: Mycelia M2708 lists 150–200 g saleable mushrooms per kg fresh substrate;
+      the row does not explicitly assign this yield to each flush.
+    applicability:
+      conditions: Supplier M2708 commercial strain sheet; documentary comparison,
+        not a complete home cultivation recipe.
+    quantity:
+      property: supplier_saleable_yield
+      unit: g/kg
+      min: 150
+      max: 200
+      basis: Fresh substrate denominator; per-flush versus whole-cycle aggregation
+        not explicitly stated.
+    evidence:
+    - source_id: mycelia-djamor
+      relation: supports
+      locator: Cultivation table, Average yield, read with Flushes and Total production
+        cycle
 ---
 
-# Pink oyster mushroom (*Pleurotus djamor*) research sources and evidence notes
+# Pink oyster evidence and route boundaries
 
-Reference dossier supporting [pink oyster mushroom](../crops/pink-oyster.md), [Establish pink oyster blocks](../procedures/establish-pink-oyster.md), and [Harvest pink oyster mushrooms](../procedures/harvest-pink-oyster.md). All materials cover **fungi fruiting bodies rather than true plants**.
+Supports [crop navigation](../crops/pink-oyster.md), [RTF setup](../procedures/establish-pink-oyster.md), [harvest](../procedures/harvest-pink-oyster.md) and [food storage](../procedures/store-pink-oyster.md). Original HTML inspected 2026-12-31. These are documentary instructions, not supplied grower outcomes. Supplier directions support their products; they do not prove comparative performance across strains or climates.
+
+<a id="cultivation-scope"></a>
+## Select the material and source branch
+
+**Cornell Indoor Production:** “Choosing Ready to Fruit vs Making Your Own Blocks” distinguishes spawn production, block production and fruiting. Its general cultivation ranges are not adopted as pink-oyster-specific settings.[^cornell-indoor]
+
+**Field & Forest RTF instructions:** inspected At a glance, steps 1–5 and Figure 1 (original image viewed). The authored route uses this supplier’s pink-block temperature and X-cut branch. The summary’s 90% humidity differs from the detailed above-90% instruction; retain the discrepancy and request an upper limit. No CO2 concentration or airflow rate is supplied. Timings refer to pins after opening and rest between flushes, not spawn incubation.[^ff-oyster-rtf]
+
+**Field & Forest pink grain spawn:** Description reports 11–14 days spawn run and 68–80°F fruiting; it warns against refrigerating spawn and asks that spawn be used within two weeks of receipt. Its delicate mycelial appearance is explicitly not evidence that the shipped product is uncolonized. These are grain-spawn product statements, not settings silently merged with RTF instructions.[^ff-pink-spawn]
+
+**Mycelia M2708:** retrieved original HTML directly after the browsing tool failed. The structured table separates room from substrate conditions:
+
+<a id="m2708-incubation-air"></a>
+Mycelia M2708 lists incubation room temperature as 20–22°C.[^mycelia-djamor]
+
+<a id="m2708-incubation-substrate"></a>
+Mycelia M2708 lists incubation substrate temperature as 25–30°C.[^mycelia-djamor]
+
+<a id="m2708-yield-basis"></a>
+Mycelia M2708 lists 150–200 g saleable mushrooms per kg fresh substrate; the row does not explicitly assign this yield to each flush.[^mycelia-djamor]
+
+Do not multiply the reported yield by flush count or compare it with dry-substrate biological efficiency. The nominal spawn percentage lacks a stated measurement basis, so it is not an adopted inoculation recipe. Row labels include a nomenclature/location mismatch; they are not used as taxonomic evidence.[^mycelia-djamor]
+
+No single 11–16-day incubation recipe, 10–21-day rest range or 68–95°F fruiting range is inferred from these sources. Different materials, strains, stages and measurement locations remain separate.
+
+## Yield and substrate research still needed
+
+ICAR's article page for Nayak et al. (2022) returned scheduled maintenance on inspection. Its original methods and yield denominator were not rechecked. The former 740.6 g/kg comparison is withheld; retrieve the paper and inspect substrate moisture basis, treatments, replication and harvest aggregation before authoring a YieldEstimate.[^icar-djamor-2022]
+
+Self-made straw or supplemented sawdust blocks still need complete preparation, moisture, inoculation-basis and ventilation instructions. Supplier colonization times alone do not establish those inputs. Local strain performance and outdoor climate coverage remain unassessed.
 
 <a id="fresh-storage-scope"></a>
-## Fresh-storage scope review — 2026-12-31
+## Living culture versus food storage
 
-Mycelia M2708's Cultivation info names mother cultures, spawn and substrate in its cold warning. It does not report a harvested-fruitbody chilling experiment. FreshPoint's Description supports color loss on cooking; its Shipping field says air freight but supplies no cold-chain temperature. Neither supports a fresh-food refrigeration prohibition.[^mycelia-djamor][^freshpoint-pink]
+Mycelia's Cultivation info cold warning names cultures, spawn and substrate, not a harvested-food chilling experiment.[^mycelia-djamor] Field & Forest's RTF harvest section explicitly refrigerates harvested mushrooms while excluding living pink blocks from pre-opening refrigeration. Its separate grain-spawn page supplies the prompt-use window but no harvested-food temperature.[^ff-oyster-rtf][^ff-pink-spawn]
 
-Field & Forest's Description asks for use within 48 hours and separately warns against refrigerating spawn. Storage conditions for the harvested food are unspecified; the two statements must not be combined into an ambient holding recommendation.[^ff-pink-spawn]
+UNH specialty-mushroom Refrigeration and Market Packaging support monitored cooling and breathable packaging; the food-storage procedure labels the home adaptation. No general mushroom shelf-life duration is assigned to pink oysters.[^unh-specialty-mushroom-quality] FreshPoint supplies color loss on cooking and air-freight shipping, not a cold-chain temperature.[^freshpoint-pink]
 
-UNH's Refrigeration and Market Packaging sections support monitored cold storage and breathable containers for specialty mushrooms. The [fresh-storage procedure](../procedures/store-pink-oyster.md) explicitly adapts that market guidance to home use. No general mushroom shelf-life duration or humidity optimum from the article is assigned to pink oysters.[^unh-specialty-mushroom-quality]
+Drying-study settings do not establish a household preservation endpoint. Inspect original methods, equipment, material dimensions, endpoint, packaging and food-safety evidence before adding such a process. Fresh species/strain-specific quality trials and microbial safety remain separate questions.
 
-The older source inventory below remains a partial historical synthesis, not a renewed passage-fidelity review. In particular, drying-study settings do not supply a validated household preservation process; the harvest procedure no longer recommends the former temperature/time recipe. Inspect original methods, material dimensions, equipment, endpoint, packaging and safety evidence before authoring one. Fresh species/strain-specific quality trials and microbial safety endpoints remain separate research questions.
+## Respiratory source scope
 
-## Source inventory — remaining claims not re-reviewed in this storage correction
+CCOHS fact sheet revised 2023-09-14, sections “How can we help prevent…” and occupations-at-risk table: general exposure controls and hazard-based respiratory-protection selection. Its mushroom-worker example concerns moldy compost, not a measured pink-oyster spore exposure. It does not support a universal N95/N100 mandate for every bag-opening task or specify tent filter performance. Seek competent assessment for the actual setting.[^ccohs-hp-html]
+
+The former broader source synthesis is superseded by these inspected statements. Remaining literature leads and review history belong in the contributor review, not in asserted cultivation facts.
 
 
-1. **Mycelia professional strain sheet (`M2708`)** (`mycelia-djamor`): Documents synonym *P. salmoneo-stramineus*, lethal cold threshold (**dies below 8–10 °C / 46–50 °F**), <24 h spawn metabolic overheat death, 25–30 °C incubation (13–16 d), 18–24 °C primordia (90–95% RH), 18–28 °C fruiting (85–90% RH, CO2 <1,000 ppm, 800–1,500 lux), and 150–200 g/kg yield across 2–3 flushes at 10–12 d intervals.[^mycelia-djamor]
-2. **Field & Forest spawn and RTF manuals** (`ff-pink-spawn`, `ff-oyster-rtf`, `ff-spawn-terms`): Explicit rule forbidding refrigeration of *P. djamor* grain spawn and RTF blocks; hold spawn at room temp and use within ~2 weeks; wispy pale mycelium (11–14 d run); side X-cuts/diagonal slits; 68–85 °F fruiting; fresh harvest use within **48 hours**.[^ff-pink-spawn][^ff-oyster-rtf][^ff-spawn-terms]
-3. **North Spore and Mushroom Mountain guides** (`ns-pink-sawdust`, `ns-pink-grain`, `mm-pink`): Warm straw/agro-waste preference, <40 °F death / >50 °F outdoor planting threshold, 70–95 °F tolerance range, 7–10 d warm pinning, short shelf life, and culinary "bacon-like" texture on high-heat crisping.[^ns-pink-sawdust][^ns-pink-grain][^mm-pink]
-4. **University, ICAR, and taxonomic studies** (`ncsu-biores`, `icar-djamor-2022`, `nayak-2018`, `tijer-morph-2023`, `raman-2021`, `freshpoint-pink`): Confirm 28 °C / pH 7.5 lab optimum, 740.6 g/kg Indian wheat-straw trial yields, **~24 h ambient shelf life** due to 89–91% moisture and polyphenol oxidase activity, reported drying-study settings (not an adopted household preservation process), **light-pink spore print fading whitish when dry**, and color loss on cooking.[^ncsu-biores][^icar-djamor-2022][^nayak-2018][^tijer-morph-2023][^raman-2021][^freshpoint-pink]
-5. **Respiratory & indoor production safety** (`psu-resp`, `rcr-mwl-2018`, `ccohs-hp`, `cornell-indoor`): Confirms fungi-vs-plant distinction, heavy-metal accumulation risk in dirty substrates, and outdoor exhaust + fitted NIOSH N95/N100 respirator necessity against *Pleurotus* spore Hypersensitivity Pneumonitis.[^psu-resp][^rcr-mwl-2018][^ccohs-hp][^cornell-indoor]
+[^ff-oyster-rtf]: [How to Grow Oysters from Ready to Fruit Blocks — Field & Forest Products](https://fieldforest.net/how-to-grow-oysters-from-ready-to-fruit-blocks/).
 
-## Contradictions, nuance, and open gaps
-
-- **Refrigeration boilerplate conflict**: North Spore's generic grain-spawn template includes a contradictory `"refrigerate up to 6 months"` bullet alongside `<40 °F` die-off notes. Both Field & Forest and Mycelia explicitly warn refrigeration kills *P. djamor* grain/sawdust spawn and blocks; NCSU notes pure lab agar slants at 4 °C survive only via regular fortnightly subculturing. This collection adopts the strict zero-refrigeration rule for consumer spawn and fruiting blocks.[^mycelia-djamor][^ff-spawn-terms][^ns-pink-grain][^ncsu-biores]
-- **Spore print color reconciliation**: Mushroom Mountain mentions white spores, whereas Mala et al. (TIJER 2023) and Junior et al. (2010) measure a light-pink fresh spore deposit fading cream/white when dry.[^mm-pink][^tijer-morph-2023]
-- **Unresolved postharvest chilling gap**: Exact refrigerated spoilage kinetics and chill-injury thresholds specifically for picked fresh culinary *P. djamor* fruitbodies (say 4 °C vs 10 °C in perforated wraps) remain less systematically reported than for *P. ostreatus* or *P. eryngii*.
-
+[^ff-pink-spawn]: [Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products](https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/).
 
 [^mycelia-djamor]: [M2708 Pleurotus djamor — Mycelia](https://mycelia.be/m2708-pleurotus-djamor/).
-[^ff-pink-spawn]: [Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products](https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/).
-[^ff-oyster-rtf]: [How to Grow Oysters from Ready to Fruit Blocks — Field & Forest Products](https://fieldforest.net/how-to-grow-oysters-from-ready-to-fruit-blocks/).
-[^ff-spawn-terms]: [Spawn Storage, Use and Terms — Field & Forest Products](https://fieldforest.net/mushroom-spawn-storage-use-and-terms/).
-[^ns-pink-sawdust]: [Pink Oyster Mushroom Sawdust Spawn — North Spore](https://northspore.com/products/pink-oyster-mushroom-sawdust-spawn-5-5-lbs).
-[^ns-pink-grain]: [Pink Oyster Mushroom Grain Spawn — North Spore](https://northspore.com/products/pink-oyster-mushroom-grain-spawn).
-[^mm-pink]: [Pink Oyster (Pleurotus djamor) — Mushroom Mountain](https://mushroommountain.com/pink-oyster-pleurotus-djamor-main/).
-[^ncsu-biores]: [Cultural Studies and Yield Attributes of Pink Oyster Mushroom (Pleurotus djamor) in West Bengal — BioResources (NC State)](https://bioresources.cnr.ncsu.edu/resources/cultural-studies-and-yield-attributes-of-pink-oyster-mushroom-pleurotus-djamor-in-west-bengal/).
-[^icar-djamor-2022]: [Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022](https://epubs.icar.org.in/index.php/IJAgS/article/view/124628).
-[^nayak-2018]: [Nayak et al., Effect of drying parameters on water activity of pink oyster mushroom (Pleurotus djamor) powder — JPP, 2018](https://www.phytojournal.com/archives/2018/vol7issue2/PartAG/7-2-261-585.pdf).
-[^tijer-morph-2023]: [Mala et al., Morphological characterization of some Pleurotus species — TIJER, 2023](https://tijer.org/tijer/papers/TIJER2306261.pdf).
-[^freshpoint-pink]: [Pink Oyster Mushroom Produce Sheet — FreshPoint](https://www.freshpoint.com/archive/product-379/).
-[^raman-2021]: [Raman et al., Cultivation and Nutritional Value of Prominent Pleurotus spp.: An Overview — Mycobiology (PMC7832515), 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7832515/).
-[^psu-resp]: [Farm Respiratory Hazards — Penn State Extension](https://extension.psu.edu/farm-respiratory-hazards).
-[^rcr-mwl-2018]: [Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms — Respiratory Case Reports, 2018](https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf).
-[^ccohs-hp]: [Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS](https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf).
+
 [^cornell-indoor]: [Indoor Mushroom Production — Cornell Small Farms](https://smallfarms.cornell.edu/resources/indoor-production/).
 
-[^unh-specialty-mushroom-quality]: [UNH Extension — Boosting the Quality and Safety of Specialty Mushrooms](https://extension.unh.edu/resource/boosting-quality-safety-specialty-mushrooms-fact-sheet).
+[^ccohs-hp-html]: [CCOHS — Hypersensitivity Pneumonitis; fact sheet revised 2023-09-14, HTML inspected 2026-12-31](https://www.ccohs.ca/oshanswers/diseases/alveolitis.html).
+
+[^freshpoint-pink]: [Pink Oyster Mushroom Produce Sheet — FreshPoint](https://www.freshpoint.com/archive/product-379/).
+
+[^unh-specialty-mushroom-quality]: [Mary Saucier Choate, UNH Extension — Boosting the Quality and Safety of Specialty Mushrooms; undated HTML, inspected 2026-12-31](https://extension.unh.edu/resource/boosting-quality-safety-specialty-mushrooms-fact-sheet).
+
+[^icar-djamor-2022]: [Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022](https://epubs.icar.org.in/index.php/IJAgS/article/view/124628).

@@ -362,7 +362,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Perilla for culinary seed and oil](crops/perilla-seed.md): Seed-purpose perilla with Korean guidance and separate Japanese regional evidence.
 - [Pigeon pea](crops/pigeon-pea.md): Cajanus cajan for shelled green seeds and dry grain, with Kenyan and Tamil Nadu branches.
 - [Pineapple (Ananas comosus)](crops/pineapple.md): Perennial bromeliad fruit crop propagated from cured vegetative crowns, slips, or suckers in sharp-drained acidic soil and harvested only after basal yellowing and eye flattening because sugar does not accumulate post-pick.
-- [Pink oyster mushroom (Pleurotus djamor)](crops/pink-oyster.md): Warm-growing cultivated pink oyster mushrooms; living spawn cold sensitivity is distinct from fresh food storage.
+- [Pink oyster mushroom (Pleurotus djamor)](crops/pink-oyster.md): Cultivated pink oysters with a supplier-specific ready-to-fruit route and separate fresh-food storage; self-made substrates and regional performance remain incomplete.
 - [Pioppino (Cyclocybe aegerita)](crops/pioppino.md)
 - [Pistachio](crops/pistachio.md): Deciduous dioecious tree nut (Pistacia vera) adapted to cool winters and long, hot, dry summers, requiring compatible male-female chill alignment, Verticillium-tolerant rootstocks, and rapid 24-hour hulling and drying to control aflatoxin.
 - [Pistacia atlantica for Cyprus resin use](crops/pistacia-atlantica-resin.md): Identity and processed-gum purpose, with nursery and home-harvest decisions still unresolved.
@@ -1058,7 +1058,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Establish Pawpaw with Year 1-2 Shade Transition and Spring Planting](procedures/establish-pawpaw.md)
 - [Establish pigeon pea: Kenyan planning and sowing decisions](procedures/plant-pigeon-pea-kenya.md): Duration-specific layout and rainfed timing with depth and nutrition conflicts left explicit.
 - [Establish Pineapple: Propagule Curing, Acidic Mounds, and Planting](procedures/establish-pineapple.md): How to prepare and cure pineapple crowns, slips, hapas, or suckers, amend coarse sharply drained acidic beds or containers, and set propagules without inducing basal heart rot.
-- [Establish pink oyster mushroom (Pleurotus djamor) warm-tropical spawn and blocks](procedures/establish-pink-oyster.md): No-refrigeration handling, straw/sawdust colonization, metabolic overheat prevention, side-slit fruiting, and tent exhaust safety for fungi fruiting bodies rather than true plants.
 - [Establish Prickly Pear Orchards: Cured Cladode Mounding, East-West Orientation, Zero-N Fruit Feeding, and Scozzolatura](procedures/establish-prickly-pear.md): How to cure mature Opuntia ficus-indica cladode cuttings, plant on raised arid ridges oriented east-west, space fruit hedgerows for sunlight and pruning height <=1.8 m, feed 0-10-0/0-10-10 without nitrogen excess, and use Sicilian scozzolatura to shift harvests.
 - [Establish Rama Tulsi and investigate early decline](procedures/establish-rama-tulsi.md): Surface sowing, field layout and observation-based care for a named holy-basil selection.
 - [Establish Rose Petals and Hips](procedures/establish-rose-petals-and-hips.md): Planting, pesticide-free transition hold, basal irrigation, mulching, and pruning strategy for culinary rose petals and autumn rose hips.
@@ -1127,6 +1126,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Freeze redcurrants without added sugar](procedures/freeze-redcurrant.md): Direct dry-pack preparation, container headspace, freezing and refrigerator thawing.
 - [Fruit and harvest a lion’s mane kit](procedures/fruit-lions-mane-kit.md): North Spore Lion's Mane Spray & Grow kit; first fruiting of purchased colonized block.
 - [Fruit and harvest an oyster mushroom kit](procedures/fruit-oyster-mushroom-kit.md): North Spore oyster Spray & Grow kit; first fruiting of purchased colonized block.
+- [Fruit Field & Forest pink oyster blocks](procedures/establish-pink-oyster.md): Supplier-specific ready-to-fruit setup and monitoring; spawn production and substrate recipes remain separate research tasks.
 - [Fruit, Harvest, and Pack Chestnut Mushroom (Pholiota adiposa)](procedures/harvest-chestnut-mushroom-cultivated-pholiota.md)
 - [Fruit, Harvest, and Store Pioppino (Cyclocybe aegerita)](procedures/harvest-pioppino.md)
 - [Germinate naranjilla seed in protected containers](procedures/germinate-naranjilla-seed.md): Supplier-specific sowing with explicit conflicts and an early-seedling endpoint.
@@ -1258,7 +1258,6 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest and Prepare Rose Petals and Hips](procedures/harvest-rose-petals-and-hips.md): Pesticide-free morning petal harvest with bitter white heel trimming, orange-red hip picking, mechanical irritant hair and achene removal, and safe drying or straining.
 - [Harvest and prepare Surinam cherry](procedures/harvest-surinam-cherry.md): Abscission-stage harvesting, fruit-fly sanitation, seeding, chilling to reduce resinous flavor, and seed toxicity safeguards for Eugenia uniflora.
 - [Harvest and Prepare Sweet Cicely (Myrrhis odorata)](procedures/harvest-sweet-cicely.md): Pre-harvest hemlock lookalike check, foliage picking with umbel deadheading for continuous tender leaves, sweet green 12–25 mm spindle seed harvesting, and culinary anethole use.
-- [Harvest and preserve pink oyster mushrooms (Pleurotus djamor)](procedures/harvest-pink-oyster.md): Picking and follow-up for cultivated pink oysters; prompt fresh use, with refrigeration guidance linked and preservation unresolved.
 - [Harvest and Process Baobab Leaves, Dry Pods, and Seeds](procedures/harvest-baobab.md): Dual harvest balancing tender mineral-rich culinary leaves against fruiting retention, intact dry woody pod picking, postharvest loss prevention, and CPFA safety precautions for baobab seed oil (Adansonia digitata).
 - [Harvest and Process Cornelian Cherry (Color, Softness, and Sheet-Shake)](procedures/harvest-cornelian-cherry.md)
 - [Harvest and Process Guarana](procedures/harvest-guarana.md)
@@ -1420,6 +1419,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Harvest parsnip](procedures/harvest-parsnip.md): Recognize the UK harvest stage and loosen roots for fresh use.
 - [Harvest peanut for the selected use](procedures/harvest-peanut.md): Purpose-specific pod inspection and lifting, with drying and preparation gaps.
 - [Harvest pearl millet and plan grain drying](procedures/harvest-pearl-millet.md): Cut mature heads and separate grain while retaining processing and storage limits.
+- [Harvest pink oysters and maintain fruiting blocks](procedures/harvest-pink-oyster.md): Picking stage, cluster removal and supplier-specific repeat cropping; fresh storage linked, preservation endpoints unresolved.
 - [Harvest pole snap beans](procedures/harvest-pole-snap-bean.md): Recognize tender pods, detach without tearing the vine and continue picking.
 - [Harvest pomegranates](procedures/harvest-pomegranates.md): Recognize cultivar-dependent ripeness and clip fruit without tearing it from the tree.
 - [Harvest popcorn and assess drying](procedures/harvest-popcorn.md): Maturity, ear drying, test-popping and shelling with explicit food-storage limits.
@@ -2693,7 +2693,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Pepino Research Notes and Source Registry](sources/pepino-research.md)
 - [Pigeon pea: inspected regional sources](sources/pigeon-pea-research.md): Kenyan spacing/nutrition differences, Tamil Nadu cultivar branches and incomplete postharvest evidence.
 - [Pineapple (Ananas comosus) Research Notes](sources/pineapple-research.md): Source catalog, taxonomic context, and evidence gaps for pineapple cultivation, propagule curing, soil pH/drainage, non-climacteric harvest indices, and water-mold diagnostics.
-- [Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes](sources/pink-oyster-research.md): Pink oyster sources with explicit separation of living culture care, harvested food storage and unresolved preservation evidence.
+- [Pink oyster mushroom (Pleurotus djamor) research sources and evidence notes](sources/pink-oyster-research.md): Inspected supplier routes, storage distinctions and limits on incubation, yield and occupational-safety interpretation.
 - [Pioppino (Cyclocybe aegerita) Evidence & Cultivation Research Dossier](sources/pioppino-research.md)
 - [Pistachio Research Sources](sources/pistachio-research.md): Verified primary taxonomic, university extension, IPM, and aflatoxin food-safety sources supporting the pistachio OKF crop collection.
 - [Pistacia atlantica resin evidence](sources/pistacia-atlantica-resin-research.md): Taxonomic join, Cyprus processed-gum use and unresolved nursery and harvest evidence.

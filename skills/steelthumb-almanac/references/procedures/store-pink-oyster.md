@@ -69,7 +69,7 @@ Use a paper bag or ventilated basket; do not seal fresh mushrooms in an airtight
 <a id="monitored-refrigeration"></a>
 UNH advises storing market mushrooms below 40°F and monitoring with a thermometer.[^unh-specialty-mushroom-quality]
 
-Label the harvest date and identity, place the ventilated package in the refrigerator, and check its measured temperature. Follow the supplier's [prompt-use advice](harvest-pink-oyster.md#ultra-short-shelf-life); it is not permission to leave the harvest warm until that deadline.
+Label the harvest date and identity, place the ventilated package in the refrigerator, and check its measured temperature. Follow the supplier's [prompt-use advice](harvest-pink-oyster.md#supplier-prompt-use); it is not permission to leave the harvest warm until that deadline.
 
 Editorial follow-up: inspect the package and temperature while held. If slime, unusual odor or wet packaging develops, withhold affected mushrooms and investigate temperature history, ventilation and sanitation. Appearance alone cannot establish food safety; seek local food-safety advice when the handling history is uncertain. Do not treat opening a bag as a validated rescue treatment.
 

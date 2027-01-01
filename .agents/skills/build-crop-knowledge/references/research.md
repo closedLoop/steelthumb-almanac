@@ -112,3 +112,5 @@ When a study compares a crop assay with a regulatory threshold, inspect the prim
 ### Mushroom storage scope
 
 Keep living cultures, spawn, colonized blocks and harvested fruiting bodies distinct. A strain supplier's viability warning does not establish harvested-food chilling injury or a storage prohibition. Keep supplier use windows separate from safety deadlines and ambient holding allowances. For fungi use species/strain/product identity where applicable rather than inventing botanical cultivars. Storage studies require their actual temperature, package and quality or safety endpoints; a search result is only a research lead.
+
+For mushroom production settings, retain the measurement location (room air versus substrate), stage and starting event (inoculation versus bag opening versus harvest). Do not pool different supplier ranges into one recipe. Yield comparisons require fresh/dry substrate basis, saleable versus total harvest and per-flush versus whole-cycle aggregation; an unspecified basis remains unknown.

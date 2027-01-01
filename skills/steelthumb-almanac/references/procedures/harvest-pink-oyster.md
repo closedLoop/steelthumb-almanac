@@ -1,116 +1,74 @@
 ---
 type: Procedure
-title: Harvest and preserve pink oyster mushrooms (Pleurotus djamor)
-description: Picking and follow-up for cultivated pink oysters; prompt fresh use,
-  with refrigeration guidance linked and preservation unresolved.
+title: Harvest pink oysters and maintain fruiting blocks
+description: Picking stage, cluster removal and supplier-specific repeat cropping;
+  fresh storage linked, preservation endpoints unresolved.
 status: draft
 sources:
-- id: cornell-indoor
-  title: Indoor Mushroom Production — Cornell Small Farms
-  resource: https://smallfarms.cornell.edu/resources/indoor-production/
-- id: ff-pink-spawn
-  title: Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products
-  resource: https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/
 - id: ff-oyster-rtf
   title: How to Grow Oysters from Ready to Fruit Blocks — Field & Forest Products
   resource: https://fieldforest.net/how-to-grow-oysters-from-ready-to-fruit-blocks/
-- id: mycelia-djamor
-  title: M2708 Pleurotus djamor — Mycelia
-  resource: https://mycelia.be/m2708-pleurotus-djamor/
-- id: mm-pink
-  title: Pink Oyster (Pleurotus djamor) — Mushroom Mountain
-  resource: https://mushroommountain.com/pink-oyster-pleurotus-djamor-main/
-- id: icar-djamor-2022
-  title: Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in
-    Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022
-  resource: https://epubs.icar.org.in/index.php/IJAgS/article/view/124628
-- id: nayak-2018
-  title: Nayak et al., Effect of drying parameters on water activity of pink oyster
-    mushroom (Pleurotus djamor) powder — JPP, 2018
-  resource: https://www.phytojournal.com/archives/2018/vol7issue2/PartAG/7-2-261-585.pdf
-- id: tijer-morph-2023
-  title: Mala et al., Morphological characterization of some Pleurotus species — TIJER,
-    2023
-  resource: https://tijer.org/tijer/papers/TIJER2306261.pdf
-- id: freshpoint-pink
-  title: Pink Oyster Mushroom Produce Sheet — FreshPoint
-  resource: https://www.freshpoint.com/archive/product-379/
-- id: ns-pink-grain
-  title: Pink Oyster Mushroom Grain Spawn — North Spore
-  resource: https://northspore.com/products/pink-oyster-mushroom-grain-spawn
-- id: psu-resp
-  title: Farm Respiratory Hazards — Penn State Extension
-  resource: https://extension.psu.edu/farm-respiratory-hazards
-- id: ccohs-hp
-  title: Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS
-  resource: https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf
-- id: rcr-mwl-2018
-  title: Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms —
-    Respiratory Case Reports, 2018
-  resource: https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf
+- id: ff-pink-spawn
+  title: Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products
+  resource: https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/
+- id: ccohs-hp-html
+  title: CCOHS — Hypersensitivity Pneumonitis; fact sheet revised 2023-09-14, HTML
+    inspected 2026-12-31
+  resource: https://www.ccohs.ca/oshanswers/diseases/alveolitis.html
 steelthumb:
   ontology_version: '0.2'
   license: MIT
   claims:
-  - id: labeled-fungi-only
-    kind: descriptive
-    statement: Harvested pink oyster clusters are edible fruiting bodies of inoculated
-      fungal mycelium (not true plant parts); reject and discard any block colonized
-      by green mold or sour slime.
-    applicability:
-      conditions: Confirmed labeled Pleurotus djamor blocks rather than wild foraged
-        specimens.
-    evidence:
-    - source_id: cornell-indoor
-      relation: supports
-      locator: Cultivated fungal lifecycle verification before consumption
-  - id: pick-young-pre-spore
+  - id: rtf-picking-stage
     kind: recommendation
-    statement: Twist whole clusters cleanly off side slits while caps remain vibrant
-      coral-pink and slightly inrolled before edges flatten, fade toward pale brown/grey,
-      develop a strong seafood-like odor, and drop heavy light-pink to whitish spore
-      clouds.
+    statement: Pick when caps are nearly flat but their margins still turn downward,
+      before visible spore shedding.
     applicability:
-      conditions: Warm fruiting rooms where pink oysters expand from pinheads to spore
-        drop within days.
+      conditions: Field & Forest Pink Oyster ready-to-fruit blocks in a controlled
+        grow space; not grain spawn, self-made substrates or another supplier’s kit.
     evidence:
     - source_id: ff-oyster-rtf
       relation: supports
-      locator: Pick before cap margins flatten and drop heavy powdery spores
-    - source_id: mm-pink
-      relation: supports
-      locator: Pick young as vibrant pink fades, odor intensifies, and tough woody
-        stems form
-    - source_id: tijer-morph-2023
-      relation: supports
-      locator: Spore print light pink (fading whitish/cream upon drying per Junior
-        et al. 2010)
-  - id: flush-cadence-yield
-    kind: descriptive
-    statement: Colonized straw or supplemented substrate typically yields 2 to 4 flushes
-      spaced 10 to 21 days apart, producing roughly 150 to 200 g per kg fresh substrate
-      per Mycelia flush data or up to 740.6 g/kg across straw trial harvests in India.
+      locator: Oyster Mushroom harvest and storage
+  - id: rtf-remove-cluster
+    kind: recommendation
+    statement: Gently twist and pull the cluster from the block.
     applicability:
-      conditions: Unrefrigerated healthy blocks kept warm and humid between flushes
-        (do not cold-shock blocks in a refrigerator to reset).
+      conditions: Field & Forest Pink Oyster ready-to-fruit blocks in a controlled
+        grow space; not grain spawn, self-made substrates or another supplier’s kit.
+    evidence:
+    - source_id: ff-oyster-rtf
+      relation: supports
+      locator: Oyster Mushroom harvest and storage
+  - id: rtf-rest-conditions
+    kind: recommendation
+    statement: Keep harvested blocks in their growing conditions; the supplier describes
+      roughly 2–3 weeks between crops, with later waits increasing.
+    applicability:
+      conditions: Field & Forest Pink Oyster ready-to-fruit blocks in a controlled
+        grow space; not grain spawn, self-made substrates or another supplier’s kit.
+    evidence:
+    - source_id: ff-oyster-rtf
+      relation: supports
+      locator: Second and subsequent crops
     quantity:
-      property: interflush_interval
-      unit: d
-      min: 10
-      max: 21
-      basis: Mycelia reports 2-3 flushes at 10-12 d intervals; Field & Forest reports
-        2-4 flushes over 2-3 week (14-21 d) intervals.
+      property: interflush_rest
+      unit: week
+      min: 2
+      max: 3
+      basis: Approximate supplier interval for RTF oysters; later intervals may lengthen.
+  - id: rtf-repeat-limits
+    kind: recommendation
+    statement: The supplier describes 2–4 fruitings depending on conditions and declining
+      yields; only the first fruiting is guaranteed.
+    applicability:
+      conditions: Field & Forest Pink Oyster ready-to-fruit blocks in a controlled
+        grow space; not grain spawn, self-made substrates or another supplier’s kit.
     evidence:
-    - source_id: mycelia-djamor
-      relation: supports
-      locator: 2-3 flushes at 10-12 d interval; 150-200 g/kg fresh substrate
     - source_id: ff-oyster-rtf
       relation: supports
-      locator: 2-4 flushes at 2-3 week intervals
-    - source_id: icar-djamor-2022
-      relation: supports
-      locator: 740.60 g/kg wheat straw trial yield in Uttarakhand
-  - id: ultra-short-shelf-life
+      locator: Second and subsequent crops; final guarantee note
+  - id: supplier-prompt-use
     kind: recommendation
     statement: Field & Forest advises using harvested pink oysters within 48 hours
       and coordinating harvest with market timing; the page does not specify a storage
@@ -128,73 +86,56 @@ steelthumb:
     - source_id: ff-pink-spawn
       relation: supports
       locator: Description, opening sentence; inspected 2026-12-31
-  - id: harvest-respirator-safety
-    kind: recommendation
-    statement: Keep tent exhaust fans venting filtered air outdoors and wear a fitted
-      NIOSH N95 or N100 particulate respirator when picking mature P. djamor clusters
-      because Pleurotus spore bursts provoke Hypersensitivity Pneumonitis.
-    applicability:
-      conditions: Any indoor grow tent or warm cropping chamber.
-    evidence:
-    - source_id: psu-resp
-      relation: supports
-      locator: Exhaust ventilation and N95/N100 respirator use
-    - source_id: ccohs-hp
-      relation: supports
-      locator: Respirable spore particles <=5 um causing allergic alveolitis
-    - source_id: rcr-mwl-2018
-      relation: supports
-      locator: Oyster mushroom basidiospores drive Mushroom Workers Lung prior to
-        full cap opening
   relations:
   - predicate: applies_to
     target: /crops/pink-oyster.md
 ---
 
-# Harvest and preserve pink oyster mushrooms (*Pleurotus djamor*)
+# Harvest pink oysters and maintain fruiting blocks
 
-Follow this rapid-turnaround procedure for [pink oyster mushroom (*Pleurotus djamor*)](../crops/pink-oyster.md) fruiting blocks grown via [Establish pink oyster blocks](../procedures/establish-pink-oyster.md).
-
-## Identity verification and spore PPE before picking
+For cultivated [pink oysters](../crops/pink-oyster.md), follow this route after [Field & Forest ready-to-fruit setup](establish-pink-oyster.md). Keep product identity and opening date. Have clean hands, tools and a clean ventilated harvest container ready; see [fresh handling](store-pink-oyster.md). Check developing caps regularly rather than treating elapsed days as the picking cue.
 
 <a id="labeled-fungi-only"></a>
-Harvested pink oyster clusters are edible fruiting bodies of inoculated fungal mycelium (not true plant parts); reject and discard any block colonized by green mold or sour slime.[^cornell-indoor]
+Start only with the identified cultivated block. This is not a wild-mushroom identification guide. If contamination or identity is uncertain, withhold food use and contact the supplier with photographs and handling history.
 
-<a id="harvest-respirator-safety"></a>
-Keep tent exhaust fans venting filtered air outdoors and wear a fitted NIOSH N95 or N100 particulate respirator when picking mature *P. djamor* clusters because *Pleurotus* spore bursts provoke Hypersensitivity Pneumonitis.[^psu-resp][^ccohs-hp][^rcr-mwl-2018]
-
-## Young picking stage and warm multi-flush cadence
+## Pick the cluster
 
 <a id="pick-young-pre-spore"></a>
-Twist whole clusters cleanly off side slits while caps remain vibrant coral-pink and slightly inrolled before edges flatten, fade toward pale brown/grey, develop a strong seafood-like odor, and drop heavy light-pink to whitish spore clouds.[^ff-oyster-rtf][^mm-pink][^tijer-morph-2023]
+<a id="rtf-picking-stage"></a>
+Pick when caps are nearly flat but their margins still turn downward, before visible spore shedding.[^ff-oyster-rtf]
+
+<a id="rtf-remove-cluster"></a>
+Gently twist and pull the cluster from the block.[^ff-oyster-rtf]
+
+Move the harvest into [breathable refrigerated storage](store-pink-oyster.md). Record harvest date. Do not pile fragile clusters deeply; the supplier warns against handling damage.[^ff-oyster-rtf]
+
+## Maintain the block for another crop
 
 <a id="flush-cadence-yield"></a>
-Colonized straw or supplemented substrate typically yields 2 to 4 flushes spaced 10 to 21 days apart, producing roughly 150 to 200 g per kg fresh substrate per Mycelia flush data or up to 740.6 g/kg across straw trial harvests in India.[^mycelia-djamor][^ff-oyster-rtf][^icar-djamor-2022]
+<a id="rtf-rest-conditions"></a>
+Keep harvested blocks in their growing conditions; the supplier describes roughly 2–3 weeks between crops, with later waits increasing.[^ff-oyster-rtf]
 
-Keep resting blocks warm (~68–75 °F) and humidified between flushes; never put spent or resting *P. djamor* blocks into a refrigerator to trigger a second flush (unlike temperate strains, cold <46–50 °F kills the remaining mycelium).[^mycelia-djamor][^ff-oyster-rtf]
+<a id="rtf-repeat-limits"></a>
+The supplier describes 2–4 fruitings depending on conditions and declining yields; only the first fruiting is guaranteed.[^ff-oyster-rtf]
 
-## Prompt use and fresh storage
+Keep the block under the [same supplier-specific growing conditions](establish-pink-oyster.md). Record the rest period and inspect subsequent development. If a block develops green mold or other suspected contamination, stop treating it as productive food material and seek supplier disposal advice. The source describes exhaustion and contamination as possible endpoints; continued misting is not a demonstrated treatment.[^ff-oyster-rtf]
+
+## Plan prompt food use
 
 <a id="ultra-short-shelf-life"></a>
+<a id="supplier-prompt-use"></a>
 Field & Forest advises using harvested pink oysters within 48 hours and coordinating harvest with market timing; the page does not specify a storage temperature or establish a food-safety deadline.[^ff-pink-spawn]
 
-Follow [refrigeration and breathable packaging](store-pink-oyster.md) for the harvested food. Spawn cold sensitivity does not establish a prohibition on refrigerating picked mushrooms. The supplier's time window is not an assurance of safety or permission for warm storage.
+This is not an ambient holding allowance. Refrigeration does not supply a guaranteed storage duration either. A complete home cooking, drying, freezing or canning process remains a research gap.
 
-A complete home cooking or preservation process remains unresolved. Laboratory drying temperatures and times alone do not establish a household drying endpoint, packaging method or safe shelf life; the former 60°C/eight-hour recommendation is withheld pending that evidence.
+<a id="harvest-respirator-safety"></a>
+Assess airborne exposure rather than assuming a universal respirator rating. CCOHS describes ventilation and process controls and requires hazard-informed selection when respiratory protection is needed.[^ccohs-hp-html] This occupational source does not prescribe a pink-oyster tent filter or prove that a particular mask makes every harvest safe.
 
-For source reconciliation and chill-damage evidence, see [Pink oyster source notes](../sources/pink-oyster-research.md).
+[Source notes](../sources/pink-oyster-research.md) explain scope, supplier differences and unresolved yield comparisons.
 
 
-[^cornell-indoor]: [Indoor Mushroom Production — Cornell Small Farms](https://smallfarms.cornell.edu/resources/indoor-production/).
-[^ff-pink-spawn]: [Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products](https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/).
 [^ff-oyster-rtf]: [How to Grow Oysters from Ready to Fruit Blocks — Field & Forest Products](https://fieldforest.net/how-to-grow-oysters-from-ready-to-fruit-blocks/).
-[^mycelia-djamor]: [M2708 Pleurotus djamor — Mycelia](https://mycelia.be/m2708-pleurotus-djamor/).
-[^mm-pink]: [Pink Oyster (Pleurotus djamor) — Mushroom Mountain](https://mushroommountain.com/pink-oyster-pleurotus-djamor-main/).
-[^icar-djamor-2022]: [Nayak et al., Economically viable Mushroom (Pleurotus djamor) farming in Uttarakhand — Indian Journal of Agricultural Sciences (ICAR), 2022](https://epubs.icar.org.in/index.php/IJAgS/article/view/124628).
-[^nayak-2018]: [Nayak et al., Effect of drying parameters on water activity of pink oyster mushroom (Pleurotus djamor) powder — JPP, 2018](https://www.phytojournal.com/archives/2018/vol7issue2/PartAG/7-2-261-585.pdf).
-[^tijer-morph-2023]: [Mala et al., Morphological characterization of some Pleurotus species — TIJER, 2023](https://tijer.org/tijer/papers/TIJER2306261.pdf).
-[^freshpoint-pink]: [Pink Oyster Mushroom Produce Sheet — FreshPoint](https://www.freshpoint.com/archive/product-379/).
-[^ns-pink-grain]: [Pink Oyster Mushroom Grain Spawn — North Spore](https://northspore.com/products/pink-oyster-mushroom-grain-spawn).
-[^psu-resp]: [Farm Respiratory Hazards — Penn State Extension](https://extension.psu.edu/farm-respiratory-hazards).
-[^ccohs-hp]: [Hypersensitivity Pneumonitis (Extrinsic Allergic Alveolitis) — CCOHS](https://www.ccohs.ca/oshanswers/diseases/CCOHS_alveolitis.pdf).
-[^rcr-mwl-2018]: [Yalçın et al., Hypersensitivity Pneumonitis Caused by Oyster Mushrooms — Respiratory Case Reports, 2018](https://pdf.journalagent.com/respircase/pdfs/RCR_7_1_1_4.pdf).
+
+[^ff-pink-spawn]: [Pink Oyster (Pleurotus djamor) Grain Spawn — Field & Forest Products](https://fieldforest.net/pink-oyster-pleurotus-djamor-grain-spawn/).
+
+[^ccohs-hp-html]: [CCOHS — Hypersensitivity Pneumonitis; fact sheet revised 2023-09-14, HTML inspected 2026-12-31](https://www.ccohs.ca/oshanswers/diseases/alveolitis.html).
