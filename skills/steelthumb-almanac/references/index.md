@@ -2262,6 +2262,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Fig cold-storage decisions](guides/fig-cold-storage-decisions.md): Distinguishing a reported cooler setting from household shelter and cultivar tolerances.
 - [Fig container care and fruiting checks](guides/fig-container-care.md): Feeding, seasonal shelter and investigation of dropped or unripe fruit.
 - [French direct-sown cardoon branch](guides/cardoon-french-direct-sowing.md): Seed-station establishment and dry-season care with unresolved density and harvest details.
+- [Fuji cabbage solution-culture research](guides/cabbage-hara-solution-culture.md): Historical greenhouse methods and dry-head measurement basis, with replication gaps.
 - [Gboma establishment decisions](guides/gboma-establishment.md): Keep leaf and fruit layouts distinct and identify missing nursery inputs.
 - [Geneva cardoon blanching branches](guides/cardoon-geneva-blanching.md): Field and protected light-exclusion methods with source-specific quality criteria.
 - [Ginger regional production routes](guides/ginger-regional-routes.md): Keep Florida containers, Delaware baby ginger and Tamil Nadu soil guidance distinct.
@@ -2271,6 +2272,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Golden wattle site and production evidence](guides/golden-wattle-care.md): Temperate site guidance, seedling frost limits and unresolved seed-crop performance.
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.
+- [Green Coronet protected-media research at Ruhuna](guides/cabbage-ruhuna-media.md): Sri Lankan coir/sand comparison with abstract-level reporting limits.
 - [Grewia tenax nursery evidence and fruit decisions](guides/grewia-tenax-nursery-and-fruit.md): Separate a historical nursery experiment, browsing protection and reported pulp use.
 - [Grewia villosa establishment and fruit decisions](guides/grewia-villosa-fruit-and-establishment.md): Grazing protection, ripe-fruit cues and remaining food-production decisions.
 - [Grow and collect katuk shoots](guides/katuk-growing-and-harvest.md): Care and physical tip collection, with establishment, feeding and harvest limits unresolved.
@@ -2693,6 +2695,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Hawaii coffee research](sources/hawaii-coffee-research.md): Production-manual and moisture-measurement inspection with retained processing limits.
 - [Hazelnut EFB: 2026 evidence update](sources/hazelnut-efb-2026-research.md): Current institutional findings that qualify historical cultivar-resistance descriptions.
 - [Head lettuce research sources](sources/head-lettuce-research.md): Inspected regional extension guidance, distinct harvest purposes and remaining system gaps.
+- [Heading cabbage soilless research evidence](sources/cabbage-soilless-research.md): Historical solution culture and Sri Lankan protected-media sources kept distinct.
 - [Herb fennel research sources](sources/herb-fennel-research.md): Leaf/seed purpose boundaries, UK pot route and regional evidence gaps.
 - [Hickman black-walnut breeder research](sources/hickman-black-walnut-research.md): Cultivar identity and traits from the breeder description, with evaluation limits.
 - [Holy basil: identity and Rama route evidence](sources/holy-basil-research.md): Source inspections, tulsi trade-name boundaries and harvest-purpose differences.

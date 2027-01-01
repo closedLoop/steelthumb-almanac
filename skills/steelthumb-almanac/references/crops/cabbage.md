@@ -75,6 +75,10 @@ Named Japanese material: [Ayakaze](../cultivars/cabbage-ayakaze.md) and [Chorus]
 
 [OSC and Brant County planning inputs](../guides/cabbage-ontario-seed-guidance.md), [Red Express](../cultivars/cabbage-red-express.md) and [OSC harvest](../procedures/harvest-cabbage-osc.md) add supplier-specific guidance. This remains a partial local collection, not province-wide field validation.
 
+## Soilless research
+
+[Fuji solution culture](../guides/cabbage-hara-solution-culture.md) and [Green Coronet protected media at Ruhuna](../guides/cabbage-ruhuna-media.md) describe distinct experiments. Their [source review](../sources/cabbage-soilless-research.md) retains missing operational inputs; neither is a complete home-growing procedure.
+
 ## Remaining decisions
 
 RHS says cabbages are unsuitable for growing bags but does not establish whether this means every fabric container. Do not silently override that limitation with a pot-to-bag conversion. Use a pot or ground route; obtain direct fabric-container evidence before extending it.
