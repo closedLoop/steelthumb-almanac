@@ -69,3 +69,7 @@ Container depth, current regional food cultivars, stored dry-bean handling and c
 [^ontario-feed]: [Anita Heeg, OMAFRA — Faba beans as protein in livestock feed](https://www.ontario.ca/page/faba-beans-protein-livestock-feed).
 [^cyprus-della]: [Athena Della — Selected local faba beans for cultivation, Technical Bulletin 115 (1990)](https://www.moa.gov.cy/moa/ari/ari.nsf/all/223482CFECEC94D0C22589CC00218134/$file/tb115-della.pdf).
 [^nlm-g6pd]: [MedlinePlus Genetics — Glucose-6-phosphate dehydrogenase deficiency](https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/).
+
+## Kawachi Issun follow-up
+
+[Separate source inspection](fava-kawachi-research.md) records Osaka recognition and retail packet evidence. Retail lineage and a complete local nursery route remain unresolved.

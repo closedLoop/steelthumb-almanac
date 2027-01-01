@@ -45,3 +45,23 @@ Full fidelity ratings apply to the adopted statements, not every external claim.
 - `git diff --check`: **PASS**.
 
 Full OKF/PROV conformance, independent review and field efficacy remain untested. The global objective remains active.
+
+## Kawachi Issun follow-up — 2026-12-31
+
+Codex author review of working tree after `82f02b3`. Added [cultivar](../../../skills/steelthumb-almanac/references/cultivars/fava-kawachi-issun.md), [source ledger](../../../skills/steelthumb-almanac/references/sources/fava-kawachi-research.md), four claims, crop/source navigation and target next steps. The discovery mapping remains purpose-review: regional recognition is not proof of retail lot lineage or complete Osaka coverage.
+
+Read original Osaka announcement and Utane product HTML. Visually inspected the actual supplier packet reverse, including temperature/time boxes and sowing/transplant panels. All four statements were compared with original passages; source IDs, anchors, units, translated true-leaf stage and fractional burial checked. Calendar month bars were not adopted. No numeric pot geometry, substrate recipe, fertilizer rate or trial outcome invented. Supplier packet and HTML count as one origin.
+
+| Changed scope | I/S/F/C/Q/T/D/G/O/N | Weighted groups / total |
+| --- | --- | --- |
+| Cultivar | 3/3/4/4/3/2/3/4/4/4 | 35 + 27.5 + 20 = 82.5 |
+| New source ledger | 3/3/4/4/3/3/3/4/4/4 | 35 + 31.25 + 20 = 86.25 |
+| Crop and prior source ledger navigation | NR/NR/NR/NR/NR/NR/NR/NR/4/4 | 20 assessed points each; no normalized total |
+
+Deductions reflect unverified retail lineage, source-specific conditions, germination measurement basis and incomplete nursery inputs. No blocker for the explicitly partial cultivar reference; no completed nursery procedure is claimed. Scores cover only this addition, not recertification of earlier claims.
+
+Reader walk: distinguish heritage name from actual seed lot, resolve local season/pot/medium/moisture, keep nursery burial separate from ground direct-sowing depth, record emergence and true leaves, then use the supplier ground spacing. Failed emergence prompts inspection of seed condition and moisture history; it does not establish a pathogen. Care/harvest links retain their original regional scope. Next evidence: actual lot provenance and a complete local nursery method. No field outcome or global coverage asserted.
+
+Skill reflection: existing original-source, visual-inspection, lineage and incomplete-route rules handled this case; no skill amendment needed.
+
+Validation PASS: inventory regeneration (540 candidates, 528 linked profiles, 22 system queues); index generation (3,008 concepts); canonical and standalone copied-bundle checks (3,009 documents, 9,707 claims, 18,572 local references each); four claim/body/anchor/footnote joins; contributor review links; and `git diff --check`. Manual passage and navigation review completed for this addition. Full OKF/PROV conformance, independent review, field efficacy and global completeness remain untested.

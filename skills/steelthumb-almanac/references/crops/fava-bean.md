@@ -49,7 +49,7 @@ This collection starts with labeled food-crop seed and targets fresh shelled bea
 
 | Decision | Supported route |
 | --- | --- |
-| Selection | [Windsor supplier identity and habit](../cultivars/fava-windsor.md); choose local season before seed purchase |
+| Selection | [Windsor supplier identity and habit](../cultivars/fava-windsor.md); [Kawachi Issun heritage context and retail packet](../cultivars/fava-kawachi-issun.md); choose local season before seed purchase |
 | Light and soil | [Sunny, sheltered, draining ground](../procedures/plant-fava-bean.md#site) |
 | Season | [Santa Clara food-pod calendar](../procedures/plant-fava-bean.md#santa-clara); [supplier seasonal branch](../procedures/plant-fava-bean.md#season) |
 | Seed and layout | [Windsor depth, plant and paired-row distances](../procedures/plant-fava-bean.md#layout) |

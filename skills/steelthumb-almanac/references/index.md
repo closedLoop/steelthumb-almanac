@@ -612,6 +612,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Jubileum European plum](cultivars/jubileum-european-plum.md): Swedish-origin plum with Nordic pollination and fruit-cluster guidance.
 - [Juliet dwarf sour cherry](cultivars/juliet-dwarf-sour-cherry.md): Named USask hybrid with a directly inspected ripeness card.
 - [KAT Gold](cultivars/amaranth-kat-gold.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
+- [Kawachi Issun fava bean](cultivars/fava-kawachi-issun.md): Osaka heritage-name context and separately scoped Utane seed-packet settings.
 - [Kawanakajima Hakuto peach](cultivars/kawanakajima-hakuto-peach.md): Japanese peach selection with a specific pollen-source requirement.
 - [Kiwano Rund horned melon](cultivars/kiwano-rund.md): Supplier-defined selection whose skin color differs from orange-fruited descriptions.
 - [KK Livokoyi](cultivars/amaranth-kk-livokoyi.md): Kenyan register identity with unresolved seed-lot, species and local cultivation inputs.
@@ -2683,6 +2684,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Kale microgreens: research sources and evidence gaps](sources/kale-microgreens-research.md): Source registry and evidence assessment for Brassica napus ('Red Russian') and Brassica oleracea ('Toscano'/'Lacinato') kale microgreens covering taxons, seeding schedules, bottom watering, LED physiology, and produce safety.
 - [Katuk research sources](sources/katuk-research.md): Singapore plant and food-use guidance, Florida care, and retained raw-use disagreement.
 - [Kava Cultivation, Quality Control & Safety Research](sources/kava-research.md): Source ledger for Piper methysticum sterile clonal propagation, CTAHR/SPC Pacific agronomy, false kava (Piper auritum) exclusion, Noble/FKB chemotype QC, pipermethystine risk, and FAO/WHO liver/CYP450 safety.
+- [Kawachi Issun fava: inspected sources](sources/fava-kawachi-research.md): Regional recognition and retail packet evidence with unresolved lineage and nursery inputs.
 - [Kei Apple Research Notes: Dioecy, Nomenclature, Cold Hardiness, and Knowledge Gaps](sources/kei-apple-research.md): Source ledger for Dovyalis caffra (accepted D. afra) synthesizing SANBI, USDA-ARS GRIN-Global, ICRAF Agroforestree, CAS 1947 Yearbook, Rare Fruit Club WA, NSW WeedWise, and peer-reviewed PMC food-science studies.
 - [Kenyan amaranth field and food-context sources](sources/kenyan-amaranth-field-context.md): Juja/Thika harvest leaflet and Busia/Tharaka-Nithi project report with explicit evidence boundaries.
 - [Kenyan amaranth variety-list evidence](sources/kenyan-amaranth-variety-list.md): Inspected register identities with maturity, yield and applicability limits.
