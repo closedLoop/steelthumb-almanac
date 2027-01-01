@@ -841,3 +841,127 @@ records:
     sha256: befd4bb717fc2616c8846f126d8a68ffbc438fc6e676b2ff2b50c06ecf12af29
   - path: skills/steelthumb-almanac/references/sources/tarragon-research.md
     sha256: 12a3d4f7cbe8c29210ec4a1163cdba3fdece8e7ac3c2764f98cf774845a8d089
+- id: acerola-brazil-prepared-ground
+  target_ids:
+  - acerola
+  systems:
+  - outdoor-ground-bed
+  - perennial-orchard-agroforestry
+  climates: []
+  regions: &id001
+  - amazon-tropical-south-america
+  scope: Brazilian Embrapa prepared-ground transplant task and identity checks. Nursery acclimation, collar
+    placement and initial watering are scoped to established nursery stock. Current canopy and nursery
+    links are later dependencies, not claims inspected by this historical review.
+  limits: The regional queue locates Brazil; it does not establish Amazon-specific or continental performance.
+    Site layout, soil amendments, continuing irrigation, pollination and winter suitability remain local
+    decisions. No container or soilless transfer.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/acerola-establishment-repair-review.md
+    sha256: b8e33c7be516afc944004432f9db051643021a8a7d1ae3fb7c4e490bc57d89c0
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/acerola.md
+    sha256: 1eac71ed8810bef1807f6748a2aae8604dfbf1fd73bfbd16ceaef9bd92cd21a0
+  - path: skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md
+    sha256: 2df6be243a71c77f897fe0b96306d964f2f68a9a112e9dcc17aef85ccabebb82
+  - path: skills/steelthumb-almanac/references/procedures/establish-acerola.md
+    sha256: 55ad7f795629223bbe318991fccf3472322b656070c265a66a8f1cd4bccc99dd
+  - path: skills/steelthumb-almanac/references/sources/acerola-research.md
+    sha256: 30deec75ddc48331a6123d038bd26cbe3ea103d28d3ac353b01c9effb3042b63
+  - path: skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md
+    sha256: cf8f25d494957b7db53ebd46b7fdce53469235f376d2bf8c26d6765da1e2bc53
+  - path: skills/steelthumb-almanac/references/procedures/train-acerola-low-canopy.md
+    sha256: e1755bba4698295760eb5754c853a06113083d792ab5d28db2e4568449f68640
+  - path: skills/steelthumb-almanac/references/procedures/harvest-acerola.md
+    sha256: d565900d8c8b34e2d8cc5f6527abdf3a964eaa7efe5e0130bd9f1137c12ae815
+- id: acerola-brazil-covered-tray-start
+  target_ids:
+  - acerola
+  systems: []
+  climates: []
+  regions: *id001
+  scope: Plastic-covered tray mini-cutting start from the 2018 Brazilian review, with 2022 rooting-window
+    and rootstock limitations. Nursery continuation and ground planting are separate later handoffs.
+  limits: Shade and plastic cover do not identify an existing heated or unheated greenhouse system axis.
+    The regional queue locates Brazilian literature, not Amazon trials. Potting, cover removal, nursery
+    controls and complete propagation remain unresolved.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/acerola-nursery-review.md
+    sha256: a7ca239a94fa9e43dd4b99326bd258ae58d33c5c33908a819d433ca7e6037c3a
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/acerola.md
+    sha256: 1eac71ed8810bef1807f6748a2aae8604dfbf1fd73bfbd16ceaef9bd92cd21a0
+  - path: skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md
+    sha256: 2df6be243a71c77f897fe0b96306d964f2f68a9a112e9dcc17aef85ccabebb82
+  - path: skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md
+    sha256: cf8f25d494957b7db53ebd46b7fdce53469235f376d2bf8c26d6765da1e2bc53
+  - path: skills/steelthumb-almanac/references/sources/acerola-nursery-research.md
+    sha256: 4d78ae0d0a13958c6e7f02c3762c4b0cbf2d26e43d9611a648e998535bc7825d
+  - path: skills/steelthumb-almanac/references/guides/acerola-nursery-continuation.md
+    sha256: 810585a9b5288e559912b6aff5661a1d34648ca63ed4c97d0e932aee298e36bb
+  - path: skills/steelthumb-almanac/references/procedures/establish-acerola.md
+    sha256: 55ad7f795629223bbe318991fccf3472322b656070c265a66a8f1cd4bccc99dd
+- id: acerola-brazil-low-framework
+  target_ids:
+  - acerola
+  systems:
+  - perennial-orchard-agroforestry
+  climates: []
+  regions: *id001
+  scope: One Brazilian low open-canopy framework for established young plants, plus a guide distinguishing
+    nursery growth-media and container evidence. The orchard system tag applies to framework training,
+    not the unresolved potting stage.
+  limits: Local timing and suitable branches are prerequisites. This does not adopt the mirrored historical
+    nursery-topping method, complete a potting recipe, establish mature pruning or promise yield. The
+    broad regional queue locates Brazil without Amazon-specific applicability.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/acerola-nursery-continuation-review.md
+    sha256: fb2b566b77a212678b2275671c32ddae960446553b2ec2acf7d5d9e554a4fab4
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/acerola.md
+    sha256: 1eac71ed8810bef1807f6748a2aae8604dfbf1fd73bfbd16ceaef9bd92cd21a0
+  - path: skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md
+    sha256: 2df6be243a71c77f897fe0b96306d964f2f68a9a112e9dcc17aef85ccabebb82
+  - path: skills/steelthumb-almanac/references/procedures/train-acerola-low-canopy.md
+    sha256: e1755bba4698295760eb5754c853a06113083d792ab5d28db2e4568449f68640
+  - path: skills/steelthumb-almanac/references/guides/acerola-nursery-continuation.md
+    sha256: 810585a9b5288e559912b6aff5661a1d34648ca63ed4c97d0e932aee298e36bb
+  - path: skills/steelthumb-almanac/references/sources/acerola-nursery-research.md
+    sha256: 4d78ae0d0a13958c6e7f02c3762c4b0cbf2d26e43d9611a648e998535bc7825d
+  - path: skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md
+    sha256: cf8f25d494957b7db53ebd46b7fdce53469235f376d2bf8c26d6765da1e2bc53
+  - path: skills/steelthumb-almanac/references/procedures/establish-acerola.md
+    sha256: 55ad7f795629223bbe318991fccf3472322b656070c265a66a8f1cd4bccc99dd
+  - path: skills/steelthumb-almanac/references/procedures/harvest-acerola.md
+    sha256: d565900d8c8b34e2d8cc5f6527abdf3a964eaa7efe5e0130bd9f1137c12ae815
+  - path: skills/steelthumb-almanac/references/sources/acerola-harvest-research.md
+    sha256: 15f73e05259b4be2bce95d3d307a9f791bb76c113614cae89399b64a472daeca
+- id: acerola-hawaii-field-packing
+  target_ids:
+  - acerola
+  systems: []
+  climates: []
+  regions:
+  - pacific-islands
+  scope: Hawaii picking-stage, shallow packing and immediate field-cooling guidance, with separately attributed
+    Morton handling advice. The current crop hub and identity guide are later dependencies; the harvest
+    task and its source record retain their reviewed bytes.
+  limits: Pacific Islands locates the Hawaii component only. Morton handling is not automatically Hawaii
+    trial evidence. No cultivation system or outdoor climate is inferred from a packing task. Storage
+    temperature, food-safety shelf life, washing and preservation remain separate.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/acerola-harvest-repair-review.md
+    sha256: 906392e6bee8f69150f0ad1ce6aac61edfa37719dbfe9db7f1e998ffe0e539cf
+  concepts:
+  - path: skills/steelthumb-almanac/references/crops/acerola.md
+    sha256: 1eac71ed8810bef1807f6748a2aae8604dfbf1fd73bfbd16ceaef9bd92cd21a0
+  - path: skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md
+    sha256: 2df6be243a71c77f897fe0b96306d964f2f68a9a112e9dcc17aef85ccabebb82
+  - path: skills/steelthumb-almanac/references/procedures/harvest-acerola.md
+    sha256: d565900d8c8b34e2d8cc5f6527abdf3a964eaa7efe5e0130bd9f1137c12ae815
+  - path: skills/steelthumb-almanac/references/sources/acerola-harvest-research.md
+    sha256: 15f73e05259b4be2bce95d3d307a9f791bb76c113614cae89399b64a472daeca

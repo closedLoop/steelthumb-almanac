@@ -4,9 +4,87 @@ Generated from [route-evidence.yaml](route-evidence.yaml) by `scripts/route_evid
 
 **This is a partial navigation map, not a suitability matrix or completion audit.** A mapped context may contain only one partial task. Unmapped targets may already have extensive knowledge. No regional, climatic, system or cultural scope is inherited from a crop name or an institution’s address.
 
-27 map records refer to 18 of 557 candidate names/purposes; 539 have no map record yet. These are mapping counts, not research-quality counts.
+31 map records refer to 19 of 557 candidate names/purposes; 538 have no map record yet. These are mapping counts, not research-quality counts.
 
 ## Mapped scopes
+
+### acerola-brazil-covered-tray-start
+
+Targets: acerola. Mapped: 2027-01-01.
+
+Plastic-covered tray mini-cutting start from the 2018 Brazilian review, with 2022 rooting-window and rootstock limitations. Nursery continuation and ground planting are separate later handoffs.
+
+**Not established:** Shade and plastic cover do not identify an existing heated or unheated greenhouse system axis. The regional queue locates Brazilian literature, not Amazon trials. Potting, cover removal, nursery controls and complete propagation remain unresolved.
+
+Contexts: systems: not assigned; climates: not assigned; regions: amazon-tropical-south-america.
+
+[Scoped review](../../../docs/research/global-food/acerola-nursery-review.md). Snapshotted concept files:
+
+- [acerola](../../../skills/steelthumb-almanac/references/crops/acerola.md)
+- [acerola-identity-and-propagation](../../../skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md)
+- [start-acerola-minicuttings](../../../skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md)
+- [acerola-nursery-research](../../../skills/steelthumb-almanac/references/sources/acerola-nursery-research.md)
+- [acerola-nursery-continuation](../../../skills/steelthumb-almanac/references/guides/acerola-nursery-continuation.md)
+- [establish-acerola](../../../skills/steelthumb-almanac/references/procedures/establish-acerola.md)
+
+### acerola-brazil-low-framework
+
+Targets: acerola. Mapped: 2027-01-01.
+
+One Brazilian low open-canopy framework for established young plants, plus a guide distinguishing nursery growth-media and container evidence. The orchard system tag applies to framework training, not the unresolved potting stage.
+
+**Not established:** Local timing and suitable branches are prerequisites. This does not adopt the mirrored historical nursery-topping method, complete a potting recipe, establish mature pruning or promise yield. The broad regional queue locates Brazil without Amazon-specific applicability.
+
+Contexts: systems: perennial-orchard-agroforestry; climates: not assigned; regions: amazon-tropical-south-america.
+
+[Scoped review](../../../docs/research/global-food/acerola-nursery-continuation-review.md). Snapshotted concept files:
+
+- [acerola](../../../skills/steelthumb-almanac/references/crops/acerola.md)
+- [acerola-identity-and-propagation](../../../skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md)
+- [train-acerola-low-canopy](../../../skills/steelthumb-almanac/references/procedures/train-acerola-low-canopy.md)
+- [acerola-nursery-continuation](../../../skills/steelthumb-almanac/references/guides/acerola-nursery-continuation.md)
+- [acerola-nursery-research](../../../skills/steelthumb-almanac/references/sources/acerola-nursery-research.md)
+- [start-acerola-minicuttings](../../../skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md)
+- [establish-acerola](../../../skills/steelthumb-almanac/references/procedures/establish-acerola.md)
+- [harvest-acerola](../../../skills/steelthumb-almanac/references/procedures/harvest-acerola.md)
+- [acerola-harvest-research](../../../skills/steelthumb-almanac/references/sources/acerola-harvest-research.md)
+
+### acerola-brazil-prepared-ground
+
+Targets: acerola. Mapped: 2027-01-01.
+
+Brazilian Embrapa prepared-ground transplant task and identity checks. Nursery acclimation, collar placement and initial watering are scoped to established nursery stock. Current canopy and nursery links are later dependencies, not claims inspected by this historical review.
+
+**Not established:** The regional queue locates Brazil; it does not establish Amazon-specific or continental performance. Site layout, soil amendments, continuing irrigation, pollination and winter suitability remain local decisions. No container or soilless transfer.
+
+Contexts: systems: outdoor-ground-bed, perennial-orchard-agroforestry; climates: not assigned; regions: amazon-tropical-south-america.
+
+[Scoped review](../../../docs/research/global-food/acerola-establishment-repair-review.md). Snapshotted concept files:
+
+- [acerola](../../../skills/steelthumb-almanac/references/crops/acerola.md)
+- [acerola-identity-and-propagation](../../../skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md)
+- [establish-acerola](../../../skills/steelthumb-almanac/references/procedures/establish-acerola.md)
+- [acerola-research](../../../skills/steelthumb-almanac/references/sources/acerola-research.md)
+- [start-acerola-minicuttings](../../../skills/steelthumb-almanac/references/procedures/start-acerola-minicuttings.md)
+- [train-acerola-low-canopy](../../../skills/steelthumb-almanac/references/procedures/train-acerola-low-canopy.md)
+- [harvest-acerola](../../../skills/steelthumb-almanac/references/procedures/harvest-acerola.md)
+
+### acerola-hawaii-field-packing
+
+Targets: acerola. Mapped: 2027-01-01.
+
+Hawaii picking-stage, shallow packing and immediate field-cooling guidance, with separately attributed Morton handling advice. The current crop hub and identity guide are later dependencies; the harvest task and its source record retain their reviewed bytes.
+
+**Not established:** Pacific Islands locates the Hawaii component only. Morton handling is not automatically Hawaii trial evidence. No cultivation system or outdoor climate is inferred from a packing task. Storage temperature, food-safety shelf life, washing and preservation remain separate.
+
+Contexts: systems: not assigned; climates: not assigned; regions: pacific-islands.
+
+[Scoped review](../../../docs/research/global-food/acerola-harvest-repair-review.md). Snapshotted concept files:
+
+- [acerola](../../../skills/steelthumb-almanac/references/crops/acerola.md)
+- [acerola-identity-and-propagation](../../../skills/steelthumb-almanac/references/guides/acerola-identity-and-propagation.md)
+- [harvest-acerola](../../../skills/steelthumb-almanac/references/procedures/harvest-acerola.md)
+- [acerola-harvest-research](../../../skills/steelthumb-almanac/references/sources/acerola-harvest-research.md)
 
 ### anise-egypt-field-methods
 
@@ -535,7 +613,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 
 | Context | Map records |
 | --- | ---: |
-| outdoor-ground-bed | 13 |
+| outdoor-ground-bed | 14 |
 | raised-bed | 0 |
 | outdoor-container | 0 |
 | indoor-window | 0 |
@@ -555,7 +633,7 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | mushroom-indoor-substrate | 0 |
 | mushroom-outdoor-log | 1 |
 | mushroom-outdoor-bed | 1 |
-| perennial-orchard-agroforestry | 0 |
+| perennial-orchard-agroforestry | 2 |
 | aquatic-food-culture | 0 |
 
 ### Climates
@@ -608,11 +686,11 @@ Counts show records tagged with each context. Zero means no map record, not no e
 | southeast-asia-mainland | 0 |
 | southeast-asia-maritime | 0 |
 | australia-new-zealand | 0 |
-| pacific-islands | 0 |
+| pacific-islands | 1 |
 | north-america-interior-east | 0 |
 | mexico-mesoamerica | 0 |
 | caribbean | 1 |
 | andes | 0 |
-| amazon-tropical-south-america | 2 |
+| amazon-tropical-south-america | 5 |
 | southern-cone | 0 |
 | arctic-indigenous-food-contexts | 0 |
