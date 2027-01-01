@@ -926,6 +926,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Cook Usui pea rice](procedures/cook-usui-pea-rice.md): JA Kishu rice-cooker method with explicit Japanese measures and appliance prerequisites.
 - [Cook whole teff on the stovetop](procedures/cook-whole-teff.md): Separate OSU basic-grain and cooked-cereal branches, with sticking checks and a cooling route.
 - [Cool household cooked leftovers promptly](procedures/cool-cooked-food-leftovers.md): Shallow containers, monitored refrigeration and ordinary versus hot-exposure time boundaries.
+- [Crop oyster paddy-straw blocks using North Goa guidance](procedures/crop-oyster-paddy-straw-goa.md): Regional colonization-to-first-harvest sequence with unresolved room controls and watering inputs retained.
 - [Cure and Safely Preserve Table Olives](procedures/cure-olive.md)
 - [Cure and store mature ginger](procedures/store-ginger.md): Controlled mature-rhizome storage, with unresolved baby-ginger shelf-life.
 - [Cut a field crop of sweet marjoram](procedures/cut-marjoram-poland.md): Polish first and subsequent cutting heights, with a retained-leaf constraint.

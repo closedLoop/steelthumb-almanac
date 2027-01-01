@@ -109,7 +109,7 @@ The passage does not define a measured substrate-core control limit. Confirm sen
 
 ## Keep the regional methods separate
 
-This source's preparation cannot be treated as equivalent to the [North American thermal alternatives](heat-treat-oyster-straw.md). The [supplier wet-mass method](inoculate-oyster-straw-bags.md) and [UF/IFAS care stages](incubate-oyster-straw-bags.md) are separate routes, not validated replacements for missing steps here. Moisture measurement, bag ventilation and complete harvest/food handling remain unresolved. No comparative trial or field outcome is claimed.
+This source's preparation cannot be treated as equivalent to the [North American thermal alternatives](heat-treat-oyster-straw.md). The [supplier wet-mass method](inoculate-oyster-straw-bags.md) and [UF/IFAS care stages](incubate-oyster-straw-bags.md) are separate routes, not validated replacements for missing steps here. A separate [North Goa cropping sequence](crop-oyster-paddy-straw-goa.md) now covers transfer, room/block watering stages and the first-harvest cue. Moisture measurement, bag ventilation, cropping-water quantities and complete food handling remain unresolved. No comparative trial or field outcome is claimed.
 
 [Crop hub](../crops/oyster-mushroom.md) · [Inspection and attribution](../sources/oyster-mushroom-research.md).
 

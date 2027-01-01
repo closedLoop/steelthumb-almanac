@@ -85,3 +85,9 @@ Inspected both original PDF pages as rendered images and text, including credits
 The [regional preparation page](../procedures/prepare-oyster-paddy-straw-goa.md) adopts only the specified thermal/preparation inputs. Chemical treatment, nutritional assertions, food drying and shelf-life statements are not imported. No trial methods or independent replication were inspected. Full cropping and food-handling coverage remains open; this artifact does not establish a named strain's performance.
 
 [^north-goa-oyster-2019]: [Oyster Mushroom Cultivation — ICAR North Goa](https://cms.kvk7.in/assets/uploads/1718873503.Oyster%20Mushroom%20Cultivation.pdf).
+
+## North Goa cropping extension — 2027-01-01
+
+Retrieved the original two-page PDF again and read page 1's Cropping and harvest prose in the rendered panel layout, including the continuation between the first two panels. The [cropping procedure](../procedures/crop-oyster-paddy-straw-goa.md) adds seven claims covering transfer, rack layout, the generic temperature range, room/block watering stages and harvest before spore shedding.[^north-goa-oyster-2019]
+
+The initial 2–3-day no-spray instruction and pin-appearance cue are both retained; their precedence for early pinning is unresolved. Pin dimension, heavier-watering volume and spacing reference points are not supplied. Incubation humidity is not promoted to a cropping-room setpoint. The leaflet's 5–6 packaging holes refer to harvested mushrooms, not grow-bag ventilation. No fungal species identity is inferred from photographs. Scraping for a second flush, drying, freshness duration and nutritional claims remain unadopted. This extends the earlier preparation inspection, not an independent trial; original source rights remain separate from the MIT factual summaries.
