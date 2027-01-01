@@ -1,0 +1,67 @@
+version: 1
+records:
+- id: pea-indoor-environment
+  target_ids:
+  - pea-shoots
+  systems:
+  - indoor-controlled-light
+  - microgreen-substrate-tray
+  climates:
+  - controlled-indoor-environment
+  regions: []
+  scope: General extension light and temperature phases for indoor pea-shoot trays, with a supplier leggy-growth
+    check. The review covers six environment claims; the named sowing route is a separate dependency.
+  limits: Named-lot intensity, nutrient compatibility, sensor/room design, whole-route validation and
+    regional performance. No geographic context is assigned from the sources’ office locations.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/pea-environment-review.md
+    sha256: c9789a5df002edd7a277672ee84b0138e3b19b24d71ca7f5da03721a975d5925
+  concepts:
+  - path: skills/steelthumb-almanac/references/procedures/manage-pea-tray-environment.md
+    sha256: d9688429ee3f50236f199ad1ff1cda051d55d47bc600ea0c3ded88d99b0981ff
+  - path: skills/steelthumb-almanac/references/sources/pea-tray-environment-research.md
+    sha256: 25ca5f2d89d664f118e7d1daf7a948a3a9e5309d0b9d8b7d2cc0e58182ba37c7
+  - path: skills/steelthumb-almanac/references/procedures/grow-dwarf-grey-sugar-pea-shoots.md
+    sha256: 3983df8439a0af49b66627129922b9f4e780dacd1a028411102aeb68647accf7
+  - path: skills/steelthumb-almanac/references/cultivars/dwarf-grey-sugar-pea-shoots.md
+    sha256: 7a9e36d6a3b81a976803d0c5ae8c4002b77312b0dfd96fed413542d4c0a56e1f
+  - path: skills/steelthumb-almanac/references/crops/pea-shoots.md
+    sha256: 2cb89a99fa42ed56d73cfa5125329d77209b8bf0c9c5221998984f19660b19d2
+  - path: skills/steelthumb-almanac/references/systems/indoor-microgreen-trays.md
+    sha256: 30ed5338f06e9639e119e8a54605619e6573e61df9a49531d7fd4363036c2767
+  - path: skills/steelthumb-almanac/references/guides/microgreen-water-and-handling.md
+    sha256: 8cc52115da744b7a89a74d2576de96b11d4e0e2f94107f581396774741d6d5c4
+- id: como-swedish-ground-branch
+  target_ids:
+  - dill
+  systems:
+  - outdoor-ground-bed
+  climates: []
+  regions:
+  - nordic
+  scope: 'Swedish supplier Como article 85279: leaf/head purposes, calendar, sowing depth/layout, annual
+    location change and flowering-end head cue. Six added claims were reviewed; existing regional care
+    is linked separately.'
+  limits: Local Swedish soil/season suitability, final head stand/thinning, packet form and complete production
+    validation. No outdoor climate class is inferred from Sweden, and this record does not represent every
+    Nordic culture.
+  mapped_on: '2027-01-01'
+  review:
+    path: docs/research/global-food/dill-como-review.md
+    sha256: bafcd60c1ea258c8596f84fb9a1a069f88d288d1568afe88bf8f47ff9fdf7e9e
+  concepts:
+  - path: skills/steelthumb-almanac/references/cultivars/dill-como.md
+    sha256: 2ce9c29250a0d8ce558262246c210841b056fcff4027078076f4ce40d41cd33d
+  - path: skills/steelthumb-almanac/references/sources/dill-como-research.md
+    sha256: 936ef9f669382471a631e6e229d6fbb962ee042836d8b49ebee9e09ff615e9a0
+  - path: skills/steelthumb-almanac/references/procedures/plant-dill.md
+    sha256: 304f9ed676efb9269bd02d1791996479125dd0acbe4ebf5859a446a5fe847a5b
+  - path: skills/steelthumb-almanac/references/procedures/harvest-dill.md
+    sha256: 775f7c2c02e38d70098e2cb945f34164952f9a4cc9d076d8ecbe58413091d733
+  - path: skills/steelthumb-almanac/references/procedures/care-for-dill.md
+    sha256: ae009b961271660c56fb7bfd615a7beaf648d316cd9005d952d743c38e2d7d4e
+  - path: skills/steelthumb-almanac/references/crops/dill.md
+    sha256: 2b7bb2b920a8535cb821f00cbf8500ed4278ba75ab68f874112807ee786602e7
+  - path: skills/steelthumb-almanac/references/sources/dill-research.md
+    sha256: b247b93c7d06f890a0688d77d830f146321e4f5c7127e1b047c67a662c42c3c2

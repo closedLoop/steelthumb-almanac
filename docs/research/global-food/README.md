@@ -24,6 +24,10 @@ Location names anchor discovery; neither nations nor cultures have one climate o
 
 Start with Oakland, Osaka, Nairobi, Ontario, Sweden, Sudan, Poland and Cyprus as explicitly requested anchors, while retaining all other regional queues. Verify precise locations within large regions before deriving calendars. Cultural use, species origin and present cultivation geography are separate claims.
 
+## Review-backed route navigation
+
+The [route evidence map](route-evidence-map.md) is a partial, snapshot-checked index into scoped reviews, using the existing target and context IDs. Its [contract](route-evidence.md) distinguishes mapping gaps from research gaps. It does not infer climate from country, create a suitability matrix, or change crop-level/global status. The initial two mappings are a pilot; older reviews still need manual scope inspection before backfilling. Run `python scripts/route_evidence_map.py` to detect stale references/output and `--write` to regenerate the navigation after reviewing inputs.
+
 ## Work sequence and quality gates
 
 1. Resolve duplicate identities and edible purpose. Examples needing immediate checks: ube versus the Dioscorea alata row; lulo versus naranjilla; Chinese versus garlic chives; roselle leaf/calyx versus hibiscus calyx. Keep cultivar and harvest-stage distinctions when they change the task.
