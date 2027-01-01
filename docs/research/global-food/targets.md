@@ -2,7 +2,7 @@
 
 Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`. See [scope and evidence rules](README.md). Names are research targets, not verified distinct species or growing recommendations.
 
-557 candidate names/purposes; 229 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
+571 candidate names/purposes; 14 queued, 229 researching, 16 reviewed-route, 312 scoped-draft. Global coverage remains unassessed.
 
 ## leaf-and-stem
 
@@ -84,6 +84,19 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Takayama mana | scoped-draft; osaka-prefecture-2026 | [Page](../../../skills/steelthumb-almanac/references/crops/takayama-mana.md) | Obtain maintained-stock establishment and care directions; leaf-only and repeat shoot harvest, pest diagnosis, storage/preservation and container/protected/soilless routes remain unresolved. Bud-stage hand harvest and basic cooked preparation linked. |
 | Common mallow (Malva sylvestris) | researching; cyprus-mallow-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/common-mallow.md) | Complete species-specific food picking/recovery and preparation; resolve nursery/direct-sowing inputs, local water/nutrients, Cyprus regional cultivation and controlled-system routes. Seed collection is a separate purpose. |
 | Small-flowered mallow (Malva parviflora) | researching; cyprus-mallow-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/small-flowered-mallow.md) | Resolve authenticated stock, full pot inputs, harvest/preparation and toxicity context; reconcile Cyprus food attribution. Bangladesh trial is not a complete global food-growing route. |
+| Ippon-warabi | queued; ffpri-forest-plants-2011 | — | Resolve current fern identity separately from ostrich fern and bracken; inspect Niigata cultivation, stock availability, harvest stage and food preparation before authoring a route. |
+| Ukogi shoots (Yama/Hime identity group) | queued; ffpri-forest-plants-2011 | — | Resolve the chapter’s Yama/Hime group and historical botanical label; obtain named cultivated stock, cutting/planting inputs, leaf harvest and preparation evidence. |
+| Uwabamiso | queued; ffpri-forest-plants-2011 | — | Resolve current identity and historical synonym; inspect Yamanashi moist-site propagation, planting/harvest methods and food preparation, keeping bulbil and stem purposes distinct. |
+| Oonarukoyuri | queued; ffpri-forest-plants-2011 | — | Resolve exact cultivated Polygonatum identity and edible part/stage; inspect Niigata establishment and food-preparation evidence before transferring any Solomon’s-seal advice. |
+| Ooba-giboshi | queued; ffpri-forest-plants-2011 | — | Reconcile Japanese spelling and current Hosta identity; inspect cultivated planting stock, harvest stage and preparation; do not infer all ornamental hostas share the food route. |
+| Koshiabura | queued; ffpri-forest-plants-2011 | — | Resolve modern identity from the historical name; inspect young-shoot production, propagation, sustainable picking and preparation before creating a wooded-garden route. |
+| Zenmai | queued; ffpri-forest-plants-2011 | — | Confirm cultivated fern identity and food-part/stage; inspect Niigata nursery, transplant and harvest practice plus preparation; retain distinction from ostrich fern and warabi. |
+| Tamabuki | queued; ffpri-forest-plants-2011 | — | Resolve current identity and edible parts from historical Cacalia label; inspect bulbil propagation and plant harvest separately, including complete preparation evidence. |
+| Taranoki shoots | queued; ffpri-forest-plants-2011 | — | Inspect named cultivated Aralia elata stock, shoot production and pruning/forcing methods; retain distinction from Aralia cordata udo and verify edible-stage preparation. |
+| Hangonso | queued; ffpri-forest-plants-2011 | — | Resolve botanical identity and food-use suitability first; inspect modern food-safety/preparation evidence before any edible-use instructions, then assess nursery and field methods. |
+| Fuki | queued; ffpri-forest-plants-2011 | — | Resolve cultivated material, edible parts and required food-preparation/safety evidence; inspect Japanese field and container feasibility without importing ornamental butterbur guidance. |
+| Momijigasa | queued; ffpri-forest-plants-2011 | — | Resolve current identity and food-use requirements; inspect cutting/seed establishment, renewal and repeat-harvest methods with a complete preparation source. |
+| Warabi | queued; ffpri-forest-plants-2011 | — | Resolve current taxon and cultivated material; inspect the manual’s separate food-component chapter and modern food-safety evidence before edible-use advice; do not transfer ostrich-fern cooking instructions. |
 
 ## fruiting-vegetable
 
@@ -540,6 +553,7 @@ Generated from [targets.csv](targets.csv) by `scripts/global_food_inventory.py`.
 | Dabai (Canarium odontophyllum) | researching; sarawak-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/dabai.md) | Obtain complete sowing and budding aftercare; inspect seed-study outcome tables and resolve harvest-versus-holding time origins; field care, pollination and food handling remain incomplete. |
 | Japanese raisin tree (Hovenia dulcis) | researching; east-asian-food-tree-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/japanese-raisin-tree.md) | Resolve local maturity and fresh-produce handling/storage; complete identified-stock nursery and field establishment, preserving the Thai accession/species boundary. |
 | Goumi (Elaeagnus multiflora) | researching; rhs-nursery-fruit-discovery | [Page](../../../skills/steelthumb-almanac/references/crops/goumi.md) | Japanese Bikkuri-gumi mapping, pollination conflict and deciduous pruning added. Resolve actual stock compatibility/bloom overlap, planting depth/backfill, establishment water/nutrition; extend regional, cultural, container and controlled-system evidence. |
+| Ginkgo seed | queued; ffpri-forest-plants-2011 | — | Resolve seed-food scope and contemporary preparation/safety evidence first; inspect named grafted stock, pollination, long-term garden fit and seed handling separately from leaf or medicinal uses. |
 
 ## cultivated-fungi
 

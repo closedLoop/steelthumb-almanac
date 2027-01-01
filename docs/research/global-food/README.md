@@ -262,3 +262,7 @@ The [desert-lime review](desert-lime-review.md) adds four concepts and six claim
 ## Historical review navigation, 2027-01-01
 
 The [navigation audit](review-navigation-audit.md) restores 35 missing registry links to existing scoped reviews. Research statuses and global coverage are unchanged; these links do not reassess later additions or establish complete growing routes.
+
+## Japanese forest-plant discovery, 2027-01-01
+
+The [discovery review](japan-forest-plant-discovery-review.md) and [chapter crosswalk](japan-forest-plant-discovery.csv) reconcile eighteen FFPRI regional plant entries: fourteen new research candidates, three existing targets and one chestnut purpose review. Historical names, unresolved food preparation and the manual's selection limits remain explicit. This adds no growing recommendation or regional-completeness claim. Current totals belong to the generated registry; the manual's mushroom section remains a separate reconciliation task.
