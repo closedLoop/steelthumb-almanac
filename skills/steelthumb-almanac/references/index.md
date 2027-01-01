@@ -2049,6 +2049,7 @@ This catalog lists every concept by its declared type. Inclusion does not establ
 - [Gboma establishment decisions](guides/gboma-establishment.md): Keep leaf and fruit layouts distinct and identify missing nursery inputs.
 - [Geneva cardoon blanching branches](guides/cardoon-geneva-blanching.md): Field and protected light-exclusion methods with source-specific quality criteria.
 - [Ginger regional production routes](guides/ginger-regional-routes.md): Keep Florida containers, Delaware baby ginger and Tamil Nadu soil guidance distinct.
+- [Golden currant flowering, fruit set and harvest evidence](guides/golden-currant-fruit-set.md): Latvian cultivar research informs investigation of poor fruit set without prescribing a western-stock pollinizer.
 - [Golden currant: identity and regional boundaries](guides/golden-currant-contexts.md): Keep western landscape guidance, California ornamental advice and fruit-crop requirements distinct.
 - [Gomenzer in Swedish supplier guidance](guides/gomenzer-sweden.md): A distinct dense-greens branch and unheated-greenhouse lead, with care controls unresolved.
 - [Good King Henry growing and Nordic experience](guides/good-king-henry-growing.md): Establishment care, survey evidence and unresolved regional/layout decisions.

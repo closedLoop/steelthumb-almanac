@@ -30,6 +30,14 @@ sources:
 - id: nrcs-golden-2000
   title: Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)
   resource: https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf
+- id: kampuss-sarkovska-2022
+  title: Kaspars Kampuss and Daina Šarkovska (2022) — Growth, Development and Yield of Golden Currant
+    Depending on Cultivation System
+  resource: https://sciendo.com/pdf/10.2478/prolas-2022-0082
+- id: kampuss-2024-abstract
+  title: K. Kampuss (2024) — Preliminary study of golden currant cultivar pollination, fertility and fruit
+    set patterns; publisher abstract only
+  resource: https://www.actahort.org/books/1388/1388_38.htm
 steelthumb:
   ontology_version: '0.2'
   license: MIT
@@ -67,3 +75,13 @@ Read Moosa Creek's original product page, especially Planting Instructions. The 
 Read the three-page NRCS golden-currant PDF, including identity, Establishment, Management, references and authorship footer. It names Guy Nesom and an edit date of 20 September 2000. Adopted only the host relationship for a site check. Underlying seed-stratification research, ethnobotanical references and cultivar trials were not inspected. The general fruit-colour sequence is not substituted for provenance-specific harvest cues; no universal first-fruit timing is imported.[^nrcs-golden-2000]
 [^moosa-golden]: [Moosa Creek Shop — Golden Currant (Ribes aureum), undated product instructions](https://www.moosacreek.shop/product-page/golden-currant-ribes-aureum).
 [^nrcs-golden-2000]: [Guy Nesom, USDA NRCS/BONAP — Golden Currant, Ribes aureum var. aureum (edited 20 September 2000)](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_riaua.pdf).
+
+## Fruit-set research, 2026-12-31
+
+Read the original five-page 2022 paper through the publisher's Sciendo PDF endpoint after the newer publisher site's direct retrieval failed. Methods, results prose and discussion support the [scoped guide](../guides/golden-currant-fruit-set.md). No numeric figure outcome was adopted; figures were not visually audited. This is not an Almanac field report.[^kampuss-sarkovska-2022]
+
+Read the original 2024 publisher abstract. The full-text link led to login, so detailed methods and treatment/outcome data remain unreviewed. The guide attributes its preliminary finding at abstract level, without treating a bibliography or search snippet as full-text inspection.[^kampuss-2024-abstract]
+
+Reuse: the 2022 PDF prints CC BY 4.0, while its newer publisher landing page labels CC BY-NC-ND 3.0. That discrepancy remains unresolved. Only short original factual summaries are authored here; no article text, figure or PDF is bundled, and no broad source-reuse permission is asserted. The 2024 publisher retains its source rights.
+[^kampuss-sarkovska-2022]: [Kaspars Kampuss and Daina Šarkovska (2022) — Growth, Development and Yield of Golden Currant Depending on Cultivation System](https://sciendo.com/pdf/10.2478/prolas-2022-0082).
+[^kampuss-2024-abstract]: [K. Kampuss (2024) — Preliminary study of golden currant cultivar pollination, fertility and fruit set patterns; publisher abstract only](https://www.actahort.org/books/1388/1388_38.htm).
